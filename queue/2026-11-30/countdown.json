@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 34,
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Statistics",
+  "topic": "Correlation and Regression Analysis",
+  "tip": "Remember b_xy × b_yx = r², both regression coefficients share r's sign, and the mean of the two b values is at least r.",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

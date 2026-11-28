@@ -1,0 +1,151 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1A",
+  "paper_name": "Fundamentals of Financial Accounting",
+  "author": "Rahul kp",
+  "topic": "Receipts & Payments vs Income & Expenditure",
+  "title": "Receipts & Payments",
+  "title_highlight": "vs Income & Expenditure",
+  "hook": "cash box or profit sheet?",
+  "simple_words": "R&P lists all cash received and paid. I&E shows the year's income and expenses, like a profit and loss account.",
+  "definitions": [
+    {
+      "term": "Receipts & Payments A/c",
+      "meaning": "A ==summary of the cash book== of a non-profit organisation. It shows all cash and bank receipts and payments, capital and revenue, of any year.",
+      "note": "It is a real account. Starts and ends with cash balance."
+    },
+    {
+      "term": "Income & Expenditure A/c",
+      "meaning": "A nominal account of the ==current year's revenue income and expenses== on accrual basis. The balance is surplus or deficit.",
+      "note": "Capital items never come here."
+    }
+  ],
+  "key_points": [
+    "R&P is on ==cash basis==; I&E is on accrual basis (due and outstanding items adjusted).",
+    "R&P has both capital and revenue items; I&E has !!revenue items only!!.",
+    "Non-cash items like depreciation are not in R&P but are charged in I&E.",
+    "I&E surplus is added to Capital Fund; deficit is deducted from it in the Balance Sheet."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "same club, two statements",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "R&P A/c",
+      "I&E A/c"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Real account",
+        "Nominal account"
+      ],
+      [
+        "Basis",
+        "Cash basis",
+        "Accrual basis"
+      ],
+      [
+        "Items",
+        "Capital and revenue",
+        "Revenue items only"
+      ],
+      [
+        "Opening/closing",
+        "Cash and bank balance",
+        "No cash balance"
+      ],
+      [
+        "Depreciation",
+        "Not shown (no cash)",
+        "Charged as expense"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "R&P counts cash, I&E counts the year!",
+    "text": "R&P records money that moved; I&E records what the year earned and consumed, whether cash moved or not."
+  },
+  "trick_hook": "picture it in words",
+  "memory_trick": {
+    "mnemonic": "R&P = Pocket, I&E = Year",
+    "explanation": "R&P is the club's pocket: only money in and out. I&E is the year's report card: only this year's revenue, cash or not."
+  },
+  "steps": [
+    "Take R&P receipts and payments",
+    "Remove capital items",
+    "Remove other-year amounts",
+    "Add dues, less advances; charge depreciation",
+    "Balance gives surplus or deficit"
+  ],
+  "exam_tip": "Ask: is it a capital item or of another year? If yes, keep it out of I&E. Depreciation is not in R&P but must be charged in I&E.",
+  "doubt": {
+    "question": "Where does the I&E surplus go?",
+    "answer": "It is added to the Capital Fund on the liabilities side of the Balance Sheet. A deficit is deducted from it."
+  },
+  "mistakes_hook": "watch the cash trap",
+  "mistakes": [
+    {
+      "wrong": "Showing opening cash balance in Income & Expenditure A/c",
+      "right": "Cash and bank balances belong to R&P and the Balance Sheet, not I&E."
+    },
+    {
+      "wrong": "Ignoring depreciation because it is non-cash",
+      "right": "Depreciation is not in R&P, but it is charged in I&E and deducted from the asset in the Balance Sheet."
+    },
+    {
+      "wrong": "Taking all subscriptions received in R&P as the year's income",
+      "right": "Adjust for outstanding and advance subscriptions to get the current year's income in I&E."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "Corrected exam tip, step 4 and mistake 2 so depreciation is charged in I&E. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Corrected exam tip, step 4 and mistake 2 so depreciation is charged in I&E. No past-paper list was given.",
+    "Checker 1: Step 4 ('Add dues, less advances; charge depreciation') is incomplete. It covers only closing items. A fuller version: 'Adjust for accruals. For incomes, add closing outstanding and opening advance, and deduct opening outstanding and closing advance. For expenses, add closing outstanding and opening prepaid, and deduct opening outstanding and closing prepaid. Then charge depreciation.'",
+    "Checker 1: Step 1 ('Take R&P receipts and payments') should also say to leave out the opening and closing cash and bank balances. Suggested wording: 'Take R&P receipts and payments, excluding opening and closing cash/bank balances.' Mistake 1 already covers this, but the step itself should say it.",
+    "Checker 1: Definition 2 note ('Capital items never come here') is worded too absolutely. A profit or loss on the sale of a fixed asset does go to I&E, and so may small legacies or entrance fees treated as revenue. Suggested wording: 'Capital receipts and capital expenditure are not shown here; only revenue items, including profit or loss on sale of assets, appear.'"
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 1A: Fundamentals of Financial Accounting\nReceipts & Payments vs Income & Expenditure\n\nIn simple words: R&P lists all cash received and paid. I&E shows the year's income and expenses, like a profit and loss account.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept2-261130",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

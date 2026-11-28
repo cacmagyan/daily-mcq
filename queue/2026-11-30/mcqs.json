@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-30",
+  "day": 40,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-11-29T02:28:04+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 3",
+      "paper_name": "Quantitative Aptitude: Statistics",
+      "topic": "Statistics: Rank Correlation",
+      "question": "Five students are ranked in two tests, with no tied ranks. The sum of the squares of the differences between the two ranks of each student is 6. What is Spearman's rank correlation coefficient?",
+      "options": [
+        "0.72",
+        "0.30",
+        "0.95",
+        "0.70"
+      ],
+      "correct": "D",
+      "explanation": "With no ties, r = 1 − 6ΣD² / [n(n² − 1)]. Here n = 5 and ΣD² = 6, so r = 1 − 36/120 = 1 − 0.3 = 0.70.",
+      "working": [
+        {
+          "label": "6 × ΣD²",
+          "value": "36"
+        },
+        {
+          "label": "n(n² − 1) = 5 × 24",
+          "value": "120"
+        },
+        {
+          "label": "36 / 120",
+          "value": "0.3"
+        },
+        {
+          "label": "r = 1 − 0.3",
+          "value": "0.70"
+        }
+      ],
+      "why_not": {
+        "B": "Forgot to subtract from 1; gave 6ΣD²/[n(n²−1)] only.",
+        "A": "Used n(n²+1) = 130 in the denominator instead of n(n²−1).",
+        "C": "Left out the factor 6 in the numerator, giving 1 − 6/120."
+      },
+      "exam_tip": "Rank correlation: 1 − 6ΣD² over n(n² − 1). Minus one, not plus one, inside the bracket.",
+      "calculation": "sumd2 = 6\nn = 5\nanswer = 1 - 6*sumd2/(n*(n**2-1))",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 40\nPaper 3: Quantitative Aptitude: Statistics\nTopic: Statistics: Rank Correlation\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261130",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6B",
+      "paper_name": "Strategic Management",
+      "topic": "Strategic Management: Vision and Mission",
+      "question": "A company's statement says: \"We exist to provide affordable, safe drinking water to every rural household.\" It describes the firm's purpose, business and customers today. Which strategic statement is this?",
+      "options": [
+        "Strategic objective",
+        "Mission statement",
+        "Vision statement",
+        "Business policy"
+      ],
+      "correct": "B",
+      "explanation": "A mission statement states the firm's present purpose: what it does, for whom and why it exists. A vision describes the future position the firm hopes to reach.",
+      "working": [],
+      "why_not": {
+        "C": "Vision looks to a future aspiration, not the present purpose and business.",
+        "A": "Objectives are specific, measurable targets, not a statement of purpose.",
+        "D": "Policies are general guides for decisions, not a purpose statement."
+      },
+      "exam_tip": "Mission = why we exist today. Vision = where we want to be tomorrow.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The added sentence 'It describes the firm's purpose, business and customers today' almost repeats the textbook definition of a mission statement and gives the answer away. The word 'today' also rules out vision. Without that sentence, the quote alone would test the concept better.",
+        "Checker: The quote's wide aim ('every rural household') could make some candidates think of a vision statement. The hint sentence settles that, but it does so by giving away the answer."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 40\nPaper 6B: Strategic Management\nTopic: Strategic Management: Vision and Mission\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261130",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 5",
+      "paper_name": "Indirect Tax Laws",
+      "topic": "GST - Exempt vs Zero-rated supply (ITC)",
+      "question": "Ravi Ltd, a registered manufacturer, makes two products from one common raw material. Product P is taxable and Product Q is nil-rated. Which statement on input tax credit (ITC) on the common raw material is correct?",
+      "options": [
+        "Full ITC is allowed, as nil-rated supply is like zero-rated",
+        "ITC is allowed only in proportion to taxable supplies",
+        "No ITC is allowed on the common raw material",
+        "Full ITC is allowed, but refund of it can be claimed"
+      ],
+      "correct": "B",
+      "explanation": "Nil-rated supply is an exempt supply. ITC on inputs used for both taxable and exempt supplies is reversed in proportion to the exempt supplies, so ITC is available only for the taxable portion.",
+      "working": [],
+      "why_not": {
+        "A": "Confuses nil-rated (exempt) with zero-rated; only zero-rated keeps full ITC.",
+        "C": "Applies the rule for inputs used exclusively for exempt supplies; here use is common.",
+        "D": "Refund of ITC is a zero-rated feature, not for nil-rated supplies."
+      },
+      "exam_tip": "Nil-rated = exempt, so ITC is reversed. Only zero-rated supply (export, SEZ) keeps ITC with refund.",
+      "calculation": "",
+      "applicability": "CGST Act, 2017 and IGST Act, 2017 as per ICAI applicability",
+      "confidence": "high",
+      "reviewer_note": "Concept: proportionate reversal for common inputs under the CGST Act (Sec 17(2)). Section numbers are not in the question.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Concept: proportionate reversal for common inputs under the CGST Act (Sec 17(2)). Section numbers are not in the question.",
+        "Checker: Option B says 'in proportion to taxable supplies'. Rule 42 actually apportions credit on the ratio of exempt turnover to total turnover, so B could say 'based on turnover value' to be more precise.",
+        "Checker: The question could state outright that the raw material cannot be identified with either product. If it could be, credit would be attributed directly rather than apportioned by ratio.",
+        "Second checker: Option B says 'in proportion to taxable supplies'. This is slightly loose, because Rule 42 apportions by turnover. It is still clearly the only correct option.",
+        "Second checker: The stem doesn't say how the raw material is used, but it is reasonably implied by 'common raw material'."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Exempt vs Nil-rated vs Zero-rated Supply",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 40\nPaper 5: Indirect Tax Laws\nTopic: GST - Exempt vs Zero-rated supply (ITC)\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on CGST Act, 2017 and IGST Act, 2017 as per ICAI applicability.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261130",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

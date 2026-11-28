@@ -1,0 +1,164 @@
+{
+  "kind": "concept",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 1",
+  "paper_name": "Accounting",
+  "author": "Rahul kp",
+  "topic": "Straight Line vs WDV Depreciation",
+  "title": "SLM vs WDV",
+  "title_highlight": "Depreciation",
+  "hook": "same asset, two methods!",
+  "simple_words": "SLM charges the same amount every year. WDV charges a fixed rate on what is left, so the charge falls.",
+  "definitions": [
+    {
+      "term": "Straight Line Method (SLM)",
+      "meaning": "Equal depreciation every year, worked on cost less residual value, spread over the useful life.",
+      "note": "Also called Fixed Instalment method"
+    },
+    {
+      "term": "Written Down Value (WDV)",
+      "meaning": "A fixed percentage applied each year on the opening book value (cost less accumulated depreciation).",
+      "note": "Also called Diminishing Balance method"
+    }
+  ],
+  "key_points": [
+    "SLM: ==same charge== every year, so the asset value falls in a straight line",
+    "WDV: ==charge falls== every year because the base keeps shrinking",
+    "WDV rate is applied on !!opening WDV, never on original cost!!",
+    "Part-year depreciation is counted only if the purchase or sale date is given"
+  ],
+  "formula_heading": "The Two Formulas",
+  "formula_hook": "know your base!",
+  "formulas": [
+    {
+      "name": "SLM annual depreciation",
+      "lhs": "Depreciation p.a.",
+      "rhs": "",
+      "numerator": "C − S",
+      "denominator": "N",
+      "square_root": false,
+      "suffix": "",
+      "legend": "C = cost of asset, S = estimated residual (scrap) value, N = useful life in years"
+    },
+    {
+      "name": "WDV annual depreciation",
+      "lhs": "Depreciation",
+      "rhs": "",
+      "numerator": "R × W",
+      "denominator": "100",
+      "square_root": false,
+      "suffix": "",
+      "legend": "R = rate of depreciation % p.a., W = opening written down value of that year"
+    }
+  ],
+  "table": {
+    "headers": [
+      "Point",
+      "SLM",
+      "WDV"
+    ],
+    "rows": [
+      [
+        "Base",
+        "Cost less residual value",
+        "Opening WDV of the year"
+      ],
+      [
+        "Yearly charge",
+        "Same every year",
+        "Falls every year"
+      ],
+      [
+        "Book value falls by",
+        "Equal amount each year",
+        "Smaller amount each year"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Flat charge vs shrinking charge!",
+    "text": "SLM works on a fixed base, so the charge is constant; WDV works on a shrinking base, so the charge keeps falling."
+  },
+  "trick_hook": "Straight = Same, WDV = Whittles down",
+  "memory_trick": {
+    "mnemonic": "Straight road, Sliding slope",
+    "explanation": "SLM is a straight flat road: same step each year. WDV is a sliding slope: steps get smaller as the base (opening WDV) gets smaller."
+  },
+  "steps": [
+    "Read the method named in the question",
+    "Find the base: cost or opening WDV",
+    "Check residual value and useful life",
+    "Check purchase or sale date for part year",
+    "Deduct to get closing WDV"
+  ],
+  "exam_tip": "If the method is not stated, check the question for words like rate on reducing balance or equal instalments before choosing.",
+  "doubt": {
+    "question": "Does WDV depreciation ever become zero?",
+    "answer": "Under pure WDV the book value keeps falling but does not reach zero by itself. Residual value is not deducted in the WDV formula."
+  },
+  "mistakes_hook": "avoid these slips!",
+  "mistakes": [
+    {
+      "wrong": "Applying the WDV rate on original cost every year",
+      "right": "Apply the rate on the opening WDV of each year, i.e. cost less accumulated depreciation."
+    },
+    {
+      "wrong": "Ignoring residual value in SLM when it is given",
+      "right": "SLM depreciation = (Cost − Residual value) ÷ Useful life."
+    },
+    {
+      "wrong": "Charging a full year when the purchase date is given mid-year",
+      "right": "If the date is given, charge depreciation only for the months the asset was used in that year."
+    },
+    {
+      "wrong": "Deducting residual value in the WDV formula",
+      "right": "WDV rate is applied on opening WDV directly; no residual value is deducted."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Checker 1: Key point 3 ('WDV rate is applied on opening WDV, never on original cost'): wording can mislead. In year 1 the opening WDV is the original cost, so the rate does fall on cost in that year. Better: 'WDV rate is applied on the opening WDV of each year (equal to cost only in the first year), never on original cost every year.'",
+    "Checker 1: Doubt answer: worth adding that residual value is not deducted in the formula, but it is already built into the WDV rate, R = [1 − (S/C)^(1/n)] × 100. As written, students may think WDV ignores residual value altogether."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.06,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.14,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 1: Accounting\nStraight Line vs WDV Depreciation\n\nIn simple words: SLM charges the same amount every year. WDV charges a fixed rate on what is left, so the charge falls.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept-261130",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -1,0 +1,586 @@
+{
+ "start": "2026-11-23",
+ "end": "2026-11-29",
+ "followers": 99,
+ "posts": [
+  {
+   "date": "2026-11-23",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "ca_final",
+   "topic": "Tax Avoidance vs Tax Evasion",
+   "media_id": "17914032315665437",
+   "permalink": "https://www.instagram.com/reel/DgEd7VLAgKZ/",
+   "m": {
+    "views": 134,
+    "reach": 103,
+    "saved": 1,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 3646
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "key": "concept2",
+   "kind": "concept",
+   "course_id": "ca_final",
+   "topic": "Tax Avoidance vs Tax Evasion",
+   "media_id": "18099082961646127",
+   "permalink": "https://www.instagram.com/p/DgFE-sNnMTM/",
+   "m": {
+    "views": 44,
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "Compound interest doubling",
+   "media_id": "17897354322434955",
+   "permalink": "https://www.instagram.com/reel/DgFUM8CDRnL/",
+   "m": {
+    "views": 130,
+    "reach": 106,
+    "saved": 1,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "cma_final",
+   "topic": "ABC vs Traditional Costing",
+   "media_id": "17926577355450821",
+   "permalink": "https://www.instagram.com/reel/DgFkTJQippb/",
+   "m": {
+    "views": 222,
+    "reach": 197,
+    "saved": 2,
+    "shares": 2,
+    "likes": 4,
+    "comments": 0,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 6848
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "key": "concept",
+   "kind": "concept",
+   "course_id": "cma_final",
+   "topic": "ABC vs Traditional Costing",
+   "media_id": "18025389356957595",
+   "permalink": "https://www.instagram.com/p/DgFrSllmxER/",
+   "m": {
+    "views": 54,
+    "reach": 16,
+    "saved": 0,
+    "shares": 1,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 3,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "cma_cat",
+   "topic": "Consignment vs Joint Venture",
+   "media_id": "18094926986694177",
+   "permalink": "https://www.instagram.com/reel/DgG8Us0kqYf/",
+   "m": {
+    "views": 132,
+    "reach": 113,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4347
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "key": "concept2",
+   "kind": "concept",
+   "course_id": "cma_cat",
+   "topic": "Consignment vs Joint Venture",
+   "media_id": "18170492089468577",
+   "permalink": "https://www.instagram.com/p/DgHr-JLm2SI/",
+   "m": {
+    "views": 62,
+    "reach": 13,
+    "saved": 0,
+    "shares": 1,
+    "likes": 4,
+    "comments": 4,
+    "total_interactions": 9,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "Direction sense",
+   "media_id": "18012043658782760",
+   "permalink": "https://www.instagram.com/reel/DgH23lIiBmv/",
+   "m": {
+    "views": 126,
+    "reach": 99,
+    "saved": 1,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "ca_foundation",
+   "topic": "Decode Coding-Decoding (Letter Codes)",
+   "media_id": "18080221919455455",
+   "permalink": "https://www.instagram.com/reel/DgIJI_WjN4r/",
+   "m": {
+    "views": 273,
+    "reach": 238,
+    "saved": 3,
+    "shares": 0,
+    "likes": 4,
+    "comments": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 8478
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "key": "concept",
+   "kind": "concept",
+   "course_id": "ca_foundation",
+   "topic": "Decode Coding-Decoding (Letter Codes)",
+   "media_id": "18112127081266848",
+   "permalink": "https://www.instagram.com/p/DgIQBLAG3HU/",
+   "m": {
+    "views": 65,
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "ca_inter",
+   "topic": "Profit Maximisation vs Wealth Maximisation",
+   "media_id": "18041869136896009",
+   "permalink": "https://www.instagram.com/reel/DgJni9uhB5S/",
+   "m": {
+    "views": 44,
+    "reach": 32,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4684
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "key": "concept2",
+   "kind": "concept",
+   "course_id": "ca_inter",
+   "topic": "Profit Maximisation vs Wealth Maximisation",
+   "media_id": "18120761882002171",
+   "permalink": "https://www.instagram.com/p/DgKQwhpEeaT/",
+   "m": {
+    "views": 50,
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_inter",
+   "topic": "Marginal Costing: P/V ratio",
+   "media_id": "18122552911955254",
+   "permalink": "https://www.instagram.com/reel/DgKefibtSrW/",
+   "m": {
+    "views": 129,
+    "reach": 104,
+    "saved": 0,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "cma_cat",
+   "topic": "Company vs Partnership Firm",
+   "media_id": "18122985688953968",
+   "permalink": "https://www.instagram.com/reel/DgKuCj2qLFw/",
+   "m": {
+    "views": 144,
+    "reach": 117,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6665
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "key": "concept",
+   "kind": "concept",
+   "course_id": "cma_cat",
+   "topic": "Company vs Partnership Firm",
+   "media_id": "17920254489534600",
+   "permalink": "https://www.instagram.com/p/DgK01ZOETNw/",
+   "m": {
+    "views": 48,
+    "reach": 13,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "key": "news",
+   "kind": "news",
+   "course_id": "",
+   "topic": "GST · Income Tax · Income Tax",
+   "media_id": "17967024987226414",
+   "permalink": "https://www.instagram.com/p/DgLJHKFHGU-/",
+   "m": {
+    "views": 42,
+    "reach": 13,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "cma_final",
+   "topic": "Gross Total Income vs Total Income",
+   "media_id": "18216776416364216",
+   "permalink": "https://www.instagram.com/reel/DgMMcS7P_1A/",
+   "m": {
+    "views": 137,
+    "reach": 120,
+    "saved": 1,
+    "shares": 0,
+    "likes": 4,
+    "comments": 0,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 5514
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "key": "concept2",
+   "kind": "concept",
+   "course_id": "cma_final",
+   "topic": "Gross Total Income vs Total Income",
+   "media_id": "18411540670204449",
+   "permalink": "https://www.instagram.com/p/DgM1k5nljQ1/",
+   "m": {
+    "views": 37,
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "Marginal revenue",
+   "media_id": "17946051489095951",
+   "permalink": "https://www.instagram.com/reel/DgNDQw2MA-N/",
+   "m": {
+    "views": 133,
+    "reach": 97,
+    "saved": 1,
+    "shares": 0,
+    "likes": 4,
+    "comments": 0,
+    "total_interactions": 5
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "key": "concept",
+   "kind": "concept",
+   "course_id": "ca_inter",
+   "topic": "Previous Year vs Assessment Year",
+   "media_id": "18105435833663818",
+   "permalink": "https://www.instagram.com/p/DgNZq2IFihC/",
+   "m": {
+    "views": 58,
+    "reach": 17,
+    "saved": 1,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 3,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "key": "news",
+   "kind": "news",
+   "course_id": "",
+   "topic": "RBI · Income Tax · Income Tax",
+   "media_id": "18454613452132125",
+   "permalink": "https://www.instagram.com/p/DgNsD0no7mJ/",
+   "m": {
+    "views": 54,
+    "reach": 13,
+    "saved": 1,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 3,
+    "follows": 0,
+    "profile_visits": 1
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "ca_foundation",
+   "topic": "Permutation vs Combination",
+   "media_id": "18117475454595609",
+   "permalink": "https://www.instagram.com/reel/DgOxKbSgvKX/",
+   "m": {
+    "views": 133,
+    "reach": 110,
+    "saved": 0,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4782
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "key": "concept2",
+   "kind": "concept",
+   "course_id": "ca_foundation",
+   "topic": "Permutation vs Combination",
+   "media_id": "18120088549821783",
+   "permalink": "https://www.instagram.com/p/DgPaXlEoPKN/",
+   "m": {
+    "views": 71,
+    "reach": 18,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "Infinite GP",
+   "media_id": "17889797511689987",
+   "permalink": "https://www.instagram.com/reel/DgPnSJcBy4i/",
+   "m": {
+    "views": 120,
+    "reach": 102,
+    "saved": 0,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "cma_inter",
+   "topic": "Job vs Mass Production",
+   "media_id": "18176878225415614",
+   "permalink": "https://www.instagram.com/reel/DgP3jPyThO2/",
+   "m": {
+    "views": 274,
+    "reach": 230,
+    "saved": 2,
+    "shares": 1,
+    "likes": 7,
+    "comments": 0,
+    "total_interactions": 10,
+    "ig_reels_avg_watch_time": 9304
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "key": "concept",
+   "kind": "concept",
+   "course_id": "cma_inter",
+   "topic": "Job vs Mass Production",
+   "media_id": "18106144340354154",
+   "permalink": "https://www.instagram.com/p/DgP-auXlk1I/",
+   "m": {
+    "views": 49,
+    "reach": 17,
+    "saved": 0,
+    "shares": 1,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 2,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "key": "pyq_ml",
+   "kind": "mcq",
+   "course_id": "pyq_ml",
+   "topic": "",
+   "media_id": "18073822508630629",
+   "permalink": "https://www.instagram.com/reel/DgVMN_BNZV4/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18073822508630629' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-11-29",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "ca_final",
+   "topic": "Exempt vs Nil-rated vs Zero-rated Supply",
+   "media_id": "18131146279958967",
+   "permalink": "https://www.instagram.com/reel/DgUVomCsCh7/",
+   "m": {
+    "views": 136,
+    "reach": 116,
+    "saved": 0,
+    "shares": 1,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 6570
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "Equations: Relative motion",
+   "media_id": "17896386072616253",
+   "permalink": "https://www.instagram.com/reel/DgUopxqCYnR/",
+   "m": {
+    "views": 133,
+    "reach": 95,
+    "saved": 0,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "cma_final",
+   "topic": "Book Value vs Market Value",
+   "media_id": "18002434133830959",
+   "permalink": "https://www.instagram.com/reel/DgVA_GVtC9K/",
+   "m": {
+    "views": 139,
+    "reach": 121,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4149
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "key": "pyq_ml",
+   "kind": "mcq",
+   "course_id": "pyq_ml",
+   "topic": "",
+   "media_id": "18145034992611786",
+   "permalink": "https://www.instagram.com/reel/DgVDGOphgoG/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18145034992611786' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  }
+ ]
+}

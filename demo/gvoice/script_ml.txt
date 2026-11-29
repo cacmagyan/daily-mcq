@@ -1,6 +1,6 @@
 ഈ question വന്നത് CA Foundation May 2025 exam-ൽ ആണ്.
 Puru, 11th floor-ൽ നിന്ന് ഒരു minute-ൽ 57 floors മുകളിലേക്ക് പോകുന്നു. Ishu, 51st floor-ൽ നിന്ന് ഒരു minute-ൽ 63 floors താഴേക്ക് വരുന്നു. ഏത് floor-ൽ വെച്ചാണ് ഇവർ cross ചെയ്യുക?
-Gap 40. Speeds add ചെയ്താൽ 120. Time one-third minute. Puru 19 floors climb ചെയ്യും. അപ്പോ answer 19... അല്ലേ?
+Gap 40. Speeds add ചെയ്താൽ 120. Time one-third minute. Puru 19 floors climb ചെയ്യും. അപ്പോ answer 19... അല്ലേ? <short pause>
 Wrong! 19 ആണ് trap.
 Correct answer 30. എന്തുകൊണ്ടാണെന്ന് നോക്കാം.
 Step one. രണ്ടുപേർക്കും ഇടയിലുള്ള gap 40 floors. ഇവർ opposite direction-ൽ വരുന്നത് കൊണ്ട് speeds add ചെയ്യണം. 57 plus 63, ഒരു minute-ൽ 120.

@@ -1,40 +1,61 @@
-"""Gemini TTS samples of the Malayalam (Manglish) trap script: the whole script in one take per voice."""
-import os, subprocess, wave
+"""Gemini TTS (Interactions API) samples of the Malayalam (Manglish) trap script: one take per voice."""
+import base64, json, os, subprocess
 from pathlib import Path
-from google import genai
-from google.genai import types
+import requests
 
 D = Path("demo/gvoice")
 SCRIPT = (D / "script_ml.txt").read_text().strip()
-STYLE = ("You are a popular young CA teacher from Kerala recording an Instagram reel for CA Foundation students. "
-         "Speak natural Kerala Malayalam the way students talk, and say every English word (question, floor, "
-         "minute, speed, step, trap, answer, plus, minus, divided by) with a natural Indian English accent. "
-         "Warm, friendly and confident, like explaining to a friend. Start with a hook that grabs attention. "
-         "On 'Wrong! 19 ആണ് trap.' sound surprised and dramatic, with a short pause before it. Explain the steps "
-         "clearly and calmly, a little slower on the numbers. End upbeat and inviting. Read this script exactly:\n\n")
+STYLE = ("A popular young CA teacher from Kerala recording an Instagram reel for CA Foundation students. "
+         "Natural Kerala Malayalam, the way students talk; English words (question, floor, minute, speed, step, "
+         "trap, answer, plus, minus, divided by) said naturally with an Indian English accent. Warm, friendly, "
+         "confident, like explaining to a friend; an attention-grabbing hook; surprised and dramatic on 'Wrong! "
+         "19 ആണ് trap.'; calm and clear on the steps, a little slower on numbers; upbeat, inviting ending.")
 VOICES = ["Charon", "Puck", "Kore", "Fenrir"]
-MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"]
-client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
+KEY = os.environ["GEMINI_API_KEY"].strip()
+
+
+def find_audio(o):
+    if isinstance(o, dict):
+        if o.get("type") == "audio" and isinstance(o.get("data"), str):
+            return o["data"]
+        for v in o.values():
+            a = find_audio(v)
+            if a:
+                return a
+    elif isinstance(o, list):
+        for v in o:
+            a = find_audio(v)
+            if a:
+                return a
+    return None
+
+
 log = []
 for v in VOICES:
     for m in MODELS:
-        try:
-            r = client.models.generate_content(
-                model=m, contents=STYLE + SCRIPT,
-                config=types.GenerateContentConfig(
-                    response_modalities=["AUDIO"],
-                    speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
-                        prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=v)))))
-            pcm = r.candidates[0].content.parts[0].inline_data.data
-            wav = D / f"{v}.wav"
-            with wave.open(str(wav), "wb") as w:
-                w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", "loudnorm=I=-15:TP=-1.5",
-                            "-ar", "44100", "-b:a", "128k", str(D / f"{v}.mp3")], check=True)
-            wav.unlink()
-            log.append(f"{v}: ok with {m}, {len(pcm) / 48000:.1f}s")
-            break
-        except Exception as e:
-            log.append(f"{v}: {m} failed: {str(e)[:200]}")
+        body = {"model": m,
+                "input": [{"type": "user_input", "content": [{"type": "text", "text": SCRIPT,
+                           "annotations": [{"type": "speech_metadata", "style": STYLE}]}]}],
+                "response_format": {"type": "audio"},
+                "generation_config": {"speech_config": [{"voice": v}]}}
+        r = requests.post("https://generativelanguage.googleapis.com/v1beta/interactions",
+                          headers={"x-goog-api-key": KEY, "Content-Type": "application/json"},
+                          data=json.dumps(body), timeout=300)
+        if not r.ok:
+            log.append(f"{v}: {m} HTTP {r.status_code} {r.text[:300]}")
+            continue
+        a = find_audio(r.json())
+        if not a:
+            log.append(f"{v}: {m} no audio in reply; keys {list(r.json())[:8]}")
+            continue
+        wav = D / f"{v}.wav"
+        wav.write_bytes(base64.b64decode(a))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", "loudnorm=I=-15:TP=-1.5",
+                        "-ar", "44100", "-b:a", "128k", str(D / f"{v}.mp3")], check=True)
+        dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                              str(wav)], capture_output=True, text=True).stdout.strip()
+        wav.unlink()
+        log.append(f"{v}: ok with {m}, {dur}s")
+        break
 (D / "result.txt").write_text("\n".join(log)); print("\n".join(log))
-# retry

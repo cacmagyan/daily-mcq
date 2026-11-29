@@ -1,0 +1,177 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-01",
+ "ref": "tax|hp-self-occupied",
+ "topic": "Self-occupied house: interest cap and the new regime",
+ "subject": "tax",
+ "asked_in": "",
+ "approved": true,
+ "caption_ml": "നിങ്ങളുടെ home-loan interest ഒരുപക്ഷേ zero ആയി പോകും. 🪤\n\nSelf-occupied flat, home-loan interest ₹2,40,000 (Income-tax Act, 2025, tax year 2026-27).\n\nശരിക്കും എത്ര deduct ചെയ്യാം? Old regime vs new regime 👀\nSections 21(6), 22(2), 202, Income-tax Act, 2025.\nTax revision-ന് ഇത് save 🔖 ചെയ്തോളൂ.\n💬 നിങ്ങളുടെ answer comment ചെയ്യൂ. NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ചെയ്യാം.",
+ "script": {
+  "theme": "tax",
+  "look": "tax",
+  "sting_style": "receipt",
+  "sting_sub": "ITA 2025 · TY 2026-27",
+  "badge": {
+   "tag": "DIRECT TAX",
+   "text": "ITA 2025 · HOUSE PROPERTY"
+  },
+  "header": "Income-tax Act, 2025 · Self-occupied house: interest cap and the new regime",
+  "question": "",
+  "options": [],
+  "scene": {
+   "type": "desk",
+   "prop": "house"
+  },
+  "series": "TAX TRAP",
+  "lines": [
+   {
+    "say": "നിങ്ങളുടെ home-loan interest ഒരുപക്ഷേ zero ആയി പോകും.",
+    "card": {
+     "kind": "hook",
+     "small": "Self-occupied house · ITA 2025",
+     "big": "₹2.4 lakh interest → ₹0?"
+    }
+   },
+   {
+    "say": "ഇത് Income-tax Act, 2025, tax year 2026-27 ആണ്.",
+    "card": {
+     "kind": "attempt",
+     "tag": "AS PER",
+     "exam": "Income-tax Act, 2025",
+     "when": "Tax year 2026-27",
+     "sub": "Sections 21, 22, 202 · House property"
+    }
+   },
+   {
+    "say": "നിങ്ങൾ സ്വന്തം flat-ൽ താമസിക്കുന്നു. ഈ year-ലെ home-loan interest: ₹2,40,000.",
+    "card": {
+     "kind": "step",
+     "title": "The facts",
+     "rows": [
+      "നിങ്ങൾ സ്വന്തം flat-ൽ താമസിക്കുന്നു",
+      "Home-loan interest: **₹2,40,000**"
+     ]
+    }
+   },
+   {
+    "say": "ആദ്യം Old regime. Self-occupied house-ന്റെ annual value nil ആണ്, section 21(6) പ്രകാരം.",
+    "card": {
+     "kind": "stmt",
+     "title": "Self-occupied · Old regime",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Annual value",
+       "sec": "s.21(6)",
+       "a": "Nil"
+      }
+     ],
+     "from": 0
+    }
+   },
+   {
+    "say": "മിക്ക students-ഉം പിന്നെ interest ₹2,40,000 മുഴുവനും deduct ചെയ്യും.",
+    "card": {
+     "kind": "stmt",
+     "title": "Self-occupied · Old regime",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Annual value",
+       "sec": "s.21(6)",
+       "a": "Nil"
+      },
+      {
+       "op": "Less:",
+       "l": "Interest paid",
+       "a": "−2,40,000",
+       "trap": true
+      }
+     ],
+     "from": 1
+    }
+   },
+   {
+    "say": "Wrong! Section 22(2) പ്രകാരം self-occupied house-ന്റെ interest ₹2 lakh-ൽ cap ആണ്. അപ്പോൾ loss ₹2,00,000.",
+    "card": {
+     "kind": "stmt",
+     "title": "Self-occupied · Old regime",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Annual value",
+       "sec": "s.21(6)",
+       "a": "Nil"
+      },
+      {
+       "op": "Less:",
+       "l": "Interest paid",
+       "a": "−2,40,000",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "op": "Less:",
+       "l": "Interest, capped",
+       "sec": "s.22(2)",
+       "a": "−2,00,000",
+       "ok": true
+      },
+      {
+       "l": "Loss from house property",
+       "a": "−2,00,000",
+       "tot": true,
+       "final": true
+      }
+     ],
+     "from": 2
+    }
+   },
+   {
+    "say": "New regime-ൽ, section 202 പ്രകാരം, ആ interest allowed അല്ലേ അല്ല. ഈ house-ൽ നിന്നുള്ള income: nil.",
+    "card": {
+     "kind": "stmt",
+     "title": "Self-occupied · New regime",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Annual value",
+       "sec": "s.21(6)",
+       "a": "Nil"
+      },
+      {
+       "op": "Less:",
+       "l": "Interest",
+       "sec": "s.202",
+       "a": "Nil",
+       "ok": true
+      },
+      {
+       "l": "House property income",
+       "a": "Nil",
+       "tot": true,
+       "final": true
+      }
+     ],
+     "from": 0
+    }
+   },
+   {
+    "say": "Interest deduct ചെയ്യുന്നതിന് മുൻപ് regime check ചെയ്യൂ. Tax revision-ന് ഇത് save ചെയ്തോളൂ.",
+    "card": {
+     "kind": "cta",
+     "text": "Old or new regime? **Check first**"
+    }
+   }
+  ],
+  "series_no": 3,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 44.4,
+ "thumb_ms": 21641,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "നിങ്ങളുടെ home-loan interest ഒരുപക്ഷേ zero ആയി പോകും. 🪤\n\nSelf-occupied flat, home-loan interest ₹2,40,000 (Income-tax Act, 2025, tax year 2026-27).\n\nശരിക്കും എത്ര deduct ചെയ്യാം? Old regime vs new regime 👀\nSections 21(6), 22(2), 202, Income-tax Act, 2025.\nTax revision-ന് ഇത് save 🔖 ചെയ്തോളൂ.\n💬 നിങ്ങളുടെ answer comment ചെയ്യൂ. NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ചെയ്യാം.\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#IncomeTax #ITA2025 #CAInter #Malayalam #DecodeCACMA\n\nref pyq_ml-261201"
+}

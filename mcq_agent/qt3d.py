@@ -123,6 +123,12 @@ def voice_lines(script: dict, silent: bool = False, azure_voice: str | None = No
         return ws
 
     out = []
+    if script.get("clips"):                                # a voice recorded elsewhere, one clip per line
+        for ln, clip in zip(lines, script["clips"]):
+            a = _wav_to_float((ROOT / clip).read_bytes())
+            say = re.sub(r"\{([^|}]+)\|[^}]+\}", r"\1", re.sub(r"<[^>]+>", "", ln["say"]))
+            out.append((a, len(a) / SR, estimate_words(say, len(a) / SR)))
+        return out, script.get("clip_voice", "recorded clips")
     if azure_ready():
         from . import tts
 

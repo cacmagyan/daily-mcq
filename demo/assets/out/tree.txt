@@ -1,0 +1,3 @@
+== animatedmen
+== furniture
+== animatedwomen

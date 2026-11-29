@@ -24,7 +24,8 @@ jobs:
         run: |
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-core fonts-smc >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          mkdir -p ~/.fonts && curl -sfL -o ~/.fonts/NotoSansMalayalam.ttf "https://github.com/google/fonts/raw/main/ofl/notosansmalayalam/NotoSansMalayalam%5Bwdth,wght%5D.ttf" && fc-cache -f >/dev/null && fc-list | grep -i malayalam | head -2
       - name: Voice model cache
         uses: actions/cache@v4
         with:

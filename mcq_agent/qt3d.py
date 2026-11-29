@@ -127,7 +127,11 @@ def voice_lines(script: dict, silent: bool = False, azure_voice: str | None = No
         for ln, clip in zip(lines, script["clips"]):
             a = _wav_to_float((ROOT / clip).read_bytes())
             say = re.sub(r"\{([^|}]+)\|[^}]+\}", r"\1", re.sub(r"<[^>]+>", "", ln["say"]))
-            out.append((a, len(a) / SR, estimate_words(say, len(a) / SR)))
+            import numpy as np
+            idx = np.where(np.abs(a) > 0.02)[0]
+            lo, hi = (idx[0] / SR, idx[-1] / SR) if len(idx) else (0.0, len(a) / SR)
+            ws = [(w, lo + s0, lo + s1) for w, s0, s1 in estimate_words(say, hi - lo)]
+            out.append((a, len(a) / SR, ws))
         return out, script.get("clip_voice", "recorded clips")
     if azure_ready():
         from . import tts

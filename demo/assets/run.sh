@@ -8,7 +8,7 @@ declare -A P=( [animatedmen]=17LibivOaUidsQhSkcxP3YYvDr0n7wIwu [animatedwomen]=1
 : > "$O/tree.txt"
 for k in "${!P[@]}"; do
   mkdir -p "$T/$k"
-  gdown --folder "https://drive.google.com/drive/folders/${P[$k]}" -O "$T/$k" --remaining-ok -q >> "$O/gdown.log" 2>&1 || echo "gdown failed $k" >> "$O/gdown.log"
+  gdown --folder "https://drive.google.com/drive/folders/${P[$k]}" -O "$T/$k" >> "$O/gdown.log" 2>&1 || echo "gdown failed $k" >> "$O/gdown.log"
   echo "== $k" >> "$O/tree.txt"
   (cd "$T/$k" && find . -type f -printf "%s %p\n" | sort -k2) >> "$O/tree.txt"
 done

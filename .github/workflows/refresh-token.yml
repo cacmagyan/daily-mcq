@@ -39,3 +39,15 @@ jobs:
           echo "::add-mask::$NEW"
           gh secret set IG_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
           echo "Token renewed for another 60 days."
+
+      - name: Renew and save the Decode CA CMA token
+        if: always()
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN_DECODE }}
+          GH_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$GH_TOKEN" ]; then echo "skipped"; exit 0; fi
+          NEW=$(python -m mcq_agent refresh-token)
+          echo "::add-mask::$NEW"
+          gh secret set IG_ACCESS_TOKEN_DECODE --body "$NEW" --repo "$GITHUB_REPOSITORY"
+          echo "Decode CA CMA token renewed for another 60 days."

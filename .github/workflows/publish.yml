@@ -15,6 +15,7 @@ on:
     - cron: "2 14 * * *"           # 19:32 IST  Evening video  (explainer post_time 19:30)
     - cron: "2 15 * * *"           # 20:32 IST  Concept of the day (concepts post_time 20:30)
     - cron: "2 16 * * *"           # 21:32 IST  CA Final / CMA Final MCQ     (21:30)
+    - cron: "32 13 * * *"           # 19:02 IST  Decode CA CMA Malayalam reel (malayalam post_time 19:00)
     - cron: "32 16 * * *"           # 22:02 IST  News of the day (news post_time 22:00)
     # Back-up runs every 30 minutes, 07:37 to 23:07 IST. GitHub sometimes starts a timed run late or
     # skips it; the next back-up run then posts whatever is due. Nothing is ever posted twice.
@@ -60,6 +61,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN_DECODE: ${{ secrets.IG_ACCESS_TOKEN_DECODE }}
           CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
           DRY_RUN: ${{ inputs.dry_run }}
           AT: ${{ inputs.at }}

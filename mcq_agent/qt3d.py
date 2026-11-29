@@ -82,8 +82,8 @@ def _trim(a, thr=0.008, pad=0.03):
 
 
 def estimate_words(say: str, dur: float):
-    ws = [w for w in say.split() if re.search(r"[\w₹%]", w)]
-    weights = [max(2, len(re.sub(r"\W", "", w))) + (4 if re.search(r"[,.!?:;]$", w) else 0) for w in ws]
+    ws = [w for w in say.split() if re.search(r"[\w₹%\u0D00-\u0D7F]", w)]
+    weights = [max(2, len(re.sub(r"[^\w\u0D00-\u0D7F]", "", w))) + (4 if re.search(r"[,.!?:;]$", w) else 0) for w in ws]
     tot, t, out = sum(weights) or 1, 0.0, []
     for w, k in zip(ws, weights):
         d = dur * k / tot
@@ -119,6 +119,17 @@ def voice_lines(script: dict, silent: bool = False, azure_voice: str | None = No
             ws = [(r, s, e) for r, (_, s, e) in zip(raw, ws)]
         return ws
 
+    if script.get("gemini"):                               # Decode CA CMA: Gemini, the whole script in one take
+        from . import gemini_tts as G
+
+        says = [re.sub(r"\{([^|}]+)\|([^}]+)\}", r"\2", ln["say"]) for ln in lines]
+        a, rate, model = G.one_take([s_ + " <short pause>" for s_ in says], voice=script.get("gemini_voice", "Charon"))
+        out = []
+        for ln, seg in zip(lines, G.split(a, rate, says)):
+            seg = _trim(resample(seg, rate, SR))
+            shown_ = re.sub(r"\{([^|}]+)\|[^}]+\}", r"\1", ln["say"])
+            out.append((seg, len(seg) / SR, estimate_words(shown_, len(seg) / SR)))
+        return out, f"{script.get('gemini_voice', 'Charon')} ({model})"
     out = []
     if azure_ready():
         from . import tts

@@ -179,6 +179,9 @@ def pr_body(cfg: Config, date: dt.date, repo: str, branch: str) -> str:
     return "\n".join(lines)
 
 
+KIND_ML = "pyq_ml"
+
+
 def report(cfg: Config, date: dt.date, repo: str, branch: str = "main", owner: str = "") -> str:
     """The daily issue in auto mode: what posts when, what is on hold, and what already went out."""
     from .batch import load_posted
@@ -355,6 +358,25 @@ def report(cfg: Config, date: dt.date, repo: str, branch: str = "main", owner: s
             imgs = pyq_item.get("images") or {}
             lines += [" ".join(f'<img src="{_img(repo, branch, date, imgs[k])}" width="240">' for k in ("question", "answer") if k in imgs),
                       "", f"{pyq_item.get('asked_in', '')} · key {pyq_item.get('correct', '')} · `/regen pyq` picks another question", ""]
+    from . import malayalam as M
+    ml = M.load(date) if M.settings(cfg).get("enabled") else None
+    if ml:
+        handle = M.settings(cfg).get("handle", "@decodecacma")
+        lines += ["", f"## 🌴 Malayalam reel for {handle} ({M.post_time(cfg)})", ""]
+        if ml.get("error"):
+            lines += [f"❌ Not made: {ml['error']}. Comment `/regen ml` to try again.", ""]
+        else:
+            if ml.get("cover"):
+                lines += [f'<img src="{_img(repo, branch, date, ml["cover"])}" width="200">', ""]
+            lines += [f"[▶ Watch the reel]({_img(repo, branch, date, ml['video'])}) · {ml.get('seconds', '?')} s · voice: {ml.get('voice', '')}", ""]
+            if KIND_ML in posted:
+                lines += [f"✅ Posted: {posted[KIND_ML].get('permalink', '')}", ""]
+            elif ml.get("approved"):
+                lines += [f"✅ Approved; posts at {M.post_time(cfg)}. `/hold ml` stops it.", ""]
+            else:
+                lines += [f"{mention}**⏸ Waiting for you:** watch it, then comment `/approve ml` to post it on {handle} "
+                          "(`/regen ml` makes it again).", ""]
+            lines += ["<details><summary>Caption</summary>", "", "```", ml.get("caption", ""), "```", "</details>", ""]
     if cd_item and not cd_item.get("error"):
         lines += ["", f"## ⏳ Countdown Story ({cfg.countdown_time()})", "",
                   f'<img src="{_img(repo, branch, date, (cd_item.get("images") or ["countdown.jpg"])[0])}" width="160">', ""]
@@ -383,7 +405,8 @@ def report(cfg: Config, date: dt.date, repo: str, branch: str = "main", owner: s
               + (", `explainer2` for the second video" if any(e.get("kind") == "explainer2" for e in exs) else "")
               + (", `news` for the news carousel" if cfg.news_due(date) else "")
               + (", `pyq` for the PYQ of the day" if cfg.pyq_due(date) else "")
-              + (", `countdown` for the countdown Story" if cfg.countdown_due(date) else ""),
+              + (", `countdown` for the countdown Story" if cfg.countdown_due(date) else "")
+              + (", `ml` for the Malayalam reel (Decode CA CMA)" if ml else ""),
               "", "_Posted MCQs can't be changed from here; edit or delete them in the Instagram app._"]
     return "\n".join(lines)
 

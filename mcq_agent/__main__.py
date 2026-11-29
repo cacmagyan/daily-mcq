@@ -33,7 +33,7 @@ def _courses(value: str | None) -> list[str] | None:
     return [c.strip() for c in value.split(",") if c.strip()] if value else None
 
 
-EXTRA_IDS = ("concept", "concept2", "reel", "explainer", "explainer2", "news", "pyq", "countdown")
+EXTRA_IDS = ("concept", "concept2", "reel", "explainer", "explainer2", "news", "pyq", "countdown", "ml")
 
 
 def parse_regen_comment(text: str, cfg: Config) -> tuple[str, str]:
@@ -201,6 +201,10 @@ def main(argv: list[str] | None = None) -> int:
                     fn(cfg, date)
                 except Exception as exc:          # one failing never stops the other
                     print(f"  ✗ {name}: {exc}")
+        from . import malayalam as M
+        pyq, ml = Q.load(date), M.load(date)
+        if M.due(cfg, pyq) and (not ml or ml.get("error")):
+            M.make(cfg, date, pyq)                # the Decode CA CMA reel; never affects the English one
         return 0
 
     if args.cmd == "news":
@@ -291,6 +295,25 @@ def main(argv: list[str] | None = None) -> int:
         from .pipeline import hold, regenerate, release
         date = dt.date.fromisoformat(args.date)
         action, course_id, instruction = parse_command(args.comment, cfg)
+        if course_id == "ml":                     # the Decode CA CMA (Malayalam) reel
+            from . import malayalam as M
+            from . import pyqday as Q
+            if action == "regen":
+                item = M.make(cfg, date, Q.load(date) or {})
+                summary = (f"Malayalam reel for {date} could not be made: {item['error'][:200]}" if item.get("error")
+                           else f"New Malayalam reel for {date} ({item.get('seconds', '?')} s); comment /approve ml to post it")
+            else:
+                item = M.load(date)
+                if not item or item.get("error"):
+                    raise SystemExit(f"No Malayalam reel for {date}; comment /regen ml to make it")
+                item["approved"] = action == "approve"
+                M.save(date, item)
+                summary = (f"Malayalam reel approved for {date}; it posts on {M.settings(cfg).get('handle')} at "
+                           f"{M.post_time(cfg)} (or at the next run if that has passed)" if action == "approve"
+                           else f"Malayalam reel for {date} on hold")
+            print(summary)
+            _write_output(args.github_output, course=course_id, action=action, summary=summary.replace("\n", " "))
+            return 0
         name = {"concept": "concept note", "concept2": "second concept note", "reel": "reel", "explainer": "explainer",
                 "explainer2": "second explainer", "news": "news", "pyq": "PYQ of the day",
                 "countdown": "exam countdown"}.get(course_id) or cfg.course(course_id)["name"]
@@ -333,7 +356,15 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "publish":
         from .pipeline import publish_due
         at = dt.time.fromisoformat(args.at) if args.at else None
-        return publish_due(cfg, cfg.resolve_date(args.date), at, args.dry_run, args.strict, args.limit)
+        day = cfg.resolve_date(args.date)
+        code = publish_due(cfg, day, at, args.dry_run, args.strict, args.limit)
+        from . import malayalam as M
+        try:
+            ml = M.publish(cfg, day, at or cfg.now().time(), args.dry_run)
+        except Exception as exc:  # noqa: BLE001 - the Decode CA CMA account never stops the main one
+            print(f"  ✗ Malayalam reel: {str(exc)[:300]}")
+            ml = 1
+        return code or ml
 
     if args.cmd == "set-logo":
         try:

@@ -2745,3 +2745,65 @@ class TrapPictureTests(unittest.TestCase):
         a = qt3d.pic_track({"series": "QT TRAP", "series_no": 3}, self._events())
         b = qt3d.pic_track({"series": "QT TRAP", "series_no": 4}, self._events())
         self.assertNotEqual([p["src"] for p in a], [p["src"] for p in b])
+
+
+class MalayalamReelTests(unittest.TestCase):
+    EN = {"lines": [
+        {"say": "Gap is 40. Speeds add to 120.", "card": {"kind": "hook", "small": "So...", "big": "Puru climbs 19, so 19?"}},
+        {"say": "Step two. Time is {40 ÷ 120|40 divided by 120}.", "card": {"kind": "step", "title": "Step 2 · Time",
+                                                                          "rows": ["t = 40 ÷ 120 = 1/3 min", "Puru climbs **19**"]}}]}
+
+    def _good(self):
+        return {"lines": [{"say": "Gap 40. Speeds add ചെയ്താൽ 120.", "texts": ["അപ്പോ...", "19 floors climb ചെയ്തു, so 19?"]},
+                          {"say": "Step two. Time, 40 divided by 120.", "texts": ["Step 2 · Time", "t = 40 ÷ 120 = 1/3 min",
+                                                                                    "Puru climb ചെയ്യുന്നത് **19**"]}],
+                "caption": "19 ആണോ? അതാണ് trap!"}
+
+    def test_card_texts_go_back_in_order(self):
+        from mcq_agent import malayalam as M
+        s = M.ml_script(self.EN, self._good(), 1)
+        self.assertEqual(s["lines"][1]["card"]["rows"], ["t = 40 ÷ 120 = 1/3 min", "Puru climb ചെയ്യുന്നത് **19**"])
+        self.assertEqual(s["lines"][0]["card"]["big"], "19 floors climb ചെയ്തു, so 19?")
+        self.assertTrue(s["gemini"])
+        self.assertEqual(self.EN["lines"][0]["card"]["small"], "So...")          # the English script is untouched
+
+    def test_a_translation_that_loses_a_number_is_refused(self):
+        from mcq_agent import malayalam as M
+        self.assertEqual(M.problems(self.EN, self._good())[1:], [])
+        bad = self._good()
+        bad["lines"][0]["say"] = "Gap 40. Speeds add ചെയ്താൽ."
+        self.assertTrue(any("lost" in p for p in M.problems(self.EN, bad)))
+        bad = self._good()
+        bad["lines"][1]["texts"] = bad["lines"][1]["texts"][:2]
+        self.assertTrue(any("card texts" in p for p in M.problems(self.EN, bad)))
+
+    def test_only_ca_foundation_trap_reels_get_a_malayalam_copy(self):
+        from mcq_agent import malayalam as M
+        cfg = C.Config()
+        self.assertTrue(M.due(cfg, {"format": "qt_video", "subject": "qt"}))
+        self.assertTrue(M.due(cfg, {"format": "qt_video", "subject": "eco"}))
+        self.assertFalse(M.due(cfg, {"format": "qt_video", "subject": "tax"}))
+        self.assertFalse(M.due(cfg, {"format": "qt_video", "subject": "qt", "error": "x"}))
+
+    def test_it_waits_for_approval_before_posting(self):
+        from mcq_agent import malayalam as M
+        cfg = C.Config()
+        item = {"kind": "pyq_ml", "date": "2026-11-30", "video": "pyq_ml.mp4", "caption": "c", "approved": False}
+        with mock.patch.object(M, "load", return_value=item), \
+             mock.patch("mcq_agent.batch.load_posted", return_value={}), \
+             mock.patch("mcq_agent.instagram.Instagram") as IG:
+            self.assertEqual(M.publish(cfg, dt.date(2026, 11, 30), dt.time(20, 0)), 0)
+            IG.assert_not_called()
+
+    def test_one_take_is_cut_into_lines_at_its_pauses(self):
+        import numpy as np
+        from mcq_agent import gemini_tts as G
+        rate = 24000
+        tone = lambda s: 0.3 * np.sin(np.arange(int(s * rate)) * 0.05).astype(np.float32)
+        gap = lambda s: np.zeros(int(s * rate), np.float32)
+        a = np.concatenate([tone(2.0), gap(0.5), tone(4.0), gap(0.5), tone(1.0)])
+        segs = G.split(a, rate, ["a" * 20, "b" * 40, "c" * 10])
+        lens = [round(len(s) / rate, 1) for s in segs]
+        self.assertEqual(len(segs), 3)
+        self.assertAlmostEqual(lens[0], 2.3, delta=0.35)
+        self.assertAlmostEqual(lens[1], 4.5, delta=0.4)

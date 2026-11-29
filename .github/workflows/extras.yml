@@ -23,7 +23,7 @@ concurrency:
 jobs:
   extras:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v5
         with:
@@ -42,6 +42,8 @@ jobs:
           python -m playwright install --with-deps chromium
           # ffmpeg makes the QT trap reel; espeak-ng gives its voice the pronunciation
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          # Malayalam letters for the Decode CA CMA reel
+          mkdir -p ~/.fonts && curl -sfL -o ~/.fonts/NotoSansMalayalam.ttf "https://github.com/google/fonts/raw/main/ofl/notosansmalayalam/NotoSansMalayalam%5Bwdth,wght%5D.ttf" && fc-cache -f >/dev/null || echo "Malayalam font not fetched"
           if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then npm install -g @anthropic-ai/claude-code; fi
 
       # the free voice (Kokoro, ~340 MB): the same cache the explainers use
@@ -53,12 +55,13 @@ jobs:
 
       - name: Make the PYQ and the countdown
         id: make
-        timeout-minutes: 50
+        timeout-minutes: 85
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_DATE: ${{ inputs.date }}
         run: |

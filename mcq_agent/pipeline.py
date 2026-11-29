@@ -546,6 +546,12 @@ def _make_qt(cfg: Config, date: dt.date, instruction: str, old: dict) -> dict:
             item.update(video="pyq.mp4", cover="pyq_cover.jpg", seconds=res["seconds"], thumb_ms=res.get("cover_ms"),
                         voice=res.get("voice", ""))
             item["caption"] = QT.caption(cfg, item, date)
+            try:
+                from . import trapnote
+                if trapnote.make(item, date, handle or "@cacmagyan"):
+                    item["note"] = "pyq_note.pdf"
+            except Exception as exc:  # noqa: BLE001 - the note is a bonus; the reel never waits for it
+                print(f"  ! trap note not made: {str(exc)[:160]}")
         except Exception as exc:  # noqa: BLE001 - keep the script; the video can be remade with /regen pyq
             item.update(hold=True, hold_reason=f"the video could not be made: {str(exc)[:160]}")
     Q.save(date, item)

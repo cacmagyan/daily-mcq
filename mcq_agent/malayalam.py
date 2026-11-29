@@ -176,7 +176,8 @@ def series_no(date: dt.date) -> int:
 
 def caption(cfg: Config, item: dict) -> str:
     s = settings(cfg)
-    tags = " ".join(s.get("hashtags") or ["#CAFoundation", "#Malayalam", "#CAKerala", "#DecodeCACMA"])
+    tags = " ".join(s.get(f"hashtags_{item.get('subject')}") or s.get("hashtags")
+                    or ["#CAFoundation", "#Malayalam", "#CAKerala", "#DecodeCACMA"])
     body = "\n".join(l for l in item["caption_ml"].strip().splitlines() if "cacmagyan" not in l.lower())
     body = re.sub(r"\n{3,}", "\n\n", body).strip()
     return (f"{body}\n\nFollow {s.get('handle', '@decodecacma')} — ദിവസവും ഒരു പുതിയ trap. "

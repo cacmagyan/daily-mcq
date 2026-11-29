@@ -194,7 +194,7 @@ explainer:
 comment_dm:
   enabled: true
   keywords: ["notes", "note", "pdf"]   # a comment with any of these words gets the PDF (the first is shown in the call to action)
-  posts: ["explainer", "concept", "explainer2", "concept2"]      # which posts it answers on
+  posts: ["explainer", "concept", "explainer2", "concept2", "pyq"]   # which posts it answers on (pyq = the trap reel)
   days: 7                              # Instagram allows the DM up to 7 days after the comment
   public_reply: "Sent! Check your DMs 📩"
 
@@ -391,8 +391,9 @@ malayalam:
   enabled: true
   handle: "@decodecacma"
   ig_user_id: "17841442550947614"
-  subjects: [qt, eco]
+  subjects: [qt, eco, tax]     # tax added 29 Nov
   post_time: "19:00"            # IST; publish.yml has a 19:02 line
   approve_first: false          # 29 Nov: posts by itself (set true to check each reel first)
   logo: assets/brand/decode/DecodeCACMA_ProfilePicture_800.png
   hashtags: ["#CAFoundation", "#Malayalam", "#CAKerala", "#CAStudents", "#DecodeCACMA"]
+  hashtags_tax: ["#IncomeTax", "#ITA2025", "#CAInter", "#Malayalam", "#DecodeCACMA"]

@@ -434,6 +434,16 @@ def make(cfg: Config, date: dt.date, instruction: str = "", subj: str | None = N
     return {**base, "error": "no script passed the checks: " + " | ".join(notes)[-300:]}
 
 
+def _notes_cta(cfg: Config) -> list[str]:
+    """'Comment NOTES for the worked solution (PDF)' when comment DMs are on and the trap reel is answered."""
+    from .replies import settings as dm_settings
+    s = dm_settings(cfg)
+    if not s.get("enabled") or "pyq" not in (s.get("posts") or []):
+        return []
+    word = (s.get("keywords") or ["NOTES"])[0].upper()
+    return [f"💬 Comment {word} and we'll DM you the full worked solution (PDF)."]
+
+
 def caption(cfg: Config, item: dict, date: dt.date) -> str:
     from .caption import post_ref
 
@@ -443,6 +453,7 @@ def caption(cfg: Config, item: dict, date: dt.date) -> str:
     if item.get("subject") == "tax" and item.get("tax"):
         t = item["tax"]
         lines = [f"{t['hook']} 🪤", "", t["facts"], "", t["ask"], t["law"], "Save 🔖 this for your tax revision."]
+        lines += _notes_cta(cfg)
         if handle:
             lines += ["", f"Follow {handle} for one tax computation every week."]
         tags = cfg.pyq.get(S["hashtags_key"]) or S["hashtags"]
@@ -456,6 +467,7 @@ def caption(cfg: Config, item: dict, date: dt.date) -> str:
               (f"Asked in {S['exam']} {attempt_name(asked)} · {S['paper']} (ICAI's official answer key)." if asked and "pattern" not in asked
                else f"{S['exam']} {S['paper']} · {S['paper_name']}."),
               f"Save 🔖 it for your {S['paper_name']} revision."]
+    lines += _notes_cta(cfg)
     if handle:
         lines += ["", f"Follow {handle} for a new trap every day."]
     tags = cfg.pyq.get(S["hashtags_key"]) or S["hashtags"]

@@ -60,6 +60,13 @@ def make_pdfs(cfg: Config, days: int = 8) -> list[Path]:
             p = concept_pdf(d, slot)
             if p and not before:
                 made.append(p)
+        if not (batch_dir(d) / "pyq_note.pdf").exists():   # the trap reel's worked solution
+            try:
+                _, p = trap_note(cfg, d)
+                if p:
+                    made.append(p)
+            except Exception as exc:  # noqa: BLE001
+                print(f"  ! trap note for {d}: {str(exc)[:120]}")
     return made
 
 
@@ -78,7 +85,26 @@ def _post_date(caption: str) -> tuple[str, dt.date] | None:
         return None
 
 
+def trap_note(cfg: Config, date: dt.date):
+    """(item, queue/DATE/pyq_note.pdf) for the day's trap reel, made on first use; (None, None) if none."""
+    from . import pyqday as Q
+    from . import trapnote as T
+
+    item = Q.load(date)
+    if not item or item.get("error") or not item.get("script"):
+        return None, None
+    pdf = batch_dir(date) / "pyq_note.pdf"
+    if not pdf.exists():
+        pdf = T.make(item, date, cfg.brand.get("handle", "@cacmagyan"))
+    note = {"topic": item.get("topic", ""), "kind": "trap", "course_id": item.get("course_id", "")}
+    return note, pdf
+
+
 def dm_text(cfg: Config, concept: dict, url: str, username: str) -> str:
+    handle = cfg.brand.get("handle", "").strip()
+    if concept.get("kind") == "trap":
+        return (f"Hi {username}! 🪤 Here's the full worked solution: {concept.get('topic', '')}.\n\n"
+                f"{url}\n\nSave it for revision. A new trap every day on {handle} ✨").strip()
     course = cfg.course(concept["course_id"])["name"]
     handle = cfg.brand.get("handle", "").strip()
     return (f"Hi {username}! 📒 Here's the full concept note: {concept.get('topic', '')} ({course}).\n\n"
@@ -117,8 +143,11 @@ def run(cfg: Config, ig=None, dry_run: bool = False) -> dict:
         if now - posted > window + dt.timedelta(days=1):
             continue
         slot = "2" if ref[0].endswith("2") else ""
-        concept = B.load_concept(ref[1], slot)
-        pdf = concept_pdf(ref[1], slot) if concept else None
+        if ref[0] == "pyq":                         # the trap reel: its worked-solution note
+            concept, pdf = trap_note(cfg, ref[1])
+        else:
+            concept = B.load_concept(ref[1], slot)
+            pdf = concept_pdf(ref[1], slot) if concept else None
         if not pdf:
             print("    no concept note PDF for that day")
             continue

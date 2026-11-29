@@ -2782,7 +2782,8 @@ class MalayalamReelTests(unittest.TestCase):
         cfg = C.Config()
         self.assertTrue(M.due(cfg, {"format": "qt_video", "subject": "qt"}))
         self.assertTrue(M.due(cfg, {"format": "qt_video", "subject": "eco"}))
-        self.assertFalse(M.due(cfg, {"format": "qt_video", "subject": "tax"}))
+        self.assertTrue(M.due(cfg, {"format": "qt_video", "subject": "tax"}))
+        self.assertFalse(M.due(cfg, {"format": "qt_video", "subject": "costing"}))
         self.assertFalse(M.due(cfg, {"format": "qt_video", "subject": "qt", "error": "x"}))
 
     def test_it_waits_for_approval_before_posting(self):
@@ -2807,3 +2808,16 @@ class MalayalamReelTests(unittest.TestCase):
         self.assertEqual(len(segs), 3)
         self.assertAlmostEqual(lens[0], 2.3, delta=0.35)
         self.assertAlmostEqual(lens[1], 4.5, delta=0.4)
+
+
+class TrapNoteTests(unittest.TestCase):
+    def test_trap_reel_note_and_caption(self):
+        import json, tempfile
+        from pathlib import Path
+        from mcq_agent import qtpuzzle as QT, trapnote as T
+        item = json.loads((Path(__file__).resolve().parent.parent / "queue/2026-11-29/pyq.json").read_text())
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(T, "batch_dir", return_value=Path(tmp)):
+            p = T.make(item, dt.date(2026, 11, 29))
+            self.assertTrue(p.exists() and p.stat().st_size > 20000)
+        cap = QT.caption(C.Config(), item, dt.date(2026, 11, 29))
+        self.assertIn("Comment NOTES", cap)

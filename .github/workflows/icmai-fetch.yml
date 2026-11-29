@@ -1,0 +1,35 @@
+name: Fetch ICMAI question papers (qt3d-reel branch)
+on:
+  push:
+    branches: [qt3d-reel]
+    paths: ["data/icmai/urls.txt", ".github/workflows/icmai-fetch.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Download and extract text
+        run: |
+          cd data/icmai
+          ok=0; bad=0
+          while read term paper url; do
+            [ -z "$url" ] && continue
+            mkdir -p "$term"
+            f="$term/P$paper.pdf"
+            if curl -sfL --retry 2 -A "Mozilla/5.0" -o "$f" "$url" && head -c4 "$f" | grep -q "%PDF"; then
+              pdftotext -layout "$f" "$term/P$paper.txt" || true
+              ok=$((ok+1))
+            else
+              echo "failed $term $paper"; rm -f "$f"; bad=$((bad+1))
+            fi
+          done < urls.txt
+          echo "ok=$ok bad=$bad" | tee result.txt
+          for t in */P*.txt; do printf "%s %s\n" "$t" "$(wc -c < "$t")"; done >> result.txt
+      - run: |
+          git config user.name "mcq-agent"; git config user.email "mcq-agent@users.noreply.github.com"
+          git add data/icmai; git commit -q -m "ICMAI question papers [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin qt3d-reel && git push -q origin HEAD:qt3d-reel && exit 0; sleep 5; done

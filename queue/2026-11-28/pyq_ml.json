@@ -1,0 +1,246 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-11-28",
+ "ref": "tax|hp-30pct",
+ "topic": "House property: 30% on annual value",
+ "subject": "tax",
+ "asked_in": "",
+ "approved": true,
+ "caption_ml": "മിക്ക students-ഉം 30% deduction എടുക്കുന്നത് തെറ്റായ number-ന്മേലാണ്. 🪤\n\nIncome-tax Act, 2025-ന്റെ കീഴിലെ house property (tax year 2026-27):\nExpected rent ₹3,00,000 · Actual rent ₹30,000/month · Municipal tax paid ₹20,000 · Loan interest ₹1,50,000\n\n30% ₹3,60,000-ന്റെ ആണോ ₹3,40,000-ന്റെ ആണോ? അവസാനം വരെ കാണൂ 👀\nSections 20–22, Income-tax Act, 2025.\nനിങ്ങളുടെ tax revision-ന് ഇത് save ചെയ്യൂ 🔖\n\nനിങ്ങളുടെ answer താഴെ comment ചെയ്യൂ!",
+ "script": {
+  "theme": "tax",
+  "look": "tax",
+  "sting_style": "receipt",
+  "sting_sub": "ITA 2025 · TY 2026-27",
+  "badge": {
+   "tag": "DIRECT TAX",
+   "text": "ITA 2025 · HOUSE PROPERTY"
+  },
+  "header": "Income-tax Act, 2025 · House property: 30% on annual value",
+  "question": "",
+  "options": [],
+  "scene": {
+   "type": "desk",
+   "prop": "house"
+  },
+  "series": "TAX TRAP",
+  "lines": [
+   {
+    "say": "മിക്ക students-ഉം 30% deduction എടുക്കുന്നത് തെറ്റായ number-ന്മേലാണ്.",
+    "card": {
+     "kind": "hook",
+     "small": "House property · ITA 2025",
+     "big": "30% of WHAT?"
+    }
+   },
+   {
+    "say": "ഇത് new Income-tax Act, 2025-ന്റെ കീഴിലുള്ള house property ആണ്.",
+    "card": {
+     "kind": "attempt",
+     "tag": "AS PER",
+     "exam": "Income-tax Act, 2025",
+     "when": "Tax year 2026-27",
+     "sub": "Sections 20 to 22 · House property"
+    }
+   },
+   {
+    "say": "ഒരു let-out flat. Expected rent, ₹3 lakh. Actual rent, മാസം ₹30,000. Municipal tax paid, ₹20,000. Home-loan interest, ₹1.5 lakh.",
+    "card": {
+     "kind": "step",
+     "title": "The facts",
+     "rows": [
+      "Expected rent: ₹3,00,000",
+      "Actual rent: ₹30,000 × 12 = **₹3,60,000**",
+      "Municipal tax paid: ₹20,000",
+      "Loan interest: ₹1,50,000"
+     ]
+    }
+   },
+   {
+    "say": "Section 21 പ്രകാരം, annual value start ചെയ്യുന്നത് expected rent-ഉം actual rent-ഉം തമ്മിൽ higher ആയതിൽ നിന്നാണ്. അത് ₹3,60,000.",
+    "card": {
+     "kind": "stmt",
+     "title": "Income from House Property",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Gross annual value",
+       "sec": "s.21(1)",
+       "a": "3,60,000"
+      }
+     ],
+     "from": 0
+    }
+   },
+   {
+    "say": "actual-ആയി paid ചെയ്ത municipal tax minus ചെയ്യൂ. Annual value ₹3,40,000.",
+    "card": {
+     "kind": "stmt",
+     "title": "Income from House Property",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Gross annual value",
+       "sec": "s.21(1)",
+       "a": "3,60,000"
+      },
+      {
+       "op": "Less:",
+       "l": "Municipal tax paid",
+       "sec": "s.21(3)",
+       "a": "20,000"
+      },
+      {
+       "l": "Annual value",
+       "a": "3,40,000",
+       "tot": true
+      }
+     ],
+     "from": 1
+    }
+   },
+   {
+    "say": "ഇനി മിക്ക students-ഉം ₹3,60,000-ന്റെ 30% എടുക്കും. അത് ₹1,08,000.",
+    "card": {
+     "kind": "stmt",
+     "title": "Income from House Property",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Gross annual value",
+       "sec": "s.21(1)",
+       "a": "3,60,000"
+      },
+      {
+       "op": "Less:",
+       "l": "Municipal tax paid",
+       "sec": "s.21(3)",
+       "a": "20,000"
+      },
+      {
+       "l": "Annual value",
+       "a": "3,40,000",
+       "tot": true
+      },
+      {
+       "op": "Less:",
+       "l": "30% of ₹3,60,000",
+       "a": "1,08,000",
+       "trap": true
+      }
+     ],
+     "from": 3
+    }
+   },
+   {
+    "say": "Wrong! Section 22 തരുന്നത് municipal tax കഴിഞ്ഞുള്ള annual value-ന്റെ 30% ആണ്. ₹3,40,000-ന്റെ 30% ₹1,02,000.",
+    "card": {
+     "kind": "stmt",
+     "title": "Income from House Property",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Gross annual value",
+       "sec": "s.21(1)",
+       "a": "3,60,000"
+      },
+      {
+       "op": "Less:",
+       "l": "Municipal tax paid",
+       "sec": "s.21(3)",
+       "a": "20,000"
+      },
+      {
+       "l": "Annual value",
+       "a": "3,40,000",
+       "tot": true
+      },
+      {
+       "op": "Less:",
+       "l": "30% of ₹3,60,000",
+       "a": "1,08,000",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "op": "Less:",
+       "l": "30% of ₹3,40,000",
+       "sec": "s.22(1)(a)",
+       "a": "1,02,000",
+       "ok": true
+      }
+     ],
+     "from": 3
+    }
+   },
+   {
+    "say": "പിന്നെ full loan interest. let-out house-ന് ₹2 lakh cap ഇല്ല. Income from house property: ₹88,000.",
+    "card": {
+     "kind": "stmt",
+     "title": "Income from House Property",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Gross annual value",
+       "sec": "s.21(1)",
+       "a": "3,60,000"
+      },
+      {
+       "op": "Less:",
+       "l": "Municipal tax paid",
+       "sec": "s.21(3)",
+       "a": "20,000"
+      },
+      {
+       "l": "Annual value",
+       "a": "3,40,000",
+       "tot": true
+      },
+      {
+       "op": "Less:",
+       "l": "30% of ₹3,60,000",
+       "a": "1,08,000",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "op": "Less:",
+       "l": "30% of ₹3,40,000",
+       "sec": "s.22(1)(a)",
+       "a": "1,02,000",
+       "ok": true
+      },
+      {
+       "op": "Less:",
+       "l": "Interest on loan",
+       "sec": "s.22(1)(b)",
+       "a": "1,50,000"
+      },
+      {
+       "l": "House property income",
+       "a": "88,000",
+       "tot": true,
+       "final": true
+      }
+     ],
+     "from": 5
+    }
+   },
+   {
+    "say": "നിങ്ങളുടെ tax revision-ന് ഇത് save ചെയ്യൂ. ഓരോ ആഴ്ചയും ഒരു computation-ന് follow ചെയ്യൂ.",
+    "card": {
+     "kind": "cta",
+     "text": "Save this for your **tax revision**"
+    }
+   }
+  ],
+  "series_no": 1,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 62.9,
+ "thumb_ms": 35002,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "മിക്ക students-ഉം 30% deduction എടുക്കുന്നത് തെറ്റായ number-ന്മേലാണ്. 🪤\n\nIncome-tax Act, 2025-ന്റെ കീഴിലെ house property (tax year 2026-27):\nExpected rent ₹3,00,000 · Actual rent ₹30,000/month · Municipal tax paid ₹20,000 · Loan interest ₹1,50,000\n\n30% ₹3,60,000-ന്റെ ആണോ ₹3,40,000-ന്റെ ആണോ? അവസാനം വരെ കാണൂ 👀\nSections 20–22, Income-tax Act, 2025.\nനിങ്ങളുടെ tax revision-ന് ഇത് save ചെയ്യൂ 🔖\n\nനിങ്ങളുടെ answer താഴെ comment ചെയ്യൂ!\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#IncomeTax #ITA2025 #CAInter #Malayalam #DecodeCACMA\n\nref pyq_ml-261128"
+}

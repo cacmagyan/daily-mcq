@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
-# Discovery 2: download links on Quaternius pack pages (CC0)
+# Discovery 3: every URL inside the Quaternius pack pages (download buttons are script links)
 set -u
 O=demo/assets/out; mkdir -p "$O"
 UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/124 Safari/537.36"
-: > "$O/quaternius_packs.txt"
-for p in ultimateanimatedcharacter animatedmen animatedwomen animatedman animatedwoman universalanimationlibrary furniture downtowncitymegakit buildings backgroundposedhumans; do
+: > "$O/quaternius_urls.txt"
+for p in animatedmen animatedwomen universalanimationlibrary furniture downtowncitymegakit ultimateanimatedcharacter; do
   html=$(curl -sSL -A "$UA" --max-time 40 "https://quaternius.com/packs/$p.html")
-  echo "== $p ($(echo "$html" | wc -c) bytes)" >> "$O/quaternius_packs.txt"
-  echo "$html" | grep -oiE '(href|src)="[^"]+"' | grep -viE '\.(css|js|png|jpg|webp|ico)"|fonts' | sort -u >> "$O/quaternius_packs.txt"
-  echo "$html" | grep -oiE 'licen[^<]{0,80}' | head -3 >> "$O/quaternius_packs.txt"
+  echo "== $p" >> "$O/quaternius_urls.txt"
+  echo "$html" | grep -oE "https?://[^\"' <>)]+" | grep -viE "creativecommons|twitter|patreon\.com/quaternius$|fonts\.|googleapis|gstatic" | sort -u >> "$O/quaternius_urls.txt"
+  echo "$html" | grep -oiE "(onclick|window\.open|location)[^>]{0,160}" | grep -viE "license" | head -8 >> "$O/quaternius_urls.txt"
 done
+curl -sSL -A "$UA" --max-time 40 "https://quaternius.com/assets/js/main.js" | grep -oE "https?://[^\"' <>)]+" | sort -u | head -40 >> "$O/quaternius_urls.txt" || true

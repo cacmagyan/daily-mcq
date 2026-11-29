@@ -1,13 +1,27 @@
 #!/usr/bin/env bash
-# Discovery 3: every URL inside the Quaternius pack pages (download buttons are script links)
+# Download Quaternius CC0 packs (public Google Drive folders) and keep their glTF/GLB files
 set -u
-O=demo/assets/out; mkdir -p "$O"
-UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/124 Safari/537.36"
-: > "$O/quaternius_urls.txt"
-for p in animatedmen animatedwomen universalanimationlibrary furniture downtowncitymegakit ultimateanimatedcharacter; do
-  html=$(curl -sSL -A "$UA" --max-time 40 "https://quaternius.com/packs/$p.html")
-  echo "== $p" >> "$O/quaternius_urls.txt"
-  echo "$html" | grep -oE "https?://[^\"' <>)]+" | grep -viE "creativecommons|twitter|patreon\.com/quaternius$|fonts\.|googleapis|gstatic" | sort -u >> "$O/quaternius_urls.txt"
-  echo "$html" | grep -oiE "(onclick|window\.open|location)[^>]{0,160}" | grep -viE "license" | head -8 >> "$O/quaternius_urls.txt"
+O=demo/assets/out; mkdir -p "$O" demo/assets/raw
+pip install -q gdown
+T=$RUNNER_TEMP/q; mkdir -p "$T"
+declare -A P=( [animatedmen]=17LibivOaUidsQhSkcxP3YYvDr0n7wIwu [animatedwomen]=1c13R--fMqdR6r2MRlcKKsbPky0__T-yJ [furniture]=1CLWStkb7cipC1ZdTunYJXKVqEVwtXWXK )
+: > "$O/tree.txt"
+for k in "${!P[@]}"; do
+  mkdir -p "$T/$k"
+  gdown --folder "https://drive.google.com/drive/folders/${P[$k]}" -O "$T/$k" --remaining-ok -q >> "$O/gdown.log" 2>&1 || echo "gdown failed $k" >> "$O/gdown.log"
+  echo "== $k" >> "$O/tree.txt"
+  (cd "$T/$k" && find . -type f -printf "%s %p\n" | sort -k2) >> "$O/tree.txt"
 done
-curl -sSL -A "$UA" --max-time 40 "https://quaternius.com/assets/js/main.js" | grep -oE "https?://[^\"' <>)]+" | sort -u | head -40 >> "$O/quaternius_urls.txt" || true
+# keep glb/gltf(+bin+textures) up to 60 MB total
+python3 - <<'PY'
+import os, shutil, pathlib
+T=pathlib.Path(os.environ['RUNNER_TEMP'])/'q'; out=pathlib.Path('demo/assets/raw'); total=0
+for f in sorted(T.rglob('*')):
+    if f.is_file() and f.suffix.lower() in ('.glb', '.gltf', '.bin') and '/fbx' not in str(f).lower():
+        if total + f.stat().st_size > 60e6: break
+        d = out / f.relative_to(T); d.parent.mkdir(parents=True, exist_ok=True); shutil.copy(f, d); total += f.stat().st_size
+for f in T.rglob('*'):
+    if f.is_file() and 'licen' in f.name.lower():
+        d = out / f.relative_to(T); d.parent.mkdir(parents=True, exist_ok=True); shutil.copy(f, d)
+print('kept', total)
+PY

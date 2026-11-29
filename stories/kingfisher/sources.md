@@ -1,0 +1,7 @@
+- ₹6,203 cr loan / ₹14,131.6 cr recovered — Karnataka HC, 15 Oct 2026 (Moneylife, Bar & Bench, Business Standard)
+- ₹8,751.86 cr due as of 31 Aug 2026 — SBI affidavit, Bombay HC (Free Press Journal, Business Today, 3 Oct 2026)
+- DRT: ₹6,203 cr at 11.5% p.a. (Free Press Journal)
+- 17-bank consortium led by SBI; wilful defaulter (Business Standard)
+- SBI NPA Dec 2011 (Business Standard 2022); launched 2005, collapsed 2012 (HT/Scroll)
+- Left India 2 Mar 2016, same day banks moved DRT; FEO 5 Jan 2019, first under FEO Act 2018 (Business Standard, Scroll)
+- Still in UK; Bombay HC Feb 2026 says he must return to contest FEO status (The Drinks Business)

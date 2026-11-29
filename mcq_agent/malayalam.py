@@ -33,7 +33,8 @@ Rules:
 - Card texts are on-screen labels: short, the same Manglish style; keep formulas, numbers, symbols
   (=, ×, ÷, −, +, /) and **bold** markers exactly; keep anything that is only a formula unchanged.
 - The Instagram caption: Manglish, keeps the question, its options exactly as given, and the source line;
-  ends with an invitation to comment the answer. No hashtags (they are added later)."""
+  ends with an invitation to comment the answer. No hashtags (they are added later). Drop every line
+  that mentions another account (e.g. "follow @cacmagyan"): this caption is for a different account."""
 
 TOOL = {
     "name": "manglish_script",
@@ -176,7 +177,9 @@ def series_no(date: dt.date) -> int:
 def caption(cfg: Config, item: dict) -> str:
     s = settings(cfg)
     tags = " ".join(s.get("hashtags") or ["#CAFoundation", "#Malayalam", "#CAKerala", "#DecodeCACMA"])
-    return (f"{item['caption_ml'].strip()}\n\nFollow {s.get('handle', '@decodecacma')} — ദിവസവും ഒരു പുതിയ trap. "
+    body = "\n".join(l for l in item["caption_ml"].strip().splitlines() if "cacmagyan" not in l.lower())
+    body = re.sub(r"\n{3,}", "\n\n", body).strip()
+    return (f"{body}\n\nFollow {s.get('handle', '@decodecacma')} — ദിവസവും ഒരു പുതിയ trap. "
             f"Full classes: Decode with Rahul.\n\n{tags}\n\nref {KIND}-{item['date'].replace('-', '')[2:]}")
 
 

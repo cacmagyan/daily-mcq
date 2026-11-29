@@ -37,3 +37,4 @@ for v in VOICES:
         except Exception as e:
             log.append(f"{v}: {m} failed: {str(e)[:200]}")
 (D / "result.txt").write_text("\n".join(log)); print("\n".join(log))
+# retry

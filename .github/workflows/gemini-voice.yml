@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
-      - run: pip install -q google-genai && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q google-genai && (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python demo/gvoice/make.py

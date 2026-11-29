@@ -1,0 +1,15 @@
+name: Check Decode CA CMA token (qt3d-reel branch)
+on:
+  push:
+    branches: [qt3d-reel]
+    paths: [".github/workflows/check-decode.yml"]
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - env:
+          TOKEN: ${{ secrets.IG_ACCESS_TOKEN_DECODE }}
+        run: |
+          [ -n "$TOKEN" ] || { echo "secret missing"; exit 1; }
+          curl -s "https://graph.instagram.com/v23.0/me?fields=user_id,username,account_type&access_token=$TOKEN" \
+            | python3 -c "import json,sys; d=json.load(sys.stdin); print('error' if 'error' in d else '', d.get('error',{}).get('message','') or (d.get('username'), d.get('user_id'), d.get('account_type')))"

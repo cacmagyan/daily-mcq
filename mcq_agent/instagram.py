@@ -154,9 +154,16 @@ class Instagram:
                 self._alt_text_ok = False
         return self._call("POST", f"{self.user_id}/media", **params)["id"]
 
-    def carousel_container(self, children: list[str], caption: str) -> str:
-        return self._call("POST", f"{self.user_id}/media", media_type="CAROUSEL",
-                          children=",".join(children), caption=caption)["id"]
+    def carousel_container(self, children: list[str], caption: str, collaborators: list[str] | None = None) -> str:
+        params = {"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption}
+        if collaborators:                      # a collab post: each account gets an invite to accept
+            try:
+                return self._call("POST", f"{self.user_id}/media", collaborators=json.dumps(collaborators), **params)["id"]
+            except InstagramError as exc:
+                if exc.code != 100:
+                    raise
+                print(f"  ! Instagram refused the collaborators ({exc}); posting without them")
+        return self._call("POST", f"{self.user_id}/media", **params)["id"]
 
     def wait_until_ready(self, container_id: str, timeout: int = 240, every: int = 5) -> None:
         start = time.time()
@@ -177,13 +184,14 @@ class Instagram:
     def permalink(self, media_id: str) -> str:
         return self._call("GET", media_id, fields="permalink").get("permalink", "")
 
-    def post_carousel(self, image_urls: list[str], caption: str, alt_texts: list[str]) -> dict:
+    def post_carousel(self, image_urls: list[str], caption: str, alt_texts: list[str],
+                      collaborators: list[str] | None = None) -> dict:
         children = []
         for url, alt in zip(image_urls, alt_texts):
             children.append(self.image_container(url, alt))
         for cid in children:
             self.wait_until_ready(cid)
-        carousel = self.carousel_container(children, caption)
+        carousel = self.carousel_container(children, caption, collaborators)
         self.wait_until_ready(carousel)
         media_id = self.publish(carousel)
         return {"media_id": media_id, "permalink": self.permalink(media_id)}

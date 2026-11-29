@@ -165,6 +165,10 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("check", help="test the Instagram and Claude connections")
     sub.add_parser("refresh-token", help="print a refreshed Instagram token (stdout only)")
+    s = sub.add_parser("post-trend", help="post a prepared trend-analysis carousel (queue/DATE/trend_<level>.json)")
+    s.add_argument("--date", required=True)
+    s.add_argument("--level", required=True, choices=["inter", "final"])
+    s.add_argument("--dry-run", action="store_true")
 
     args = p.parse_args(argv)
     cfg = Config()
@@ -395,6 +399,32 @@ def main(argv: list[str] | None = None) -> int:
         from .replies import run
         counts = run(cfg, dry_run=args.dry_run)
         return 1 if counts["failed"] and not counts["sent"] else 0
+
+    if args.cmd == "post-trend":
+        from .batch import batch_dir, load_posted, save_posted
+        from .hosting import urls_for
+        from .instagram import Instagram
+        day = dt.date.fromisoformat(args.date)
+        import json as _json
+        spec = _json.loads((batch_dir(day) / f"trend_{args.level}.json").read_text())
+        key = f"trend_{args.level}"
+        posted = load_posted(day)
+        if key in posted:
+            print(f"{key} already posted: {posted[key].get('permalink')}")
+            return 0
+        paths = [batch_dir(day) / n for n in spec["images"]]
+        if args.dry_run:
+            print(f"[dry run] would post {key}: {len(paths)} slides, collab {spec.get('collaborators')}\n{spec['caption']}")
+            return 0
+        ig = Instagram.from_env(cfg.instagram)
+        urls, _host = urls_for(paths, cfg.instagram)
+        res = ig.post_carousel(urls, spec["caption"], spec.get("alt_texts") or [""] * len(paths),
+                               collaborators=spec.get("collaborators"))
+        res["posted_at"] = cfg.now().isoformat(timespec="seconds")
+        posted[key] = res
+        save_posted(day, posted)
+        print(f"  ✓ posted {key}: {res.get('permalink')}")
+        return 0
 
     if args.cmd == "make-pdfs":
         from .replies import make_pdfs

@@ -1,0 +1,220 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-11-29",
+ "ref": "ca_foundation_qt|M25-6",
+ "topic": "Equations: Relative motion",
+ "subject": "qt",
+ "asked_in": "May 2025",
+ "approved": false,
+ "caption_ml": "Where do they cross?… so 19? അതാണ് trap. 🪤\n\nPuru 11-ാം floor-ൽ elevator-ൽ കയറി minute-ൽ 57 floors വീതം മുകളിലേക്ക് പോകുന്നു. അതേ സമയം Ishu 51-ാം floor-ൽ elevator-ൽ കയറി minute-ൽ 63 floors വീതം താഴേക്ക് പോകുന്നു. ഏത് floor-ൽ വെച്ചാണ് അവരുടെ path cross ചെയ്യുക?\n\n(a) 17\n(b) 19\n(c) 27\n(d) 30\n\nനിങ്ങളും trap-ൽ വീണോ? Comment-ൽ പറയൂ 👇\nCA Foundation May 2025 · Paper 3-ൽ വന്ന question (ICAI-യുടെ official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തോളൂ.\n\nദിവസവും ഒരു പുതിയ trap-നായി @cacmagyan follow ചെയ്യൂ.",
+ "script": {
+  "theme": "navy",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION MAY 2025 · QT"
+  },
+  "header": "CA Foundation May 2025 · Paper 3 · QT",
+  "question": "Puru gets on the elevator at the **11th floor** and rides up at **57 floors per minute**. At the same time, Ishu gets on an elevator at the **51st floor** and rides down at **63 floors per minute**. At which floor will their paths cross?",
+  "options": [
+   "17",
+   "19",
+   "27",
+   "30"
+  ],
+  "answer": 3,
+  "scene": {
+   "type": "line",
+   "from": 0,
+   "to": 60,
+   "tick": 10,
+   "jumps": [
+    {
+     "from": 11,
+     "to": 51,
+     "label": "gap 40"
+    }
+   ],
+   "points": [
+    {
+     "at": 11,
+     "label": "Puru 11"
+    },
+    {
+     "at": 51,
+     "label": "Ishu 51"
+    }
+   ],
+   "note": "Who meets where?"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation May 2025 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "May 2025",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "Puru floor 11-ൽ നിന്ന് start ചെയ്യുന്നു, ഒരു minute-ൽ 57 floors മുകളിലേക്ക്. Ishu floor 51-ൽ നിന്ന് start ചെയ്യുന്നു, ഒരു minute-ൽ 63 floors താഴേക്ക്. ഏത് floor-ൽ വെച്ചാണ് അവർ cross ചെയ്യുന്നത്?",
+    "card": {
+     "kind": "hook",
+     "small": "Elevators crossing",
+     "big": "Where do they cross?"
+    }
+   },
+   {
+    "say": "Gap 40. Speeds add ചെയ്താൽ 120. Time 1/3 minute. Puru 19 climb ചെയ്യും. അപ്പോൾ floor 19. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "So...",
+     "big": "Puru climbs 19, so 19?"
+    }
+   },
+   {
+    "say": "Wrong! 19 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION MAY 2025 · QT",
+     "big": "19 ×",
+     "sub": "that is the trap"
+    }
+   },
+   {
+    "say": "Correct answer 30 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "The right answer",
+     "big": "30"
+    }
+   },
+   {
+    "say": "Step one. Gap 40 floors ആണ്. അവർ പരസ്പരം അടുത്തുവരുന്നതുകൊണ്ട് speeds add ചെയ്യും, minute-ൽ 120.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Gap and closing speed",
+     "rows": [
+      "Gap = 51 − 11 = 40",
+      "Speed = 57 + 63 = 120"
+     ]
+    },
+    "scene": {
+     "type": "line",
+     "from": 0,
+     "to": 60,
+     "tick": 10,
+     "jumps": [
+      {
+       "from": 11,
+       "to": 51,
+       "label": "gap 40"
+      }
+     ],
+     "note": "Floors 11 and 51"
+    }
+   },
+   {
+    "say": "Step two. Time 40 divided by 120 equals 1/3 minute. Puru 57 divided by 3, അതായത് 19 floors climb ചെയ്യും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Time and climb",
+     "rows": [
+      "t = 40 ÷ 120 = 1/3 min",
+      "Puru climbs 57 ÷ 3 = **19**"
+     ]
+    }
+   },
+   {
+    "say": "Step three. 19 എന്നത് climb മാത്രമാണ്. അദ്ദേഹം start ചെയ്തത് floor 11-ൽ നിന്നാണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · The catch",
+     "rows": [
+      "19 = floors climbed",
+      "Floor number അല്ല"
+     ]
+    },
+    "scene": {
+     "type": "line",
+     "from": 0,
+     "to": 60,
+     "tick": 10,
+     "jumps": [
+      {
+       "from": 11,
+       "to": 30,
+       "label": "+19"
+      }
+     ],
+     "note": "Climb from floor 11"
+    }
+   },
+   {
+    "say": "Step four. അപ്പോൾ 11 plus 19 equals 30. Ishu വെച്ച് check ചെയ്യാം: 51 minus 21 equals 30.",
+    "card": {
+     "kind": "step",
+     "title": "Step 4 · Start floor കൂടി add ചെയ്യുക",
+     "rows": [
+      "Puru: 11 + 19 = **30**",
+      "Ishu: 51 − 21 = **30**"
+     ]
+    },
+    "scene": {
+     "type": "line",
+     "from": 0,
+     "to": 60,
+     "tick": 10,
+     "points": [
+      {
+       "at": 30,
+       "label": "cross = 30",
+       "good": true
+      }
+     ],
+     "note": "They cross at 30"
+    }
+   },
+   {
+    "say": "Shortcut. Climb-നെ start floor-ലേക്ക് add ചെയ്യുക. Floor equals 11 plus 40 times 57 over 120, അത് 30 ആണ്.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "Start + gap × his speed/total",
+      "11 + 40 × 57/120 = 30"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. Rahul floor 5-ൽ നിന്ന് start ചെയ്യുന്നു, minute-ൽ 40 floors മുകളിലേക്ക്. Meena floor 45-ൽ നിന്ന് start ചെയ്യുന്നു, minute-ൽ 60 താഴേക്ക്. ഏത് floor-ൽ വെച്ച് അവർ cross ചെയ്യും?",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "Gap 40, speed 100, t = 0.4",
+      "Rahul climbs 16; 5 + 16"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. ദിവസവും ഒരു പുതിയ trap-നായി follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "Gap 40, speed 100, t = 0.4",
+      "Rahul climbs 16; 5 + 16"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 1,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 84.1,
+ "thumb_ms": 26273,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "Where do they cross?… so 19? അതാണ് trap. 🪤\n\nPuru 11-ാം floor-ൽ elevator-ൽ കയറി minute-ൽ 57 floors വീതം മുകളിലേക്ക് പോകുന്നു. അതേ സമയം Ishu 51-ാം floor-ൽ elevator-ൽ കയറി minute-ൽ 63 floors വീതം താഴേക്ക് പോകുന്നു. ഏത് floor-ൽ വെച്ചാണ് അവരുടെ path cross ചെയ്യുക?\n\n(a) 17\n(b) 19\n(c) 27\n(d) 30\n\nനിങ്ങളും trap-ൽ വീണോ? Comment-ൽ പറയൂ 👇\nCA Foundation May 2025 · Paper 3-ൽ വന്ന question (ICAI-യുടെ official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തോളൂ.\n\nദിവസവും ഒരു പുതിയ trap-നായി @cacmagyan follow ചെയ്യൂ.\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261129"
+}

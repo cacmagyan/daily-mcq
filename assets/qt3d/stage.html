@@ -248,11 +248,22 @@ body.look-tax .card.cta .btn.save.on { background: var(--acc); color: #0f3d33; b
 .card.attempt .exam { font: 800 50px/1.1 "Pop"; margin-top: 16px; white-space: nowrap; }
 .card.attempt .when { font: 800 104px/1.05 "Pop"; color: var(--acc); white-space: nowrap; display: inline-block; }
 .card.attempt .sub { font: 700 24px "Int"; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.7); margin-top: 10px; }
+#pics, #pics .pic { width: 1080px; height: 1920px; overflow: hidden; }
+#pics { z-index: 0; }
+#pics .pic { position: absolute; left: 0; top: 0; }
+#pics img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#pics img.bg { filter: blur(26px) brightness(.55); transform: scale(1.15); }
+#pics img.fg { top: 0; transform-origin: 50% 70%;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 100%); }
+#pics .pic::after { content: ""; position: absolute; inset: 0; z-index: 3;
+  background: linear-gradient(to bottom, rgba(8,14,34,.78) 0%, rgba(8,14,34,.3) 26%, rgba(8,14,34,.08) 36%, rgba(8,14,34,.32) 50%, rgba(8,14,34,.12) 62%, rgba(8,14,34,.5) 76%, rgba(8,14,34,.7) 100%); }
+body.pics #vignette { opacity: .5; }
 #handle { position: absolute; left: 0; top: 1846px; width: 1040px; text-align: right; font: 700 24px "Int"; color: rgba(255,255,255,.7); }
 </style>
 </head>
 <body>
 <div id="stage">
+  <div id="pics"></div>
   <canvas id="gl" width="1080" height="1920"></canvas>
   <div id="vignette"></div>
   <div id="labels"></div>

@@ -2721,3 +2721,27 @@ class QTTrapWordingTests(unittest.TestCase):
         says = [ln["say"] for ln in s["lines"]]
         self.assertFalse(any("Your turn. Your turn" in x or "shortcut. The shortcut" in x.lower() for x in says))
         self.assertNotIn("most students", " ".join(says))
+
+
+class TrapPictureTests(unittest.TestCase):
+    def _events(self):
+        kinds = ["hook", "attempt", "trap", "answer", "step", "step", "your_turn"]
+        return [{"start": float(i), "card": {"kind": k}} for i, k in enumerate(kinds)]
+
+    def test_ca_foundation_traps_get_pictures_by_beat(self):
+        from mcq_agent import qt3d
+        for series in ("QT TRAP", "ECO TRAP"):
+            pics = qt3d.pic_track({"series": series, "series_no": 3}, self._events())
+            self.assertEqual([p["role"] for p in pics], ["hook", "trap", "aha", "explain", "cta"])
+            self.assertTrue(all(p["src"].startswith("file://") for p in pics))
+
+    def test_tax_and_costing_keep_their_own_look(self):
+        from mcq_agent import qt3d
+        for series in ("TAX TRAP", "COSTING TRAP"):
+            self.assertEqual(qt3d.pic_track({"series": series, "series_no": 3}, self._events()), [])
+
+    def test_a_different_picture_each_day(self):
+        from mcq_agent import qt3d
+        a = qt3d.pic_track({"series": "QT TRAP", "series_no": 3}, self._events())
+        b = qt3d.pic_track({"series": "QT TRAP", "series_no": 4}, self._events())
+        self.assertNotEqual([p["src"] for p in a], [p["src"] for p in b])

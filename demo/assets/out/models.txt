@@ -1,0 +1,78 @@
+assets/models/quaternius/furniture:
+total 508
+drwxr-xr-x 2 runner runner  4096 Nov 29 08:49 .
+drwxr-xr-x 5 runner runner  4096 Nov 29 08:49 ..
+-rw------- 1 runner runner 22364 Nov 29 08:49 Bed.fbx
+-rw------- 1 runner runner 24444 Nov 29 08:49 BedKing.fbx
+-rw------- 1 runner runner 18092 Nov 29 08:49 BookCase.fbx
+-rw------- 1 runner runner 35916 Nov 29 08:49 BookCaseBooks.fbx
+-rw------- 1 runner runner 18204 Nov 29 08:49 BookCaseLarge.fbx
+-rw------- 1 runner runner 63196 Nov 29 08:49 BookCaseLargeBooks.fbx
+-rw------- 1 runner runner 16124 Nov 29 08:49 Chair.fbx
+-rw------- 1 runner runner 17164 Nov 29 08:49 ChairCushioned.fbx
+-rw------- 1 runner runner 16556 Nov 29 08:49 ChairHandle.fbx
+-rw------- 1 runner runner 16572 Nov 29 08:49 Closet.fbx
+-rw------- 1 runner runner 19724 Nov 29 08:49 Closet2.fbx
+-rw------- 1 runner runner 15388 Nov 29 08:49 CoffeeTable.fbx
+-rw------- 1 runner runner 15916 Nov 29 08:49 CoffeeTable2.fbx
+-rw------- 1 runner runner 15228 Nov 29 08:49 Lamp.fbx
+-rw------- 1 runner runner 15228 Nov 29 08:49 Lamp2.fbx
+-rw------- 1 runner runner 18332 Nov 29 08:49 Plant.fbx
+-rw------- 1 runner runner 17580 Nov 29 08:49 Sofa.fbx
+-rw------- 1 runner runner 19292 Nov 29 08:49 SofaDouble.fbx
+-rw------- 1 runner runner 20396 Nov 29 08:49 SofaLong.fbx
+-rw------- 1 runner runner 16316 Nov 29 08:49 Stool.fbx
+-rw------- 1 runner runner 15324 Nov 29 08:49 Table.fbx
+-rw------- 1 runner runner 16460 Nov 29 08:49 Vase.fbx
+-rw------- 1 runner runner 16492 Nov 29 08:49 Vase2.fbx
+
+assets/models/quaternius/men:
+total 8380
+drwxr-xr-x 2 runner runner    4096 Nov 29 08:49 .
+drwxr-xr-x 5 runner runner    4096 Nov 29 08:49 ..
+-rw------- 1 runner runner     364 Nov 29 08:49 License.txt
+-rw------- 1 runner runner 2122332 Nov 29 08:49 Smooth_Male_Casual.fbx
+-rw------- 1 runner runner 2136572 Nov 29 08:49 Smooth_Male_LongSleeve.fbx
+-rw------- 1 runner runner 2124908 Nov 29 08:49 Smooth_Male_Shirt.fbx
+-rw------- 1 runner runner 2158204 Nov 29 08:49 Smooth_Male_Suit.fbx
+-rw------- 1 runner runner   19436 Nov 29 08:49 Tie.png
+
+assets/models/quaternius/women:
+total 15984
+drwxr-xr-x 2 runner runner    4096 Nov 29 08:49 .
+drwxr-xr-x 5 runner runner    4096 Nov 29 08:49 ..
+-rw------- 1 runner runner 1983292 Nov 29 08:49 Female_Alternative.fbx
+-rw------- 1 runner runner 1992940 Nov 29 08:49 Female_Casual.fbx
+-rw------- 1 runner runner 1971500 Nov 29 08:49 Female_Dress.fbx
+-rw------- 1 runner runner 1981036 Nov 29 08:49 Female_TankTop.fbx
+-rw------- 1 runner runner     364 Nov 29 08:49 License.txt
+-rw------- 1 runner runner 2107292 Nov 29 08:49 Smooth_Female_Alternative.fbx
+-rw------- 1 runner runner 2103836 Nov 29 08:49 Smooth_Female_Casual.fbx
+-rw------- 1 runner runner 2107308 Nov 29 08:49 Smooth_Female_Dress.fbx
+-rw------- 1 runner runner 2089916 Nov 29 08:49 Smooth_Female_TankTop.fbx
+------------------------------------------------------
+LowPoly Models by @Quaternius
+Consider supporting me on Patreon, even $1 helps me a lot!
+
+https://www.patreon.com/quaternius
+-------------------------------------------------------
+
+License:
+CC0 1.0 Universal (CC0 1.0) 
+Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+assets/vendor/three/FBXLoader.js:1:import {
+assets/vendor/three/FBXLoader.js:46:import * as fflate from './fflate.module.js';
+assets/vendor/three/FBXLoader.js:47:import { NURBSCurve } from './NURBSCurve.js';
+assets/vendor/three/NURBSCurve.js:1:import {
+assets/vendor/three/NURBSCurve.js:6:import * as NURBSUtils from './NURBSUtils.js';
+assets/vendor/three/NURBSUtils.js:1:import {
+FBXLoader.js
+LICENSE
+NURBSCurve.js
+NURBSUtils.js
+RoomEnvironment.js
+RoundedBoxGeometry.js
+fflate.module.js
+three.module.min.js

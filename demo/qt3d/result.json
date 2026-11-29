@@ -1,7 +1,7 @@
 {
- "seconds": 78.6,
+ "seconds": 94.9,
  "lines": 12,
- "cover_ms": 24122,
- "voice": "ml-IN-MidhunNeural (Azure)",
- "took_s": 955
+ "cover_ms": 29177,
+ "voice": "Gemini 3.8 Flash TTS \u00b7 Fenrir (one take)",
+ "took_s": 1673
 }

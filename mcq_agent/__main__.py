@@ -142,6 +142,7 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--limit", type=int)
     s.add_argument("--dry-run", action="store_true")
     s.add_argument("--strict", action="store_true", help="fail if today's batch isn't approved")
+    s.add_argument("--only", help="post only this one: ml (the Decode CA CMA reel)")
 
     s = sub.add_parser("set-logo", help="use a new logo image (removes a fake checkerboard background)")
     s.add_argument("image", help="path to the logo (PNG with transparency, or JPEG)")
@@ -357,7 +358,7 @@ def main(argv: list[str] | None = None) -> int:
         from .pipeline import publish_due
         at = dt.time.fromisoformat(args.at) if args.at else None
         day = cfg.resolve_date(args.date)
-        code = publish_due(cfg, day, at, args.dry_run, args.strict, args.limit)
+        code = 0 if args.only == "ml" else publish_due(cfg, day, at, args.dry_run, args.strict, args.limit)
         from . import malayalam as M
         try:
             ml = M.publish(cfg, day, at or cfg.now().time(), args.dry_run)

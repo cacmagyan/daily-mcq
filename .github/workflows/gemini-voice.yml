@@ -1,0 +1,21 @@
+name: Gemini voice samples (qt3d-reel branch)
+on:
+  push:
+    branches: [qt3d-reel]
+    paths: ["demo/gvoice/make.py", "demo/gvoice/script_ml.txt"]
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q google-genai && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python demo/gvoice/make.py
+      - run: |
+          git config user.name "mcq-agent"; git config user.email "mcq-agent@users.noreply.github.com"
+          git add demo/gvoice; git commit -q -m "Gemini voice samples [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin qt3d-reel && git push -q origin HEAD:qt3d-reel && exit 0; sleep 5; done

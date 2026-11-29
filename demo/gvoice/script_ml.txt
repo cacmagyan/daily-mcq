@@ -1,0 +1,12 @@
+ഈ question വന്നത് CA Foundation May 2025 exam-ൽ ആണ്.
+Puru, 11th floor-ൽ നിന്ന് ഒരു minute-ൽ 57 floors മുകളിലേക്ക് പോകുന്നു. Ishu, 51st floor-ൽ നിന്ന് ഒരു minute-ൽ 63 floors താഴേക്ക് വരുന്നു. ഏത് floor-ൽ വെച്ചാണ് ഇവർ cross ചെയ്യുക?
+Gap 40. Speeds add ചെയ്താൽ 120. Time one-third minute. Puru 19 floors climb ചെയ്യും. അപ്പോ answer 19... അല്ലേ?
+Wrong! 19 ആണ് trap.
+Correct answer 30. എന്തുകൊണ്ടാണെന്ന് നോക്കാം.
+Step one. രണ്ടുപേർക്കും ഇടയിലുള്ള gap 40 floors. ഇവർ opposite direction-ൽ വരുന്നത് കൊണ്ട് speeds add ചെയ്യണം. 57 plus 63, ഒരു minute-ൽ 120.
+Step two. Time, 40 divided by 120, അതായത് one-third minute. ആ time-ൽ Puru climb ചെയ്യുന്നത് 57 divided by 3, 19 floors.
+Step three. ഇവിടെയാണ് catch! 19 എന്നത് climb ചെയ്ത floors-ന്റെ count മാത്രമാണ്. Puru start ചെയ്തത് 11th floor-ൽ നിന്നാണ്.
+Step four. അപ്പോ 11 plus 19, 30. Ishu-നെ വെച്ച് check ചെയ്യാം: 51 minus 21, അതും 30.
+Shortcut: start floor-നോട് climb add ചെയ്യുക. 11 plus 40 into 57 by 120, 30.
+ഇനി നിങ്ങളുടെ turn. Rahul, 5th floor-ൽ നിന്ന് ഒരു minute-ൽ 40 floors മുകളിലേക്ക്. Meena, 45th floor-ൽ നിന്ന് 60 floors താഴേക്ക്. ഏത് floor-ൽ ഇവർ cross ചെയ്യും?
+Answer comment ചെയ്യൂ. Daily ഒരു പുതിയ trap-ന് follow ചെയ്യൂ!

@@ -1,12 +1,4 @@
-Charon: gemini-3.8-flash-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Charon: gemini-3.8-flash-lite-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Charon: gemini-2.5-flash-preview-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Puck: gemini-3.8-flash-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Puck: gemini-3.8-flash-lite-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Puck: gemini-2.5-flash-preview-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Kore: gemini-3.8-flash-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Kore: gemini-3.8-flash-lite-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Kore: gemini-2.5-flash-preview-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Fenrir: gemini-3.8-flash-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Fenrir: gemini-3.8-flash-lite-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
-Fenrir: gemini-2.5-flash-preview-tts failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "speechConfig" at \'generation_config\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'detai
+Charon: ok with gemini-3.8-flash-tts, 85.640000s
+Puck: ok with gemini-3.8-flash-tts, 83.910000s
+Kore: ok with gemini-3.8-flash-tts, 92.850000s
+Fenrir: ok with gemini-3.8-flash-tts, 89.830000s

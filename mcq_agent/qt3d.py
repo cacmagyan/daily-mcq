@@ -82,8 +82,8 @@ def _trim(a, thr=0.008, pad=0.03):
 
 
 def estimate_words(say: str, dur: float):
-    ws = [w for w in say.split() if re.search(r"[\w₹%]", w)]
-    weights = [max(2, len(re.sub(r"\W", "", w))) + (4 if re.search(r"[,.!?:;]$", w) else 0) for w in ws]
+    ws = [w for w in say.split() if re.search(r"[\w₹%\u0D00-\u0D7F]", w)]
+    weights = [max(2, len(re.sub(r"[^\w\u0D00-\u0D7F]", "", w))) + (4 if re.search(r"[,.!?:;]$", w) else 0) for w in ws]
     tot, t, out = sum(weights) or 1, 0.0, []
     for w, k in zip(ws, weights):
         d = dur * k / tot
@@ -94,7 +94,8 @@ def estimate_words(say: str, dur: float):
 
 def voice_lines(script: dict, silent: bool = False, azure_voice: str | None = None) -> tuple[list, str]:
     """[(audio at SR or None, seconds, [(word, start, end)])] per line, and which voice was used."""
-    azure_voice = azure_voice or os.environ.get("QT3D_VOICE") or AZURE_VOICE
+    azure_voice = azure_voice or script.get("voice") or os.environ.get("QT3D_VOICE") or AZURE_VOICE
+    english = azure_voice.lower().startswith("en-")
     import numpy as np
 
     lines = script["lines"]
@@ -109,6 +110,8 @@ def voice_lines(script: dict, silent: bool = False, azure_voice: str | None = No
     from .cartoon_video import SR as KSR, spoken_text, tokens, word_times
 
     def words_for(say, a):
+        if not english:                                    # e.g. Malayalam: share the time out by letters
+            return estimate_words(re.sub(r"\{([^|}]+)\|[^}]+\}", r"\1", say), len(a) / SR)
         a24 = resample(a, SR, KSR)
         try:
             ws = word_times(say, a24)
@@ -125,7 +128,8 @@ def voice_lines(script: dict, silent: bool = False, azure_voice: str | None = No
 
         try:
             for ln in lines:
-                text = tts.speakable(spoken_text(ln["say"]))
+                text = (tts.speakable(spoken_text(ln["say"])) if english
+                        else re.sub(r"\{([^|}]+)\|([^}]+)\}", r"\2", ln["say"]))
                 a = _trim(_wav_to_float(tts._azure(text, azure_voice, AZURE_SPEED, tight=True)))
                 out.append((a, len(a) / SR, words_for(ln["say"], a)))
             return out, f"{azure_voice} (Azure)"

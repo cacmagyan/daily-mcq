@@ -1,0 +1,215 @@
+{
+ "compulsory": "Q1 (MCQs, 15 x 2 = 30 marks); then answer any 5 of Q2\u2013Q8 (14 marks each)",
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Underwriting commission limit",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Issue of shares at par",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Schedule III trade receivables classification",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Form of financial statements",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Classification of interest received",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Bank subsidiary registers",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Ind AS 10 adjusting events",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Ind AS 1 scope",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Ind AS 37 provisions",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Audit report",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Benefits of audit sampling",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Removal of auditor Sec 140(5)",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Audit certificate",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Rural self-governance layers",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Co-operative society charitable contribution",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Buyback of equity shares limits",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Redemption of preference shares",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3",
+   "marks": 14,
+   "module": "2",
+   "topic": "Schedule III P&L and Balance Sheet",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Bank advances provisioning",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Electricity company Return on Equity",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Ind AS 33 EPS rights issue",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Ind AS 2 inventory cost",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Elements of internal control",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Secretarial audit provisions",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Audit of employee benefit expenses",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "NFRA role in compliance",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Audit of municipalities, panchayats",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Removal of company auditor",
+   "kind": "theory",
+   "choice": true
+  }
+ ],
+ "total": 100
+}

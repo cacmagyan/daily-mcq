@@ -1,0 +1,238 @@
+{
+ "compulsory": "Q1 (MCQs 20 marks + case-based MCQs 10 marks); any five of Q2\u2013Q8 (14 marks each)",
+ "rows": [
+  {
+   "q": "1(a)(i)",
+   "marks": 2,
+   "module": "7",
+   "topic": "EVA and shareholder value",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(ii)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Amalgamation definition",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(iii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Risk management strategies",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Risk heat map",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(v)",
+   "marks": 2,
+   "module": "7",
+   "topic": "P/E, ROE and P/B ratio",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(vi)",
+   "marks": 2,
+   "module": "4",
+   "topic": "COSO ERM components",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(vii)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Market price from P/B ratio",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(viii)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Warrants",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(ix)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Financial liability classification",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(x)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Beta and market risk",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(b)(xi)",
+   "marks": 2,
+   "module": "2",
+   "topic": "SQC p-chart fraction defective",
+   "kind": "case",
+   "choice": false
+  },
+  {
+   "q": "1(b)(xii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "TPM OEE calculation",
+   "kind": "case",
+   "choice": false
+  },
+  {
+   "q": "1(b)(xiii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "SQC process out of control",
+   "kind": "case",
+   "choice": false
+  },
+  {
+   "q": "1(b)(xiv)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Data Envelopment Analysis efficiency",
+   "kind": "case",
+   "choice": false
+  },
+  {
+   "q": "1(b)(xv)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Efficiency improvement strategy",
+   "kind": "case",
+   "choice": false
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Decision Grid Analysis",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Performance, productivity and efficiency",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Profit maximisation using calculus",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Risk enabled performance management",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Financial ratio analysis",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Altman Z-score interpretation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Share valuation with super-profit goodwill",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Earnings-based business valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Fair value of investment",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Economic Value Added computation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Merger synergy valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Acquisition valuation range",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "CVP analysis income reconstruction",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Demerger share ratio and valuation",
+   "kind": "practical",
+   "choice": true
+  }
+ ],
+ "total": 100
+}

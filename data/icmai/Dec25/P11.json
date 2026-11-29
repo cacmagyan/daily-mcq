@@ -1,0 +1,223 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks); answer any five of Q2\u2013Q8 (14 marks each)",
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Shareholders' wealth maximisation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Risk and variability of returns",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Effective rate of interest",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Monetary policy",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Global Depository Receipts",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Current ratio improvement",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Interest coverage ratio",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "CAPM expected return",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Tax adjustment cost of debt",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Profitability index",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Payback reciprocal",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Perpetual inventory system",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Operating cycle",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Probability density function",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Data presentation architecture",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Repo and its features",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Process of data mining",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Investor ratios (EPS, P/E, ROCE)",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Cash flow from investing activities",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Trend analysis statement",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "WACC book and market weights",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Capital rationing NPV indivisible projects",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "5",
+   "topic": "IRR, PI, NPV, payback",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Working capital requirement estimation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "EOQ with quantity discounts",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Traditional approach capital structure",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "EPS analysis financing alternatives",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Transforming data into decision information",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Data analytics and its steps",
+   "kind": "theory",
+   "choice": true
+  }
+ ],
+ "total": 100
+}

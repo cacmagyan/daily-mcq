@@ -1,0 +1,223 @@
+{
+ "compulsory": "Q1 (MCQs 1(a) 20 marks + case-based MCQs 1(b) 10 marks)",
+ "rows": [
+  {
+   "q": "1(a)(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Performance management concept",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(ii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Customer profitability analysis model",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(iii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Lean: Mura and Muri",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(iv)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Price equals average cost",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(v)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Liquidity risk",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(vi)",
+   "marks": 2,
+   "module": "5",
+   "topic": "CAPM cost of equity",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(vii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Market Value Added share price",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(viii)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Synergies in mergers",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(ix)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Buy-back post price",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(x)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Warrant minimum price",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(b)(xi)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Operating margin improvement strategy",
+   "kind": "case"
+  },
+  {
+   "q": "1(b)(xii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Productivity from new machinery",
+   "kind": "case"
+  },
+  {
+   "q": "1(b)(xiii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Downtime and predictive maintenance",
+   "kind": "case"
+  },
+  {
+   "q": "1(b)(xiv)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Declining profitability reasons",
+   "kind": "case"
+  },
+  {
+   "q": "1(b)(xv)",
+   "marks": 2,
+   "module": "3",
+   "topic": "ROE using equity multiplier",
+   "kind": "case"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Order to Cash optimisation",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Types of benchmarking",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Cost function MC AC minimum",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Risk retention strategy",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "DuPont analysis",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Beneish M-score",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Dividend vs share repurchase",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Comparable firms valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Private equity venture valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Warrant valuation and premium",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Merger gain, cash vs stock",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Takeover evaluation EPS/PE",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Incremental cash flows NPV",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Stock-for-stock exchange ratio",
+   "kind": "practical",
+   "choice": true
+  }
+ ],
+ "total": 100
+}

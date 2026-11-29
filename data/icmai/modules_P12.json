@@ -1,0 +1,62 @@
+[
+ {
+  "no": "1",
+  "name": "Introduction to Management Accounting",
+  "section": "Section A: Introduction to Management Accounting",
+  "weight": "5%"
+ },
+ {
+  "no": "2",
+  "name": "Activity Based Costing",
+  "section": "Section B: Activity Based Costing",
+  "weight": "10%"
+ },
+ {
+  "no": "3",
+  "name": "Marginal Costing",
+  "section": "Section C: Decision Making Tools",
+  "weight": "30%"
+ },
+ {
+  "no": "4",
+  "name": "Applications of Marginal Costing in Short Term Decision Making",
+  "section": "Section C: Decision Making Tools",
+  "weight": "30%"
+ },
+ {
+  "no": "5",
+  "name": "Transfer Pricing",
+  "section": "Section C: Decision Making Tools",
+  "weight": "30%"
+ },
+ {
+  "no": "6",
+  "name": "Standard Costing and Variance Analysis",
+  "section": "Section D: Standard Costing and Variance Analysis",
+  "weight": "15%"
+ },
+ {
+  "no": "7",
+  "name": "Forecasting, Budgeting and Budgetary Control",
+  "section": "Section E: Forecasting, Budgeting and Budgetary Control",
+  "weight": "15%"
+ },
+ {
+  "no": "8",
+  "name": "Divisional Performance Measurement",
+  "section": "Section F: Divisional Performance Measurement",
+  "weight": "10%"
+ },
+ {
+  "no": "9",
+  "name": "Responsibility Accounting",
+  "section": "Section G: Responsibility Accounting",
+  "weight": "5%"
+ },
+ {
+  "no": "10",
+  "name": "Decision Theory",
+  "section": "Section H: Decision Theory",
+  "weight": "10%"
+ }
+]

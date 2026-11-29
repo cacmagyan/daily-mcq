@@ -1,0 +1,429 @@
+
+===== page 1 =====
+FINAL EXAMINATION
+December 2024 P-20A(SPMBV)
+Syllabus 2022
+STRATEGIC PERFORMANCE MANAGEMENT AND BUSINESS VALUATION
+Time Allowed: 3 Hours - Full Marks: 100
+a
+1. (a) Choose the correct answer from the given alternatives. 2x10=20
+(i) Performance management is a key concept in the field of :
+(A) Human Resource Management
+(B) Financial Management
+(C) Technical Analysis
+(D) Marketing Management
+(ii) Which model has a tactical orientation in evaluating the financial performance of
+7 an organization?
+(A) Customer lifetime value model
+‘ (B) Customer profitability analysis
+(C) Balanced Scorecard
+i (D) Six Sigma
+(iii) Mura and Murireferto_____ and__ respectively.
+(A) unevenness, waste
+(B) unevenness, overburden
+(C) overburden, waste
+(D) overburden, poka-yoke
+34588 Please Turn Over
+
+===== page 2 =====
+P-20A(SPMBV) (2)
+Syllabus 2022
+(iv) If the price (P) is equal to average cost (AC), what is the profit condition of the
+firm?
+(A) The firm incurs a loss.
+(B) The firm breaks even.
+(C) The firms earn super normal profit.
+(D) The firm shuts down.
+(v) What type of risk is associated with the difficulty of selling an asset quickly without
+a price discount?
+(A) Liquidity risk
+(B) Credit risk
+(C) Market risk
+(D) Operational risk
+(vi) The 10 year Government bond yield is 7.5% and the BSE Sensex return over the
+last one year is 15%. Assuming the company’s Beta is 1.2, what is the required
+return on equity? :
+(A) 15.6 Percent
+(B) 16.6 Percent
+(C) 16.5 Percent :
+(D) 17 Percent
+(vii) X Ltd has $100 crores worth of common equity on its Balance Sheet comprising of
+50 lakhs shares. The company’s Market Value Added (MVA) is €24 crores. What
+is company’s stock price?
+(A) 230
+(B) 238
+(C) 248
+(D) 264
+
+===== page 3 =====
+(3) P-20A(SPMBV)
+Syllabus 2022
+(viii) If the combined entity is more than the sum of its parts, the transaction is said to
+have created.
+(A) Combined Value
+(B) Net Worth
+(C) Synergies
+(D) Economic gains
+(ix) The number of shares outstanding as on 31/03/2024 for A Ltd. is 10 lakhs and it
+has reported a net profit of € 20 lakhs for FY 2023-24. The company decides to
+repurchase 20% shares at € 32 per share. If the P/E ratio remains unchanged after
+repurchase, the post buy-back price per share is ;
+(A) = 40
+(B) %32
+(C) = 25
+(D) 716
+(x) Smith Ltd. has announced issue of warrants on 1:1 basis for its equity shareholders.
+, The warrants are convertible at an exercise price of = 15. Warrants are detachable
+and trading at ¥ 7. What is the minimum price of the warrant if the current price of
+the stock is ¥ 20?
+(A) =4
+(B) =5 .
+(C) 7
+(D) %15
+
+===== page 4 =====
+P-20A(SPMBV) (4)
+Syllabus 2022
+(b) Read the following scenario and answer the following questions:
+Supreme Toy Manufacturing Co. is a medium-sized manufacturing firm specializing in
+industrial equipment. It has been operating for 20 years and has built a strong reputation
+within its niche, serving clients across the automotive, construction, and aerospace
+industries. The company has two manufacturing plants: Plant A, which focuses on
+automotive components, and Plant B, which focuses on construction and aerospace
+components.
+Despite consistent growth for a decade, Supreme Toy Manufacturing Co. has faced
+economic challenges in recent years due to rising raw material costs, increased labor
+expenses, and disruptions in the supply chain. The firm is under pressure to improve
+efficiency to maintain its competitive edge.
+Company Overview
+Revenue from Operations: € 50 million (2023)
+Net Income: & 3 million (2023)
+Average Assets: € 25 million (2023)
+Employee Count: 200 (100 at each plant)
+Gross Profit Margin: 20% (2023), a drop from 25% (2022)
+Operating Margin: 10% (2023), a decrease from 15% (2022)
+Return on Investment (ROD: 12% (2023), down from 18% (2022) :
+Production Lines: Plant A has 3 production lines (automotive components), and
+Plant B has 2 production lines (construction and aerospace components)
+Downtime: Average of 10% across all production lines, with peaks of 15% during
+maintenance periods
+Labor Costs: ¥ 20 million (2023), a 10% increase from 2022
+Raw Material Costs: ¥ 15 million (2023), up by 15% from 2022 due to global
+supply chain disruptions
+Answer the following questions based on the above scenario. 5x2=10
+
+===== page 5 =====
+(5) P-20A(SPMBV)
+Syllabus 2022
+
+Choose the correct answer from the given four alternatives:
+
+(xi) Given the data about raw material costs, overheads, and labour costs, which
+strategy would likely have the most significant impact on Supreme’s operating
+margin?
+
+(A) Reduce overheads through energy saving measures
+(B) Increasing output per labor hour
+(C) Lowering raw material costs by finding alternative suppliers
+(D) Implementing price adjustments to align with industry standards
+(xii) If Supreme Manufacturing Co. were to invest in new machinery to improve
+
+productivity, which of the following would be the most likely outcome?
+(A) Decrease in downtime and increase in output per machine hour
+(B) Increase in energy consumption and decrease in output per labor hour
+(C) Increase in raw material waste and decrease in production costs
+(D) Increase in operating margin with no change in net income
+
+(xiii) Given Supreme Manufacturing Co’s average downtime rate of 10% and its peaks
+of 15%, which strategy would be most effective in addressing productivity issues?
+
+(A) Implementing predictive maintenance to reduce downtime
+' (B) Increasing labor hours to offset production delays
+
+(C) Reducing the number of production lines to focus on core products
+(D) Outsourcing part of the production to reduce labor costs
+
+(xiv) Considering the trends in gross margin and operating margin, which of the
+following is the most plausible reasons for the company’s declining profitability?
+(A) Poor Customer relationship and shift in the loyal customer base :
+(B) Workers’ unrest and poor productivity
+(C) Strained relations with the suppliers
+(D) High maintenance cost due to outdated machinery
+
+===== page 6 =====
+P-20A(SPMBYV) (6)
+Syllabus 2022
+(xv) If equity multiplier is 2.5, ROE of Supreme Manufacturing Co. for 2023 is
+(A) 30%
+(B) 3%
+(C) 0.3%
+(D) 300%
+Section - B
+Business Valuation
+Answer any five questions from Question No.2 to Question No.8 in Section B.
+Each question carries 14 marks 14x5=70
+2. (a) An efficiently operated Order to Cash (O2C) process creates a seamless value chain
+between the customer and the business. In light of the statement, briefly discuss the
+practices used for optimisation of O2C process. 7
+(b) Examine the various types of benchmarking, with a focus on how they are categorized
+based on the nature of the business and the specific practices or processes being
+benchmarked. 7
+3. (a) Given the cost function of a firm .
+Cost = 300x — 10x? + (1/3)x°,
+Calculate:
+(i) Output at which Marginal Cost is minimum.
+(ii) Output at which Average Cost is minimum.
+(iii) Output at which Marginal Cost = Average Cost . 7
+(b) What is Risk Retention? What are the reasons for adopting a Risk Retention strategy?
+7
+
+===== page 7 =====
+(7) P-20A(SPMBV)
+Syllabus 2022
+4. (a) Following financial extracts are provided from the accounts of Lotus Ltd. Using Du
+Pont analysis, compare the performance of the company over the years in terms of
+amounts and in terms of ratios. 7
+(® in Crore)
+2023 | 2022 | 2021 | 2020 |
+2620| 2450] 2340[ 2240
+1588| 1468] 1400] 1335
+(b) Fairy Tale Co. Ltd. has applied for a loan at Maharashtra Credit Bank. Sri Arun
+Pilgaonkar, the credit analyst of the bank is apprehensive of manipulations in operations
+as he fears that earnings manipulation is the most distinctive aspect of financial distress.
+He desires to calculate the Beneish M Score as this according to him is the best model
+to predict the degree of earnings manipulation.
+For this purpose, he furnishes the eight indices as stipulated by the said model:
+| Index | Score _|
+0.500
+1.210
+0.810
+1.250
+DEPI 0.904
+0.730
+LVGI 0.400
+TATA 0.005
+Required:
+Calculate Beneish M-score of the company and advise Sri Pilgaonkar whether the
+company is susceptible to earnings manipulation.
+[Note: Restrict your calculations up to three decimal places] 7
+
+===== page 8 =====
+'
+P-20A(SPMBV) (8)
+Syllabus 2022
+5. (a) Smart Limited is deciding whether to pay out F 4,00,000 in excess cash in the form of
+an extra dividend or go in for share repurchase. Current earnings are ¥ 2 per share and
+the stock sells for ¥ 20. The market value Balance Sheet currently is as follows:
+(% in 000)
+|
+Debt 00 Cah a
+[gee ee ee
+Required:
+(i) Evaluate the two alternatives in terms of the effect on the price per share of the
+stock, the EPS and the P/E Ratio.
+(ii) Which alternative is a better decision for the Company? Why? f
+, (b) The following information is available pertaining to Sundar Televisions Ltd. for the
+financial year ending on 31.03.2024.
+The valuer appointed by the company believes that 50% weightage should be given to
+the earnings in valuation process. He also believes that equal weightage may be given
+to sales and book value. He has identified three firms viz., Alpha Ltd, Beta Ltd., and
+Gamma Ltd., which are comparable to the operations of Smart Televisions Ltd.
+@ in Crores) @ in Crores) @ in Crores)
+|
+|Bookvaue | 96 | tt |
+
+===== page 9 =====
+(9) P-20A(SPMBV)
+Syllabus 2022
+Required:
+Compute the value of Sundar Televisions Ltd. using the comparable firm’s approach. 7
+6. (a) Pinnacle Venture, PE (Private Equity) investor is considering investing INR
+4000 million in the equity of Best Systems, a start-up IT company. Pinnacle Venture’s
+required rate of return from this investment is 40 percent and its planned holding period is
+5 years. Best Systems has projected an EBITDA of INR 5000 million for year 5.
+An EBITDA multiple of 6 for year 5 is considered reasonable. At the end of year 5,
+Best Systems is likely to have a debt of INR 2000 million and a cash balance of INR
+600 million.
+Required:
+(i) What ownership share in Best Systems should Pinnacle Venture ask for?
+(ii) What is the post-money investment value of Best Systems equity?
+(iii) What is the pre-money investment value of Best Systems? 7
+(b) HDC Limited has announced issue of warrant on 1:1 basis for its equity shareholders.
+The current price of the stock is ¥ 10 and warrants are convertible at an exercise price
+of F 11.71 per share. Warrants are detachable and are trading at & 3.
+Required:
+(i) What is the minimum price of the Warrant?
+(ii) What is the warrant premium?
+(iii) Now had the current price been 16.38, what is the minimum price and warrant
+premium? (Consider that warrants are tradable at ¥ 9.75). 7
+7. (a) Sandy Co. is contemplating the acquisition of Vindi Co. The values of the two companies
+are % 20 lakh and & 10 lakh respectively. Sandy Co. estimates that by combining the
+two firms, it will reduce marketing and other administrative costs by ¥ 50,000 per year
+in perpetuity. Sandy Co. can either pay € 14 lakh cash or offer a 50% holding in Sandy
+Co. The opportunity cost of capital is 10%.
+Required:
+(i) What is the gain from the merger?
+(ii) What is the cost of the cash offer?
+(iii) What is the cost of the stock alternative? , 7
+
+===== page 10 =====
+i
+P-20A(SPMBYV) (10)
+Syllabus 2022
+’ (b) Tarun Ltd. is considering the takeover of Arun Ltd. and Barun Ltd. The financial data
+for the three companies are as follows:
+Po Tarun itd. | Arun Ltd. | Barun Ltd. |
+a ets |
+@ million)
+[Eamings€ millions) | 90 | |
+[Market Price ofeach share®@) | 60 | 37 | 6
+Required:
+(i) Will you recommend the merger of either/both of the companies?
+(ii) Analyze independently and justify your answer. 7
+8. (a) Mr. Jagdish owns a Drug Store, located in Maliwara Ghaziabad. The drug store sells
+pharmaceuticals, cosmetics, toiletries, magazines, and various novelties. The most
+recent annual net income statement of drug store is as follows:
+Amount in &
+Sales revenue 18,00,000
+Costs:
+Cost of goods sold 12,60,000
+Wages and Salaries 2,00,000
+Rent 1,20,000
+Depreciation 60,000
+Utilities 40,000
+Miscellaneous 30,000
+Total costs 17,10,000
+Net profit before tax 90,000
+Drug Store’s sales and expenses have remained relatively constant over the past few
+years and are expected to continue unchanged in the near future. To increase sales,
+: Drug Store is considering using some floor space for a small soda fountain. Drug
+Store would operate the soda fountain for an initial three-year period and then would
+re-evaluate its profitability. The soda fountain would require an incremental investment
+of € 20,000 to lease furniture, equipment, utensils, and so on. This is the only capital
+investment required during the three-year period. At the end of that time, additional
+capital would be required to continue operating the soda fountain, and no capital would
+be recovered if it were shut down. The soda fountain is expected to have annual sales
+
+===== page 11 =====
+(11) P-20A(SPMBV)
+Syllabus 2022
+of € 100,000 and food and materials expenses of & 20,000 per year. The soda fountain
+is also expected to increase wage and salary expenses by 8% and utility expenses by
+5%. Because the soda fountain will reduce the floor space available for display of other
+merchandise, sales of non-soda fountain items are expected to decline by 10%.
+Required: ;
+: (i) Calculate net incremental cash flows for the soda fountain.
+(ii) Assume that Drug Store has the capital necessary to install the soda fountain and
+: that he places a 12% opportunity cost on those funds. Should the soda fountain be
+installed? Why or why not? i
+(b) Acquiring company is considering the acquisition of Target Company in a stock-for-
+stock transaction in which target Company would receive = 90 for each share of its
+common stock. The Acquiring company does not expect any change in its price/ earnings
+ratio multiple after the merger and chooses to value the Target Company conservatively
+by assuming no earnings growth due to synergy.
+The following additional information is available:
+Required:
+Calculate:
+(i) The purchase price premium
+(ii) The exchange ratio ;
+(iii) The number of new shares issued by the acquiring company
+(iv) Post-merger EPS of the combined firms
+(v) Pre-merger EPS of the Acquiring company
+(vi) Pre-merger P/E ratio
+(vii) Post-merger share price 7
+
+===== page 12 =====
+; pee ts ee bo a eS Sr Se rem pene Se ee
+= Se SS ee ES eee ee
+= ies eee =| = ee ee ee ee i a Re ee a ;
+
+= ie (eee eee oe = = a rs 2 ee ee ee ees a
+ee ee ee foe SS ee = eee
+: Sak a Ge a eRe ee ne ener Pe ae ge iar i ee eee
+. SPSS ae ee os ce. Ea Seine ae eee oS ee oo ee
+: ee
+et Se ee ee ee ; Sig gees eet eS Seen eee oe
+Me ee eee ee ee ee
+= eee! Shoo adh ee eee Sea = Ss ee ee ee 8.
+spe Sue ee a a re ee
+Eee ee ee ee ee es ee So
+eo Somers ae Ale gis any sie eee PO ere eG re 1, <a Bae SO PE eee SP ee cee
+Ga ue a ee eee ee See ee Beate ae
+ee me ; ye ee Cope mee A Sele Oe ie Oe Be other. oe
+eee : : eg ee a ee ee ee
+: See A rer ORS eae ee a ee ae ee ae
+eee Fs ee ee ee
+a ee See 8 See oe Roe ae oe
+on Re ee erie Sh Sea Bee SG) eS ee AS ee
+ee se Sa a es eg
+ee SO ee ee ee ee een es ea
+ee ee ee ed
+oo, RE a air pee See ae S Pui sc Se a eee erage = << Ape See oe
+ear ese oe ia ee ee eee ey ae (ee
+: ee a ee eee eee a2 So ere ees eras ae
+ee eee eee eee ee a eee ee eae
+i. eae pi eee ee See gaeek se ebs ei Mies Peri ao 8 a ae
+7 oo aes eee Sa a ae ee eee re ee en : ere as ae
+ee ee i eee
+ee ee ee ee ee ee ee
+Sear ee as eg SS) eee ae ee ee ener eer ee ee
+es a es a St: cee ee ee
+eee ee ee gee gees Sc Cape sete
+2 ge etre ere SSE Spee eme eee ener eager mers
+ee ee ee ee eee
+ee ee ee eee ee
+Sg ee ee ae er I ee eee
+a eS ee ee
+: ES BG I ESS, SSIS Seo ae Sea ere ee ee ee ed
+ee a ee
+EE ge eas ea ee ee
+= fees 5 eee eee Poe = eee Se ee a ee ree ee: Se em,
+PSE Nees ies ee eee = er oo cue re ee pot ees ee Boe ee
+: ee INI ect Se eat in a eS pee Fraime ere SUN So nenappree Ss or een Ea
+ot SP PS eo eh ee San ee ee eee eee
+2 Se 8S ee si ee PR ke a ae i eee eee
+se Ge | ae ee ee ee
+ee ae gee ee Se ERE Be ee fie AS
+nae ee ee ee et oe BA ee duke ee
+i i ee ee
+Sag 23 = See eee: Semen Sit aR a ge ag ig nce SOY SB
+E Pe ae ee ee Pee
+pcs a Pisce einer & aoe oS a ee a ere
+ee ee ee ee ee ee
+es ee SS
+: en ie pe Ss ee ere epee ae eee a eS tee sg ee dee eee —
+: ee ee Eee See eee et ee eee eS ee eee
+er eee epee as oe se mae igre oy Ste Net remalse Sel ete atl
+: SEE De eee RS ee ae ee oe eee pee Bas ae
+ee es ee EN ee Se
+Sees Ss eee a ek pete oe eg eer SG > eerie ee
+ei at er ne ene emia 1 eee pe Seen Re = or eet pee epereme ee et
+ES gs Repeated ga pAPed eites ot Sts 1 hae ements ee. es ie Sees
+Oe ee ee eee oe
+a a ae ee ee ee eae eet 5
+a ae es es eg ee Ea Bee Ge OS See: Oe Ramee ee eee ee =e
+ee eg a ee ee ee eee is
+ee es ee — oS 2) see ee ee "
+WB ig eet ie i a a Se eae ote jules. eee are “a
+ee ie eS ee ee ee ee 4
+oo eo) A ee ee Se i gee ee eee a a
+gS ON a ee ee ee ee a
+here aes ieee en, Pepe eee ee eee *
+See | ee Bee a coer gt pee es 4
+oa ae 2 ae eee eee ee 2. eee ro
+5 ee Pee 2 ee ee ee ee
+Sete Ss Taal Fe oe eee Sag Sa Bees ee ape oe ee yay
+ee eee ee ee ee
+ee aes i= 8 eB ae ae ee ee ee, ee So
+alee eee Pee nea ae ee eS nae ae ee SG ee ee eed
+fen ae acs Ur geen Bene eee se eae et eee SE ee en
+: aes eee ee ee eee eS a
+er es Ree ee en et eee Ses oak Geena oc eee Tae in eae
+Z eae St sees a Bae ee ae ee ee ee
+- ise ao eee Bee rs Se gals ccccia = eas oie Gee ee ee
+: 7 SS ae pa S ee ef ee Ber es
+ae poe = poe bY, ese ee nan eR ee gS St pe te
+‘ mee oe SS oe eee ree eer pee eee or ae ee ae uit
+—— io te ee ee 5 Sones eee oem riee 8 os ie Bed eee
+pi i ee ee oe ae ag
+— ms OIE pe 4

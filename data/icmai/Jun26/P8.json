@@ -1,0 +1,231 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks); then any five of Q2\u2013Q8 (14 marks each)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Opportunity cost concept",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Material pricing \u2013 weighted average",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Overhead allocation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "3",
+   "topic": "CAS-15 coverage",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "3",
+   "topic": "CAS-11 abnormal administrative overheads",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Royalty as direct expense",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Reconciliation cost and financial profit",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Batch costing application",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Job costing \u2013 prime cost",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Operating costing \u2013 absolute tonne-km",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "6",
+   "topic": "CVP target profit sales",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Break-even sales",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Standard labour cost with idle time",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Fixed costs as period costs",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Flexible budget",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Cost and profit statement",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "EOQ savings vs existing policy",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Treatment of under-absorbed overheads",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Integrated accounts journal entries",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Operating costing \u2013 hotel room rent",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Contract account and contractee account",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Process costing equivalent production",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Labour cost variances",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "CVP \u2013 BEP and target return",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Key factor optimal sales mix",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Production budget and BEP quarter",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "CAS-10 Direct Expenses",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 4,
+   "module": "1",
+   "topic": "Financial vs Management accounting",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 5,
+   "module": "2",
+   "topic": "Good purchasing procedure",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(c)",
+   "marks": 5,
+   "module": "5",
+   "topic": "Features of job costing",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

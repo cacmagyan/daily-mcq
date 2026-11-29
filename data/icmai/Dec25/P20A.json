@@ -1,0 +1,223 @@
+{
+ "compulsory": "Q1 (MCQs: 1(a) 10\u00d72 = 20 marks + 1(b) DuPont case-based MCQs 5\u00d72 = 10 marks)",
+ "rows": [
+  {
+   "q": "1(a)(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Performance management concept",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(ii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Common size ratios",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(iii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Financial performance parameters",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Elements of ERM",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(v)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Risk-free investment concept",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(vi)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Bond current yield premium",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(vii)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Intangible valuation methods franchise",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(viii)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Ind AS 116 ROU asset",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(ix)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Post-merger EPS accretion",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(a)(x)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Acquisition synergy net gain",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(b)(xi)",
+   "marks": 2,
+   "module": "3",
+   "topic": "DuPont net profit margin",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(b)(xii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "DuPont return on equity",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(b)(xiii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "DuPont equity multiplier",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(b)(xiv)",
+   "marks": 2,
+   "module": "3",
+   "topic": "DuPont asset turnover",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(b)(xv)",
+   "marks": 2,
+   "module": "3",
+   "topic": "DuPont profitability driver",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Supply chain management decisions",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "TQM implementation steps",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Profit-maximising price, two markets",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Risk management essentials, risk types",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Return on Net Assets",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Altman Z score bankruptcy",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "DCF firm valuation, two-stage",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Weighted business value, capitalisation rate",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Copyright valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Fair value of bonds",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Swap ratio and shareholder gain",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Acquisition benefit and cost",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Customer profitability analysis",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Acquisition viability NPV",
+   "kind": "practical",
+   "choice": true
+  }
+ ],
+ "total": 100
+}

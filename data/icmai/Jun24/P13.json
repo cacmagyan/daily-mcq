@@ -1,0 +1,254 @@
+{
+ "compulsory": "Q1 (MCQs, 15 x 2 = 30 marks)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Subsidiary company definition",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Independent directors applicability",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Small shareholders' director",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Open offer escrow account",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Quorum for AGM",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Co-opting expert/additional director",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "CIRP time limit",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Triple bottom line approach",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Amalgamation of banking companies",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "5",
+   "topic": "CCI deemed approval of combinations",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Minimum subscription SEBI ICDR",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Embedded business intelligence",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "9",
+   "topic": "MSME classification criteria",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "2",
+   "topic": "IBBI civil court powers",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Insurer minimum paid-up capital",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Class action section 245",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Persons not entitled to initiate CIRP",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Quorum for board meetings",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Restrictions on dealing in forex",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "CSR applicability and spending",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Appointment of additional director",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Insider trading and UPSI",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Constructive notice / indoor management",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Business intelligence and benefits",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 4,
+   "module": "5",
+   "topic": "CCI division of dominant enterprise",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(c)",
+   "marks": 3,
+   "module": "11",
+   "topic": "Process of money laundering",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 5,
+   "module": "8",
+   "topic": "Indemnity and subrogation principles",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 5,
+   "module": "7",
+   "topic": "Bank restrictions on loans/advances",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(c)",
+   "marks": 4,
+   "module": "9",
+   "topic": "Delayed payments to MSMEs",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Investments held in company's name",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Sustainability reporting / BRR",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "no": "1",
+  "name": "Introduction",
+  "section": "Section A: Operations Management",
+  "weight": "5%"
+ },
+ {
+  "no": "2",
+  "name": "Operations Planning",
+  "section": "Section A: Operations Management",
+  "weight": "5%"
+ },
+ {
+  "no": "3",
+  "name": "Designing of Operational Systems and Control",
+  "section": "Section A: Operations Management",
+  "weight": "5%"
+ },
+ {
+  "no": "4",
+  "name": "Application of Operation Research - Production Planning and Control",
+  "section": "Section A: Operations Management",
+  "weight": "20%"
+ },
+ {
+  "no": "5",
+  "name": "Productivity Management and Quality Management",
+  "section": "Section A: Operations Management",
+  "weight": "5%"
+ },
+ {
+  "no": "6",
+  "name": "Project Management, Monitoring and Control",
+  "section": "Section A: Operations Management",
+  "weight": "15%"
+ },
+ {
+  "no": "7",
+  "name": "Economics of Maintenance and Spares Management",
+  "section": "Section A: Operations Management",
+  "weight": "5%"
+ },
+ {
+  "no": "8",
+  "name": "Introduction",
+  "section": "Section B: Strategic Management",
+  "weight": "10%"
+ },
+ {
+  "no": "9",
+  "name": "Strategic Analysis and Strategic Planning",
+  "section": "Section B: Strategic Management",
+  "weight": "10%"
+ },
+ {
+  "no": "10",
+  "name": "Formulation and Implementation of Strategy",
+  "section": "Section B: Strategic Management",
+  "weight": "10%"
+ },
+ {
+  "no": "11",
+  "name": "Digital Strategy",
+  "section": "Section B: Strategic Management",
+  "weight": "10%"
+ }
+]

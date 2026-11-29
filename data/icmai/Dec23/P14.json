@@ -1,0 +1,231 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 marks = 30 marks); answer any 5 of Q2\u2013Q8 (14 marks each)",
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Adjusted NPV debt tax shield",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Share price after three years",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Risk penalty risk tolerance",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Mutual fund NAV per unit",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "11",
+   "topic": "Strong form EMH",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Index futures hedge contracts",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Option strategies straddle",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Delta of call option",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Slope of SML",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "17",
+   "topic": "UPI benefits to merchants",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Porter's entry barriers",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "17",
+   "topic": "Digital assets",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "15",
+   "topic": "Forward rate interest parity",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Beta from correlation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Real vs nominal rate inflation",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Machine replacement decision NPV",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Lease vs borrow-buy NAL",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Expected value, minimax regret",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Three-stage dividend growth valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Convertible bond valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Mutual fund NAV and return",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Jensen alpha, beta, SML",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Sharpe index model portfolio variance",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Hedging with NIFTY index futures",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Binomial option pricing, put-call parity",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "16",
+   "topic": "Foreign investment option evaluation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "16",
+   "topic": "Forward vs currency futures hedging",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 5,
+   "module": "17",
+   "topic": "Variants of stablecoin",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 5,
+   "module": "14",
+   "topic": "World Bank initiatives",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(c)",
+   "marks": 4,
+   "module": "4",
+   "topic": "Participants in securitization",
+   "kind": "theory",
+   "choice": true
+  }
+ ],
+ "total": 100
+}

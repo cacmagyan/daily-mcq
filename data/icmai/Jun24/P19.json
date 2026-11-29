@@ -1,0 +1,223 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "14",
+   "topic": "Pre-deposit for appeal u/s 107(6)",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Value of supply to employees",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "RWA exemption",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Gifts to employees",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Composition scheme opting form",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Place of supply hotel accommodation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "7",
+   "topic": "TDS certificate due date",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "10",
+   "topic": "GSTR-6 due date",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Effective date of registration",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "14",
+   "topic": "Provisional assessment interest",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "19",
+   "topic": "Import documents under Customs",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "21",
+   "topic": "Drawback on re-export conditions",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "26",
+   "topic": "Export of bonafide gifts limit",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "18",
+   "topic": "Anti-dumping duty computation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "23",
+   "topic": "Section 25 exemption notifications",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Blocking of e-way bill generation",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "10",
+   "topic": "QRMP scheme features",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "GST liability with exemptions",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Interest on delayed return filing",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "TCS non-compliance consequences",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Mixed supply UPS battery",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Time of supply of goods",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Money changer valuation rule 32",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "26",
+   "topic": "EPCG scheme FTP 2023",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "26",
+   "topic": "Advance Authorisation scheme",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "18",
+   "topic": "Customs assessable value and duty",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "18",
+   "topic": "Provisional assessment interest u/s 18",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Composite/mixed supply of smokes",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "5",
+   "topic": "ITC denial for supplier default",
+   "kind": "case",
+   "choice": true
+  }
+ ]
+}

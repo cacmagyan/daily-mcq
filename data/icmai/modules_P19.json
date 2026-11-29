@@ -1,0 +1,164 @@
+[
+ {
+  "no": "1",
+  "name": "Supply under GST - A Refresh",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "2",
+  "name": "Time of Supply (Advanced)",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "3",
+  "name": "Place of Supply",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "4",
+  "name": "Valuation (Advanced)",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "5",
+  "name": "Input Tax Credit (Advanced)",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "6",
+  "name": "Zero Rated Supplies and Deemed Exports",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "7",
+  "name": "TDS & TCS under GST",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "8",
+  "name": "E-way Bill",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "9",
+  "name": "GST Refunds- Inverted Duty Structure and Zero-rated Supplies",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "10",
+  "name": "GST Returns",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "11",
+  "name": "Accounts and Records",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "12",
+  "name": "GST Annual Return and GST Audit Return",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "13",
+  "name": "Transition to GST (Transitional Provisions)",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "14",
+  "name": "Dispute Resolution Mechanism under GST",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "15",
+  "name": "Inspection, Search, Seizure, Arrest and Prosecution",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "16",
+  "name": "Anti-profiteering",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "17",
+  "name": "Walkthrough of GSTN Portal",
+  "section": "Section A: Goods and Services Tax Act & Rules",
+  "weight": "70%"
+ },
+ {
+  "no": "18",
+  "name": "Valuation and Related Party Transactions",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "19",
+  "name": "Customs Procedures - Baggage & Courier / Post",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "20",
+  "name": "Manufacture in Bond",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "21",
+  "name": "Duty Drawback",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "22",
+  "name": "Customs (Import of Goods at Concessional Rate of Duty) Rules, 2017",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "23",
+  "name": "Remission of Duties",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "24",
+  "name": "Refund",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "25",
+  "name": "Trade Facilitation Measures",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "26",
+  "name": "Export Promotion Schemes under Foreign Trade Policy",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ },
+ {
+  "no": "27",
+  "name": "Special Economic Zone Scheme (With Amended SEZ Rules)",
+  "section": "Section B: Customs Act and Rules",
+  "weight": "30%"
+ }
+]

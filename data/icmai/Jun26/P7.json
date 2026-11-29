@@ -1,0 +1,223 @@
+{
+ "compulsory": "Q1 (15 MCQs \u00d7 2 marks = 30 marks); then answer any 5 of Q2\u2013Q8 (14 marks each)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Company surcharge rate",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Scope of income, residential status",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Stadium rent head of income",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Holding period of bonus shares",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Unexplained investment section 115BBE",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Deduction under section 80D",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Indirect tax effect on inflation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "SEZ supply zero rated",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Value of supply inclusions",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Place of supply catering services",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "5",
+   "topic": "ITC reversal 180 days non-payment",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Credit note for sales return",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Electronic cash ledger form",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Tariff value section 14(2)",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Countervailing duty on subsidy",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Residential status of foreign national",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Income from salary computation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Income from house property co-owners",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Profits and gains of business",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Capital gains with exemptions 54/54EC",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Income from other sources",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Set-off and carry forward of losses",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Alternate Minimum Tax 115JC",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Direct vs indirect taxes differences",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Functions of GSTN",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Composition levy eligibility",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Value of money changing services",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Input tax credit computation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Customs assessable value air import",
+   "kind": "practical",
+   "choice": true
+  }
+ ]
+}

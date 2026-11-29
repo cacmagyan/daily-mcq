@@ -1,0 +1,215 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Statutory books of company",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Buy-back of shares sources",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Current liability classification criteria",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Contingent liabilities in notes",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "4",
+   "topic": "General insurance financial statements",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "6",
+   "topic": "SA 600 using another auditor",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "SQC 1 working paper retention",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "SA 230 audit documentation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Cost audit report form CRA",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Benefits of internal financial control",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Audit risk - control risk",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Bank audit - advances",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Temporary audit file contents",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "7",
+   "topic": "CARO report contents",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Reappointment of auditor Sec 139",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Forfeiture and reissue of shares",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Redemption by conversion of debentures",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3",
+   "marks": 14,
+   "module": "2",
+   "topic": "Schedule III P&L and Balance Sheet",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Bank loan secured/unsecured classification",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Life assurance fund adjustment",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Ind AS 19 bonus liability",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Cash flow from operating activities",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Characteristics of internal check",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Secretarial audit provisions",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Audit report vs audit certificate",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Role of NFRA",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Audit of co-operative society",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Appointment of first auditor",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

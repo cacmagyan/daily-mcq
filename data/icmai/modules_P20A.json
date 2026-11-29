@@ -1,0 +1,56 @@
+[
+ {
+  "no": "1",
+  "name": "Introduction to Performance Management",
+  "section": "Section A: Strategic Performance Management",
+  "weight": "10%"
+ },
+ {
+  "no": "2",
+  "name": "Performance Measurement, Evaluation and Improvement Tools",
+  "section": "Section A: Strategic Performance Management",
+  "weight": "15%"
+ },
+ {
+  "no": "3",
+  "name": "Economic Efficiency of the Firm \u2013 Performance Analysis",
+  "section": "Section A: Strategic Performance Management",
+  "weight": "10%"
+ },
+ {
+  "no": "4",
+  "name": "Enterprise Risk Management",
+  "section": "Section A: Strategic Performance Management",
+  "weight": "15%"
+ },
+ {
+  "no": "5",
+  "name": "Fundamentals of Business Valuation",
+  "section": "Section B: Business Valuation",
+  "weight": "5%"
+ },
+ {
+  "no": "6",
+  "name": "Laws and Compliance in Business Valuation",
+  "section": "Section B: Business Valuation",
+  "weight": "5%"
+ },
+ {
+  "no": "7",
+  "name": "Business Valuation Methods and Approaches",
+  "section": "Section B: Business Valuation",
+  "weight": "10%"
+ },
+ {
+  "no": "8",
+  "name": "Valuation of Assets and Liabilities",
+  "section": "Section B: Business Valuation",
+  "weight": "15%"
+ },
+ {
+  "no": "9",
+  "name": "Valuation in Mergers and Acquisitions",
+  "section": "Section B: Business Valuation",
+  "weight": "15%"
+ }
+]

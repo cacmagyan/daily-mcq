@@ -1,0 +1,50 @@
+[
+ {
+  "no": "1",
+  "name": "Specific Accounting Standards",
+  "section": "Section A: Indian Accounting Standards",
+  "weight": "25%"
+ },
+ {
+  "no": "2",
+  "name": "Valuation of Shares (Including Determination of Goodwill, Post-Valuation of Tangible and Intangible Assets)",
+  "section": "Section B: Valuation of Shares, Accounting and Reporting of Financial Instruments and NBFCs",
+  "weight": "15%"
+ },
+ {
+  "no": "3",
+  "name": "Accounting of Financial Instruments",
+  "section": "Section B: Valuation of Shares, Accounting and Reporting of Financial Instruments and NBFCs",
+  "weight": "15%"
+ },
+ {
+  "no": "4",
+  "name": "NBFCs \u2013 Provisioning Norms, Accounting and Reporting",
+  "section": "Section B: Valuation of Shares, Accounting and Reporting of Financial Instruments and NBFCs",
+  "weight": "15%"
+ },
+ {
+  "no": "5",
+  "name": "Accounting for Business Combinations and Restructuring",
+  "section": "Section C: Accounting for Business Combination and Restructuring (in Compliance with Ind ASs)",
+  "weight": "20%"
+ },
+ {
+  "no": "6",
+  "name": "Consolidated Financial Statements and Separate Financial Statements",
+  "section": "Section D: Consolidated Financial Statements and Separate Financial Statements (in Compliance with Ind ASs)",
+  "weight": "20%"
+ },
+ {
+  "no": "7",
+  "name": "Recent Developments in Financial Reporting",
+  "section": "Section E: Recent Developments in Financial Reporting",
+  "weight": "10%"
+ },
+ {
+  "no": "8",
+  "name": "Government Accounting in India",
+  "section": "Section F: Government Accounting in India",
+  "weight": "10%"
+ }
+]

@@ -1,0 +1,238 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Aggregate planning",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Plant capacity definition",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Process types - continuous",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Types of production control",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "5",
+   "topic": "ISO standards",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Productivity calculation",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Organisation structure design tests",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Average inventory with safety stock",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Free float calculation",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "11",
+   "topic": "Pay-per-click digital marketing",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Blue Ocean Strategy",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "9",
+   "topic": "BCG matrix cash cow",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Project scheduling",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Mission statement",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "11",
+   "topic": "Cloud computing SaaS",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Features of modern production systems",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Characteristics of good product design",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Functions of production control",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Least squares trend forecasting",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Assignment problem",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Monte Carlo simulation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Replacement of truck",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Network critical path and floats",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Objectives of strategic management",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Types of digital marketing strategies",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "PESTEL framework key drivers",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Techniques improving strategic decisions",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Goold-Campbell structure design tests",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "10",
+   "topic": "BPR commonalities (Hammer-Champy)",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

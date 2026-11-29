@@ -1,0 +1,110 @@
+[
+ {
+  "no": "1",
+  "name": "Basics of Cost Audit",
+  "section": "Section A: Cost Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "2",
+  "name": "Companies (Cost Records and Audit) Rules, 2014 (as amended)",
+  "section": "Section A: Cost Audit",
+  "weight": "10%"
+ },
+ {
+  "no": "3",
+  "name": "Cost Auditor",
+  "section": "Section A: Cost Audit",
+  "weight": "10%"
+ },
+ {
+  "no": "4",
+  "name": "Overview of Cost Accounting Standards and GACAP",
+  "section": "Section A: Cost Audit",
+  "weight": "10% (shared with Module 5)"
+ },
+ {
+  "no": "5",
+  "name": "Cost Auditing and Assurance Standards",
+  "section": "Section A: Cost Audit",
+  "weight": "10% (shared with Module 4)"
+ },
+ {
+  "no": "6",
+  "name": "Cost Audit Programme",
+  "section": "Section A: Cost Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "7",
+  "name": "Cost Audit Documentation, Audit Process and Execution",
+  "section": "Section A: Cost Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "8",
+  "name": "Preparation and Filing of Cost Audit Report",
+  "section": "Section A: Cost Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "9",
+  "name": "Basics of Management Audit",
+  "section": "Section B: Management Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "10",
+  "name": "Management Reporting Issues and Analysis",
+  "section": "Section B: Management Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "11",
+  "name": "Management Audit in Different Functions",
+  "section": "Section B: Management Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "12",
+  "name": "Evaluation of Corporate Image",
+  "section": "Section B: Management Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "13",
+  "name": "Information Systems Security Audit",
+  "section": "Section B: Management Audit",
+  "weight": "5%"
+ },
+ {
+  "no": "14",
+  "name": "Internal Control and Internal Audit",
+  "section": "Section C: Internal Control, Internal Audit, Operational Audit and Other Related Issues",
+  "weight": "5%"
+ },
+ {
+  "no": "15",
+  "name": "Operational Audit and Internal Audit under Companies Act, 2013",
+  "section": "Section C: Internal Control, Internal Audit, Operational Audit and Other Related Issues",
+  "weight": "5%"
+ },
+ {
+  "no": "16",
+  "name": "Audit of Different Service Organisations",
+  "section": "Section C: Internal Control, Internal Audit, Operational Audit and Other Related Issues",
+  "weight": "5%"
+ },
+ {
+  "no": "17",
+  "name": "Forensic Audit",
+  "section": "Section D: Forensic Audit and Anti-Money Laundering",
+  "weight": "5%"
+ },
+ {
+  "no": "18",
+  "name": "Anti-Money Laundering",
+  "section": "Section D: Forensic Audit and Anti-Money Laundering",
+  "weight": "5%"
+ }
+]

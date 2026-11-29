@@ -1,0 +1,50 @@
+[
+ {
+  "no": "1",
+  "name": "Accounting for Shares and Debentures",
+  "section": "Section A: Corporate Accounting",
+  "weight": "10%"
+ },
+ {
+  "no": "2",
+  "name": "Preparation of the Statement of Profit and Loss and Balance Sheet (As Per Schedule III of Companies Act, 2013)",
+  "section": "Section A: Corporate Accounting",
+  "weight": "10%"
+ },
+ {
+  "no": "3",
+  "name": "Cash Flow Statement",
+  "section": "Section A: Corporate Accounting",
+  "weight": "10%"
+ },
+ {
+  "no": "4",
+  "name": "Accounts of Banking, Electricity and Insurance Companies",
+  "section": "Section A: Corporate Accounting",
+  "weight": "10%"
+ },
+ {
+  "no": "5",
+  "name": "Accounting Standards",
+  "section": "Section A: Corporate Accounting",
+  "weight": "10%"
+ },
+ {
+  "no": "6",
+  "name": "Basic Concepts of Auditing",
+  "section": "Section B: Auditing",
+  "weight": "10%"
+ },
+ {
+  "no": "7",
+  "name": "Provisions Relating to Audit under Companies Act, 2013",
+  "section": "Section B: Auditing",
+  "weight": "30%"
+ },
+ {
+  "no": "8",
+  "name": "Auditing of Different Types of Undertakings",
+  "section": "Section B: Auditing",
+  "weight": "10%"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "no": "1",
+  "name": "Introduction to Strategic Cost Management",
+  "section": "Section A: Strategic Cost Management for Decision Making",
+  "weight": "5%"
+ },
+ {
+  "no": "2",
+  "name": "Quality Cost Management",
+  "section": "Section A: Strategic Cost Management for Decision Making",
+  "weight": "5%"
+ },
+ {
+  "no": "3",
+  "name": "Decision Making Techniques",
+  "section": "Section A: Strategic Cost Management for Decision Making",
+  "weight": "25%"
+ },
+ {
+  "no": "4",
+  "name": "Activity Based Management and Just in Time (JIT)",
+  "section": "Section A: Strategic Cost Management for Decision Making",
+  "weight": "10%"
+ },
+ {
+  "no": "5",
+  "name": "Evaluating Performance",
+  "section": "Section A: Strategic Cost Management for Decision Making",
+  "weight": "15%"
+ },
+ {
+  "no": "6",
+  "name": "Linear Programming",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "15%"
+ },
+ {
+  "no": "7",
+  "name": "Transportation",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "15%"
+ },
+ {
+  "no": "8",
+  "name": "Assignment",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "15%"
+ },
+ {
+  "no": "9",
+  "name": "Game Theory",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "15%"
+ },
+ {
+  "no": "10",
+  "name": "Simulation",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "15%"
+ },
+ {
+  "no": "11",
+  "name": "Network analysis \u2013 PERT, CPM",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "15%"
+ },
+ {
+  "no": "12",
+  "name": "Learning Curve",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "15%"
+ },
+ {
+  "no": "13",
+  "name": "Business Application of Maxima and Minima",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "10%"
+ },
+ {
+  "no": "14",
+  "name": "Business Forecasting Models \u2013 Time Series and Regression Analysis",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "10%"
+ },
+ {
+  "no": "15",
+  "name": "Introduction to Tools for Data Analytics",
+  "section": "Section B: Quantitative Techniques in Decision Making",
+  "weight": "10%"
+ }
+]

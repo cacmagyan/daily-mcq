@@ -1,0 +1,238 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks); any five of Q2 to Q8 (14 marks each)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Abolition of untouchability (Art. 17)",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Sale by mercantile agent",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Nominal damages for breach",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Extent of NI Act",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Foreign LLP account and solvency form",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Disputed gratuity deposit",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "11",
+   "topic": "Piece work minimum time rate",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Prospectus validity period",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Private placement limit",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Quorum of general meeting",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "12",
+   "topic": "E-voting notice format",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Name reservation form",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Approval of share issue by shareholders",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Selflessness in public office",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Moral management and ethical leadership",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Types of quasi contracts",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Indemnity vs guarantee",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Partners' rights and liabilities after dissolution",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Sale vs agreement to sell",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Time limit for wage payment",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Nomination for gratuity",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Buy-back of shares",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Duties and liabilities of directors",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Role of Audit Committee",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Powers of Board of Directors",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Kinds of business ethics",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Emotional intelligence attributes and importance",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Bailment: mixing of goods by bailee",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Director's resignation",
+   "kind": "case",
+   "choice": true
+  }
+ ]
+}

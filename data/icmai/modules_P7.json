@@ -1,0 +1,38 @@
+[
+ {
+  "no": "1",
+  "name": "Basics of Income Tax Act",
+  "section": "Section A: Direct Taxation",
+  "weight": "10%"
+ },
+ {
+  "no": "2",
+  "name": "Heads of Income",
+  "section": "Section A: Direct Taxation",
+  "weight": "25%"
+ },
+ {
+  "no": "3",
+  "name": "Total Income and Tax Liability of Individuals & HUF",
+  "section": "Section A: Direct Taxation",
+  "weight": "15%"
+ },
+ {
+  "no": "4",
+  "name": "Concept of Indirect Taxes",
+  "section": "Section B: Indirect Taxation",
+  "weight": "5%"
+ },
+ {
+  "no": "5",
+  "name": "Goods and Services Tax (GST) Laws",
+  "section": "Section B: Indirect Taxation",
+  "weight": "35%"
+ },
+ {
+  "no": "6",
+  "name": "Customs Act & Rules",
+  "section": "Section B: Indirect Taxation",
+  "weight": "10%"
+ }
+]

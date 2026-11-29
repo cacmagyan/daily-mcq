@@ -1,0 +1,38 @@
+[
+ {
+  "no": "1",
+  "name": "Introduction to Cost Accounting",
+  "section": "Section A: Introduction to Cost Accounting",
+  "weight": "5%"
+ },
+ {
+  "no": "2",
+  "name": "Cost Ascertainment \u2013 Elements of Cost",
+  "section": "Section A: Introduction to Cost Accounting",
+  "weight": "15%"
+ },
+ {
+  "no": "3",
+  "name": "Cost Accounting Standards (CAS 1 to CAS 24)",
+  "section": "Section A: Introduction to Cost Accounting",
+  "weight": "10%"
+ },
+ {
+  "no": "4",
+  "name": "Cost Book Keeping",
+  "section": "Section A: Introduction to Cost Accounting",
+  "weight": "10%"
+ },
+ {
+  "no": "5",
+  "name": "Methods of Costing",
+  "section": "Section B: Methods of Costing",
+  "weight": "30%"
+ },
+ {
+  "no": "6",
+  "name": "Cost Accounting Techniques",
+  "section": "Section C: Cost Accounting Techniques",
+  "weight": "30%"
+ }
+]

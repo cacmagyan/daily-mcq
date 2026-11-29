@@ -1,0 +1,231 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks); answer any five of Q2\u2013Q8 (14 marks each)",
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Modified NPV investment",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Sensitivity analysis cash flow",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Certainty equivalent coefficient",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "SPV in securitization",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Relative Strength Index",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Bond valuation semi-annual",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Arbitrage Pricing Theory",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Asset beta unlevering",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Risk response types",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Option Greeks theta",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Complex derivatives baskets",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "14",
+   "topic": "Euro notes",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "15",
+   "topic": "Cross rate arbitrage",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "15",
+   "topic": "Forward rate interest parity",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "17",
+   "topic": "Stablecoins",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Project NPV with WDV depreciation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Deferred and ballooned lease rentals",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Risk-adjusted discount rate NPV",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Multi-stage dividend growth valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Bond intrinsic value vs price",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Mutual fund Sharpe Treynor",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "CAPM beta and valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Portfolio return and Treynor ratio",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Hedging with Nifty futures",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Interest rate swap gains",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "15",
+   "topic": "Cross rates and arbitrage",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "16",
+   "topic": "Forward vs money market hedge",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 5,
+   "module": "17",
+   "topic": "Digital finance cube business functions",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 5,
+   "module": "14",
+   "topic": "ADR concept and advantages",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(c)",
+   "marks": 4,
+   "module": "4",
+   "topic": "Parties in securitization",
+   "kind": "theory",
+   "choice": true
+  }
+ ],
+ "total": 100
+}

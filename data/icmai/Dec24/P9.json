@@ -1,0 +1,238 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks); any five of Q2\u2013Q8 (14 marks each = 70 marks)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Agile manufacturing",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Facility layout",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Product life cycle phases",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "EOQ from carrying cost",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "2",
+   "topic": "System efficiency capacity",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Labour productivity per worker",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "ISO 9001 quality model",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "9",
+   "topic": "PESTEL analysis",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Red Ocean strategy",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "11",
+   "topic": "Digital transformation",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "11",
+   "topic": "Types of AI",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Types of production control",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Work breakdown structure",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Strategy formulation characteristics",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Value chain inbound logistics",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Plant layout principles",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Design thinking stages",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "PPC objectives focus points",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Regression demand forecasting",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Assignment problem",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Monte Carlo simulation demand",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Group replacement policy",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "PERT network and floats",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Characteristics of effective objectives",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Big data types and characteristics",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Formal strategic planning process",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Business environment characteristics",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Transnational structure characteristics",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Goal congruence areas",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

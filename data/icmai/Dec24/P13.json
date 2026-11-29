@@ -1,0 +1,246 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks), Section A compulsory; then answer any five of Q2 to Q8 (14 marks each = 70)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Shifting registered office within city",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Meaning of loan under Act",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Removal of director",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "1",
+   "topic": "DIN application rule",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "2",
+   "topic": "IP nomination by IBBI timelines",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "2",
+   "topic": "CIRP extension CoC vote",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Corporate governance compliance report Annex-IV",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "BRSR leadership and essential indicators",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Functions of SEBI",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Combination turnover thresholds",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Policy not questioned after period",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Insurable interest timing",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Judicial authority under SARFAESI",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Appeal from Cyber Appellate Tribunal",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "11",
+   "topic": "Special Courts under PMLA",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "OPC nominee withdrawal and appointment",
+   "kind": "case",
+   "choice": false
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Books of account in electronic form",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Board composition, independent/women director, CFO",
+   "kind": "case",
+   "choice": false
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Data protection under IT Act",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Section 28 CoC prior approval",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Corporate governance periodic reports",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "CSR project due diligence and evaluation",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Oppression and mismanagement petition eligibility",
+   "kind": "case",
+   "choice": false
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Insider trading and institutional mechanism",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "6(b)(i)",
+   "marks": 4,
+   "module": "5",
+   "topic": "Abuse of dominant position",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "6(b)(ii)",
+   "marks": 3,
+   "module": "7",
+   "topic": "Disposal of non-banking assets",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Liberalised Remittance Scheme",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Scheduled offences under PMLA",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Delayed MSME payments, interest, disclosure",
+   "kind": "theory",
+   "choice": false
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Amalgamation by Central Government (s.396)",
+   "kind": "theory",
+   "choice": false
+  }
+ ]
+}

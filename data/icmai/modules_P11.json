@@ -1,0 +1,68 @@
+[
+ {
+  "no": "1",
+  "name": "Fundamentals of Financial Management",
+  "section": "Section A: Financial Management",
+  "weight": "5%"
+ },
+ {
+  "no": "2",
+  "name": "Institutions and Instruments in Financial Markets",
+  "section": "Section A: Financial Management",
+  "weight": "10%"
+ },
+ {
+  "no": "3",
+  "name": "Tools for Financial Analyses",
+  "section": "Section A: Financial Management",
+  "weight": "15%"
+ },
+ {
+  "no": "4",
+  "name": "Sources of Finance and Cost of Capital",
+  "section": "Section A: Financial Management",
+  "weight": "10%"
+ },
+ {
+  "no": "5",
+  "name": "Capital Budgeting",
+  "section": "Section A: Financial Management",
+  "weight": "15%"
+ },
+ {
+  "no": "6",
+  "name": "Working Capital Management",
+  "section": "Section A: Financial Management",
+  "weight": "15%"
+ },
+ {
+  "no": "7",
+  "name": "Financing Decisions of a Firm",
+  "section": "Section A: Financial Management",
+  "weight": "10%"
+ },
+ {
+  "no": "8",
+  "name": "Introduction to Data Science for Business Decision-making",
+  "section": "Section B: Business Data Analytics",
+  "weight": "5%"
+ },
+ {
+  "no": "9",
+  "name": "Data Processing, Organisation, Cleaning and Validation",
+  "section": "Section B: Business Data Analytics",
+  "weight": "5%"
+ },
+ {
+  "no": "10",
+  "name": "Data Presentation: Visualisation and Graphical Presentation",
+  "section": "Section B: Business Data Analytics",
+  "weight": "5%"
+ },
+ {
+  "no": "11",
+  "name": "Data Analysis and Modelling",
+  "section": "Section B: Business Data Analytics",
+  "weight": "5%"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "no": "1",
+  "name": "Accounting Fundamentals",
+  "section": "Section A: Accounting Fundamentals",
+  "weight": "15%"
+ },
+ {
+  "no": "2",
+  "name": "Bills of Exchange, Consignment, Joint Venture",
+  "section": "Section B: Accounting for Special Transactions",
+  "weight": "10%"
+ },
+ {
+  "no": "3",
+  "name": "Preparation of Final Accounts of Commercial Organisations, Not-for-Profit Organisations and from Incomplete Records",
+  "section": "Section C: Preparation of Financial Statements",
+  "weight": "20%"
+ },
+ {
+  "no": "4",
+  "name": "Partnership Accounting",
+  "section": "Section D: Partnership Accounting",
+  "weight": "20%"
+ },
+ {
+  "no": "5",
+  "name": "Lease Accounting",
+  "section": "Section E: Lease, Branch and Departmental Accounts etc.",
+  "weight": "15%"
+ },
+ {
+  "no": "6",
+  "name": "Branch (including Foreign Branch) and Departmental Accounts",
+  "section": "Section E: Lease, Branch and Departmental Accounts etc.",
+  "weight": "15%"
+ },
+ {
+  "no": "7",
+  "name": "Insurance Claim for Loss of Stock and Loss of Profit",
+  "section": "Section E: Lease, Branch and Departmental Accounts etc.",
+  "weight": "15%"
+ },
+ {
+  "no": "8",
+  "name": "Hire Purchase and Installment Sale Transactions",
+  "section": "Section E: Lease, Branch and Departmental Accounts etc.",
+  "weight": "15%"
+ },
+ {
+  "no": "9",
+  "name": "Accounting Standards",
+  "section": "Section F: Accounting Standards",
+  "weight": "20%"
+ }
+]

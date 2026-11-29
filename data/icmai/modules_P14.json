@@ -1,0 +1,104 @@
+[
+ {
+  "no": "1",
+  "name": "Investment Decisions, Project Planning and Control",
+  "section": "Section A: Investment Decisions",
+  "weight": "10%"
+ },
+ {
+  "no": "2",
+  "name": "Evaluation of Risky Proposal for Investment Decisions",
+  "section": "Section A: Investment Decisions",
+  "weight": "10%"
+ },
+ {
+  "no": "3",
+  "name": "Leasing Decisions",
+  "section": "Section A: Investment Decisions",
+  "weight": "5%"
+ },
+ {
+  "no": "4",
+  "name": "Securitization",
+  "section": "Section A: Investment Decisions",
+  "weight": "5%"
+ },
+ {
+  "no": "5",
+  "name": "Introduction",
+  "section": "Section B: Security Analysis and Portfolio Management",
+  "weight": "5%"
+ },
+ {
+  "no": "6",
+  "name": "Equity and Bond Valuation and Evaluation of Performance",
+  "section": "Section B: Security Analysis and Portfolio Management",
+  "weight": "15%"
+ },
+ {
+  "no": "7",
+  "name": "Mutual Funds",
+  "section": "Section B: Security Analysis and Portfolio Management",
+  "weight": "15%"
+ },
+ {
+  "no": "8",
+  "name": "Portfolio Theory and Practice",
+  "section": "Section B: Security Analysis and Portfolio Management",
+  "weight": "15%"
+ },
+ {
+  "no": "9",
+  "name": "Asset Pricing Theories",
+  "section": "Section B: Security Analysis and Portfolio Management",
+  "weight": "15%"
+ },
+ {
+  "no": "10",
+  "name": "Portfolio Performance Evaluation and Portfolio Revision",
+  "section": "Section B: Security Analysis and Portfolio Management",
+  "weight": "15%"
+ },
+ {
+  "no": "11",
+  "name": "Efficient Market Hypothesis",
+  "section": "Section B: Security Analysis and Portfolio Management",
+  "weight": "15%"
+ },
+ {
+  "no": "12",
+  "name": "Risks in Financial Market",
+  "section": "Section C: Financial Risk Management",
+  "weight": "20%"
+ },
+ {
+  "no": "13",
+  "name": "Financial Derivatives - Instruments for Risk Management",
+  "section": "Section C: Financial Risk Management",
+  "weight": "20%"
+ },
+ {
+  "no": "14",
+  "name": "The International Financial Environment",
+  "section": "Section D: International Financial Management",
+  "weight": "5%"
+ },
+ {
+  "no": "15",
+  "name": "Foreign Exchange Market",
+  "section": "Section D: International Financial Management",
+  "weight": "10%"
+ },
+ {
+  "no": "16",
+  "name": "Foreign Exchange Risk Management",
+  "section": "Section D: International Financial Management",
+  "weight": "10%"
+ },
+ {
+  "no": "17",
+  "name": "Digital Finance",
+  "section": "Section E: Digital Finance",
+  "weight": "5%"
+ }
+]

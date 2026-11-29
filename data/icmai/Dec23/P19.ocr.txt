@@ -1,0 +1,315 @@
+
+===== page 1 =====
+and state the same clearly in the respective answer.
+All working notes must form part of the relevant answer.
+Answer Question No.1 which is compulsory.
+Section - A
+Goods and Services Tax Act & Rules.
+1. Choose the correct answer from the four alternatives given: 15x2=30
+(i) QRP Company Ltd, was aggrieved by 3 different orders of Appellate authority on 25th
+April, 2023 and want to file 3 different appeals before Appellate Tribunal. The details
+of amount of tax involved are as follows:
+For this purpose, you are required to calculate the Total amount of fees for all the three
+applications, to be paid along with application under CGST Act, 2017.
+(A) = 61,000
+(B) % 25,000
+(C) % 44,000
+(D) = 60,000
+(ii) In cases of change in rate of tax and amount is credited to the bank account after
+4 working days from the date of change in rate of tax, the date of receipt of payment
+will be:
+(A) Date of bank entry
+(B) Date of book entry
+(C) Date of book entry or date of bank entry, whichever is earlier
+(D) Date of book entry or date of bank entry, whichever is later
+29274 Please Turn Over
+
+===== page 2 =====
+P-19(ITLP) (2)
+Syllabus 2022
+
+(iii) In case of supply of goods for F 9,00,000, following information is provided:
+Advance of % 5,00,000 received on 1st August
+Invoice issued for ¥ 9,00,000 on 15th August
+Goods removed on 25th August
+Balance payment of f 4,00,000 received on 26th August
+You may assume that payment entered in the books and credited in the bank on the
+same day of receipt.
+What is the Time of supply for the purpose of payment of tax, as per GST Law?
+(A) Ist August for %5,00,000 and 15th August for € 4,00,000
+(B) 15th August for both F 5,00,000 and € 4,00,000
+(C) 25th August for both € 5,00,000 and % 4,00,000
+(D) Ist August for € 5,00,000 and 26th August for = 4,00,000
+
+(iv) Transactions falling outside the ambit of supply are provided in:
+(A) Schedule I
+(B) Schedule II
+(C) Schedule III
+(D) None of the above
+
+(v) Mr. Ram, a trader in Delhi has opted for composition scheme of taxation under GST.
+Determine the rate of total GST payable by him under composition scheme:
+(A) 0.5% CGST & 0.5% SGST
+(B) 2.5% CGST & 2.5% UTGST
+(C) 5% IGST
+(D) 5% of UTGST
+
+(vi) Maintenance & repair service provided within territorial waters to marine vessel owned
+by foreign company is
+(A) not export of service even if payment is received in forex.
+(B) not export of service if payment is received in Indian Rupees.
+(C) export of service if payment is received in forex.
+(D) export of service even if payment is received in Indian Rupees.
+
+===== page 3 =====
+(3) P-19(ITLP)
+Syllabus 2022
+(vii) The time limit beyond which if goods are not returned, the capital goods sent for job
+work shall be treated as supply
+(A) One year
+(B) Five years
+(C) Six months
+(D) Three years
+(viii) A registered supplier, who regularly files monthly GST return, has paid GST of
+% 85,000 pertaining to the month of June 2022 on 10-08-2022. The total interest payable
+for delayed remittance of GST is
+(A) = 838 (R/off)
+(B) = 419(R/off)
+(C) % 559(R/off)
+(D) NIL
+(ix) A manufacturer who is a registered person under GST has purchased 11000 kgs of raw
+material during February, 2023, on which IGST of % 1,10,000 has been paid. He has
+taken 100 kgs for personal use. 200 kgs were stolen from the factory. Only 80% of the
+raw materials were consumed during the month for production. The input tax credit
+available to him for February, 2023 is
+(A) = 1,09,000
+(B) = 1,07,000
+(C) %1,08,000
+(D) = 1,10,000
+(x) M/s Amar Megamart, a store located and registered under GST in Karnataka, has come
+out with big discount offers at the time of Diwali on various gift items. In order to
+attract more customers, it has decided to supply a gift pack containing 6 packets of
+Amarram’s Namkeen (200 gram each) taxable @ 12%, 2 packet of Roasted Smoked
+Almonds (100 gram) taxable @ 18%, 1 packet of Cournville Chocolate (50 mg) taxable
+@ 28% and 1 bottle of Teal Fresh Juice (1 litre) taxable @ 18% in a single basket for a
+single price of € 1,200. State the type of supply and the tax rate applicable on the same.
+(A) Composite supply; tax rate of the principal item, i.e. Namkeen @ 18%
+(B) Composite supply; highest tax rate out of all items, i.e. 28% applicable to chocolates
+(C) Mixed supply; tax rate of principal item, i.e. Namkeen @18%
+(D) Mixed supply; highest tax rate out of all items, i.e. 28% applicable to chocolates
+’ .
+
+===== page 4 =====
+P-19(ITLP) (4)
+Syllabus 2022
+(xi) Under Customs Act, 1962 which of this is not mandatory documents required for export
+of goods from India
+(A) Bill of Lading/Airway Bill/Lorry Receipt/Railway Receipt/Postal Receipt
+(B) Commercial Invoice cum Packing List
+(C) Shipping Bill/Bill of Export
+(D) Bill of entry
+(xii) In which of the following cases, can an importer claim abatement of duty under section
+22 of the Customs Act, 1962?
+(i) Goods pilfered during unloading
+(ii) Goods damaged by accident (due to negligence of the importer) after unloading but
+before examination for assessment by customs authorities
+(iii) Goods destroyed by accident while being removed from the warehouse after
+clearance for home consumption
+(iv) Goods damaged by accident (not due to negligence of the importer) after unloading
+but before examination for assessment by customs authorities
+Choose the most appropriate option:
+(A) Only (iv)
+(B) Only (iii)
+(C) Both (i) and (iii)
+(D) (i), (ii), (iii) and (iv)
+(xiii) Value of inputs covered by Advance authorization $27 lakh. Export must be of
+____ so minimum value addition.
+(A) 10%
+(B) 15%
+(C) 20%
+(D) 50%
+(xiv) In the context of Indian Customs law, ICEGATE means
+(A) Indian Customs Electronic Data Interchange Gateway
+(B) Indian Customs Electronic Gateway
+(C) Inter-Continental Electronic Gateway
+(D) Indian Constitutional Electronic Data Interchange Gateway
+(xv) Where a person of Indian origin stays abroad for 36 months and returns to India on
+25.4.2023 for having residence in India, the GFA for used household articles (Baggage)
+is
+(A) @1 lakh
+(B) &3 lakh
+(C) &5 lakh
+(D) Nil
+
+===== page 5 =====
+(5) P-19(ITLP)
+Syllabus 2022
+Section B: Customs Act and Rules
+(Answer any five questions out of seven questions given. Each question carries 14 Marks.)
+2. (a) What do you mean by composite supply and mixed supply? Briefly discuss the manner
+in which the tax liability on composite supplies and mixed supplies is determined. 7
+(b) With reference to GST law, discuss the contents of Form GSTR-3B. ff
+3. (a) Mr. Basant a registered supplier of Chennai, received the following amounts in respect
+of the various activities undertaken by him during the month of May, 2023:
+(SNo[ Particulars _———~—~«d Amount @ |
+Actionable claim received from normal business debtors 9,20,000
+(ii) | Commission received as a recovery agent from a non-banking 51.000
+finance-company (NBFC) .
+(iii) | He got permission from the municipal authorities to build
+7 floors building in the Bengaluru but he agreed to build only
+3 floors and received % 22,00,000 as compensation from} 22,00,000
+Ranjeet Constructions Ltd, a neighboring housing project
+which wants to protect its sunlight
+(iv) | Amount received from GHK Ltd. for performance of classical 1.99.500
+dance in one program. —
+(v) | Amount charged for providing services by way of fumigation 1.20,000
+in a warehouse of agricultural produce. _
+(vi) | Consideration received for one month rent from a registered
+individual person for renting of residential dwelling for use 18,000
+as office.
+(vii) | Amount charged for composite supply of goods and service
+by way of milling of wheat in to wheat flour, along with
+fortification to Karnataka Government for distribution of
+such wheat flour under Public Distribution System (PDS) in| —_7,00,000
+Karnataka.
+(The value of supply of goods in the above supply constitutes
+48% of the value of composite supply)
+Notes:-
+(i) All the amount stated above in both the tables are exclusive of GST, wherever
+applicable
+(ii) Aggregate turnover of Mr. Basant in previous year was = 42,00,000
+You. are required to Compute Gross Value of supplies, on which GST to be paid by
+Mr. Basant for the month of May, 2023. 7
+Correct legal provision should form part of your answer.
+
+===== page 6 =====
+P-19(ITLP) (6)
+Syllabus 2022
+3. (b) KJP Ltd. gives you the following information for the month of April, 2023:
+S.No] Particulars _——~([ Amount @) [Amount ®)
+(i) | Total input tax credit on input goods and input 9,60,000
+services.
+(ii) | This amount off 9,60,000 includes the following:
+ITC attributable to goods exclusively used for
+non-business purposes 70,000
+ITC attributable, to goods used for effecting
+exempt supplies 2,20,000
+ITC in respect of inputs on which credit is not
+available under section 17(5) such as blocked
+credit 75,000
+ITC attributable exclusively for effecting taxable
+supplies 4,25,000
+| Gi) |Totaltumover |_| 75,00,000
+Total value of exempt supplies | 18,50,000
+Compute the quantum of common credit and the amount of ITC to be reversed as per
+tule 42 of CGST Rules, 2017. 7
+4. (a) With reference to GST law, discuss in brief the Contents of Form GSTR-9C. 7
+(b) With reference to CGST Act, 2017, Explain in brief the term “Related persons” and
+“Distinct persons”. M
+5. (a) In the following independent cases determine the place of supply along with reasons as
+per the provisions of GST law:
+(i) Mr. Manoj, who is registered under GST at Delhi, has availed land-line services
+from VGT Ltd. The telephone is installed in residential premises in Bengaluru.
+(ii) Mr. Mohit (registered person in Hyderabad) travels from Mumbai to Delhi by
+BCG Airlines. Mr Mohit has bought the tickets for the journey from BCG Airline’s
+office registered in Chennai.
+(iii) ABC Ltd. an event management company (New Delhi) is hired by Mr. Varan
+(unregistered person based in Bangaluru) to plan and organise his marriage in
+Jaipur.
+(iv) Miss Saroj, an unregistered person of Delhi sends a courier to her friend in
+Jalandhar which was delivered going through Haryana. i
+
+===== page 7 =====
+(7) P-19(ITLP)
+Syllabus 2022
+(b) Compute the GST liability of Mr. Ravi, an air travel agent, for the quarter ended
+December 31, 2022 using the following details:
+| Particulars | Amount @) |
+Basic air fare collected for domestic booking of tickets
+Basic air fare collected for international booking of tickets | _70,00,000
+(iii) | Commission received from the airlines on the sale of
+domestic and international tickets 4,75,000
+Year ending bonus received from airlines
+In the above case, would the GST liability of Mr. Ravi be reduced if he opts for the
+special provision for payment of GST as per Rule 32(3) of the CGST Rules, 2017?
+The applicable rate of GST 18%. 7
+6. (a) With reference to New Foreign Trade Policy (FTP) - 2023 discuss briefly operating
+principles of “Remission of Duties and Taxes on Exported Products” (RoDTEP)
+scheme. 7
+(b) Under the new Foreign Trade Policy (FTP)-2023 state the categories of supplies
+considered as ‘Deemed Export’ in case of:
+(i) Supply by manufacturer
+(ii) Supply by main/sub-contractors(s) 7
+7. (a) After visiting USA for a month, Mrs. and Mr. X (Indian residents aged 40 and 45 years
+respectively) brought to India a laptop computer valued at % 80,000, used personal
+effects valued at € 90,000 and as personal computer for 52,000. What is the customs
+duty payable? (Ignore Agriculture infrastructure and development cess.) 7
+(b) Nidhi Exporters imported some goods on Ist January, 2023. The goods were not meant
+for being used in an 100% EOU, STP unit, EHTP unit. The goods were cleared from
+the Mumbai port for warehousing on 8th January by presenting an ‘into Bond’ Bill
+of Entry. The assessable value of the goods was US $ 10,000. On 8th January, the
+exchange rate was % 66 per US $ and the rate of basic customs duty was 15%. The
+order permitting the deposit of goods, in warehouse for 4 months was issued under
+section 60 of the Customs Act, 1962 on 15th January. The goods were thereafter
+deposited in a warehouse at Delhi and were cleared from Delhi warehouse on 31st May.
+The rate of Basic customs duty was 15% and exchange rate was ¥ 68.75 per 1 US $ on
+31st May. IGST @ 10% is applicable on said goods. Further, the rate of basic customs
+duty was 12% and exchange rate was & 67 per 1 US $ on 15th May. Ignore IGST and
+agriculture and infrastructure development cess.
+You are required to compute: (a) total customs duty payable and (b) interest, if any,
+payable. 4
+
+===== page 8 =====
+P-19(ITLP) (8)
+Syllabus 2022
+8. (a) Following are the particulars, relating to one of the machines sold by M/s TDR Ltd.
+registered at Mumbai to M/s. FDT Ltd. of Rajasthan in the month of April 2023, at
+contract price of € 6,00,000. (Exclusive of taxes and discount)
+Further, following additional amounts have been charged from M/s FDT Ltd:
+SNo[—~Parficulars ————==——* Amount @) |
+(i) | Outward freight Charges (Contract was to deliver machine at 40,000
+FDT Ltd’s factory i.e. F.O.R. contract)
+
+CGST and SGST chargeable on the machine
+Additional information:
+
+(i) | M/s TDR Ltd. offers trade discount of € 3 % on the price of € 6,00,000 which
+was recorded in invoice.
+
+(ii) | M/s TDR Ltd. normally gives an interest-free credit period of 20 days for
+payment, after that it charge interest @ 1.50 % P. M. or part thereof on contract
+price.
+
+M/s FDT Ltd. paid for the supply after 25 days but M/s TDR Ltd. waived the
+interest payable for delay
+
+(iii) |M/s TDR Ltd. received %50,000 as subsidy, from one non-government
+organization (NGO) on sale of such machine., this Subsidy not linked to the
+price of machine and also not considered in contract price of € 6,00,000.
+
+Compute the Taxable Value of supply as per provision of GST laws considering that
+the price is the sole consideration for the supply and both parties are unrelated to each
+other 7
+Note:- Correct legal provision should form part of your answer.
+
+(b) CDA Ltd., a unit in SEZ, received services from various service providers in relation
+to authorized operations in SEZ during the month May, 2023. The following details are
+furnished for the month May, 2023:
+
+(i) Value of Taxable services used exclusively for authorized operations within
+
+SEZ : € 8,00,000 (exemption from GST availed).
+
+(ii) Value of Taxable Services used by SEZ units and DTA units : € 9,00,000. GST
+paid @ 18%.
+
+(iii) Value of Taxable Service used wholly for DTA units :  7,00,000. GST paid
+@ 18%.
+
+(iv) Export Turnover of SEZ Unit : F 90,00,000
+
+(v) Turnover of DTA Unit : ¥ 60,00,000
+
+Compute the Input Tax Credit (ITC) and amount of refund if any. 7
+
+Note: All input services used by SEZ for its authorized operations only.

@@ -1,0 +1,223 @@
+{
+ "compulsory": "Q1 (MCQs, 15 x 2 = 30 marks); then any five of Q2 to Q8 (14 marks each)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Preamble ideals origin",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Alternate Dispute Resolution modes",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Legal maxim persona non grata",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Communication of acceptance",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Liability of surety",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Performance of contract of sale",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Presentment for sight",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Interest on partner's capital",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "6",
+   "topic": "LLP name reservation validity",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "6",
+   "topic": "LLP winding up petition",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "7",
+   "topic": "First aid ambulance room",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Conversion of company form",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Ordinary business at AGM",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Removal of directors",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Equality before law values",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Discharge by performance and agreement",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Bailment vs pledge",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Conversion of private company into LLP",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Negotiable instruments in international law",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Exclusions from definition of wages",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "8",
+   "topic": "Gratuity nomination",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Resolutions filed with ROC",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Matters inquired by auditor",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Director remuneration for professional services",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Rights of shareholders",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Ethics and law relationship",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Value chain and management accounting",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Agent's duties and remuneration",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "12",
+   "topic": "Contents of auditor's report",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "no": "1",
+  "name": "The Companies Act, 2013",
+  "section": "Section A: Corporate Laws",
+  "weight": "40%"
+ },
+ {
+  "no": "2",
+  "name": "Insolvency and Bankruptcy Code, 2016",
+  "section": "Section A: Corporate Laws",
+  "weight": "10%"
+ },
+ {
+  "no": "3",
+  "name": "Corporate Governance and Social Responsibility and Sustainability",
+  "section": "Section A: Corporate Laws",
+  "weight": "10%"
+ },
+ {
+  "no": "4",
+  "name": "SEBI Regulations",
+  "section": "Section B: Economic Laws and Regulations",
+  "weight": "10%"
+ },
+ {
+  "no": "5",
+  "name": "The Competition Act, 2002",
+  "section": "Section B: Economic Laws and Regulations",
+  "weight": "5%"
+ },
+ {
+  "no": "6",
+  "name": "Foreign Exchange Management Act, 1999",
+  "section": "Section B: Economic Laws and Regulations",
+  "weight": "5%"
+ },
+ {
+  "no": "7",
+  "name": "Laws and Regulations related to Banking Sector",
+  "section": "Section B: Economic Laws and Regulations",
+  "weight": "5%"
+ },
+ {
+  "no": "8",
+  "name": "Laws and Regulations related to Insurance Sector",
+  "section": "Section B: Economic Laws and Regulations",
+  "weight": "5%"
+ },
+ {
+  "no": "9",
+  "name": "Specific Legal Provisions related to MSME Sector",
+  "section": "Section B: Economic Laws and Regulations",
+  "weight": "5%"
+ },
+ {
+  "no": "10",
+  "name": "Laws and Regulations related to Cyber Security and Data Privacy",
+  "section": "Section B: Economic Laws and Regulations",
+  "weight": "5%"
+ },
+ {
+  "no": "11",
+  "name": "Laws and Regulations related to Anti-Money Laundering",
+  "section": "Section B: Economic Laws and Regulations",
+  "weight": "5%"
+ }
+]

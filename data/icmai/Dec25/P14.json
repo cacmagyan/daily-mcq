@@ -1,0 +1,231 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks); any five of Q2-Q8 (14 marks each)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Profitability index initial outlay",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Sensitivity analysis project cost",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Certainty equivalent coefficient",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Securitization instruments types",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Stochastic %K technical analysis",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Bond price valuation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Two-security portfolio return",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "9",
+   "topic": "Equity beta after buyback",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "12",
+   "topic": "Credit risk types (downgrade)",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Bull spread option strategy",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "13",
+   "topic": "Complex derivatives LEAPS",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "14",
+   "topic": "GDR features",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "15",
+   "topic": "Cross rate EUR/INR",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "15",
+   "topic": "Purchasing power parity",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "17",
+   "topic": "Cryptocurrencies Dogecoin",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Replacement decision NPV PI",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Break-even lease rental",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Coefficient of variation project risk",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Multi-stage dividend discount model",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Bond duration and volatility",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Mutual fund NAV and return",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "9",
+   "topic": "CAPM expected return alpha",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "10",
+   "topic": "Sharpe Treynor Jensen ranking",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Index futures portfolio hedging",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Binomial option valuation, put-call parity",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "15",
+   "topic": "Triangular currency arbitrage",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "16",
+   "topic": "Forward, money market, option hedge",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 5,
+   "module": "17",
+   "topic": "CBDC and its advantages",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 5,
+   "module": "14",
+   "topic": "GDR key features",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(c)",
+   "marks": 4,
+   "module": "4",
+   "topic": "Securities issued by SPV",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "compulsory": "Q1 (MCQs 1(a) 20 marks + 1(b) case-based MCQs 10 marks = 30 marks); any five of Q2\u2013Q8 (14 marks each)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(a)(i)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Rule 4(3) export exemption",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(ii)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Cost auditor disqualification",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(iii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "CAS 12 repairs and maintenance",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "CAS 2 idle capacity",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(v)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Inherent risk definition",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(vi)",
+   "marks": 2,
+   "module": "5",
+   "topic": "CAS 103 scope",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(vii)",
+   "marks": 2,
+   "module": "4",
+   "topic": "CAS 8 self-generated utilities",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(viii)",
+   "marks": 2,
+   "module": "14",
+   "topic": "Internal control concept",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(ix)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Planning audit internal control",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(a)(x)",
+   "marks": 2,
+   "module": "18",
+   "topic": "PMLA punishment term",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(b)(i)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Cash operating cycle",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(b)(ii)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Current ratio",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(b)(iii)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Quick ratio",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(b)(iv)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Sales to working capital ratio",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(b)(v)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Liquidity position interpretation",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Scope of cost audit",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Normal price related party transactions",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Cost accountant as KMP/Independent Director",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "8",
+   "topic": "XBRL filing process",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "4",
+   "topic": "CAS 6 closing stock valuation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "CAS 4 captive consumption cost",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "Cost-financial profit reconciliation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "17",
+   "topic": "Need and procedures of forensic audit",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "18",
+   "topic": "Money laundering process and offences",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "9",
+   "topic": "Objectives of management audit",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "13",
+   "topic": "Information system audit approaches",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Productive vs allocative efficiency",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "14",
+   "topic": "Adequacy of internal controls",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "16",
+   "topic": "Audit of Self-Help Groups",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

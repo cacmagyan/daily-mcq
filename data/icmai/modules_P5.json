@@ -1,0 +1,80 @@
+[
+ {
+  "no": "1",
+  "name": "Introduction to Law and Legal System in India",
+  "section": "Section A: Commercial Laws",
+  "weight": "5%"
+ },
+ {
+  "no": "2",
+  "name": "Indian Contracts Act, 1872",
+  "section": "Section A: Commercial Laws",
+  "weight": "10%"
+ },
+ {
+  "no": "3",
+  "name": "Sale of Goods Act, 1930",
+  "section": "Section A: Commercial Laws",
+  "weight": "5%"
+ },
+ {
+  "no": "4",
+  "name": "Negotiable Instruments Act, 1881",
+  "section": "Section A: Commercial Laws",
+  "weight": "5%"
+ },
+ {
+  "no": "5",
+  "name": "Indian Partnership Act, 1932",
+  "section": "Section A: Commercial Laws",
+  "weight": "5%"
+ },
+ {
+  "no": "6",
+  "name": "Limited Liability Partnership Act, 2008",
+  "section": "Section A: Commercial Laws",
+  "weight": "5%"
+ },
+ {
+  "no": "7",
+  "name": "Factories Act, 1948",
+  "section": "Section B: Industrial Laws",
+  "weight": "10%"
+ },
+ {
+  "no": "8",
+  "name": "Payment of Gratuity Act, 1972",
+  "section": "Section B: Industrial Laws",
+  "weight": "10%"
+ },
+ {
+  "no": "9",
+  "name": "Employees Provident Fund and Miscellaneous Provisions Act, 1952",
+  "section": "Section B: Industrial Laws",
+  "weight": "10%"
+ },
+ {
+  "no": "10",
+  "name": "Employees State Insurance Act, 1948",
+  "section": "Section B: Industrial Laws",
+  "weight": "10%"
+ },
+ {
+  "no": "11",
+  "name": "The Code on Wages, 2019",
+  "section": "Section B: Industrial Laws",
+  "weight": "5%"
+ },
+ {
+  "no": "12",
+  "name": "Companies Act, 2013",
+  "section": "Section C: Corporate Laws",
+  "weight": "40%"
+ },
+ {
+  "no": "13",
+  "name": "Business Ethics and Emotional Intelligence",
+  "section": "Section D: Business Ethics",
+  "weight": "15%"
+ }
+]

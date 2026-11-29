@@ -1,0 +1,223 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks); then answer any five of Q2\u2013Q8 (14 marks each)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Hotel accommodation exemption",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Time limit for ITC",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "26",
+   "topic": "DFIA value addition",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Second-hand goods margin valuation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Time of supply on rate change",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Religious precincts renting exemption",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "15",
+   "topic": "Arrest under section 69",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Scope of supply Schedule I",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Paddy milling exemption",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "14",
+   "topic": "Pre-deposit for IGST appeal",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Deemed exports under FTP",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "19",
+   "topic": "Baggage duty-free allowance",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "18",
+   "topic": "Identical goods valuation method",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "20",
+   "topic": "Warehouse records preservation",
+   "kind": "mcq"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "26",
+   "topic": "Status holders free exports",
+   "kind": "mcq"
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "11",
+   "topic": "E-invoice entity-level exemptions",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "10",
+   "topic": "GSTR-1 amendment and GSTR-2B",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Indian Railways services taxability",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "5",
+   "topic": "ITC on exit from composition",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "7",
+   "topic": "TCS by e-commerce operator",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Rule 28 related-person valuation",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "2",
+   "topic": "Time of supply vouchers, interest",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "5(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "Money changer valuation Rule 32",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "25",
+   "topic": "National Trade Facilitation Action Plan",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "6",
+   "topic": "Deemed exports concept FTP",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "19",
+   "topic": "Baggage customs duty computation",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "7(b)",
+   "marks": 7,
+   "module": "18",
+   "topic": "Re-import after repairs duty",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "14",
+   "topic": "Department appeal to Supreme Court",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Online money gaming place of supply",
+   "kind": "case",
+   "choice": true
+  }
+ ]
+}

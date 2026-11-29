@@ -1,0 +1,540 @@
+
+===== page 1 =====
+INTERMEDIATE EXAMINATION
+December 2024 P-8(CA)
+Syllabus 2022
+COST ACCOUNTING
+Time Allowed: 3 Hours Full Marks: 100
+The figures in the margin on the right side indicate full marks.
+All sections are compulsory. Each section contains instructions regarding the
+number of questions to be answered within the section.
+All working notes must form part of the answer. Wherever necessary, candidates may make
+appropriate assumptions and clearly state them in the respective answer.
+Answer Question No. 1 and any five from questions nos. 2 to 8.
+i Section-A
+Section A contains question number 1. All parts of this question are compulsory.
+1. Choose the correct answer from the given alternatives (You may write only the Roman
+numeral and the alphabet chosen for your answer). 2x15=30
+(i) Which one of the following classification is meant for distinction between Direct Cost
+and Indirect Cost?
+(A) Variability
+(B) Function
+(C) Element
+: (D) Controllability .
+(ii) Which.one of the following costs is the value of the best alternative course of action that
+was not chosen?
+(A) Sunk Cost
+(B) Relevant Cost :
+(C) Economic Cost
+(D) Imputed Cost
+(iii) Which one of the following is an example of by-product?
+(A) Mustard seeds and mustard oil
+(B) Diesel and petrol in an oil industry
+(C) Edible oils and oil cakes
+(D) Curd and butter in a diary
+34568 Please Turn Over
+
+===== page 2 =====
+P-8(CA) (2)
+Syllabus 2022
+(iv) NOB Ltd., is committed to supply 45000 bearings per annum to CINY Ltd., it is
+estimated that it costs 20 paise as inventory holding cost per bearing per month. If its
+Economics Batch Quantity (EBQ) is 3000 units (bearings), what will be the minimum
+inventory holding cost at optimum run size?
+(A) % 3,600
+(B) % 4,200
+(C) %5,800
+(D) None of the above
+(v) State which of the following are the characteristics of Job Costing.
+(1) Homogeneous Products
+(2) Customer — driven production
+(3) Complete production possible within a single accounting period
+(A) (1) only
+(B) (1) and (2) only 3
+(C) (2) and (3) only
+(D) (1) and (3) only
+(vi) SOTON Ltd., producing product NB provides the following information:
+ee ae
+Hire charges of equipment used for production
+Direct expenses will be:
+(A) = 76,000 :
+(B) % 80,000
+(C) % 60,000
+(D) None of the above
+(vii) Which one of CASs deals with the principle and methods of determining the repairs and
+maintenance cost?
+(A) CAS — 4 (Revised 2018)
+(B) CAS — 12 (Limited Revision 2017)
+(C) CAS - 15
+(D) CAS - 19
+a |
+
+===== page 3 =====
+(3) P-8(CA)
+Syllabus 2022
+(viii) GINT Ltd. made a loss of % 2,00,000 during the year ending on March 31, 2024 as per
+costing records. If interest on investments, and Directors’ fees were = 10,000, and
+% 40,000 respectively, what will be the Profit / Loss as per financial records?
+(A) Loss % 3,80,000
+(B) Loss & 2,30,000 :
+(C) Profit F 1,40,000 2
+(D) None of the above
+(ix) RONO Ltd., maintains a Margin of Safety (MOS) of 25% on current sales and earns a
+) profit of ¥ 30 lakhs per annum. If the company has a profit — volume (P/V) ratio of 40%,
+its current sales amount to
+(A) & 200 lakh :
+(B) & 250 lakh
+(C) % 300 lakh.
+. (D) % 325 lakh.
+(x) In the factory of ZAN Ltd. where standard costing is followed, 4000 kg of materials
+at € 10 per kg were actually consumed resulting in materials price variance of € 2,000
+(Ady.). What will be the standard cost of material per kg?
+(A) = 10.50
+(B) 9.50
+(C) = 9.00
+(D) None of the above
+(xi) MR. KUNT a worker has time rate of % 45 per hour, he takes 40 hours to complete a
+oe job. If time allowed for a job is 48 hours, what will be total earning of Mr. Kunt under
+: Rowan Plan (Bonus Scheme)?
+(A) = 2,100 .
+(B) = 2,160
+(C) = 2,200
+(D) None of the above
+(xii) Batch costing is applied effectively in the following situation:
+(A) Paper manufacturing
+(B) Drug manufacturing
+(C) Designer clothes manufacturing
+(D) Oil refining
+
+===== page 4 =====
+P-8(CA) (4)
+Syllabus 2022
+(xiii) If the raw material prices are suffering from inflation, which of the following methods
+of valuing stock will give the lowest gross profit?
+(A) LIFO method
+(B) FIFO method
+(C) Replacement cost
+(D) Inflated price method
+(xiv) Fixed costs are treated as
+(A) Conversion Costs
+(B) Prime Costs (
+(C) Period Costs
+(D) Both (A) & (B)
+(xv) The Budget that is prepared first of all is
+(A) Master Budget
+(B) Budget, with key factor
+(C) CASH Budget
+(D) Capital Expenditure Budget
+SECTION -B
+: (Answer any Five questions)
+Each question carries 14 Marks. 14x5=70
+2. (a) The following financial parameters of ZONB Ltd. are available for the month of
+; September 2024.
+Direct Labour Cost : % 1,20,000 (120 % of Factory overheads)
+Raw Materials Purchased : F 1,65,000 :
+Sales : ¥ 5,00,000 x
+Cost of Sales : € 4,00,000
+Accounts shows the following figures:
+Ist September 2024] 30th September 2024
+® ®)
+20,000 35,000
+20,000 30,000
+Finished goods 50,000 60,000
+Other details: PRR ee ee
+Ee ee 22,000
+General & Admin expenses aS 18,000
+General & Admin expenses are not relating to the production activity.
+
+===== page 5 =====
+(5) P-8(CA)
+Syllabus 2022
+Required: —
+Summarize a Cost Sheet for the month of September 2024 showing:
+(i) Prime cost
+Gi) Work cost
+Gii) Cost of goods sold
+(iv) Cost of sales and profit earned 7
+(b) DONX Ltd. uses three types of materials P, Q, and R for production of product M for
+which the following data apply:
+} Usage | Re-order | Price per Delivery period Re-order | Minimum
+= ;
+| per quantity kg. ; level level
+5 2| unit of | (kgs.) Mini “ weeks) Mau (kgs.) (kgs.)
+(kgs)
+[| P| 10 | 10000 8000
+| Q | 4 | 5000 4150
+[| R | 6 | 10000 2000
+Weekly production varies from 175 to 225 units, averaging 200 units of the said product M.
+Required:
+Calculate the following quantities:
+(i) Minimum stock of P.
+(ii) Minimum stock of Q.
+(iii) Re-order level of R.
+(iv) Average stock level of P. a
+q 3. (a) DOZIN Ltd. manufactures a single product. It recovers factory overheads at a
+pre-determined rate of % 20 per man day.
+During the year 2023-24, the total factory overheads incurred and the man-days actually
+; worked were = 35.50 lakhs and 1.50 lakh days respectively. Out of the amount of
+% 35.50 lakhs, = 2.00 lakhs were in respect of wages for strike period and % 1.00 lakh
+was in respect of expenses of previous year booked in this current year. During the
+period, 50000 units were sold. At the end of the period, 12000 completed units were
+held in stock but there was no opening stock of finished goods. Similarly, there was no
+stock of uncompleted units at the beginning of the period but at the end of the period
+there were 20000 uncompleted units which may be treated as 65% complete in all
+respects.
+
+===== page 6 =====
+P-8(CA) (6)
+Syllabus 2022
+On investigation, it was found that 40% of the unabsorbed overheads were due to factory
+inefficiency and the rest were attributable to increase in the cost of indirect materials
+and indirect labour.
+Required:
+G) Calculate the amount of unabsorbed overheads during the year 2023-24.
+(ii) Analyze the accounting treatment of unabsorbed overheads in cost Accounts. 7
+(b) The following information is available from the Financial Books of SONT Ltd. newly
+established company for the year ended 31st March 2024. }
+(Amount in %)
+Direct Material Consumption 50,00,000
+30,00,000
+Factory Overhead 16,00,000
+Administrative Overhead 7,00,000
+n Selling and Distribution Overhead 9,60,000
+Bad Debts 80,000
+Preliminary Expenses written off 40,000
+Legal Charges 10,000
+Dividends Received 1,00,000
+Interest Received on Deposits 20,000
+Sales (120000 units) 120,00,000
+Closing Stock: ae eS
+Finished Goods (4000 units) 3,20,000
+Work-in-progress 2,40,000 »
+Profit (Net) for the year 2023-24 12,90,000
+The cost accounts for the same period reveal that the direct material consumption was
+% 56,00,000. Factory overhead is recovered at 20% on prime cost.
+Administration overhead is recovered at € 6 per unit of production. Selling and
+distribution overheads are recovered at % 8 per unit sold.
+Required:
+(i) Prepare the Profit and Loss Accounts both as per financial records and as per cost
+records. :
+(ii) Reconcile the profits as per the two records. 7
+
+===== page 7 =====
+CA) P-8(CA)
+Syllabus 2022
+4. (a) PRANO SERVICES Ltd. owns a bus and operates a tourist service on daily basis. The
+bus starts from New Town to Sweet Village and return back to New Town the same
+day. Distance between New Town and Sweet Village is 250 kms. This trip operates
+for 10 days in a month. The bus also plies for another 10 days between New Town and
+Rajpur and returns back to New Town the same day, distance between these two place
+is 200 kms. The bus makes local sight seeing trips for 5 days in a month covering a total
+distance of 80 kms. per day.
+The following data are given below :
+: Cost of bus & 70,80,000. Depreciation : 20% (Charged by Straight Line Method)
+Driver’s salary - = 20,000 p.m.
+* Conductor’s salary - = 12,000 p.m.
+Part - time clerk’s salary ~ 6,000 p.m.
+Insurance - & 24,000 p.a.
+Diesel consumption 10 kms. per litre @ % 90 per litre
+Token tax - = 36,000 p.a.
+Permit fee - = 4,000 p.m.
+Sundry expenses - % 5,389 for the month
+Lubricant oil - ¥ 800 for every 200 kms.
+Repairs and maintenance %.17,236 per month
+Normal capacity of the bus : 60 passengers
+While plying to and fro Sweet Village the bus occupies 90% of the capacity and 80%
+while it plies between New Town to Rajpur (Both ways). In the New Town the bus runs
+full capacity. The company earns a profit margin of 25% on takings. (Ignore interest &
+taxation).
+You are required to calculate the bus fare rate to be charged to Sweet Village, and
+a Rajpur from New Town and local trips per passenger. 7
+| (b) XINOS Ltd., a contractor, prepares his accounts for the year ended March, 31 each
+year. The company commenced a contract on July 1, 2023. The following information
+related to the contract as on March 31, 2024.
+BOM ee a
+2,51,000
+Labour Charges 5,65,600
+Salary to Foreman 81,300
+A machine costing & 2,60,000 has been on the site for 146 days, its working life is
+estimated at 7 years and its final scrap value at ¥ 15,000.
+
+===== page 8 =====
+P-8(CA) (8)
+Syllabus 2022
+A supervisor, who is paid & 8,000 p.m. has devoted one — half of his time to this
+contract. All other expenses and administration charges amount to & 1,36,500.
+Material in hand at site costs % 35,400 on 31.03.24. The contract price is % 20,00,000. ‘
+On March 31, 2024 two-third of the contract was completed. The architect issued
+certificates covering 50% of the contract price, and the contractor had been paid
+& 7,50,000 on account. ;
+Required :
+(i) Prepare Contract Account for the year ended March 31, 2024. :
+(ii) Calculate the profit to be transferred to Profit Loss A/c. for the year ended March
+31, 2024. 7 ‘
+5. (a) MONTECH Ltd. is engaged in process engineering industry. Its product ZP passed
+through two process A and B. During the month of September 2024 the input to process
+A of basic Raw Material was 8000 units @ % 9 per unit.
+Other information for the month is as follows : be
+i ee aca roe |
+Scrap value per unit (%) 10
+Direct wages ( %) 12000 24000
+Direct expenses (®) 6000
+Total overheads € 17,400 were recovered as percentage of direct wages. Selling expenses c
+were < 5,000. They are not allocated to the processes. 2/3rd of the output of Process A
+was passed on to the next process and the balance was sold. The entire output of Process
+B was sold. It is assumed that Process A and Process B are not responsibility centre.
+Required :
+(i) Prepare Process A and Process B Accounts.
+(ii) Calculate the profit of Process A and B for the month of September 2024.
+ih
+
+===== page 9 =====
+(9) P-8(CA)
+Syllabus 2022
+(b) The following information is extracted from the record of EMON Ltd., a manufacturing
+company using Standard Costing System for the week ended October 2024.
+ee ee
+eee
+Material S 60% 720 | 44kg.
+Material T 710 66 ke.
+Processing Loss [ | ee eee ae
+. Actual output is 90 kg.
+Required :
+"1 From the information stated Supra, analyse the following variances :
+(i) Material Cost Variance.
+(ii) Material Price Variance
+(iii) Material Usage Variance
+(iv) Material Mix Variance
+(v) Material Yield Variance q
+6. SENTOR Ltd., a manufacturing company, manufactures a single product with a capacity of
+150000 units per annum. The summarized profitability statement for the year is as under :
+EE ten NS
+Sales : 100000 units @ % 15 per unit oe 15,00,000
+Direct Materials 3,00,000 P|
+Direct Labour a 2,00,000 ae
+Production Overhead : 60,000
+Renee es ee ae
+Administration Overheads (Fixed) fe F850,p00 es
+Selling and Distribution Overheads: 90,000 aos
+[ee ee pean so 90,000
+Required :
+Evaluate the following options : (Each option is to be treated independently).
+
+===== page 10 =====
+P-8(CA) (10)
+Syllabus 2022
+(i) Calculate the amount of sales required to earn a target profit of 25% on sales, if the
+packing is improved at a cost of € 1 per unit.
+
+(ii) There is an offer from a large retailer to purchase 30000 units per annum, subject to
+providing a packing with a different brand name at a cost of = 2 per unit. However,
+in this case there will be no selling and distribution expenses. Also this will not, in
+any way, affect the company’s existing business. Identify the break-even price for this
+additional offer.
+
+(iii) If an expenditure of € 3,00,000 is made on advertising, the sales would increase from
+the present level of 1,00,000 units to 1,20,000 units at a price of © 18 per unit. Will that
+expenditure be justified ?
+
+(iv) If the selling price is reduced by ¥ 2 per unit, there will be 100% capacity utilization. ‘
+Will the reduction of selling price be Justified ? 14
+
+7. (a) A department of SONEX Ltd., a manufacturing company, attains sales of
+ 6,00,000 at 80% of its normal capacity. Its expenses are given below :
+Office salaries 90,000 8% of sales
+General expenses 2% of sales | Travelling expenses | 2% of sales
+7,500 | Sales office 1% of sales
+Sou xmcnsce,~ OR: Eas a
+Note : All fixed costs are assumed to remain unchanged, even at 110% capacity.
+Required :
+Prepare Flexible, Administration, Selling and Distribution Costs Budget, operating .
+at 90 per cent, 100 per cent and 110 per cent of normal capacity for the month of
+September 2024. vi
+(b) Summarize the objectives and scope of Cost Accounting Standard (CAS) - 5 on
+determination of Average (Equalized) Cost of Transportation. Z
+
+===== page 11 =====
+(11) P-8(CA)
+. Syllabus 2022
+8. Answer the following questions :
+(a) Summarize the objectives of Cost Accounting (Any Four) 4
+(b) JUST - in TIME (JIT) inventory system focuses on “the right material at the right
+time, at the right place and in the exact amount” without the safety net of inventory.
+In this context, enumerate the advantages of Just — in — Time (JIT). 5
+(c) Enumerate the disclosures of CAS — 3 on production and operation overheads
+(Any five). 5
+
+===== page 12 =====
+2a Sa. ee
+
+Sn. aa Eee a ee eee hee ee e; eee Zoos ae see
+
+ee ‘Spies See os 21S eee Ss oe eee ae
+ee ee aS poe ere Sh ee ee Bet ee
+
+Be ee ee See ee a = y.5 re pe susiene: xcs ergata Seine gees Oke : heer
+
+SM a pee Gee Pe eee eee» Eales Hey
+ec a ee eee UY ee eee i seen
+{i oe OT poe ee ees a
+
+eae = Sie Be ate ate ee Gees : Spat sees ageeiae Stree ss eee ee ae wee ace 7 =:
+an eo See ee Jue ie ee Ss nl ies ee ee Se eo iio! 2h sy ea
+SARS mats age S eee hee ee ae se Se eet 5: os aon
+yA 25S eee ee ae Se Se ee inl ences Pa ia
+Pe gee Pee See : BSE ee re eee Pre
+ee eee Ses, <a anda eee ee Ty se ce A OES eg ta eee peice Seis ties gee Wee Aegt ie Steer aS
+See ieee 2 ae a : age ee Mee eT Bs Se age
+
+' ere Bee os ee ae eee eect Spl 4) Seapets oe Spec = eters 4 aa:
+
+pee ome ho ey BOE aes Se ee eee oe
+
+Sere ea i Quo ee eee 2 a ac oF, 2c 3 On Sees Seria Spe pis bape Paes *
+
+ae it sae 55 Seagal seca Se i 28 BE? pees tages 2S. AL Epi Ss (ee ee = 5 ee
+
+chao ee Pane pe oem fee ee ae Bie PS Pee = ae |
+
+ao eee ST sep inn wating; eee * beirut Peete siya tie peer Ree Me FS Ae oe ioe eer Om ea oes
+
+Sees eM eae Lg SG ee Ge ee pies es she Skis Sate a aaa oe Fae ae
+
+(oi gee aereter Bele tet rie pos pe ee Safa His poet EGy oo. ae oe Seen
+
+ie Se ee as eee EN: i yc eg ieT Tt. iS ate Siar ete Lege Signe —— a ;
+
+pi ee ee esos 0 Sian wey aaeeemeas Bie AUR EE s Ne Sate es ee ae
+
+SO eee ee SRO 6) oll Siareapenme Geet oie et
+
+: ee eee ORT ies ee “ieee |
+- ipa eee ane i ye Hobbes ass. PLS a eeeeo Ae ee ee nega ate Bet de
+ae Se oe sas eee es se Pie -- 2. Vee EES Sat STE Bey Cs eee SL eee
+a siisuc Phases te SOT Tie ee x Te ne gti hue? eee fy ah eee emer st rE
+ia. ae oY > Re eee a oe See ee ee ee Ne =)
+: Bates eee pS ees Soe pene a : Ge ee ee eee et = ee |:
+' 2 ee ee ee ee re ee ee ee, 8
+‘ Cree t, ee See age 5S ees ee ae, Se? Saleree leo etl oe
+peeree ee ace ee ee oo ea Bee {2 eS
+WS age ag Se ee eee : a cee See Tepe te eee
+Pn eee Lae See ees ee ee S35 Goo ee
+RS aa ae aimee tee Be Ogee ee en nee aes es: Baca oper et << gees Peers ie ae ee si
+eee ee aoe Se ee ia
+Met ane a a nee re ee Be ee ge oe oe
+Si es Ste ae Ee ee ee See # Be ee ae Soa Sas eae ee a ee Bee as
+geen Se ees oe ae eee a = "Ye Shia ae aE ee Baa eee et
+anes ee ie Gea eee ee ee Sy eee 1 eee See ee
+Mee eee oe Be ear eS Bae er eg ee oS oe
+sea ee oe Boe. F. es ee 6.5 eae es Ga. See eee cos pee en
+a eo eee Tet See ie Se ee 2 ees eae
+Se Ae ee ees So een ee ra es eee
+oe es Oe saa ee ee: VE ee ee ee a ee.
+seers oe fie ee ae cee pice Satelit St dieeS oa Sie "a eee =
+a Pirate Piero e te pee : F Po ee eee oe plese 07 ie =
+. s : SG eee Sete | 5 : Pes Se Seay SS ar 2 nea ee ee eS
+a ’ ese ceresee, pee Te | A oa LOR mc 5 eee Baten i Tee ees
+nee "a See eee eee a ee foes a ae
+ieee Gene. Soave: = ge eee gs ae Mpeg
+2 2 ne iy gee See ce oi is i ce Siete Soe ee a
+hs : Qe a ate : at eee eee :
+Be ee? eo eae pe ee ee ee
+ans a ee 2 eee ee eee re :
+
+: eee eee ee ee ee ae eae Sone ik eee ine. a
+Rae ae : ‘fee ee SE oe sees es Soe eee eer ie ae ote age eee ee
+fee es pete ene ny Sle oe e nee: lee Bee ee
+
+oe as pers Sie eee oe Ps Ss ee ee oe eet ee : a
+
+Ee ee ee Say ee ee Cee es) ee
+
+Te ee eee ee ee Se ee Ue ee
+
+Be Be ere pe ieee ot ae Se eres SS Peta: Se a
+
+a See eee Sete Seeger geo ae Taig, = es a Se eee eel ease ee rae
+
+Be Se A. ee Ce ee Fe ger eee. a ee
+
+ae eS A ee ee ee ee ae ee ES ee
+
+ee ra ea eee te NS ee Tee a Se 4 ae eee meee epee See Se Pieris
+
+Sian ate 225s ee ba aie See 2 Sere. ee Pe hee Seep es Soe. Se
+
+eS ee ; ee | ee ne ee ree
+
+ee eee BPS Spee. tre ee a Rae ey ae pee
+
+i ee So ae ee eee ee ee Se. Pl
+
+fete oe ate Soe ee roe Be eS ee ee oe ee Sette 2 5 ee aay
+
+Sic en ae eo ee oe pes fe ee wie ee &,
+
+ee Se ee tee iy ee et Se eee ee eee eee
+
+ba ac Sites set ee eS er oo ee io See se res eee Sone ee ee ne a ee
+
+ee ae pee ee Hee 8 Se ee ee soo
+
+: So ee Se ee fee ee ioe So fliontio, Were ae ee ee KE Sse ree ws
+= ee Bi ee a eee , ioe oe ee 3
+: eRe oe eee ee ee aed a a So ae eT eae ee Se ee
+; ee ee pee ce ; ee er eee Se
+s ee ee as geld rs are ee oe eas
+
+ea eke ee ee Bee emer ot pee SS ees 8
+
+ere re ae Bee eee Stee eee pee a = see ee
+eae ee See eS Be Soe See eae oe Se ee es
+
+Sen eee Sees ee i SS Siar ee a ee rae Some,
+
+Sa ee ae See i eee SS ee Bee ee |
+
+ae Se Ge Es aS ee ete]
+
+decade te ea ee ee Sees ee ie Behe! eee eee ee eee oe
+
+ae IS Se See tee ae ei © Bee ee eee Sages eae a
+
+st FS ee Sie ee Se ee 5 ae, as Seas Be ee, Spee ee ee
+
+| Bees ey eee Pars eee ame = ae Pete so eee Lae $0 en ge 3
+eS hee ey Be ee eee Se eee ee
+| Bee ee eee Sapo a Bee i Se eee ee Uae reg oe i
+ee eee ey een Spe ci ee catia oh ee tee eee Loto Se eg ee ee ae
+
+See ee eee ee Beg Ewe oe cue ee SS eee ee eee ae rs eee
+
+eee eee a ee a eae a 3 eS ee ee ae, eee
+
+pe pet ee Se ae. Pee I eae : at cae eee
+
+Hoes eee es Sere as a aes pe aera ees ercepem te S88 22 cs 7 Pees ie f
+
+ba a Pe PS nh ee ote ee cmemer. Ses SS ee) TR Fa ae ee teat ie eee amet, i AOE. i es |
+
+oe er ee ee ee = ee
+
+Sie pyle eae ee: os Sy eee ee S ee ee eee ae Sos ee ae
+
+Score ey aoe age eee Scare etka ee eee Ska
+
+a ee :. a ay a eee 4
+
+ae es ea Se eM ne aoe ee ; oe i a ere we Se Re | 8 Pome
+
+Bre eae Se 7 oe Boe Be ee ae ee oe
+
+for Reg eas OS Agere aiealereiep es es eo Se en ae
+
+Sat ee eee Sees tn : Sto Tanabe Ae = ee : ee eee Sees ee. ee
+
+Seliger ns Sel ee ea Pee 8 ee ee Siege ee ee ee ee ‘
+
+See en ie ea re Sw - = PL ae = —
+
+eh oe ayaa <

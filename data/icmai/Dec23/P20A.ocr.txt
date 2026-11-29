@@ -1,0 +1,276 @@
+
+===== page 1 =====
+= ae
+Where considered necessary, suitable assumptions may be made and clearly indicated in the
+respective answer.
+Section-A
+Answer to Question No. 1 which is compulsory
+1. Choose the correct answer from the given alternatives: 2x15=30
+(i) If the proportionate change in the price is more than the proportionate change in the
+demand, it is called
+(A) Relatively inelastic demand.
+(B) Relatively elastic demand.
+(C) Perfectly inelastic demand.
+(D) Perfectly elastic demand.
+
+(ii) It is assumed that M. Ltd, would realize € 40 million from the liquidation of its assets. It
+pays € 20 million to its Creditors and Preference Shareholders in full and final settlement
+of their claims. If the number of equity shares of M. Ltd. is 2 million, the liquidation
+value per share would be
+(A) = 1 per share
+(B) & 10 per share
+(C) & 12 per share
+(D) € 15 per share
+
+(iii) Given: The growth rate in the dividends is expected to be 8%. The Beta of the stock is
+1.60 and the return on the market index is 13%. The required rate of return would be
+(A) 14%
+(B) 16%
+(C) 18%
+(D) 20%
+
+(iv) Performance will be a product of
+(A) Efficiency and Utilization
+(B) Utilization and Productivity
+(C) Efficiency and Productivity
+(D) Efficiency, Utilization and Productivity
+
+29275 Please Turn Over
+
+===== page 2 =====
+P-20A(SPMBV) (2)
+Syllabus 2022
+(v) If the divestiture value is greater than the present value of the expected cash flows, the
+value of the divesting firm will ;
+(A) increase on the divestiture
+(B) decrease on the divestiture
+(C) remain same on the divestiture
+(D) None of the above
+(vi) Under perfect competition and at the point of equilibrium of firm
+(A) MC curve must be falling.
+(B) MC curve must be rising. ;
+(C) MR curve must be falling.
+(D) None of the above
+(vii) The demand curve for X is given by the equation: P = 24 — 1/2./q where P & q denote
+price and quantity respectively. Find the price point elasticity for P = % 20.
+(A) 64
+(B) 48
+(C) 72
+(D) 60
+(viii) RICO Ltd. has PAT of & 40.20 lakh with extra ordinary income of € 7.00 lakh. If the
+cost of capital is 20% and.the applicable tax rate is 40% the value of Rico Ltd. will be
+(A) = 250 lakh
+(B) = 180 lakh
+(C) = 150 lakh
+(D) Insufficient information
+(ix) A bottom-up approach used in strategy formulation is known as ;
+(A) strategy implementation
+(B) formulation of operational plan
+(C) formulation of tactical plan
+(D) reverse mapping
+(x) The probability of a product’s failure in relation to a time frame is categorized as the
+dimension of
+(A) Conformance
+(B) Durability
+(C) Reliability
+(D) Aesthetics
+
+===== page 3 =====
+(3) P-20A(SPMBV)
+Syllabus 2022
+(xi) Monopolistic competition and Oligopoly are the examples of market.
+(A) perfect ’
+‘ (B) imperfect
+(C) no market structure.
+(D) All of the above
+(xii) Net Income % 1650; Interest Expenses % 20; Tax on Income = 900; Cash Sales F 5000
+and Credit Sales Z 2100, in this case what would be the DuPont Return on Equity?
+° (A) 0.33
+(B) 0.23
+(C) 0.36
+(D) 0.51
+(xiii) Net operating profit before tax 1 crore, Net operating profit after tax < 98 lakh, Weighted
+average cost of capital 11.5%, Average cost of capital 13.5% and total capital F 700
+lakhs, then economic value added will be :
+(A) 10.50 lakhs
+(B) 16.50 lakhs
+(C) 17.50 lakhs
+(D) 18.75 lakhs
+(xiv) Market price of share % 500; earnings per share € 25, dividend per share = 50, what
+would be earnings yield?
+(A) 5% ss Si
+(B) 10% le
+(C) 15%
+(D) 2% ;
+(xv) A company with PAT of % 60 Crores, Tax Rate 30% plus a cess of 3%, Return on
+Equity is 20%, Other Equity ¥ 225 Crores, PAT of the company is growing by 8% per
+year then equity share with a par value of 10 will have EPS of ,
+(A) %2
+(B) =8
+(C) = 10
+(D) Insufficient information
+
+===== page 4 =====
+P-20A(SPMBV) (4)
+Syllabus 2022
+Section-B: Business Valuation
+Answer any five questions from Question No. 2 to Question No. 8 in Section B.
+Each question carries 14 marks. 14x5=70
+2. (a) Briefly explain three fundamental aspects of CRM to facilitate building relationship
+with customer. Discuss the impact of CRM initiative on an organization, in terms of
+enhanced risk that it may face. 7
+(b) Explain the objectives of the Management Information system. Discuss different types
+of reports prepared under such a system. ¥
+3. (a) Bajaj Ltd., a monopolist, can effectively segment the market into two sub-markets with
+the demand functions: P, = 300 - 2Q, and P, = 200 - 2Q,. If price discrimination is
+allowed, what is the maximum possible profit that can be earned by the monopolist?
+7
+(b) Explain the interrelated components of an Enterprise Risk Management framework
+Advocated by Committee of Sponsoring Organization’s (COSO). 7
+4. (a) The following financial statements have been extracted from the Annual Report
+2022-23 of SURYA TEXTILES Ltd. a largest textile company, having a strong presence
+in over 80 countries in the world.
+The company wants to keep its shareholders happy by giving them a fair rate of return.
+The company is using return on equity (ROE) as one of the metrics of performance
+evaluation for determining the return for shareholders. Due to intense competition, in
+recent years, its ROE is under pressure and to maintain the level of ROE, the company
+is to change its business Model-in that, it is varying its margin, assets utilization and
+leverage.
+You are required to:
+
+(i) Carry out the DuPont Analysis considering the financial parameters given below
+and show how the return on equity (ROE) of the company is changing due to
+change in its Margins, Assets utilization and Leverage over the period of four
+years.
+
+===== page 5 =====
+(5) P-20A(SPMBV)
+Syllabus 2022
+(ii) Give your comments on the trend of the said parameters.
+Statement of Profit & Loss for year ended March 31
+(Amount in = Crore)
+2020 aor] 2022 [2003 |
+[Profit before tax | 1855 | 1612 | 1990 | 2817 |
+pf 2020 T2021 J 2022 T2023 |
+| | FquityandLiabitty [||
+Shareholders’ fund
+Share capital 225 225 225 225
+fae Pee
+ora [9508 | 0172 | iors | 1a |
+a
+rotat [3538 [i012 [i003 | rates |
+7
+(b) Using Altman’s Model, compute the value of Z from the provided data (Balance Sheet
+extract):
+Liabilities assets
+
+===== page 6 =====
+P-20A(SPMBV) (6)
+Syllabus 2022
+Additional Information:
+Market value per share = 12.50
+Operating Profit (20% on sales) & 1,40,000 7
+5. (a) The following information of Achal Ltd. are given:
+, Current dividend = & 2.50 per share
+: Discount rate = 10.5%
+Growth rate = 2%
+Based on the above information of Achal Ltd, you are required to
+(i) Calculate the present value of stock of Achal Ltd.
+(ii) Assess stock of Achal Ltd. whether it is overvalued if the stock price is = 35, ROE
+is 9% and EPS is & 2.25. Support your answer with complete workings. 7
+(b) Monika is trying to value Chat App, a Chat Messaging App that currently has 16
+million users but does not generate any revenues. She has identified that WhatsApp was
+recently valued at USD 17.5 billion while having 450 million users. Considering the
+difference in size, Monika believes that a size discount of 95 percent should be applied
+while valuing Chat App. The foreign exchange rate is INR 65 per USD. 7
+6.. (a) You have been asked to find the value of an office building having rateable area 300000
+square feet in Bandra, Mumbai based upon ‘comparable properties’ sold in recent years.
+There have been six property sales in the surrounding area. Market rent of the building
+is = 5 per square feet.
+(@ in Crore) | Rate (%) feet in lakhs) | ® in lakh)
+[Astra | 200 | 9 | 400550
+THappyHone | 180 [95 | 42s | 475
+Bandhan [250 | 96 | 400 | 505 _|
+‘Asha | so] 92 | 350 | 400 |
+Required:
+(i) Estimate the value of the building based upon price per square feet considering
+occupancy rate of 94%,
+(ii) Estimate the value based on price per gross rent. 7
+
+===== page 7 =====
+ee P-20A(SPMBYV)
+Syllabus 2022
+(b) The below information is given about 3 Companies:
+[Det .00,000 [50,000 |; CS
+EBIT 30,000 —*( 30,000 —*( 30,000 —~*S
+[Applicable InterestRateis9% || Td
+[Applicable TaxRateis25% [| dYSSC~*~*”
+Company A trades at a lower P/E Multiple than its peers Company B and Company
+C. The management of Company A believes that the lower P/E of the Company is
+P not justified. The management team believes the market just doesn’t understand
+I its strategy or performance.
+Required:
+Assuming book values are representative of market values calculate the P/E and EV/
+EBIT of each Company and assess whether the management is right in their thought
+process. yj
+7. (a) Radha Limited is intending to acquire Krishna Limited by merger and the following
+information is available in respect of both the companies:
+Particulars Radha Limited Krishna Limited
+No. of equity shares 6,00,000 2,00,000
+Profit after tax INR 20,00,000 INR 10,00,000
+Market Price Per Share INR 20 INR 15
+Required:
+Compute the following:
+(i) EPS of both the companies
+(ii) Exchange Ratio 7
+(b) ALtd. is considering the acquisition of B Ltd. with stock. Relevant financial information
+is given below:
+Particulars A Ltd. B Ltd.
+Present earnings & 7.5 lakhs & 2.5 lakhs
+Equity (No. of shares) 4.0 lakhs 2.0 lakhs
+EPS = 1.875 z 1.25
+P/E ratio 10 5
+Required:
+Answer the following questions:
+(i) What is the market price of each company?
+(ii) What is the market capitalization of each company?
+
+===== page 8 =====
+P-20A(SPMBV) (8)
+Syllabus 2022
+(iii) If the P/E of A Ltd. changes to 7.5, what is the market price of A Ltd.?
+(iv) Does market value of A Ltd. change? is
+8. (a) The following information is provided relating to the acquiring company X Ltd. and the
+target company Y Ltd.
+X Ltd. Y Ltd.
+No. of shares (F.V. = 10 each) 10.00 lakhs 7.50 lakhs
+Market capitalization (in %) 500.00 lakhs 750.00 lakhs
+P/E ratio (times) 10 5
+Reserve and surplus (in ) 300.00 lakhs 165.00 lakhs
+Promoter’s holding (No. of shares) 4.75 lakhs 5.00 lakhs
+Board of Directors of both the companies have decided to give a fair deal to the
+shareholders and accordingly for swap ratio the weights are decided as 40%, 25% and
+35% respectively for Earnings, Book value and Market price of share of each company:
+Required:
+(i) Calculate the swap ratio and also calculate Promoter’s holding percentage after
+acquisition.
+(ii) What is the EPS of X Ltd. after acquisition of Y Ltd?
+(iii) What is the expected market price per share and market capitalization of X Ltd.
+after acquisition, assuming P/E ratio of firm X Ltd. remains unchanged?
+(iv) Calculate free float market capitalization of the merged firm. 7
+(b) XY Ltd., a retail florist, is for sale at an asking price of € 62,00,000. You have been
+contacted for a potential buyer who has asked you to give him opinion as to whether
+the asking price is reasonable. The potential buyer has only limited information about
+XY Ltd. And potential buyer does not know that annual gross sales of XY Ltd. is about
+% 82,00,000 and that last year’s tax return reported an annual profit of € 8,40,000 before
+| tax. You have collected the following information from the financial details of several
+retail florists that were up for sale in the past:
+. Table 1
+[Particulars | Price-to-sale (P/S) ratio __[ Price-to-earnings (P/E) ratio |
+[Maximumratio [235 | DC
+Table 2: Top 10 players in descending P/S order:
+Fim | 1] 2] 3,4 [s[o6[7][ sy 97
+(PIS) ratio _| 2.35 | 1.76 | 1.32 | 1.17 | 1.09 | 1.01 | 0.96 | 0.85 | 0.72 | 0.68 |
+[(P/E) Multiple | 5.65 | 6.29 | 5.31 | 4.6 [ 3.95 | 3.25 | 3.1 [2.96 | 29 | 2.75 |
+Required:
+Offer your opinion on the reasonableness of the asking price. 7

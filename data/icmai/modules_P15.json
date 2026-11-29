@@ -1,0 +1,86 @@
+[
+ {
+  "no": "1",
+  "name": "Assessment of Income and Computation of Tax Liability of Various Entities",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "2",
+  "name": "Tax Management, Return and Assessment Procedure",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "3",
+  "name": "Grievance Redressal",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "4",
+  "name": "Penalties and Prosecutions",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "5",
+  "name": "Business Restructuring",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "6",
+  "name": "Different Aspects of Tax Planning",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "7",
+  "name": "CBDT and Other Authorities",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "8",
+  "name": "E-commerce Transaction and Liability in Special Cases",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "9",
+  "name": "Income Computation and Disclosure Standards (ICDS)",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "10",
+  "name": "Black Money Act, 2015",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "11",
+  "name": "Case Study",
+  "section": "Section A: Direct Tax Laws",
+  "weight": "60%"
+ },
+ {
+  "no": "12",
+  "name": "Double Taxation and Avoidance Agreements (DTAA) [Sec.90. 90A and 91]",
+  "section": "Section B: International Taxation",
+  "weight": "40%"
+ },
+ {
+  "no": "13",
+  "name": "Transfer Pricing",
+  "section": "Section B: International Taxation",
+  "weight": "40%"
+ },
+ {
+  "no": "14",
+  "name": "GAAR",
+  "section": "Section B: International Taxation",
+  "weight": "40%"
+ }
+]

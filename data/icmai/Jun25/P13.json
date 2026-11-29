@@ -1,0 +1,254 @@
+{
+ "compulsory": "Q1 (15 MCQs x 2 = 30 marks); then answer any five of Q2 to Q8 (14 marks each)",
+ "total": 100,
+ "rows": [
+  {
+   "q": "1(i)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Board composition of unlisted company",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Independent director eligibility",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Woman director requirement",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Nominee director as woman director",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(v)",
+   "marks": 2,
+   "module": "1",
+   "topic": "Internal auditor applicability criteria",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vi)",
+   "marks": 2,
+   "module": "3",
+   "topic": "Qualifying CSR expenditure",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(vii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "IBC applicability",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(viii)",
+   "marks": 2,
+   "module": "2",
+   "topic": "Section 29A resolution applicant ineligibility",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(ix)",
+   "marks": 2,
+   "module": "4",
+   "topic": "Functions of SEBI",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(x)",
+   "marks": 2,
+   "module": "5",
+   "topic": "Unfair competition practices",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xi)",
+   "marks": 2,
+   "module": "9",
+   "topic": "MSME upward graduation benefits",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xii)",
+   "marks": 2,
+   "module": "7",
+   "topic": "Winding up of banking company",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 2,
+   "module": "6",
+   "topic": "Indian vs foreign securities",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 2,
+   "module": "10",
+   "topic": "Cyber crimes under IT Act",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "1(xv)",
+   "marks": 2,
+   "module": "8",
+   "topic": "Insurance policy indisputability period",
+   "kind": "mcq",
+   "choice": false
+  },
+  {
+   "q": "2(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Investments in own name Section 187",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "2(b)",
+   "marks": 7,
+   "module": "2",
+   "topic": "IRP management of corporate debtor",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "3(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Board meeting quorum",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "3(b)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Corporate governance in family businesses",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "4(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Inter-corporate loan Section 186",
+   "kind": "practical",
+   "choice": true
+  },
+  {
+   "q": "4(b)",
+   "marks": 7,
+   "module": "4",
+   "topic": "SAST target company obligations, exemptions",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(a)",
+   "marks": 7,
+   "module": "3",
+   "topic": "Audit committee responsibilities",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(b)(i)",
+   "marks": 3.5,
+   "module": "10",
+   "topic": "Cyber crimes against persons",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "5(b)(ii)",
+   "marks": 3.5,
+   "module": "7",
+   "topic": "SARFAESI Section 15 takeover of management",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Statutory registers and records",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "6(b)",
+   "marks": 7,
+   "module": "5",
+   "topic": "Section 45 penalty for information offences",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(a)",
+   "marks": 7,
+   "module": "1",
+   "topic": "Exceptions to Foss v Harbottle",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)(i)",
+   "marks": 3.5,
+   "module": "9",
+   "topic": "MSME definition and classification",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "7(b)(ii)",
+   "marks": 3.5,
+   "module": "8",
+   "topic": "Objectives of IRDA",
+   "kind": "theory",
+   "choice": true
+  },
+  {
+   "q": "8(a)",
+   "marks": 7,
+   "module": "6",
+   "topic": "FDI reporting FC-GPR, Entity Master",
+   "kind": "case",
+   "choice": true
+  },
+  {
+   "q": "8(b)",
+   "marks": 7,
+   "module": "11",
+   "topic": "Key features of PMLA",
+   "kind": "theory",
+   "choice": true
+  }
+ ]
+}

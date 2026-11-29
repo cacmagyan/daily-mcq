@@ -393,6 +393,6 @@ malayalam:
   ig_user_id: "17841442550947614"
   subjects: [qt, eco]
   post_time: "19:00"            # IST; publish.yml has a 19:02 line
-  approve_first: true
+  approve_first: false          # 29 Nov: posts by itself (set true to check each reel first)
   logo: assets/brand/decode/DecodeCACMA_ProfilePicture_800.png
   hashtags: ["#CAFoundation", "#Malayalam", "#CAKerala", "#CAStudents", "#DecodeCACMA"]

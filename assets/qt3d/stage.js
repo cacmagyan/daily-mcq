@@ -111,7 +111,7 @@ const SKIN = '#f2c9a4';
 // quality knobs (?scale=0.75&aa=0&sh=1024&soft=0): the 3D layer can render smaller than the page and be scaled up
 const Q = new URLSearchParams(location.search);
 const SCALE = parseFloat(Q.get('scale') || '1');
-const renderer = new THREE.WebGLRenderer({ canvas: $('gl'), antialias: Q.get('aa') !== '0', preserveDrawingBuffer: true });
+const renderer = new THREE.WebGLRenderer({ canvas: $('gl'), antialias: Q.get('aa') !== '0', preserveDrawingBuffer: true, alpha: true, premultipliedAlpha: false });
 renderer.setPixelRatio(1);
 renderer.setSize(Math.round(W * SCALE), Math.round(H * SCALE), false);
 renderer.shadowMap.enabled = true;
@@ -165,6 +165,10 @@ const floor = new THREE.Mesh(new THREE.PlaneGeometry(600, 600), floorMat);
 floor.rotation.x = -Math.PI / 2;
 floor.receiveShadow = true;
 scene.add(floor);
+// picture mode: the props cast soft shadows onto an invisible floor over the picture
+const shadowFloor = new THREE.Mesh(new THREE.PlaneGeometry(600, 600), new THREE.ShadowMaterial({ opacity: 0.28 }));
+shadowFloor.rotation.x = -Math.PI / 2; shadowFloor.position.y = 0.001; shadowFloor.receiveShadow = true; shadowFloor.visible = false;
+scene.add(shadowFloor);
 const root = new THREE.Group();
 scene.add(root);
 
@@ -1221,6 +1225,25 @@ function drawSting(t) {
 
 // ── 8-block progress bar ────────────────────────────────────
 const BLOCK_COL = { hook: '#ff4fa3', lead: '#ffc93c', body: '#3fd6ff', loop: '#b07cff', cta: '#3ddc97' };
+// picture mode: each beat's picture pushes in slowly; a new one fades in over 0.35 s
+function drawPics(t) {
+  if (!PICS.length) return;
+  let cur = 0;
+  for (let i = 0; i < PICS.length; i++) if (PICS[i].start <= t + 1e-6) cur = i;
+  PICS.forEach((p, i) => {
+    const on = i === cur || (i === cur - 1 && t - PICS[cur].start < 0.35);
+    p.el.style.display = on ? 'block' : 'none';
+    if (!on) return;
+    const end = PICS[i + 1] ? PICS[i + 1].start + 0.35 : PLAN.total;
+    const k = clamp((t - p.start) / Math.max(0.5, end - p.start));
+    const z = (i % 2 ? 1.1 - 0.08 * k : 1.02 + 0.08 * k);
+    const dx = (i % 3 === 1 ? -1 : 1) * 18 * (k - 0.5);
+    p.el.querySelector('.fg').style.transform = `translate(${dx.toFixed(1)}px, 0) scale(${z.toFixed(4)})`;
+    p.el.style.opacity = i === cur ? clamp((t - p.start) / 0.35).toFixed(3) : '1';
+    p.el.style.zIndex = i === cur ? 2 : 1;
+  });
+}
+
 function drawProgress(t) {
   const el = $('prog');
   const bs = (PLAN.events || []).filter((e) => e.block);
@@ -1243,6 +1266,7 @@ function drawProgress(t) {
 
 // ── frame ───────────────────────────────────────────────────
 let PLAN = null;
+let PICS = [];
 let LAY = [];
 window.load = async (plan) => {
   PLAN = plan;
@@ -1255,6 +1279,23 @@ window.load = async (plan) => {
   document.body.style.background = th.bg;
   hemi.color.set(th.mid); hemi.groundColor.set(th.floor); hemi.intensity = 0.75;
   buildWorld(th, 1 + Math.floor((plan.total || 1) * 7) % 97);
+  PICS = plan.pics || [];
+  const picMode = PICS.length > 0;
+  document.body.classList.toggle('pics', picMode);
+  world.visible = sky.visible = floor.visible = !picMode;
+  shadowFloor.visible = picMode;
+  if (picMode) {
+    scene.fog = null;
+    renderer.setClearColor(0x000000, 0);
+    const box = $('pics');
+    box.innerHTML = '';
+    for (const p of PICS) {
+      const el = document.createElement('div'); el.className = 'pic';
+      el.innerHTML = `<img class="bg" alt=""><img class="fg" alt="">`;
+      for (const im of el.querySelectorAll('img')) { im.src = p.src; try { await im.decode(); } catch (e) { /* skipped */ } }
+      box.appendChild(el); p.el = el;
+    }
+  }
   RUNS = shotRuns(plan.events);
   const b = plan.badge || {};
   $('badge').innerHTML = `<span class="tag">${esc(b.tag || 'CA FOUNDATION')}</span><span>${esc(b.text || '')}</span>`;
@@ -1407,6 +1448,7 @@ window.seek = (t) => {
     $('logo').style.opacity = (1 - clamp((t - endAt) / 0.3)).toFixed(3);
   } else { endEl.style.opacity = 0; $('logo').style.opacity = 1; }
 
+  drawPics(t);
   drawCaption(ev, t, inCd && t >= cd[0]);
   drawSting(t);
   drawProgress(t);

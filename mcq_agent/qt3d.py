@@ -289,10 +289,42 @@ def make_plan(script: dict, events: list[dict], total: float, handle: str, logo:
             "handle": handle, "header": script.get("header", ""), "question": script.get("question", ""),
             "options": script.get("options", []), "answer": script.get("answer"), "trap": _trap_index(script),
             "optTimes": opt_times or [], "revealAt": reveal_at, "events": out,
-            "look": script.get("look"),
+            "look": script.get("look"), "pics": pic_track(script, out),
             "sting": {"n": int(script["series_no"]), "dur": STING, "label": script.get("series") or "QT TRAP",
                       "style": script.get("sting_style"), "sub": script.get("sting_sub", "")}
             if script.get("series_no") else None}
+
+
+# ── picture backgrounds (CA Foundation trap reels) ──────────
+PICS_DIR = ROOT / "assets" / "pics" / "trap"
+PIC_SERIES = ("QT TRAP", "ECO TRAP")
+_ROLE = {"hook": "hook", "attempt": "hook", "question": "think", "pause": "think", "trap": "trap",
+         "reveal": "aha", "answer": "aha", "shortcut": "aha", "step": "explain", "stmt": "explain",
+         "your_turn": "cta", "loop": "cta", "cta": "cta"}
+
+
+def pic_track(script: dict, events: list[dict]) -> list[dict]:
+    """[{start, src}]: one picture per run of beats with the same role (hook, think, trap, explain, aha, cta),
+    a different variant each day. Empty (the 3D desk is used) unless the series uses pictures."""
+    if script.get("pics") is False or (script.get("series") or "QT TRAP") not in PIC_SERIES and not script.get("pics"):
+        return []
+    lib = {}
+    for f in sorted(PICS_DIR.glob("*.jpg")):
+        lib.setdefault(f.stem.rsplit("_", 1)[0], []).append(f)
+    if not lib:
+        return []
+    seed = int(script.get("series_no") or 0)
+    out, last, used = [], None, {}
+    for e in events:
+        role = _ROLE.get((e["card"] or {}).get("kind"), last or "hook")
+        if role == last or role not in lib:
+            continue
+        opts = lib[role]
+        k = used.get(role, 0)
+        used[role] = k + 1
+        out.append({"start": round(e["start"], 4), "src": opts[(seed + k) % len(opts)].resolve().as_uri(), "role": role})
+        last = role
+    return out
 
 
 # ── sound ───────────────────────────────────────────────────

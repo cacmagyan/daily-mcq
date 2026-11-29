@@ -4,6 +4,60 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from '../vendor/three/RoundedBoxGeometry.js';
 import { RoomEnvironment } from '../vendor/three/RoomEnvironment.js';
+import { FBXLoader } from '../vendor/three/FBXLoader.js';
+
+// ── rigged characters (Quaternius CC0, assets/models): one loaded copy per actor id ──
+const ACTORS = new Map();
+// our own look for the cast: Indian skin and hair, a CA-teacher suit, a student's casual wear
+const TINT_ALL = { Skin: '#c98c64', Hair: '#1b1512', HairBase: '#1b1512', Eyes: '#101010', Eyebrows: '#1b1512' };
+const TINTS = {
+  'men/Smooth_Male_Suit': { Shirt: '#1d2b52', Pants: '#1d2b52', Details: '#f4f1ea', TieTexture: '#f4f1ea', Shoes: '#2a1c14' },
+  'men/Smooth_Male_Shirt': { Shirt: '#f2efe6', Pants: '#3a4250', Shoes: '#2a1c14' },
+  'men/Smooth_Male_Casual': { Shirt: '#3f6e5c', Pants: '#2c3440', Shoes: '#e9e6df' },
+  'women/Smooth_Female_Casual': { Shirt: '#e8b04b', Pants: '#2f3a5a', Socks: '#f0ede6', Shoes: '#f0ede6' },
+  'women/Smooth_Female_Dress': { Dress: '#7a2e3b', Shoes: '#2a1c14' },
+};
+async function preloadActors(plan) {
+  const want = new Map();
+  const walk = (o) => {
+    if (!o || typeof o !== 'object') return;
+    if (Array.isArray(o)) { o.forEach(walk); return; }
+    if (typeof o.model === 'string' && o.id && !want.has(o.id)) want.set(o.id, o.model);
+    for (const v of Object.values(o)) walk(v);
+  };
+  walk(plan);
+  const L = new FBXLoader();
+  await Promise.all([...want].map(async ([id, model]) => {
+    if (ACTORS.has(id)) return;
+    const fbx = await L.loadAsync(`../models/quaternius/${model}.fbx`);
+    // brighter, physically based materials that sit with the rest of the set
+    fbx.traverse((m) => {
+      if (!m.isMesh) return;
+      const conv = (x) => {
+        const c = x.color ? x.color.clone().convertLinearToSRGB() : new THREE.Color('#ccc');   // FBX colours come in too dark
+        const pick = (TINTS[model] || {})[x.name.replace(/\.\d+$/, '')] || TINT_ALL[x.name.replace(/\.\d+$/, '')];
+        if (pick) c.set(pick);
+        const n = new THREE.MeshStandardMaterial({ color: c, roughness: /Eyes|Shoes/.test(x.name) ? 0.35 : 0.72, metalness: 0, name: x.name });
+        return n;
+      };
+      m.material = Array.isArray(m.material) ? m.material.map(conv) : conv(m.material);
+      m.castShadow = true; m.receiveShadow = true; m.frustumCulled = false;
+    });
+    const box = new THREE.Box3().setFromObject(fbx);
+    ACTORS.set(id, { fbx, h: box.max.y - box.min.y, clips: fbx.animations || [] });
+  }));
+}
+function makeActor(it) {
+  const a = ACTORS.get(it.id);
+  const g = new THREE.Group();
+  if (!a) return g;
+  const k = (it.h || 2.4) / a.h;
+  a.fbx.scale.setScalar(k);
+  g.add(a.fbx, blob(0.9));
+  const mixer = new THREE.AnimationMixer(a.fbx);
+  g.userData = { mixer, clips: a.clips, act: null, clipName: '' };
+  return g;
+}
 
 const W = 1080, H = 1920;
 const $ = (id) => document.getElementById(id);
@@ -65,7 +119,7 @@ renderer.shadowMap.type = Q.get('soft') === '0' ? THREE.PCFShadowMap : THREE.PCF
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
-const scene = new THREE.Scene();
+const scene = new THREE.Scene(); window.__scene = scene;
 const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 const camera = new THREE.PerspectiveCamera(30, W / H, 0.1, 500);
@@ -465,6 +519,7 @@ function makeObj(it) {
     case 'arc': return makeArc(it);
     case 'board': return makeBoard(it);
     case 'house': return makeHouse(it.color);
+    case 'actor': return makeActor(it);
     default: return makeDot(it.color);
   }
 }
@@ -573,6 +628,7 @@ function layoutBoard(s) {
 // "desk": no puzzle, just a prop (e.g. a house) on the desk behind a big card; the camera drifts around it
 function layoutDesk(s) {
   const items = s.prop ? [{ id: 'prop', type: s.prop, x: 0, z: 0, s: 1, color: s.color }] : [];
+  for (const c of s.cast || []) items.push({ type: 'actor', x: 0, z: 0, ...c });
   return { items, note: s.note || null, frame: { cx: 0, cy: 1.2, cz: 0, w: 7, h: 4, el: 18, az: 0 } };
 }
 
@@ -659,6 +715,20 @@ function applyItems(items, t) {
       if (it.type === 'board') { o.position.y = (1 - clamp(a)) * -0.6; }
       o.visible = a > 0.02;
       o.traverse((m) => { if (m.isMesh && m.material && !Array.isArray(m.material)) { m.material.transparent = a < 0.99; m.material.opacity = clamp(a); } });
+    } else if (it.type === 'actor') {
+      o.scale.setScalar(Math.max(0.0001, a));
+      o.rotation.y = it.ry ?? 0;
+      if (u.mixer) {                                   // deterministic pose: the clip's time comes from t
+        const want = String(it.anim || 'Idle');
+        if (u.clipName !== want) {
+          const clip = u.clips.find((c) => c.name.endsWith('_' + want) || c.name.includes(want)) || u.clips[0];
+          if (u.act) u.act.stop();
+          u.act = clip ? u.mixer.clipAction(clip) : null;
+          if (u.act) { u.act.play(); }
+          u.clipName = want;
+        }
+        if (u.act) { u.act.time = ((t - (it.animFrom ?? 0)) * (it.speed ?? 1)) % u.act.getClip().duration; u.mixer.update(0); }
+      }
     } else {
       o.scale.setScalar(Math.max(0.0001, s * a));
     }
@@ -1176,6 +1246,7 @@ let PLAN = null;
 let LAY = [];
 window.load = async (plan) => {
   PLAN = plan;
+  await preloadActors(plan);
   const th = THEMES[plan.theme] || THEMES.green;
   floorMat.color.set(th.floor);
   floorMat.map = th.felt ? feltTex : woodTex; floorMat.roughness = th.felt ? 0.95 : 0.62; floorMat.needsUpdate = true;

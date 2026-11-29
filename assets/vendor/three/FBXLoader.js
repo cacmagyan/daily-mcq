@@ -42,7 +42,7 @@ import {
 	VectorKeyframeTrack,
 	SRGBColorSpace,
 	ShapeUtils
-} from './three.module.js';
+} from './three.module.min.js';
 import * as fflate from './fflate.module.js';
 import { NURBSCurve } from './NURBSCurve.js';
 

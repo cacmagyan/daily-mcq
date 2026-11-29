@@ -1,0 +1,105 @@
+== animatedmen
+https://discord.gg/hXB2qTTEnJ
+https://drive.google.com/drive/folders/17LibivOaUidsQhSkcxP3YYvDr0n7wIwu?usp=sharing
+https://kit.fontawesome.com/f9d695b775.js
+https://quaternius.com/packs/animatedmen.html
+https://static.itch.io/api.js
+https://www.artstation.com/quaternius
+https://www.google-analytics.com/analytics.js
+onclick="responsiveHamburger()"
+onClick="window.location='/index.html'"; 
+onClick="window.location='/tutorials.html'"; 
+onClick="window.location='/faq.html'"; 
+onclick=" window.open('https://www.artstation.com/quaternius','_blank')"; 
+onclick=" window.open('https://discord.gg/hXB2qTTEnJ','_blank')" 
+onclick=" window.open('https://twitter.com/quaternius','_blank')" 
+onclick="window.open('https://www.patreon.com/quaternius','_blank');"
+== animatedwomen
+https://discord.gg/hXB2qTTEnJ
+https://drive.google.com/drive/folders/1c13R--fMqdR6r2MRlcKKsbPky0__T-yJ?usp=sharing
+https://kit.fontawesome.com/f9d695b775.js
+https://quaternius.com/packs/animatedwomen.html
+https://static.itch.io/api.js
+https://www.artstation.com/quaternius
+https://www.google-analytics.com/analytics.js
+onclick="responsiveHamburger()"
+onClick="window.location='/index.html'"; 
+onClick="window.location='/tutorials.html'"; 
+onClick="window.location='/faq.html'"; 
+onclick=" window.open('https://www.artstation.com/quaternius','_blank')"; 
+onclick=" window.open('https://discord.gg/hXB2qTTEnJ','_blank')" 
+onclick=" window.open('https://twitter.com/quaternius','_blank')" 
+onclick="window.open('https://www.patreon.com/quaternius','_blank');"
+== universalanimationlibrary
+https://discord.gg/hXB2qTTEnJ
+https://kit.fontawesome.com/f9d695b775.js
+https://quaternius.com/packs/universalanimationlibrary.html
+https://quaternius.itch.io/universal-animation-library
+https://static.itch.io/api.js
+https://www.artstation.com/quaternius
+https://www.google-analytics.com/analytics.js
+https://www.youtube.com/embed/-VXFlXhvD6A?si=VpK2S-dekICKbxUO
+onclick="responsiveHamburger()"
+onClick="window.location='/index.html'"; 
+onClick="window.location='/tutorials.html'"; 
+onClick="window.location='/faq.html'"; 
+onclick=" window.open('https://www.artstation.com/quaternius','_blank')"; 
+onclick=" window.open('https://discord.gg/hXB2qTTEnJ','_blank')" 
+onclick=" window.open('https://twitter.com/quaternius','_blank')" 
+onclick="window.open('https://www.patreon.com/quaternius','_blank');"
+== furniture
+https://discord.gg/hXB2qTTEnJ
+https://drive.google.com/drive/folders/1CLWStkb7cipC1ZdTunYJXKVqEVwtXWXK?usp=sharing
+https://kit.fontawesome.com/f9d695b775.js
+https://quaternius.com/packs/furniture.html
+https://static.itch.io/api.js
+https://www.artstation.com/quaternius
+https://www.google-analytics.com/analytics.js
+onclick="responsiveHamburger()"
+onClick="window.location='/index.html'"; 
+onClick="window.location='/tutorials.html'"; 
+onClick="window.location='/faq.html'"; 
+onclick=" window.open('https://www.artstation.com/quaternius','_blank')"; 
+onclick=" window.open('https://discord.gg/hXB2qTTEnJ','_blank')" 
+onclick=" window.open('https://twitter.com/quaternius','_blank')" 
+onclick="window.open('https://www.patreon.com/quaternius','_blank');"
+== downtowncitymegakit
+https://discord.gg/hXB2qTTEnJ
+https://kit.fontawesome.com/f9d695b775.js
+https://quaternius.com/packs/downtowncitymegakit.html
+https://quaternius.itch.io/downtown-city-megakit
+https://static.itch.io/api.js
+https://www.artstation.com/quaternius
+https://www.google-analytics.com/analytics.js
+https://www.youtube.com/embed/FBAgLoC3mUA?si=Di7gvFl7-vpuMJUI
+onclick="responsiveHamburger()"
+onClick="window.location='/index.html'"; 
+onClick="window.location='/tutorials.html'"; 
+onClick="window.location='/faq.html'"; 
+onclick=" window.open('https://www.artstation.com/quaternius','_blank')"; 
+onclick=" window.open('https://discord.gg/hXB2qTTEnJ','_blank')" 
+onclick=" window.open('https://twitter.com/quaternius','_blank')" 
+onclick="window.open('https://www.patreon.com/quaternius','_blank');"
+== ultimateanimatedcharacter
+https://discord.gg/hXB2qTTEnJ
+https://kit.fontawesome.com/f9d695b775.js
+https://quaternius.com
+https://www.artstation.com/quaternius
+https://www.google-analytics.com/analytics.js
+onclick="responsiveHamburger()"
+onClick="window.location='/index.html'"; 
+onClick="window.location='/tutorials.html'"; 
+onClick="window.location='/faq.html'"; 
+onclick=" window.open('https://www.artstation.com/quaternius','_blank')"; 
+onclick=" window.open('https://discord.gg/hXB2qTTEnJ','_blank')" 
+onclick=" window.open('https://twitter.com/quaternius','_blank')" 
+onClick="window.location='/index.html'"; 
+https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js
+https://discord.gg/hXB2qTTEnJ
+https://kit.fontawesome.com/f9d695b775.js
+https://quaternius.com
+https://twitter.com/quaternius
+https://www.artstation.com/quaternius
+https://www.google-analytics.com/analytics.js
+https://www.patreon.com/quaternius
+https://www.twitter.com/quaternius

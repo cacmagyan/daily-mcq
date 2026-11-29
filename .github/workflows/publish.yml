@@ -25,6 +25,10 @@ on:
         description: "Only show what would be posted"
         type: boolean
         default: true
+      at:
+        description: "Post as if the time were HH:MM IST (e.g. 17:00 to post the PYQ early); blank = now"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -58,11 +62,13 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
           DRY_RUN: ${{ inputs.dry_run }}
+          AT: ${{ inputs.at }}
           # The morning run fails loudly (GitHub emails you) if today's batch was never approved.
           FIRST_SLOT: ${{ github.event.schedule == '2 2 * * *' }}
         run: |
           ARGS=()
           if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
+          if [ -n "$AT" ]; then ARGS+=(--at "$AT"); fi
           if [ "$FIRST_SLOT" = "true" ]; then ARGS+=(--strict); fi
           python -m mcq_agent publish "${ARGS[@]}"
 

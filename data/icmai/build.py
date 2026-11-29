@@ -55,12 +55,12 @@ Q_TOOL = {"name": "questions", "description": "Every question of the paper, in o
         "total": {"type": "number"}}, "required": ["rows", "total"]}}
 
 
-def modules(paper: str, syllabus: str) -> list:
+def modules(paper: str, syllabus: str = "") -> list:
     name = PAPERS[paper]
-    i = syllabus.lower().find(name.lower()[:28])
-    chunk = syllabus[max(0, i - 2000): i + 18000] if i >= 0 else syllabus[:20000]
+    chunk = json.loads((D / "syllabus_blocks.json").read_text())[paper]
     sysmsg = "You read the ICMAI CMA Syllabus 2022 and list a paper's modules exactly as printed."
-    user = f"Paper {paper}: {name}. From this syllabus text, list every module (number, name, section, section weightage).\n\n{chunk}"
+    user = (f"Paper {paper}: {name}. From this 'Syllabus Structure' table, list every module: number, name, the "
+            f"section it is in, and its weight. Where one weight covers several modules, give it to each.\n\n{chunk}")
     return _call_claude(MODEL, sysmsg, user, MOD_TOOL, max_tokens=3000)["modules"]
 
 
@@ -85,6 +85,41 @@ def classify(term: str, paper: str, mods: list) -> dict:
     res = _call_claude(MODEL, SYS_Q, user, Q_TOOL, max_tokens=8000)
     out.write_text(json.dumps(res, indent=1))
     return res
+
+
+def one_paper(paper: str):
+    """Matrix job: OCR the paper's six attempts (two at a time), read its modules, map every question."""
+    import os
+    os.environ.setdefault("OMP_THREAD_LIMIT", "1")
+    pdfs = [D / t / f"P{paper}.pdf" for t in TERMS if (D / t / f"P{paper}.pdf").exists()]
+    with cf.ThreadPoolExecutor(3) as ex:
+        list(ex.map(ocr, pdfs))
+    mods = modules(paper)
+    (D / f"modules_P{paper}.json").write_text(json.dumps(mods, indent=1))
+    res = {}
+    for t in TERMS:
+        try:
+            res[t] = classify(t, paper, mods)
+        except Exception as exc:  # noqa: BLE001
+            res[t] = {"error": str(exc)[:300]}
+            print("classify failed", t, paper, exc)
+    print("paper", paper, {t: len((r or {}).get("rows") or []) for t, r in res.items()})
+
+
+def merge():
+    mods, trend, errors = {}, {}, []
+    for p in PAPERS:
+        mp = D / f"modules_P{p}.json"
+        if mp.exists():
+            mods[p] = json.loads(mp.read_text())
+        for t in TERMS:
+            f = D / t / f"P{p}.json"
+            if f.exists():
+                trend.setdefault(p, {})[t] = json.loads(f.read_text())
+            else:
+                errors.append(f"{t} P{p} missing")
+    (D / "trend.json").write_text(json.dumps({"papers": PAPERS, "modules": mods, "trend": trend, "errors": errors}, indent=1))
+    print("merged", sum(len(v) for v in trend.values()), "missing", len(errors), errors[:8])
 
 
 def main():
@@ -119,4 +154,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "merge":
+        merge()
+    elif len(sys.argv) > 1:
+        one_paper(sys.argv[1])
+    else:
+        main()

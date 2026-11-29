@@ -1,0 +1,185 @@
+{
+  "kind": "explainer2",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting",
+  "topic": "Marginal Costing vs Absorption Costing",
+  "concept_topic": "Marginal Costing vs Absorption Costing",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 71.65,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Marginal vs Absorption Costing",
+    "caption_hook": "Where does fixed cost go in product cost?",
+    "hook_label": "WHERE DOES FIXED COST",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, where does fixed cost go in product cost?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Great question! Marginal costing charges only variable cost to products. Absorption costing charges fixed production cost too.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Marginal vs Absorption",
+          "sub": "Where does fixed cost go?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So the stock value changes too?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Marginal stock carries variable cost only. Absorption stock adds fixed production cost.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Marginal",
+            "lines": [
+              "Variable cost",
+              "only"
+            ],
+            "icon": "scale",
+            "color": "blue"
+          },
+          "right": {
+            "title": "Absorption",
+            "lines": [
+              "Var + fixed",
+              "prod. cost"
+            ],
+            "icon": "factory",
+            "color": "green"
+          },
+          "right_on": "Absorption"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Can you give an example, Ma'am?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Sure. ₹10,000 fixed production overhead over 1,000 units produced is ₹10 per unit.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "calc",
+          "top": "₹10,000 ÷ 1,000",
+          "big": "₹10"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Okay, and if we sell only 800 units?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "With no opening stock, 200 units stay in closing stock. They carry 200 times ₹10, so ₹2,000 of fixed cost.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "calc",
+          "top": "200 × ₹10",
+          "big": "₹2,000"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Oh! So absorption profit is ₹2,000 higher?",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes! Absorption profit minus marginal profit equals closing stock minus opening stock, times fixed overhead per unit.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "formula",
+          "title": "Profit difference",
+          "formula": "(CS − OS) × F",
+          "sub": "CS, OS: stock units. F: fixed cost per unit"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And if stock doesn't change?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Then no fixed cost moves between periods, so both profits are equal.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Same stock units",
+          "lines": [
+            "No fixed cost moves",
+            "Profits are equal"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So when stock rises, which one shows more profit?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Absorption! When stock rises, absorption shows the higher profit, because stock holds fixed cost back.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Stock up,",
+            "Abs. higher"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Example: ₹10,000 fixed production overhead, 1,000 units produced, 800 sold, no opening stock, so closing stock 200 units and difference = 200 × ₹10 = ₹2,000. Recap board 'Abs. higher' means absorption profit is higher than marginal profit (not absolute rise).",
+    "Checker: Line 12 (voice and board 'No fixed cost moves'): this is inaccurate when stock exists. Fixed cost still comes in with opening stock and goes out with closing stock; the two amounts simply cancel. It should say: 'The fixed cost brought in with opening stock equals the fixed cost carried forward in closing stock, so both profits are equal (assuming the same fixed overhead rate per unit).'",
+    "Checker: Line 10 / board formula (CS − OS) × F: this holds only if opening and closing stock carry the same fixed overhead per unit. A short note such as 'assuming the same fixed rate per unit each period' would make it exact. Otherwise the difference is the fixed overhead in closing stock minus the fixed overhead in opening stock."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Example: ₹10,000 fixed production overhead, 1,000 units produced, 800 sold, no opening stock, so closing stock 200 units and difference = 200 × ₹10 = ₹2,000. Recap board 'Abs. higher' means absorption profit is higher than marginal profit (not absolute rise).",
+  "caption": "🎬 🟦 CA Inter · Marginal vs Absorption Costing\n\nWhere does fixed cost go in product cost?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 4: Cost and Management Accounting\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAInter #CAIntermediate #ICAI #CAStudents\n\nref explainer2-261201",
+  "hold": false,
+  "hold_reason": ""
+}

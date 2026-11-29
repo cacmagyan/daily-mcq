@@ -1,0 +1,197 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
+  "topic": "Condition vs Warranty (Sale of Goods)",
+  "concept_topic": "Condition vs Warranty (Sale of Goods)",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 60.69,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Condition vs Warranty in Sale of Goods",
+    "caption_hook": "Same breach, different remedy: condition or warranty?",
+    "hook_label": "CANCEL OR JUST CLAIM?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, buyer can cancel a sale for one breach, but not another?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question! Every term in a sale contract is either a condition or a warranty. Section 12 defines both.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Condition vs Warranty",
+          "sub": "Sale of Goods Act, Sec 12"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So what's the difference? They both sound like promises.",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "A condition is essential to the main purpose of the contract. A warranty is only a side promise.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Condition",
+            "lines": [
+              "Core of deal",
+              "Essential"
+            ],
+            "icon": "scale",
+            "color": "navy"
+          },
+          "right": {
+            "title": "Warranty",
+            "lines": [
+              "Side promise",
+              "Collateral"
+            ],
+            "icon": "doc",
+            "color": "green"
+          },
+          "right_on": "warranty"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Okay, but what happens when each one breaks?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Think of an apple. If the core is rotten, throw the whole apple back. That's a condition.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "list",
+          "title": "Core is rotten",
+          "lines": [
+            "Reject the apple",
+            "Claim damages too"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And if only the wrapper is torn?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Keep the apple and ask for a price cut. That's a warranty: damages only.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Condition",
+            "lines": [
+              "Reject goods",
+              "Plus damages"
+            ],
+            "icon": "cross",
+            "color": "red"
+          },
+          "right": {
+            "title": "Warranty",
+            "lines": [
+              "Keep goods",
+              "Damages only"
+            ],
+            "icon": "money",
+            "color": "green"
+          },
+          "right_on": "damages"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So breach of condition means cancel, but no money?",
+        "shot": "close",
+        "pose": "shocked"
+      },
+      {
+        "who": "teacher",
+        "say": "No, the buyer can also claim damages. Only a condition lets you reject the goods.",
+        "shot": "board",
+        "pose": "thumbs"
+      },
+      {
+        "who": "girl",
+        "say": "And if the buyer accepts the goods anyway?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "If the buyer waives the condition, it's treated as a warranty. Then only damages.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Condition waived",
+          "lines": [
+            "Buyer accepts the breach",
+            "Treated as warranty",
+            "Only damages"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Oh! Same breach, but the remedy decides everything.",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Remember: condition is the core, warranty is the wrapper.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Core: reject",
+            "Wrapper: money"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Checker: Line 2 (voice): 'Every term in a sale contract is either a condition or a warranty' overstates Section 12(1). The section says a stipulation about the goods sold 'may be a condition or a warranty', and Section 12(4) says which one it is depends on how the contract is construed. Suggested fix: 'A stipulation about the goods may be a condition or a warranty. Section 12 defines both.'",
+    "Checker: Line 13 (voice): 'Same breach, but the remedy decides everything' gets the logic backwards. It is the type of term (condition or warranty), and whether the buyer has waived it or accepted the goods under Section 13, that decides the remedy. The remedy doesn't decide anything. Suggested fix: 'Same breach, but how the term is treated decides the remedy.'"
+  ],
+  "attempts": 3,
+  "caption": "🎬 🟨 CMA CAT · Condition vs Warranty in Sale of Goods\n\nSame breach, different remedy: condition or warranty?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 1B: Applied Business and Industrial Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref explainer-261201",
+  "hold": false,
+  "hold_reason": ""
+}

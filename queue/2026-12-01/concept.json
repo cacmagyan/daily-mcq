@@ -1,0 +1,157 @@
+{
+  "kind": "concept",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Condition vs Warranty (Sale of Goods)",
+  "title": "Condition vs",
+  "title_highlight": "Warranty",
+  "hook": "heart of the deal or side-note?",
+  "simple_words": "A condition is the core of the sale. A warranty is a side promise. The remedy differs when either is broken.",
+  "definitions": [
+    {
+      "term": "Condition",
+      "meaning": "A stipulation ==essential to the main purpose== of the contract. Its breach lets the buyer repudiate the contract and claim damages.",
+      "note": "Breach = cancel + damages"
+    },
+    {
+      "term": "Warranty",
+      "meaning": "A stipulation ==collateral to the main purpose== of the contract. Its breach gives a right to damages only, not to reject the goods.",
+      "note": "Breach = damages only"
+    }
+  ],
+  "key_points": [
+    "Both are defined in the Sale of Goods Act, 1930 (Sec 12).",
+    "Whether a term is a condition or warranty depends on the contract's ==substance==, not on the label used.",
+    "!!Breach of warranty never allows the buyer to reject the goods!!; only damages.",
+    "A breach of condition can be ==treated as breach of warranty== if the buyer waives it or elects so."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn this table, score full",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Condition",
+      "Warranty"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Essential to contract",
+        "Collateral to contract"
+      ],
+      [
+        "Importance",
+        "Goes to the root",
+        "Secondary"
+      ],
+      [
+        "Breach: reject goods?",
+        "Yes, may repudiate",
+        "No"
+      ],
+      [
+        "Breach: damages?",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Can it be waived?",
+        "Yes; then treated as warranty",
+        "Treated as already a warranty"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same breach, different remedy!",
+    "text": "The remedy for breach is the real difference: a condition lets you cancel the sale, a warranty only lets you claim money."
+  },
+  "trick_hook": "Core and Wrapper",
+  "memory_trick": {
+    "mnemonic": "Condition = Core, Warranty = Wrapper",
+    "explanation": "Core of the apple is bad: throw the whole apple back (reject). Wrapper is torn: keep the apple, ask for a price cut (damages)."
+  },
+  "steps": [
+    "Read the stipulation in the question",
+    "Ask: does it go to the root?",
+    "Yes: condition. No: warranty",
+    "Check what the buyer did after breach",
+    "State remedy: reject or damages only"
+  ],
+  "exam_tip": "Always state the remedy with the type. Writing only the definition earns half marks in a 'distinguish' question.",
+  "doubt": {
+    "question": "Can a buyer reject goods after accepting them for a breach of condition?",
+    "answer": "If the contract is not severable and the buyer has accepted the goods, the breach is treated as a breach of warranty, unless the contract says otherwise."
+  },
+  "mistakes_hook": "don't lose easy marks",
+  "mistakes": [
+    {
+      "wrong": "Buyer can reject goods for breach of warranty",
+      "right": "For breach of warranty the buyer can only claim damages; the goods cannot be rejected."
+    },
+    {
+      "wrong": "A term is a condition because the contract calls it a condition",
+      "right": "The substance of the term decides; the label used by parties is not final."
+    },
+    {
+      "wrong": "A breach of condition can never be treated as a warranty breach",
+      "right": "If the buyer waives the condition or elects to treat it so, only damages can be claimed."
+    },
+    {
+      "wrong": "Condition gives only the right to reject, not damages",
+      "right": "Breach of condition gives the right to repudiate and also to claim damages."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Sale of Goods Act, 1930 (Secs 12-13)",
+  "confidence": "high",
+  "reviewer_note": "Confirm Sec 12 and 13 references and that doubt answer matches the non-severable acceptance rule (Sec 13(2)). No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Switched to a new concept because the first one couldn't be verified",
+    "Writer: Confirm Sec 12 and 13 references and that doubt answer matches the non-severable acceptance rule (Sec 13(2)). No past-paper list was given.",
+    "Checker 1: Table row 5 ('Can it be waived?'), Warranty cell: 'Treated as already a warranty' is circular and unclear. Correct version: 'Yes; the buyer may give up the claim for damages (a warranty is never upgraded to a condition).' For the Condition cell, add the reference: 'Yes (Sec 13(1)); after waiver it is treated as a breach of warranty.'",
+    "Checker 1: Insight punchline: 'Same breach, different remedy!' is loosely worded, because the type of stipulation differs, not the breach. Better: 'Different stipulation, different remedy!'",
+    "Checker 2: Table row 5 (Can it be waived?), Warranty column: 'Treated as already a warranty' is circular and doesn't answer the question. A warranty can also be waived, but its breach only ever gives damages. Better: 'Yes, but breach gives damages only anyway'.",
+    "Checker 2: Key point 4 and mistake 3: add the section reference. Sec 13(1) allows waiver or election by the buyer. Sec 13(2) covers a non-severable contract where the buyer has accepted the goods. This is wording polish only, because the rule itself is stated correctly."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.28,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 1B: Applied Business and Industrial Laws\nCondition vs Warranty (Sale of Goods)\n\nIn simple words: A condition is the core of the sale. A warranty is a side promise. The remedy differs when either is broken.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Sale of Goods Act, 1930 (Secs 12-13).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept-261201",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

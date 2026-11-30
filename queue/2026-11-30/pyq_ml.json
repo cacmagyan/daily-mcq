@@ -6,5 +6,206 @@
  "subject": "qt",
  "asked_in": "September 2024",
  "approved": true,
- "error": "the Malayalam script didn't keep the numbers: line 10: no Malayalam in the voice line"
+ "caption_ml": "₹1,000 after 2 years… അപ്പോ ₹800? അതാണ് trap. 🪤\n\nWhat is the present value of ₹1,000 to be received after two years compounded annually at 10% interest rate?\n\n(a) ₹800\n(b) ₹826\n(c) ₹836\n(d) ₹835\n\nനീയും trap-ിൽ വീണോ? Answer comments-ൽ പറയൂ 👇\nAsked in CA Foundation September 2024 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തുവെക്കൂ.",
+ "script": {
+  "theme": "teal",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION SEPTEMBER 2024 · QT"
+  },
+  "header": "CA Foundation September 2024 · Paper 3 · QT",
+  "question": "What is the **present value** of ₹1,000 to be received **after two years** compounded annually at **10%** interest rate?",
+  "options": [
+   "₹800",
+   "₹826",
+   "₹836",
+   "₹835"
+  ],
+  "answer": 1,
+  "scene": {
+   "type": "bars",
+   "max": 1000,
+   "bars": [
+    {
+     "label": "Today",
+     "segments": [
+      {
+       "v": 826.0,
+       "label": "₹826"
+      }
+     ],
+     "top": "PV = ?"
+    },
+    {
+     "label": "After 1 yr",
+     "segments": [
+      {
+       "v": 909.0,
+       "label": "₹909"
+      }
+     ]
+    },
+    {
+     "label": "After 2 yrs",
+     "segments": [
+      {
+       "v": 1000.0,
+       "label": "₹1,000"
+      }
+     ],
+     "top": "Given"
+    }
+   ],
+   "note": "Each year × 1.1"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation September 2024 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "September 2024",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "2 years കഴിഞ്ഞ് നിനക്ക് ₹1,000 കിട്ടും. Interest 10%, annually compounded. ഇന്നത്തെ present value എത്രയാണ്?",
+    "card": {
+     "kind": "hook",
+     "small": "Present value",
+     "big": "₹1,000 after 2 years"
+    }
+   },
+   {
+    "say": "ഓരോ year-ഉം ₹1,000-ന്റെ 10% കുറയ്ക്കാം. ₹100 രണ്ട് തവണ, അപ്പോ ₹800. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "So...",
+     "big": "1,000 − 100 − 100 = 8…"
+    }
+   },
+   {
+    "say": "Wrong! ₹800 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION SEPTEMBER 2024 · QT",
+     "big": "₹800 ×",
+     "sub": "that is the trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer ₹826 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "The right answer",
+     "big": "₹826"
+    }
+   },
+   {
+    "say": "Step one. Present value എന്നാൽ ഇന്ന് ഉള്ള ആ sum, അത് grow ചെയ്ത് ₹1,000 ആകും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Present value എന്നാൽ എന്ത്",
+     "rows": [
+      "PV × growth = ₹1,000"
+     ]
+    }
+   },
+   {
+    "say": "അതുകൊണ്ട് growth കൊണ്ട് divide ചെയ്യണം, minus ചെയ്യരുത്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Present value എന്നാൽ എന്ത്",
+     "rows": [
+      "PV × growth = ₹1,000",
+      "So PV = 1,000 ÷ growth"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. ഓരോ year-ഉം money 1.1 times ആകും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · 2 years-ലെ growth",
+     "rows": [
+      "1.1 × 1.1 = **1.21**"
+     ]
+    }
+   },
+   {
+    "say": "2 years കഴിഞ്ഞാൽ 1.1 squared, അതായത് 1.21.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · 2 years-ലെ growth",
+     "rows": [
+      "1.1 × 1.1 = **1.21**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. PV എന്നാൽ 1,000 divided by 1.21.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Divide",
+     "rows": [
+      "PV = 1,000 ÷ 1.21"
+     ]
+    }
+   },
+   {
+    "say": "അത് ₹826.45, അതായത് ഏകദേശം ₹826.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Divide",
+     "rows": [
+      "PV = 1,000 ÷ 1.21",
+      "= 826.45 ≈ **₹826**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut. PV equals amount divided by 1 plus r, to the power n. 1.1 കൊണ്ട് രണ്ട് തവണ divide ചെയ്യുക: 1,000 to 909 to 826.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "PV = A ÷ (1 + r)ⁿ",
+      "1,000 ÷ 1.1 ÷ 1.1 ≈ 826"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിന്റെ turn. 2 years കഴിഞ്ഞ് കിട്ടേണ്ട ₹2,420-ന്റെ present value കണ്ടുപിടിക്ക്, 10% annually compounded.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "2,420 ÷ 1.21",
+      "= ₹2,000"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. ദിവസവും ഒരു പുതിയ trap കാണാൻ follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "2,420 ÷ 1.21",
+      "= ₹2,000"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 3,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 79.4,
+ "thumb_ms": 25035,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "₹1,000 after 2 years… അപ്പോ ₹800? അതാണ് trap. 🪤\n\nWhat is the present value of ₹1,000 to be received after two years compounded annually at 10% interest rate?\n\n(a) ₹800\n(b) ₹826\n(c) ₹836\n(d) ₹835\n\nനീയും trap-ിൽ വീണോ? Answer comments-ൽ പറയൂ 👇\nAsked in CA Foundation September 2024 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തുവെക്കൂ.\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261130"
 }

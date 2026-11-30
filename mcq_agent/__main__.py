@@ -210,6 +210,11 @@ def main(argv: list[str] | None = None) -> int:
         pyq, ml = Q.load(date), M.load(date)
         if M.due(cfg, pyq) and (not ml or ml.get("error")):
             M.make(cfg, date, pyq)                # the Decode CA CMA reel; never affects the English one
+        from . import malayalam_explainer as MX
+        try:
+            MX.make_due(cfg, date)                # the Decode CA CMA explainers
+        except Exception as exc:  # noqa: BLE001
+            print(f"  ✗ Malayalam explainers: {str(exc)[:300]}")
         return 0
 
     if args.cmd == "news":
@@ -368,6 +373,12 @@ def main(argv: list[str] | None = None) -> int:
             ml = M.publish(cfg, day, at or cfg.now().time(), args.dry_run)
         except Exception as exc:  # noqa: BLE001 - the Decode CA CMA account never stops the main one
             print(f"  ✗ Malayalam reel: {str(exc)[:300]}")
+            ml = 1
+        from . import malayalam_explainer as MX
+        try:
+            ml = MX.publish(cfg, day, at or cfg.now().time(), args.dry_run) or ml
+        except Exception as exc:  # noqa: BLE001
+            print(f"  ✗ Malayalam explainers: {str(exc)[:300]}")
             ml = 1
         return code or ml
 

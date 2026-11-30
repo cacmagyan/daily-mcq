@@ -168,10 +168,36 @@ def chunks(words: list[tuple[str, float, float]]) -> list[tuple[str, float, floa
 
 
 # ── captions ────────────────────────────────────────────────
+ML_RE = re.compile(r"[\u0D00-\u0D7F]")
+
+
+def ml_font_path() -> Path | None:
+    """A font with Malayalam letters (the workflows fetch Noto Sans Malayalam into ~/.fonts)."""
+    for p in (Path.home() / ".fonts" / "NotoSansMalayalam.ttf", Path("/usr/share/fonts/truetype/noto/NotoSansMalayalam-Bold.ttf")):
+        if p.exists() and p.stat().st_size > 10000:
+            return p
+    return None
+
+
+def _runs(text: str) -> list[tuple[str, bool]]:
+    """The text cut into runs of Malayalam (with the spaces and marks between its words) and other letters."""
+    out = []
+    for ch in text:
+        ml = bool(ML_RE.match(ch)) or (ch in " \u200c\u200d" and out and out[-1][1])
+        if out and out[-1][1] == ml:
+            out[-1] = (out[-1][0] + ch, ml)
+        else:
+            out.append((ch, ml))
+    return out
+
+
 def caption_img(text: str, color):
     from PIL import Image, ImageDraw, ImageFont
 
     text = re.sub(r"[,;:.\"“”]+$", "", re.sub(r"^[\"“”]+", "", text.upper()))
+    mlp = ml_font_path() if ML_RE.search(text) else None
+    if mlp:
+        return _caption_mixed(text, color, mlp)
     size = 56
     font = ImageFont.truetype(str(CAPTION_FONT), size)
     d = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
@@ -185,6 +211,41 @@ def caption_img(text: str, color):
     dr.rounded_rectangle([6, 10, w + 6, h + 10], radius=22, fill=(10, 14, 28, 90))
     dr.rounded_rectangle([4, 4, w + 4, h + 4], radius=22, fill=(22, 28, 52, 236), outline=(255, 255, 255, 60), width=3)
     dr.text((4 + w / 2, 4 + h / 2 + 2), text, font=font, fill=color + (255,), anchor="mm")
+    return img
+
+
+def _caption_mixed(text: str, color, mlp: Path):
+    """caption_img for Malayalam with English words: each run in its own font, one baseline."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    runs = _runs(text)
+    d = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+
+    def fonts(size):
+        ml = ImageFont.truetype(str(mlp), int(size * 0.92))
+        try:
+            ml.set_variation_by_axes([100, 800])
+        except Exception:  # noqa: BLE001 - a static font
+            pass
+        return ImageFont.truetype(str(CAPTION_FONT), size), ml
+
+    size = 56
+    while True:
+        la, ml = fonts(size)
+        tw = sum(d.textlength(t, font=ml if m else la) for t, m in runs)
+        if tw <= 880 or size <= 34:
+            break
+        size -= 2
+    w, h = int(tw + 70), int(size * 1.75)
+    img = Image.new("RGBA", (w + 12, h + 14), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(img)
+    dr.rounded_rectangle([6, 10, w + 6, h + 10], radius=22, fill=(10, 14, 28, 90))
+    dr.rounded_rectangle([4, 4, w + 4, h + 4], radius=22, fill=(22, 28, 52, 236), outline=(255, 255, 255, 60), width=3)
+    x, base = 4 + 35, 4 + h / 2 + size * 0.36
+    for t, m in runs:
+        f = ml if m else la
+        dr.text((x, base), t, font=f, fill=color + (255,), anchor="ls")
+        x += d.textlength(t, font=f)
     return img
 
 
@@ -279,8 +340,9 @@ def _camera(frame, zoom: float, focus):
 
 def render(script: dict, out: Path, cover: Path, tag: str = "", handle: str = "", logo: Path | None = None,
            cta: str = "", speed: float = 1.05, with_music: bool = True, crf: int = 28,
-           stills: list[float] | None = None) -> dict:
-    """Makes the story reel at `out` and its cover at `cover`. Returns timings."""
+           stills: list[float] | None = None, voice_clips: list | None = None, lang: str = "en-us") -> dict:
+    """Makes the story reel at `out` and its cover at `cover`. Returns timings. `voice_clips` (one 24 kHz
+    clip per line, e.g. Gemini's Malayalam voices) replaces the Kokoro voices; `lang` is the lines' language."""
     import numpy as np
     from PIL import Image, ImageFilter
 
@@ -291,17 +353,20 @@ def render(script: dict, out: Path, cover: Path, tag: str = "", handle: str = ""
     if problems:
         raise StoryError("; ".join(problems[:6]))
     lines = script["lines"]
-    voice = Voice()
+    voice = None if voice_clips else Voice()
     clips = []
-    for ln in lines:
-        a = voice.synth(V.spoken_text(ln["say"]), CAST[ln["who"]]["voice"], CAST[ln["who"]]["speed"] * speed / 1.05)
+    for li, ln in enumerate(lines):
+        if voice_clips:
+            a = np.asarray(voice_clips[li], dtype=np.float32)
+        else:
+            a = voice.synth(V.spoken_text(ln["say"]), CAST[ln["who"]]["voice"], CAST[ln["who"]]["speed"] * speed / 1.05)
         lo, hi = V.voiced_span(a)
         a = a[max(0, lo - int(0.03 * KSR)): hi + int(0.06 * KSR)]
         env = np.sqrt(np.convolve(a * a, np.ones(2400) / 2400, mode="same"))
         loud = a[env > 0.02]
         if len(loud):                             # every voice at the same loudness
             a = a * min(3.0, 0.09 / float(np.sqrt(np.mean(loud ** 2))))
-        words = V.word_times(ln["say"], a)
+        words = V.word_times(ln["say"], a, lang)
         raw = [w for w, _ in V.tokens(ln["say"]) if re.search(r"[\w₹%]", V.shown(w))]
         if len(raw) == len(words):            # keep the punctuation, so phrases break at commas and full stops
             words = [(r, a0, b0) for r, (_, a0, b0) in zip(raw, words)]

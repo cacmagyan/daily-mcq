@@ -2821,3 +2821,35 @@ class TrapNoteTests(unittest.TestCase):
             self.assertTrue(p.exists() and p.stat().st_size > 20000)
         cap = QT.caption(C.Config(), item, dt.date(2026, 11, 29))
         self.assertIn("Comment NOTES", cap)
+
+
+class MalayalamExplainerTests(unittest.TestCase):
+    def _script(self):
+        import json as _j
+        return _j.load(open(ROOT / "queue" / "2026-11-29" / "explainer.json"))["script"]
+
+    def test_script_keeps_board_and_follow(self):
+        from mcq_agent import malayalam_explainer as MX, story_video
+        s = self._script()
+        ml = ["ഇത് " + ln["say"] for ln in s["lines"]]
+        out = MX.ml_script(s, ml)
+        self.assertEqual(out["lines"][-1]["say"], MX.FOLLOW_ML)
+        self.assertEqual([l.get("board", {}).get("kind") for l in out["lines"][:-1]],
+                         [l.get("board", {}).get("kind") for l in s["lines"][:-1]])
+        self.assertEqual(story_video.check(out), [])
+
+    def test_numbers_checked(self):
+        from mcq_agent import malayalam_explainer as MX
+        en = [{"say": "Books say ₹10, market says ₹25.", "shot": "close"}]
+        self.assertTrue(MX.problems(en, ["books ₹10 എന്ന് പറയുന്നു"]))
+        self.assertEqual(MX.problems(en, ["books ₹10, market ₹25 എന്ന് പറയുന്നു"]), [])
+
+    def test_caption(self):
+        from mcq_agent import malayalam_explainer as MX
+        from mcq_agent.config import Config
+        item = {"kind": "explainer_ml", "date": "2026-11-30", "paper_code": "P1", "paper_name": "Accounting",
+                "script": {"title": "SLM vs WDV"}}
+        c = MX.caption(Config(), item, "🎬 📘 CA Foundation · SLM vs WDV\n\nhook")
+        self.assertIn("Malayalam", c.splitlines()[0])
+        self.assertIn("ref explainer_ml-261130", c)
+        self.assertNotIn("cacmagyan", c.lower())

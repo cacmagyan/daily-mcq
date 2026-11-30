@@ -397,3 +397,11 @@ malayalam:
   logo: assets/brand/decode/DecodeCACMA_ProfilePicture_800.png
   hashtags: ["#CAFoundation", "#Malayalam", "#CAKerala", "#CAStudents", "#DecodeCACMA"]
   hashtags_tax: ["#IncomeTax", "#ITA2025", "#CAInter", "#Malayalam", "#DecodeCACMA"]
+  # 30 Nov: the two classroom explainers again in Manglish (Gemini voices: teacher Sulafat, girl Leda,
+  # boy Puck; the chalkboard stays English). Made with the extras run; publish.yml has 09:02 and 20:02 lines.
+  explainers:
+    enabled: true
+    start_date: "2026-11-30"
+    post_time: "20:00"           # the evening explainer (English one at 19:30)
+    second_post_time: "09:00"    # the morning explainer (English one at 08:30)
+    hashtags: ["#CAMalayalam", "#CMAMalayalam", "#Malayalam", "#CAKerala", "#DecodeCACMA"]

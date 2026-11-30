@@ -84,6 +84,9 @@ def shown(word: str) -> str:
 def _weight(word: str, lang: str = "en-us") -> float:
     from .kokoro import phonemize
 
+    if lang == "ml":                          # Malayalam (Manglish): letters stand in for sounds
+        letters = re.sub(r"[\u0D3E-\u0D4D\u0D57\u200c\u200d]", "", re.sub(r"[^\w\u0D00-\u0D7F]", "", word))
+        return max(0.5, 1.6 * len(letters))
     if "[[" in word:
         ph = re.sub(r"[\[\],.!?:;]", "", word)
     elif lang.startswith("en"):

@@ -1,0 +1,11 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-11-30",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 1",
+ "paper_name": "Accounting",
+ "topic": "Straight Line vs WDV Depreciation",
+ "concept_topic": "Straight Line vs WDV Depreciation",
+ "approved": true,
+ "error": "a cannot be empty"
+}

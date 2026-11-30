@@ -1,0 +1,169 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-11-30",
+ "course_id": "cma_cat",
+ "paper_code": "Paper 1A",
+ "paper_name": "Fundamentals of Financial Accounting",
+ "topic": "Receipts & Payments vs Income & Expenditure",
+ "concept_topic": "Receipts & Payments vs Income & Expenditure",
+ "approved": true,
+ "script": {
+  "title": "Receipts & Payments vs Income & Expenditure",
+  "caption_hook": "Cash box or profit sheet? A club needs both statements.",
+  "hook_label": "CASH BOX OR PROFIT?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Cash box ആണോ profit sheet ആണോ club-ന്റെ real picture, Ma'am?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു club ആലോചിക്കൂ. Receipts and Payments അതിന്റെ cash box ആണ്. Income and Expenditure അതിന്റെ yearly report card ആണ്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "R&P vs I&E",
+     "sub": "cash box or year's report card"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ real profit കാണിക്കുന്നത് ഏതാ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Income and Expenditure. ഈ വർഷത്തെ revenue items മാത്രം. Receipts and Payments-ൽ എല്ലാ cash-ഉം ഉണ്ട്, capital-ഉം revenue-ഉം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "R&P",
+      "icon": "money",
+      "color": "blue",
+      "lines": [
+       "Cash basis",
+       "Both types"
+      ]
+     },
+     "right": {
+      "title": "I&E",
+      "icon": "chart_up",
+      "color": "green",
+      "lines": [
+       "Accrual basis",
+       "Revenue only"
+      ]
+     },
+     "right_on": "Income"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Rent paid ₹10,000 ആണ്. അത് ആ വർഷത്തെ rent ആണോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "₹10,000 rent paid ചെയ്തു; ഈ വർഷത്തെ rent-ൽ ₹2,000 year end-ൽ unpaid ആണ്. Opening rent-ഓ prepaid rent-ഓ ഇല്ല. അപ്പോ ₹12,000.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "10,000 + 2,000",
+     "big": "₹12,000"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Member subscriptions-നും ഇതുപോലെ തന്നെയാണോ? Cash received income അല്ലേ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Cash received ₹50,000 ആണെന്ന് വിചാരിക്കൂ, opening dues-ഓ advances-ഓ ഇല്ല. ഈ വർഷത്തേക്ക് ₹5,000 ഇപ്പോഴും due ആണ്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Subscriptions",
+     "lines": [
+      "Cash received ₹50,000",
+      "Due this year ₹5,000"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ആ cash-ൽ ₹3,000 അടുത്ത വർഷത്തേക്ക് ഉള്ളതാണെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അത് received in advance ആണ്, അതുകൊണ്ട് deduct ചെയ്യും. Income equals 50,000 plus 5,000 minus 3,000, അതായത് ₹52,000.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "calc",
+     "top": "50,000+5,000−3,000",
+     "big": "₹52,000"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Depreciation-ന്റെ കാര്യം എന്താ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Cash ഒന്നും മാറുന്നില്ല, അതുകൊണ്ട് അത് Receipts and Payments-ൽ ഇല്ല. Income and Expenditure അത് charge ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "I&E also has",
+     "lines": [
+      "Depreciation charged"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "Receipts and Payments cash എണ്ണുന്നു. Income and Expenditure വർഷത്തെ എണ്ണുന്നു.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "R&P = Pocket",
+      "I&E = Year"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 83.31,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-lite-tts)",
+ "caption": "🎬 Malayalam · 🟨 CMA CAT · Receipts & Payments vs Income & Expenditure\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1A: Fundamentals of Financial Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261130"
+}

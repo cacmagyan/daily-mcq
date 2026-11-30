@@ -120,7 +120,7 @@ def problems(en_lines: list[dict], ml: list[str]) -> list[str]:
         big = {n for n in _nums(_spoken(a["say"])) if len(n) >= 2}
         if not big <= _nums(b):
             out.append(f"line {i + 1}: lost the numbers {sorted(big - _nums(b))}")
-        if not re.search(r"[ഀ-ൿ]", b):
+        if len(_spoken(a["say"]).split()) >= 5 and not re.search(r"[ഀ-ൿ]", b):
             out.append(f"line {i + 1}: no Malayalam")
     return out
 
@@ -169,12 +169,18 @@ def voices(script: dict) -> tuple[list, str]:
 
     lines = script["lines"]
     clips: list = [None] * len(lines)
-    used = []
+    used, model_used = [], ""
     for who in dict.fromkeys(ln["who"] for ln in lines):
         idx = [i for i, ln in enumerate(lines) if ln["who"] == who]
         says = [lines[i]["say"] for i in idx]
         a, rate, model = G.one_take([x + " <short pause>" for x in says], voice=VOICES[who], style=STYLES[who])
-        for i, seg in zip(idx, G.split(a, rate, says)):
+        segs = G.split(a, rate, says)
+        if len(segs) != len(says) or any(len(x) < 0.4 * rate for x in segs):
+            segs = []                              # a bad split: this character's lines one take each
+            for x in says:
+                a1, rate, model = G.one_take([x], voice=VOICES[who], style=STYLES[who])
+                segs.append(a1)
+        for i, seg in zip(idx, segs):
             clips[i] = resample(seg, rate, 24000) if rate != 24000 else seg
         used.append(f"{who}: {VOICES[who]}")
         model_used = model

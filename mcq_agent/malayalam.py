@@ -127,7 +127,7 @@ def problems(en: dict, w: dict) -> list[str]:
         big = {n for n in _nums(_spoken_en(a["say"])) if len(n) >= 2}
         if not big <= _nums(b["say"]):
             out.append(f"line {i + 1}: voice line lost {sorted(big - _nums(b['say']))}")
-        if not re.search(r"[ഀ-ൿ]", b["say"]):
+        if len(_spoken_en(a["say"]).split()) >= 5 and not re.search(r"[ഀ-ൿ]", b["say"]):   # "Option B." may stay English
             out.append(f"line {i + 1}: no Malayalam in the voice line")
     return out
 

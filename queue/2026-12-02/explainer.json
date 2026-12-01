@@ -3,7 +3,7 @@
   "course_id": "ca_inter",
   "topic": "Memorandum vs Articles of Association",
   "concept_topic": "Memorandum vs Articles of Association",
-  "error": "Claude Code didn't return a usable answer: success: You've hit your 5-hour limit · resets 5:40am (UTC)",
+  "error": "Claude's explainer scripts didn't fit the format: Format problems: the lines have 216 words; write 120-175",
   "hold": false,
   "hold_reason": ""
 }

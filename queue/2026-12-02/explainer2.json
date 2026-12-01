@@ -1,0 +1,190 @@
+{
+  "kind": "explainer2",
+  "course_id": "cma_final",
+  "paper_code": "Paper 18",
+  "paper_name": "Corporate Financial Reporting",
+  "topic": "Provision vs Contingent Liability (Ind AS 37)",
+  "concept_topic": "Provision vs Contingent Liability (Ind AS 37)",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 66.03,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Provision vs Contingent Liability (Ind AS 37)",
+    "caption_hook": "Book it or just note it? Ind AS 37 made simple",
+    "hook_label": "BOOK IT OR NOTE IT?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, when do we book a liability, and when just mention it?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "A provision is booked in accounts. A contingent liability is disclosed in notes, unless remote.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Ind AS 37",
+          "sub": "Book it or note it"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So how do we decide which one it is?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Three gates: present obligation from a past event, probable outflow, reliable estimate. Pass all, and it's a provision.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Three gates (PPE)",
+          "lines": [
+            "Past event, obligation",
+            "Probable outflow",
+            "Estimate reliably"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Probable means what? Like fifty-fifty?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "No. Probable means more likely than not. Fifty-fifty isn't enough.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "formula",
+          "title": "Probable means",
+          "formula": "more likely than not",
+          "sub": "Not just possible"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Can you give an example, Ma'am?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "A customer sues over a defective product. Our lawyer says we'll probably lose; best estimate ₹5,00,000, payable shortly. Book a provision.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "calc",
+          "top": "Lawsuit loss",
+          "big": "₹5,00,000"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And if the lawyer says we'll probably win?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Then it's only a possible obligation, not a present one. So it's a contingent liability.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Provision",
+            "lines": [
+              "Book it",
+              "Balance Sheet"
+            ],
+            "icon": "doc",
+            "color": "green"
+          },
+          "right": {
+            "title": "Contingent",
+            "lines": [
+              "Note it",
+              "Disclose"
+            ],
+            "icon": "scale",
+            "color": "yellow"
+          },
+          "right_on": "contingent"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "If it's only in notes, can we just ignore it?",
+        "shot": "close",
+        "pose": "worried"
+      },
+      {
+        "who": "teacher",
+        "say": "No. Disclose nature, estimated effect and possible reimbursement. Only remote ones are skipped.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Disclose in notes",
+          "lines": [
+            "Nature of the case",
+            "Estimated effect",
+            "Possible reimbursement"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Probable and reliably measurable, book it. Possible, note it. Remote, skip it.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Book it, note it,",
+            "or skip it"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Got it! Past, probable, estimate.",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Fixes applied: qualifier \"unless remote\" in line 2; lawsuit win case reworded as possible, not present, obligation; \"possible reimbursement\" instead of refund; recap now covers probable and measurable, possible, remote; \"payable shortly\" added to avoid discounting questions. Lawsuit is a best-estimate ₹5,00,000 with a present obligation assumed from the defective product sale.",
+    "Checker: Line 4 board title 'Three gates (PPE)': in Ind AS, 'PPE' means Property, Plant and Equipment (Ind AS 16), so the label could confuse students. Use 'Three gates' or 'Obligation, Probable, Estimate' instead.",
+    "Checker: Line 12 and its board: the Ind AS 37 (para 86) disclosure list is incomplete. It should read: a brief description of the nature of the contingent liability and, where practicable, an estimate of its financial effect, an indication of the uncertainties about the amount or timing of any outflow, and the possibility of any reimbursement. Add 'uncertainties about amount or timing' and 'where practicable'.",
+    "Checker: Line 13 'Probable and reliably measurable, book it': this leaves out the first gate. It should read: 'Present obligation, probable outflow and a reliable estimate: book it.' Also note that a contingent liability can be a present obligation that isn't recognised because the outflow isn't probable or can't be measured reliably, not only a possible obligation (Line 10 shows only the possible-obligation case)."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Fixes applied: qualifier \"unless remote\" in line 2; lawsuit win case reworded as possible, not present, obligation; \"possible reimbursement\" instead of refund; recap now covers probable and measurable, possible, remote; \"payable shortly\" added to avoid discounting questions. Lawsuit is a best-estimate ₹5,00,000 with a present obligation assumed from the defective product sale.",
+  "caption": "🎬 🟥 CMA Final · Provision vs Contingent Liability (Ind AS 37)\n\nBook it or just note it? Ind AS 37 made simple\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 18: Corporate Financial Reporting\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref explainer2-261202",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -1,0 +1,143 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_final",
+  "paper_code": "Paper 18",
+  "paper_name": "Corporate Financial Reporting",
+  "author": "Rahul kp",
+  "topic": "Provision vs Contingent Liability (Ind AS 37)",
+  "title": "Provision vs",
+  "title_highlight": "Contingent Liability",
+  "hook": "book it or just tell it?",
+  "simple_words": "Provision: a sure-enough bill, booked in accounts. Contingent liability: a maybe-bill, only mentioned in notes.",
+  "definitions": [
+    {
+      "term": "Provision",
+      "meaning": "A liability of uncertain timing or amount, arising from a present obligation of a past event, with probable outflow and reliable estimate.",
+      "note": "All three tests must be met"
+    },
+    {
+      "term": "Contingent liability",
+      "meaning": "A possible obligation depending on a future event, or a present obligation not recognised as outflow is not probable or amount cannot be measured reliably.",
+      "note": "Disclosed in notes, not booked"
+    }
+  ],
+  "key_points": [
+    "==Provision== is recognised in the Balance Sheet and charged to profit or loss.",
+    "==Contingent liability== is only disclosed in notes, unless chance of outflow is remote.",
+    "A contingent asset is never recognised; disclose it only when inflow is probable.",
+    "!!Probable means more likely than not!!, not just possible."
+  ],
+  "formula_heading": "The 3-Way Comparison",
+  "formula_hook": "test first, then treat",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Item",
+      "Test",
+      "Treatment"
+    ],
+    "rows": [
+      [
+        "Provision",
+        "Present duty + probable outflow + estimate",
+        "Recognise liability"
+      ],
+      [
+        "Contingent liability",
+        "Possible duty, or not probable/measurable",
+        "Disclose; skip if remote"
+      ],
+      [
+        "Contingent asset",
+        "Possible asset from past event",
+        "Disclose if inflow probable"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "text": "The same lawsuit can be a provision or a contingent liability, depending on whether outflow is probable and measurable.",
+    "punchline": "Probable = book it. Possible = note it!"
+  },
+  "trick_hook": "three gates, one gatekeeper",
+  "memory_trick": {
+    "mnemonic": "PPE: Past, Probable, Estimate",
+    "explanation": "Past event creates a present obligation, outflow is Probable, and amount can be Estimated. Pass all three gates and it is a provision."
+  },
+  "steps": [
+    "Is there a present obligation?",
+    "Is outflow probable?",
+    "Can amount be estimated reliably?",
+    "All yes: book provision",
+    "Else: disclose, or ignore if remote"
+  ],
+  "exam_tip": "Write the three tests first, then apply each to the facts. Marks go for the reasoning, not only the final treatment.",
+  "doubt": {
+    "question": "If a contingent liability is only in notes, can we ignore it?",
+    "answer": "No. Disclose its nature and estimated financial effect, unless chance of outflow is remote. Reassess it each year as facts change."
+  },
+  "mistakes_hook": "don't book every maybe",
+  "mistakes": [
+    {
+      "wrong": "Booking a provision for every pending court case",
+      "right": "Provide only if obligation is present, outflow probable and amount reliably estimable; else disclose."
+    },
+    {
+      "wrong": "Recognising a contingent asset when a claim is filed",
+      "right": "Do not recognise it. Disclose only if inflow is probable; recognise when realisation is virtually certain."
+    },
+    {
+      "wrong": "Providing for future operating losses",
+      "right": "No provision for future operating losses, as there is no present obligation from a past event."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Ind AS 37 (Provisions, Contingent Liabilities and Contingent Assets)",
+  "confidence": "high",
+  "reviewer_note": "Confirm the paper syllabus covers Ind AS 37 (not AS 29). No past-paper list was provided.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Switched to a new concept because the first one couldn't be verified",
+    "Writer: Confirm the paper syllabus covers Ind AS 37 (not AS 29). No past-paper list was provided.",
+    "Checker 1: Key point 1: 'charged to profit or loss' is too broad. Correct version: 'A provision is recognised as a liability in the Balance Sheet. The matching debit is usually an expense in profit or loss, but some provisions, such as decommissioning or restoration costs, are added to the cost of the asset under Ind AS 16.'",
+    "Checker 1: Insight punchline: 'Probable = book it. Possible = note it!' suggests that probable outflow alone is enough to book a provision. Correct version: 'Present obligation + probable outflow + reliable estimate = book it. Possible (not remote) = note it. Remote = ignore it.'",
+    "Checker 1: Definition 2: 'depending on a future event' leaves out two points from Ind AS 37. Correct version: 'A possible obligation that arises from past events, whose existence will be confirmed only by the occurrence or non-occurrence of one or more uncertain future events not wholly within the entity's control.'",
+    "Checker 1: Doubt answer: Ind AS 37 para 86 asks for the estimated financial effect only where practicable. Correct version: 'Disclose a brief description of its nature and, where practicable, an estimate of its financial effect, the uncertainties about amount or timing, and any possible reimbursement — unless the chance of outflow is remote.'"
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 18: Corporate Financial Reporting\nProvision vs Contingent Liability (Ind AS 37)\n\nIn simple words: Provision: a sure-enough bill, booked in accounts. Contingent liability: a maybe-bill, only mentioned in notes.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Ind AS 37 (Provisions, Contingent Liabilities and Contingent Assets).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept2-261202",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

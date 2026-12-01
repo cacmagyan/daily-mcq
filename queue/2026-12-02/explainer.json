@@ -1,0 +1,9 @@
+{
+  "kind": "explainer",
+  "course_id": "ca_inter",
+  "topic": "Memorandum vs Articles of Association",
+  "concept_topic": "Memorandum vs Articles of Association",
+  "error": "Claude's explainer scripts didn't fit the format: Format problems: the lines have 191 words; write 120-175",
+  "hold": false,
+  "hold_reason": ""
+}

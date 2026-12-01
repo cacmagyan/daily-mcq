@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-02",
+  "day": 42,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-01T09:24:20+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 3",
+      "paper_name": "Quantitative Aptitude: Logical Reasoning",
+      "topic": "Logical Reasoning: Ranking and Position",
+      "question": "In a row, Anil is 12th from the left and Bala is 15th from the right. When they exchange places, Anil becomes 22nd from the left. How many persons are there in the row?",
+      "options": [
+        "36",
+        "37",
+        "38",
+        "35"
+      ],
+      "correct": "A",
+      "explanation": "Anil moves to Bala's original place, so Bala was 22nd from the left. Bala is also 15th from the right. Total = 22 + 15 − 1 = 36.",
+      "working": [
+        {
+          "label": "Bala's place from left",
+          "value": "22"
+        },
+        {
+          "label": "Bala's place from right",
+          "value": "15"
+        },
+        {
+          "label": "Total = 22 + 15 − 1",
+          "value": "36"
+        }
+      ],
+      "why_not": {
+        "B": "Added 22 and 15 without subtracting 1 for Bala counted twice.",
+        "D": "Subtracted 2 instead of 1 when combining the two positions.",
+        "C": "Used Anil's 12th from left with Bala's 15th from right and added 11 wrongly."
+      },
+      "exam_tip": "Total in a row = position from left + position from right − 1, for the same person.",
+      "calculation": "left = 22\nright = 15\nanswer = left + right - 1",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 42\nPaper 3: Quantitative Aptitude: Logical Reasoning\nTopic: Logical Reasoning: Ranking and Position\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261202",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 4",
+      "paper_name": "Cost and Management Accounting",
+      "topic": "Marginal vs Absorption Costing",
+      "question": "Fixed factory overhead is ₹4,00,000 per year on normal capacity of 80,000 units (same rate in both years). Opening stock 2,000 units, closing stock 5,000 units. Profit under marginal costing is ₹6,20,000. Profit under absorption costing is:",
+      "options": [
+        "₹6,45,000",
+        "₹6,20,000",
+        "₹6,35,000",
+        "₹6,05,000"
+      ],
+      "correct": "C",
+      "explanation": "Closing stock exceeds opening stock by 3,000 units. Under absorption costing, ₹5 fixed overhead per unit is carried forward in stock, so profit is higher than marginal costing profit by ₹15,000.",
+      "working": [
+        {
+          "label": "Fixed OH rate per unit (₹)",
+          "value": "5"
+        },
+        {
+          "label": "Increase in stock (units)",
+          "value": "3,000"
+        },
+        {
+          "label": "Fixed OH deferred in stock (₹)",
+          "value": "15,000"
+        },
+        {
+          "label": "Marginal costing profit (₹)",
+          "value": "6,20,000"
+        },
+        {
+          "label": "Absorption costing profit (₹)",
+          "value": "6,35,000"
+        }
+      ],
+      "why_not": {
+        "D": "Subtracted the stock-change adjustment; stock rose, so absorption profit is higher, not lower.",
+        "A": "Adjusted only for closing stock (5,000 units) and ignored opening stock's fixed overhead.",
+        "B": "Assumed profits are equal; they differ because opening and closing stock units differ."
+      },
+      "exam_tip": "Absorption profit = marginal profit + (closing − opening stock units) × fixed OH per unit.",
+      "calculation": "rate = 400000/80000\nchange = 5000-2000\nanswer = 620000 + change*rate",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "Assumes production equals normal capacity, so no under/over absorption; the question gives the same rate for both years.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes production equals normal capacity, so no under/over absorption; the question gives the same rate for both years."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Marginal Costing vs Absorption Costing",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 78%; consider shortening"
+      ],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 42\nPaper 4: Cost and Management Accounting\nTopic: Marginal vs Absorption Costing\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261202",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 2",
+      "paper_name": "Advanced Financial Management",
+      "topic": "Options - Put-Call Parity",
+      "question": "A non-dividend share trades at ₹100. A 1-year European call with strike ₹110 costs ₹15. The risk-free rate is 10% per annum (annual compounding). What is the price of a 1-year European put with strike ₹110, as per put-call parity?",
+      "options": [
+        "₹36",
+        "₹15",
+        "₹5",
+        "₹25"
+      ],
+      "correct": "B",
+      "explanation": "Put-call parity: C + PV(K) = P + S. PV(K) = 110/1.10 = 100. So P = C + PV(K) - S = 15 + 100 - 100 = ₹15.",
+      "working": [
+        {
+          "label": "PV of strike = 110/1.10",
+          "value": "₹100"
+        },
+        {
+          "label": "Call price C",
+          "value": "₹15"
+        },
+        {
+          "label": "Spot price S",
+          "value": "₹100"
+        },
+        {
+          "label": "P = C + PV(K) - S",
+          "value": "₹15"
+        }
+      ],
+      "why_not": {
+        "D": "Did not discount the strike price: 15 + 110 - 100.",
+        "C": "Used C + S - K = 15 + 100 - 110, wrong sign and no discounting.",
+        "A": "Compounded the strike forward (110 × 1.10 = 121) instead of discounting."
+      },
+      "exam_tip": "Parity: C + PV(K) = P + S. Always discount the strike at the risk-free rate.",
+      "calculation": "pv = 110/1.10\nput = 15 + pv - 100\nanswer = put",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor: the put price equals the call price (₹15) because the strike's present value equals the spot price. This could let a student guess B without computing."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 42\nPaper 2: Advanced Financial Management\nTopic: Options - Put-Call Parity\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261202",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

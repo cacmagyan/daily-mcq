@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: "47 16 * * *"          # 22:17 IST, for tomorrow
     - cron: "2 0 * * *"            # 05:32 IST, back-up for today
+    # 1 Dec: retries, since GitHub sometimes skips a scheduled run (the Malayalam explainers need the
+    # English ones, made by prepare up to 21:47, so a missed 22:17 run meant no Malayalam explainers)
+    - cron: "17 18 * * *"          # 23:47 IST, for tomorrow
+    - cron: "17 1 * * *"           # 06:47 IST, for today
+    - cron: "47 1 * * *"           # 07:17 IST, for today
   workflow_dispatch:
     inputs:
       date:
@@ -66,7 +71,7 @@ jobs:
           INPUT_DATE: ${{ inputs.date }}
         run: |
           DAY="${INPUT_DATE:-tomorrow}"
-          if [ "$SCHEDULE" = "2 0 * * *" ]; then DAY=today; fi
+          case "$SCHEDULE" in "2 0 * * *"|"17 1 * * *"|"47 1 * * *") DAY=today ;; esac
           python -m mcq_agent extras --date "$DAY"
           echo "date=$(python -c "from mcq_agent.config import Config; print(Config().resolve_date('$DAY'))")" >> "$GITHUB_OUTPUT"
 

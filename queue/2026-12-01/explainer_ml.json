@@ -1,0 +1,189 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-01",
+ "course_id": "cma_cat",
+ "paper_code": "Paper 1B",
+ "paper_name": "Applied Business and Industrial Laws",
+ "topic": "Condition vs Warranty (Sale of Goods)",
+ "concept_topic": "Condition vs Warranty (Sale of Goods)",
+ "approved": true,
+ "script": {
+  "title": "Condition vs Warranty in Sale of Goods",
+  "caption_hook": "Same breach, different remedy: condition or warranty?",
+  "hook_label": "CANCEL OR JUST CLAIM?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, buyer-ക്ക് ഒരു breach-ന് sale cancel ചെയ്യാം, പക്ഷേ വേറൊന്നിന് പറ്റില്ലേ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല question! Sale contract-ലെ ഓരോ term-ഉം ഒന്നുകിൽ condition, അല്ലെങ്കിൽ warranty ആണ്. Section 12 രണ്ടും define ചെയ്യുന്നുണ്ട്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Condition vs Warranty",
+     "sub": "Sale of Goods Act, Sec 12"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പൊ എന്താ difference? രണ്ടും promise പോലെ തന്നെ തോന്നുന്നു.",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Condition contract-ന്റെ main purpose-ന് അത്യാവശ്യമാണ്. warranty വെറും ഒരു side promise മാത്രം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Condition",
+      "lines": [
+       "Core of deal",
+       "Essential"
+      ],
+      "icon": "scale",
+      "color": "navy"
+     },
+     "right": {
+      "title": "Warranty",
+      "lines": [
+       "Side promise",
+       "Collateral"
+      ],
+      "icon": "doc",
+      "color": "green"
+     },
+     "right_on": "warranty"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ശരി Ma'am, ഓരോന്നും break ആയാൽ എന്ത് സംഭവിക്കും?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു apple ആലോചിക്കൂ. നടുവിലെ core ചീഞ്ഞതാണെങ്കിൽ apple മുഴുവനും തിരിച്ചു കൊടുക്കും. അതാണ് condition.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "list",
+     "title": "Core is rotten",
+     "lines": [
+      "Reject the apple",
+      "Claim damages too"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "wrapper മാത്രം കീറിയതാണെങ്കിലോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Apple വെച്ചിട്ട് price കുറയ്ക്കാൻ ചോദിക്കും. അതാണ് warranty: damages മാത്രം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Condition",
+      "lines": [
+       "Reject goods",
+       "Plus damages"
+      ],
+      "icon": "cross",
+      "color": "red"
+     },
+     "right": {
+      "title": "Warranty",
+      "lines": [
+       "Keep goods",
+       "Damages only"
+      ],
+      "icon": "money",
+      "color": "green"
+     },
+     "right_on": "damages"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പൊ breach of condition ആയാൽ cancel ചെയ്യാം, പക്ഷേ money കിട്ടില്ലേ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല, buyer-ക്ക് damages-ഉം claim ചെയ്യാം. goods reject ചെയ്യാൻ പറ്റുന്നത് condition-ൽ മാത്രമാണ്.",
+    "shot": "board",
+    "pose": "thumbs"
+   },
+   {
+    "who": "girl",
+    "say": "buyer എന്തായാലും goods accept ചെയ്താലോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Buyer condition waive ചെയ്താൽ, അത് warranty ആയി കണക്കാക്കും. പിന്നെ damages മാത്രം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Condition waived",
+     "lines": [
+      "Buyer accepts the breach",
+      "Treated as warranty",
+      "Only damages"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓഹ്! breach ഒന്നുതന്നെ, പക്ഷേ എല്ലാം തീരുമാനിക്കുന്നത് remedy ആണ്.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർത്തോ: condition ആണ് core, warranty ആണ് wrapper.",
+    "shot": "board",
+    "pose": "wink",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Core: reject",
+      "Wrapper: money"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 70.31,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟨 CMA CAT · Condition vs Warranty in Sale of Goods\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1B: Applied Business and Industrial Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261201"
+}

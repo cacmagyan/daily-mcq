@@ -1,0 +1,175 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-01",
+ "course_id": "ca_inter",
+ "paper_code": "Paper 4",
+ "paper_name": "Cost and Management Accounting",
+ "topic": "Marginal Costing vs Absorption Costing",
+ "concept_topic": "Marginal Costing vs Absorption Costing",
+ "approved": true,
+ "script": {
+  "title": "Marginal vs Absorption Costing",
+  "caption_hook": "Where does fixed cost go in product cost?",
+  "hook_label": "WHERE DOES FIXED COST",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, product cost-ൽ fixed cost എവിടെയാ പോകുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! Marginal costing products-ന് variable cost മാത്രമേ charge ചെയ്യൂ. Absorption costing fixed production cost-ഉം charge ചെയ്യും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Marginal vs Absorption",
+     "sub": "Where does fixed cost go?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ stock value-ഉം മാറുമോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Marginal stock-ൽ variable cost മാത്രം. Absorption stock-ൽ fixed production cost-ഉം കൂടി ചേരും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Marginal",
+      "lines": [
+       "Variable cost",
+       "only"
+      ],
+      "icon": "scale",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Absorption",
+      "lines": [
+       "Var + fixed",
+       "prod. cost"
+      ],
+      "icon": "factory",
+      "color": "green"
+     },
+     "right_on": "Absorption"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഒരു example തരാമോ, Ma'am?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "തീർച്ചയായും. ₹10,000 fixed production overhead, 1,000 units produce ചെയ്താൽ unit-ന് ₹10.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "calc",
+     "top": "₹10,000 ÷ 1,000",
+     "big": "₹10"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി, പക്ഷേ 800 units മാത്രമേ sell ചെയ്യുന്നുള്ളൂ എങ്കിൽ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Opening stock ഇല്ലെങ്കിൽ 200 units closing stock-ൽ നിൽക്കും. അവയിൽ 200 times ₹10, അതായത് ₹2,000 fixed cost ഉണ്ട്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "200 × ₹10",
+     "big": "₹2,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓ! അപ്പോ absorption profit ₹2,000 കൂടുതലാണോ?",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! Absorption profit minus marginal profit equals closing stock minus opening stock, times fixed overhead per unit.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "formula",
+     "title": "Profit difference",
+     "formula": "(CS − OS) × F",
+     "sub": "CS, OS: stock units. F: fixed cost per unit"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "stock മാറിയില്ലെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ periods തമ്മിൽ fixed cost ഒന്നും മാറുന്നില്ല, അതുകൊണ്ട് രണ്ട് profit-ഉം equal ആയിരിക്കും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Same stock units",
+     "lines": [
+      "No fixed cost moves",
+      "Profits are equal"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ stock കൂടുമ്പോൾ ഏതിലാ കൂടുതൽ profit കാണിക്കുന്നത്?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Absorption! Stock കൂടുമ്പോൾ absorption-ൽ profit higher ആയിരിക്കും, കാരണം stock fixed cost-നെ പിടിച്ചുവയ്ക്കുന്നു.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Stock up,",
+      "Abs. higher"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 75.01,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟦 CA Inter · Marginal vs Absorption Costing\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 4: Cost and Management Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261201"
+}

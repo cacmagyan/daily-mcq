@@ -39,5 +39,12 @@
   "explainer:story": {
     "media_id": "18484564687114027",
     "posted_at": "2026-12-01T19:44:36+05:30"
+  },
+  "explainer_ml": {
+    "media_id": "18477066736188752",
+    "permalink": "https://www.instagram.com/reel/DgaP2ksuHFc/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/d5b90251d7d862ab0fe56a08a4e732b3aba620ac/queue/2026-12-01/explainer_ml.mp4",
+    "posted_at": "2026-12-01T20:29:01+05:30",
+    "account": "@decodecacma"
   }
 }

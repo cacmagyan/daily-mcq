@@ -1,0 +1,179 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-02",
+ "course_id": "cma_final",
+ "paper_code": "Paper 18",
+ "paper_name": "Corporate Financial Reporting",
+ "topic": "Provision vs Contingent Liability (Ind AS 37)",
+ "concept_topic": "Provision vs Contingent Liability (Ind AS 37)",
+ "approved": true,
+ "script": {
+  "title": "Provision vs Contingent Liability (Ind AS 37)",
+  "caption_hook": "Book it or just note it? Ind AS 37 made simple",
+  "hook_label": "BOOK IT OR NOTE IT?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഏത് liability ആണ് book ചെയ്യേണ്ടത്, ഏത് ആണ് വെറുതെ mention ചെയ്താൽ മതി?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Provision accounts-ൽ book ചെയ്യും. Contingent liability notes-ൽ disclose ചെയ്യും, remote ആണെങ്കിൽ വേണ്ട.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Ind AS 37",
+     "sub": "Book it or note it"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോൾ ഇത് ഏതാണെന്ന് എങ്ങനെ decide ചെയ്യും?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "മൂന്ന് gates: past event-ൽ നിന്നുള്ള present obligation, probable outflow, reliable estimate. മൂന്നും pass ചെയ്താൽ അത് provision ആണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Three gates (PPE)",
+     "lines": [
+      "Past event, obligation",
+      "Probable outflow",
+      "Estimate reliably"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Probable എന്നുവച്ചാൽ എന്താ? Fifty-fifty പോലെയാണോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല. Probable എന്നാൽ ഉണ്ടാകാൻ സാധ്യത കൂടുതൽ, ഇല്ലാതിരിക്കാൻ കുറവ്. Fifty-fifty മതിയാകില്ല.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "formula",
+     "title": "Probable means",
+     "formula": "more likely than not",
+     "sub": "Not just possible"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഒരു example തരാമോ, Ma'am?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു customer defective product-ന് case കൊടുക്കുന്നു. നമ്മൾ തോൽക്കാൻ probably സാധ്യതയുണ്ടെന്ന് lawyer പറയുന്നു; best estimate ₹5,00,000, ഉടൻ കൊടുക്കണം. Provision book ചെയ്യണം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "Lawsuit loss",
+     "big": "₹5,00,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Lawyer, നമ്മൾ probably ജയിക്കും എന്ന് പറഞ്ഞാലോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോൾ അത് ഒരു possible obligation മാത്രമാണ്, present അല്ല. അതുകൊണ്ട് ഇത് contingent liability ആണ്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Provision",
+      "lines": [
+       "Book it",
+       "Balance Sheet"
+      ],
+      "icon": "doc",
+      "color": "green"
+     },
+     "right": {
+      "title": "Contingent",
+      "lines": [
+       "Note it",
+       "Disclose"
+      ],
+      "icon": "scale",
+      "color": "yellow"
+     },
+     "right_on": "contingent"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Notes-ൽ മാത്രമേ ഉള്ളൂ എങ്കിൽ, നമുക്ക് ignore ചെയ്താൽ പോരേ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "പോരാ. Nature, estimated effect, possible reimbursement ഇവ disclose ചെയ്യണം. Remote ആയവ മാത്രം skip ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Disclose in notes",
+     "lines": [
+      "Nature of the case",
+      "Estimated effect",
+      "Possible reimbursement"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "Probable ആയാലും reliably measurable ആയാലും, book ചെയ്യുക. Possible ആണെങ്കിൽ, note ചെയ്യുക. Remote ആണെങ്കിൽ, skip ചെയ്യുക.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Book it, note it,",
+      "or skip it"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! Past, probable, estimate.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 81.45,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · Provision vs Contingent Liability (Ind AS 37)\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 18: Corporate Financial Reporting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261202"
+}

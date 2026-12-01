@@ -1,0 +1,256 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "costing",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting: Overheads: Absorption Costing",
+  "topic_key": "Under-absorbed overheads",
+  "ref": "ca_inter_costing|S25-15",
+  "tried": [
+    "ca_inter_costing|S25-15"
+  ],
+  "topic": "Under-absorbed overheads",
+  "script": {
+    "theme": "navy",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA INTERMEDIATE SEPTEMBER 2025 · COSTING"
+    },
+    "header": "CA Intermediate September 2025 · Paper 4 · COSTING",
+    "question": "Production overheads are absorbed at ₹20 per machine hour. Actual overheads were ₹12,00,000, including ₹80,000 **obsolete stores written off** and ₹30,000 **strike-period wages** under an award. Actual machine hours were 50,000. Production was 20,000 units and sales 18,000 units. What **under-absorbed overhead is charged to cost of sales**?",
+    "options": [
+      "₹91,000",
+      "₹90,000",
+      "₹81,000",
+      "₹80,000"
+    ],
+    "answer": 2,
+    "scene": {
+      "type": "board",
+      "lines": [
+        "₹20 × 50,000 hrs",
+        "Actual ₹12,00,000",
+        "Sold 18,000 of 20,000"
+      ]
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Intermediate September 2025 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Intermediate",
+          "when": "September 2025",
+          "sub": "Paper 4 · Cost and Management Accounting"
+        }
+      },
+      {
+        "say": "Overheads are absorbed at ₹20 per machine hour. Actual is ₹12,00,000, including ₹80,000 obsolete stores and ₹30,000 strike wages. Machine hours 50,000. Production 20,000 units, sales 18,000. Under-absorbed overhead charged to cost of sales?",
+        "card": {
+          "kind": "hook",
+          "small": "Under-absorbed overhead",
+          "big": "Under-absorption: how…"
+        }
+      },
+      {
+        "say": "Absorbed is ₹10,00,000. Normal actual is ₹10,90,000. So the answer is ₹90,000. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "10,90,000 − 10,00,000…"
+        }
+      },
+      {
+        "say": "Wrong. ₹90,000 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA INTERMEDIATE SEPTEMBER 2025 · COSTING",
+          "big": "₹90,000 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is ₹81,000. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "₹81,000"
+        }
+      },
+      {
+        "say": "Step one. Absorbed is 50,000 hours at ₹20.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Overheads absorbed",
+          "rows": [
+            "50,000 × ₹20",
+            "= **₹10,00,000**"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1200000,
+          "bars": [
+            {
+              "label": "Absorbed",
+              "segments": [
+                {
+                  "v": 1000000.0,
+                  "label": "10,00,000"
+                }
+              ]
+            },
+            {
+              "label": "Actual",
+              "segments": [
+                {
+                  "v": 1200000.0,
+                  "label": "12,00,000"
+                }
+              ]
+            }
+          ],
+          "note": "Actual includes extras"
+        }
+      },
+      {
+        "say": "Step two. Actual less ₹1,10,000 abnormal items is ₹10,90,000. Under-absorbed is ₹90,000.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Remove abnormal items",
+          "rows": [
+            "12,00,000 − 1,10,000",
+            "= 10,90,000",
+            "Under = **₹90,000**"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1200000,
+          "bars": [
+            {
+              "label": "Absorbed",
+              "segments": [
+                {
+                  "v": 1000000.0,
+                  "label": "10,00,000"
+                }
+              ]
+            },
+            {
+              "label": "Normal actu…",
+              "segments": [
+                {
+                  "v": 1090000.0,
+                  "label": "10,90,000"
+                }
+              ]
+            }
+          ],
+          "note": "Gap = 90,000"
+        }
+      },
+      {
+        "say": "Step three. This is on 20,000 units made. Only 18,000 were sold. The rest is in closing stock.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Only sold part",
+          "rows": [
+            "Made 20,000",
+            "Sold 18,000",
+            "Stock 2,000"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 20000,
+          "bars": [
+            {
+              "label": "Produced",
+              "segments": [
+                {
+                  "v": 18000.0,
+                  "label": "Sold 18,000"
+                },
+                {
+                  "v": 2000.0,
+                  "label": "Stock"
+                }
+              ]
+            }
+          ],
+          "note": "90% sold"
+        }
+      },
+      {
+        "say": "Step four. 90,000 × 18,000 ÷ 20,000 is ₹81,000.",
+        "card": {
+          "kind": "step",
+          "title": "Step 4 · Cost of sales share",
+          "rows": [
+            "90,000 × 18,000 ÷ 20,000",
+            "= **₹81,000**"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "90,000 × 18/20",
+            "= ₹81,000"
+          ]
+        }
+      },
+      {
+        "say": "The shortcut. Charge only the sold share: 90% of ₹90,000.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Under × Sold ÷ Produced",
+            "90,000 × 90% = 81,000"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. Under-absorption is ₹60,000. Production 10,000 units, sales 8,000. How much goes to cost of sales?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "60,000 × 8,000 ÷ 10,000",
+            "= ₹48,000"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "60,000 × 8,000 ÷ 10,000",
+            "= ₹48,000"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "COSTING TRAP",
+    "series_no": 2
+  },
+  "correct": "C",
+  "trap": "₹90,000",
+  "your_turn_answer": "₹48,000",
+  "asked_in": "September 2025",
+  "check_notes": [
+    "The claim that 'this question came in the CA Intermediate September 2025 exam' can't be checked. The same figures (₹20 per machine hour, ₹12,00,000 actual, ₹80,000 obsolete stores, ₹30,000 strike wages, 20,000 units made, 18,000 sold) appear in an older ICAI question, so the specific attribution looks wrong or misleading.",
+    "The script never says why the ₹90,000 is split between cost of sales and stock. A supplementary rate is used because the shortfall comes from normal causes such as estimation error, not abnormal ones. The ₹1,10,000 of abnormal items goes to the Costing P&L Account, but the script only says it is removed. It never names that account."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 80.5,
+  "thumb_ms": 32060,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "Under-absorption: how…… so ₹90,000? That's the trap. 🪤\n\nProduction overheads are absorbed at ₹20 per machine hour. Actual overheads were ₹12,00,000, including ₹80,000 obsolete stores written off and ₹30,000 strike-period wages under an award. Actual machine hours were 50,000. Production was 20,000 units and sales 18,000 units. What under-absorbed overhead is charged to cost of sales?\n\n(a) ₹91,000\n(b) ₹90,000\n(c) ₹81,000\n(d) ₹80,000\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Intermediate September 2025 · Paper 4 (ICAI's official answer key).\nSave 🔖 it for your Cost and Management Accounting revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAInter #CostingCA #CAStudents #ICAI #CostAccounting\n\nref pyq-261202",
+  "note": "pyq_note.pdf"
+}

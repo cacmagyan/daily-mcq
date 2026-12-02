@@ -4,13 +4,14 @@
   "subject": "eco",
   "course_id": "ca_foundation",
   "paper_code": "Paper 4",
-  "paper_name": "Business Economics: Money Market",
-  "topic_key": "Currency with the public",
-  "ref": "ca_foundation_eco|J25-75",
+  "paper_name": "Business Economics: Determination of National Income",
+  "topic_key": "Equilibrium income",
+  "ref": "ca_foundation_eco|M26-75",
   "tried": [
     "ca_foundation_eco|J25-75",
     "ca_foundation_eco|J26-26",
     "ca_foundation_eco|M26-19",
+    "ca_foundation_eco|M26-75",
     "ca_foundation_eco|S24-14"
   ],
   "error": "Claude Code didn't return a usable answer: success: You've hit your weekly limit · resets 12am (UTC)"

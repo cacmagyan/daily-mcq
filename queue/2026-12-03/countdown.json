@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "cma_inter",
+  "exam": "CMA Inter Dec 2026",
+  "exam_date": "2026-12-10",
+  "days": 7,
+  "paper_code": "Paper 11",
+  "paper_name": "Financial Management and Business Data Analytics",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: Claude Code didn't return a usable answer: success: You've hit your weekly limit · resets 12am (UTC)"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

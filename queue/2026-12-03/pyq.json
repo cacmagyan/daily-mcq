@@ -1,0 +1,14 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "eco",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 4",
+  "paper_name": "Business Economics: National Income Accounting",
+  "topic_key": "GDP at market price",
+  "ref": "ca_foundation_eco|J26-26",
+  "tried": [
+    "ca_foundation_eco|J26-26"
+  ],
+  "error": "Claude Code didn't return a usable answer: success: You've hit your weekly limit · resets 12am (UTC)"
+}

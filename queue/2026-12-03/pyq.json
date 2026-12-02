@@ -4,11 +4,12 @@
   "subject": "eco",
   "course_id": "ca_foundation",
   "paper_code": "Paper 4",
-  "paper_name": "Business Economics: National Income Accounting",
-  "topic_key": "GDP at market price",
-  "ref": "ca_foundation_eco|J26-26",
+  "paper_name": "Business Economics: Theory of Production and Cost",
+  "topic_key": "Normal and supernormal profit",
+  "ref": "ca_foundation_eco|M26-19",
   "tried": [
-    "ca_foundation_eco|J26-26"
+    "ca_foundation_eco|J26-26",
+    "ca_foundation_eco|M26-19"
   ],
   "error": "Claude Code didn't return a usable answer: success: You've hit your weekly limit · resets 12am (UTC)"
 }

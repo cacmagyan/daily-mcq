@@ -1,0 +1,178 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-05",
+ "ref": "tax|salary-1275",
+ "topic": "₹12.75 lakh salary: zero tax in the new regime",
+ "subject": "tax",
+ "asked_in": "",
+ "approved": true,
+ "caption_ml": "₹12.75 lakh salary ഉണ്ടായിട്ടും zero tax! 🪤\n\nSalary ₹12,75,000, new tax regime (section 202), വേറെ income ഒന്നുമില്ല. Income-tax Act, 2025, tax year 2026-27.\n\nZero tax ആണോ ₹71,250 ആണോ? അവസാനം വരെ കാണൂ 👀\nSections 19, 156 and 202, Income-tax Act, 2025.\nTax revision-ന് ഇത് save 🔖 ചെയ്തോ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളുടെ answer എന്താണ്? Comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "tax",
+  "look": "tax",
+  "sting_style": "receipt",
+  "sting_sub": "ITA 2025 · TY 2026-27",
+  "badge": {
+   "tag": "DIRECT TAX",
+   "text": "ITA 2025 · SALARY"
+  },
+  "header": "Income-tax Act, 2025 · ₹12.75 lakh salary: zero tax in the new regime",
+  "question": "",
+  "options": [],
+  "scene": {
+   "type": "desk",
+   "prop": null
+  },
+  "series": "TAX TRAP",
+  "lines": [
+   {
+    "say": "₹12.75 lakh salary ഉണ്ടെങ്കിലും zero tax അടച്ചാൽ മതി.",
+    "card": {
+     "kind": "hook",
+     "small": "Salary · new regime",
+     "big": "₹12.75 lakh → ₹0 tax?"
+    }
+   },
+   {
+    "say": "ഇത് Income-tax Act, 2025-ലെ new regime ആണ്, tax year 2026-27.",
+    "card": {
+     "kind": "attempt",
+     "tag": "AS PER",
+     "exam": "Income-tax Act, 2025",
+     "when": "Tax year 2026-27",
+     "sub": "Sections 19, 156 and 202 · Salary"
+    }
+   },
+   {
+    "say": "Salary ₹12,75,000. New tax regime. വേറെ income ഇല്ല.",
+    "card": {
+     "kind": "step",
+     "title": "Facts ഇതാണ്",
+     "rows": [
+      "Salary: **₹12,75,000**",
+      "New tax regime (section 202)",
+      "വേറെ income ഇല്ല"
+     ]
+    }
+   },
+   {
+    "say": "മിക്ക students-ഉം full ₹12.75 lakh total income ആയി എടുക്കും. അത് ₹12 lakh-നു മുകളിൽ ആണ്, so rebate ഇല്ല, tax ₹71,250 plus cess.",
+    "card": {
+     "kind": "stmt",
+     "title": "Tax on Salary · New regime",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Gross salary",
+       "a": "12,75,000"
+      },
+      {
+       "l": "Total income (no deduction)",
+       "a": "12,75,000",
+       "trap": true
+      }
+     ],
+     "from": 0
+    }
+   },
+   {
+    "say": "Wrong! ആദ്യം section 19 പ്രകാരം ₹75,000 standard deduction കിട്ടും. Total income: കൃത്യം ₹12 lakh.",
+    "card": {
+     "kind": "stmt",
+     "title": "Tax on Salary · New regime",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Gross salary",
+       "a": "12,75,000"
+      },
+      {
+       "l": "Total income (no deduction)",
+       "a": "12,75,000",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "op": "Less:",
+       "l": "Standard deduction",
+       "sec": "s.19",
+       "a": "75,000",
+       "ok": true
+      },
+      {
+       "l": "Total income",
+       "a": "12,00,000",
+       "tot": true
+      }
+     ],
+     "from": 1
+    }
+   },
+   {
+    "say": "₹12 lakh-ന്റെ slab tax ₹60,000 ആണ്. Section 156 rebate ₹60,000 വരെ കിട്ടും. Tax payable: zero.",
+    "card": {
+     "kind": "stmt",
+     "title": "Tax on Salary · New regime",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Gross salary",
+       "a": "12,75,000"
+      },
+      {
+       "l": "Total income (no deduction)",
+       "a": "12,75,000",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "op": "Less:",
+       "l": "Standard deduction",
+       "sec": "s.19",
+       "a": "75,000",
+       "ok": true
+      },
+      {
+       "l": "Total income",
+       "a": "12,00,000",
+       "tot": true
+      },
+      {
+       "l": "Tax on slabs",
+       "sec": "s.202",
+       "a": "60,000"
+      },
+      {
+       "op": "Less:",
+       "l": "Rebate",
+       "sec": "s.156",
+       "a": "60,000"
+      },
+      {
+       "l": "Tax payable",
+       "a": "Nil",
+       "tot": true,
+       "final": true
+      }
+     ],
+     "from": 4
+    }
+   },
+   {
+    "say": "ഇത് save ചെയ്തോ. ഈ ₹12 lakh question എല്ലാ attempt-ലും വരും.",
+    "card": {
+     "kind": "cta",
+     "text": "Save this for your **₹12 lakh question**"
+    }
+   }
+  ],
+  "series_no": 6,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 46.1,
+ "thumb_ms": 17421,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "₹12.75 lakh salary ഉണ്ടായിട്ടും zero tax! 🪤\n\nSalary ₹12,75,000, new tax regime (section 202), വേറെ income ഒന്നുമില്ല. Income-tax Act, 2025, tax year 2026-27.\n\nZero tax ആണോ ₹71,250 ആണോ? അവസാനം വരെ കാണൂ 👀\nSections 19, 156 and 202, Income-tax Act, 2025.\nTax revision-ന് ഇത് save 🔖 ചെയ്തോ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളുടെ answer എന്താണ്? Comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#IncomeTax #ITA2025 #CAInter #Malayalam #DecodeCACMA\n\nref pyq_ml-261205"
+}

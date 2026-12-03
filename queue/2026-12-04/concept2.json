@@ -1,0 +1,149 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 12",
+  "paper_name": "Management Accounting",
+  "author": "Rahul kp",
+  "topic": "Cost Control vs Cost Reduction",
+  "title": "Cost Control vs",
+  "title_highlight": "Cost Reduction",
+  "hook": "hit the target or move it?",
+  "simple_words": "Control keeps cost on the target. Reduction lowers the target itself.",
+  "definitions": [
+    {
+      "term": "Cost Control",
+      "meaning": "Regulating actual costs to stay within predetermined standards or budgets, by finding and correcting variances.",
+      "note": "Target is fixed"
+    },
+    {
+      "term": "Cost Reduction",
+      "meaning": "Real and permanent fall in the unit cost of a product or service, without harming its quality or fitness for use.",
+      "note": "Target keeps moving down"
+    }
+  ],
+  "key_points": [
+    "==Cost control== works with standards and budgets already set.",
+    "==Cost reduction== questions the standard and tries to better it.",
+    "Control is over once the target is met; reduction is a !!continuous!! drive.",
+    "!!Quality must not fall!! in cost reduction, or it is not true reduction."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn it row by row",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Basis",
+      "Cost Control",
+      "Cost Reduction"
+    ],
+    "rows": [
+      [
+        "Aim",
+        "Achieve the set target",
+        "Lower the unit cost permanently"
+      ],
+      [
+        "Standard",
+        "Taken as fixed",
+        "Challenged and improved"
+      ],
+      [
+        "Approach",
+        "Compare actual, correct variance",
+        "Search for new, better methods"
+      ],
+      [
+        "Duration",
+        "Ends when target is met",
+        "Continuous, no end point"
+      ],
+      [
+        "Tools",
+        "Standard costing, budgetary control",
+        "Value analysis, work study, Kaizen"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Control guards, reduction improves!",
+    "text": "Control asks 'Did we meet the standard?'; reduction asks 'Can the standard itself be lower?'"
+  },
+  "trick_hook": "think goalkeeper vs coach",
+  "memory_trick": {
+    "mnemonic": "Control = Keeper, Reduction = Coach",
+    "explanation": "Keeper guards the goal already set (target). Coach changes the training to improve the team (lowers the target)."
+  },
+  "steps": [
+    "Is a fixed target given?",
+    "Yes: compare actual and fix variance",
+    "Is a new method or lower cost sought?",
+    "Yes: it is cost reduction",
+    "Check quality is not hurt"
+  ],
+  "exam_tip": "In a 'differentiate' question, write 4-5 points in table form: aim, standard, approach, duration, tools.",
+  "doubt": {
+    "question": "Is standard costing a cost reduction tool?",
+    "answer": "No. It is a cost control tool, as it compares actual with a set standard. Value analysis and work study are reduction tools."
+  },
+  "mistakes_hook": "don't mix the two up",
+  "mistakes": [
+    {
+      "wrong": "Cost reduction means cutting cost even if quality drops",
+      "right": "Cost reduction must be real and permanent, with no loss of quality or fitness for use."
+    },
+    {
+      "wrong": "Cost control and cost reduction are the same thing",
+      "right": "Control works to a fixed standard; reduction aims to lower the standard itself."
+    },
+    {
+      "wrong": "Budgetary control is listed as a cost reduction technique",
+      "right": "Budgetary control and standard costing are cost control tools."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given, so past_papers is empty. Points follow the standard ICMAI cost control vs cost reduction distinction.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given, so past_papers is empty. Points follow the standard ICMAI cost control vs cost reduction distinction.",
+    "Checker 1: Definition 1 and table row 3 (Approach) describe cost control as 'finding and correcting variances'. ICAI/ICMAI material says cost control is a preventive function (it guides costs before they are incurred, keeping them within standards) and cost reduction is a correcting function (it still works when cost control is already efficient). Suggested row 3: 'Preventive: guide actual cost to the standard and investigate variances' vs 'Corrective: search for new, better methods even under efficient control'. You could also add 'Preventive vs corrective function' as a point of difference."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.08,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 12: Management Accounting\nCost Control vs Cost Reduction\n\nIn simple words: Control keeps cost on the target. Reduction lowers the target itself.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept2-261204",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

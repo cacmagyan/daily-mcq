@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-04",
+  "day": 44,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-03T21:26:17+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 2",
+      "paper_name": "Business Laws",
+      "topic": "Indemnity vs Guarantee",
+      "question": "Kiran asks Lata to supply goods on credit to Mohit and says, \"If Mohit does not pay, I will pay you.\" Mohit later fails to pay. What is the nature of Kiran's promise, and what is Kiran's liability?",
+      "options": [
+        "Indemnity; Kiran is liable only if Lata sues Mohit first",
+        "Indemnity; Kiran is liable only for Lata's actual loss",
+        "Guarantee; Kiran is liable as surety for Mohit's default",
+        "Guarantee; Kiran is not liable as Mohit never asked him"
+      ],
+      "correct": "C",
+      "explanation": "There are three parties: Kiran (surety), Lata (creditor) and Mohit (principal debtor). Kiran promises to pay if Mohit defaults, so it is a contract of guarantee. The surety's liability is co-extensive with the debtor's.",
+      "working": [],
+      "why_not": {
+        "B": "Treats it as indemnity; indemnity is two-party and covers loss, not a third person's default.",
+        "D": "A guarantee need not be at the debtor's request; the surety's promise is enough.",
+        "A": "Wrongly calls it indemnity; also a creditor need not sue the debtor first unless contract says so."
+      },
+      "exam_tip": "Count the parties: a promise to answer for a third person's default makes three parties, so it is a guarantee.",
+      "calculation": "",
+      "applicability": "Indian Contract Act, 1872: Sections 124 and 126",
+      "confidence": "high",
+      "reviewer_note": "Surety's liability is immediate unless the contract says otherwise. Debtor's request is not essential for a guarantee.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Surety's liability is immediate unless the contract says otherwise. Debtor's request is not essential for a guarantee."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Indemnity vs Guarantee",
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 44\nPaper 2: Business Laws\nTopic: Indemnity vs Guarantee\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Indian Contract Act, 1872: Sections 124 and 126.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261204",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6A",
+      "paper_name": "Financial Management",
+      "topic": "Dividend Decisions: Gordon's Model",
+      "question": "A firm expects EPS of ₹20 next year. It retains 40% of earnings and earns a constant 15% return on retained funds. Cost of equity is 12%. Using Gordon's model, what is the market price per share?",
+      "options": [
+        "₹200",
+        "₹333.33",
+        "₹400",
+        "₹100"
+      ],
+      "correct": "A",
+      "explanation": "Growth g = retention × return = 40% × 15% = 6%. Next year's dividend = 60% of ₹20 = ₹12. Price = D1 / (ke − g) = 12 / (0.12 − 0.06) = ₹200.",
+      "working": [
+        {
+          "label": "Growth rate g = 0.40 × 15%",
+          "value": "6%"
+        },
+        {
+          "label": "Payout ratio = 1 − 0.40",
+          "value": "60%"
+        },
+        {
+          "label": "D1 = 60% × ₹20",
+          "value": "₹12"
+        },
+        {
+          "label": "ke − g = 12% − 6%",
+          "value": "6%"
+        },
+        {
+          "label": "Price = 12 / 0.06",
+          "value": "₹200"
+        }
+      ],
+      "why_not": {
+        "D": "Ignores growth: divides dividend by ke alone (12/0.12).",
+        "B": "Uses full EPS ₹20 as dividend instead of the dividend after retention.",
+        "C": "Takes growth as payout × return (9%), not retention × return."
+      },
+      "exam_tip": "In Gordon's model, g = b × r (retention × return), but dividend = (1 − b) × EPS.",
+      "calculation": "g = 0.40 * 0.15\nd1 = (1 - 0.40) * 20\nanswer = d1 / (0.12 - g)",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 2,
+      "check_notes": [
+        "Checker: Minor: the wording could say 'expected EPS (E1)' and 'dividend payout 60%' more explicitly, but the intended reading is unambiguous."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 44\nPaper 6A: Financial Management\nTopic: Dividend Decisions: Gordon's Model\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261204",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 4",
+      "paper_name": "Direct Tax Laws and International Taxation",
+      "topic": "Section 79 - Loss on change in shareholding",
+      "question": "X Pvt Ltd (closely held, not an eligible start-up) has FY 2022-23 business loss ₹30 lakh and unabsorbed depreciation ₹10 lakh. Persons holding 60% voting power on 31 March 2023 hold only 40% on 31 March 2026. FY 2025-26 business profit is ₹50 lakh. Total income is:",
+      "options": [
+        "₹40,00,000",
+        "₹10,00,000",
+        "₹50,00,000",
+        "₹20,00,000"
+      ],
+      "correct": "A",
+      "explanation": "Section 79 bars carry forward of the business loss because 51% voting power is not held by the same persons on the last day of both years. Unabsorbed depreciation is outside section 79 and is set off. 50 - 10 = 40 lakh.",
+      "working": [],
+      "why_not": {
+        "B": "Sets off both loss and depreciation; ignores the shareholding test under section 79.",
+        "D": "Sets off the business loss but not depreciation; reverses the treatment of the two items.",
+        "C": "Denies depreciation also; section 79 does not cover unabsorbed depreciation."
+      },
+      "exam_tip": "Section 79 hits only business loss, not unabsorbed depreciation. Test: 51% voting power, same persons, both year-ends.",
+      "calculation": "profit = 5000000\ndepreciation = 1000000\nanswer = profit - depreciation",
+      "applicability": "Income-tax Act, 1961, A.Y. 2026-27 (s. 79, s. 32(2))",
+      "confidence": "high",
+      "reviewer_note": "Assumes no other income and that the 8-year limit has not lapsed (loss of FY 2022-23 is within the period). Ignores any Chapter VI-A deductions.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes no other income and that the 8-year limit has not lapsed (loss of FY 2022-23 is within the period). Ignores any Chapter VI-A deductions.",
+        "Second checker: The question doesn't say that the same persons hold the 60% and the 40%. This is implied by the wording, so it's a minor point.",
+        "Second checker: The question doesn't state that FY 2025-26 is the year the set-off is claimed. This is implied, so it's a minor point."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 44\nPaper 4: Direct Tax Laws and International Taxation\nTopic: Section 79 - Loss on change in shareholding\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Income-tax Act, 1961, A.Y. 2026-27 (s. 79, s. 32(2)).\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261204",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

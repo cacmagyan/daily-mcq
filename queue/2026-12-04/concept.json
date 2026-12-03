@@ -1,0 +1,151 @@
+{
+  "kind": "concept",
+  "course_id": "ca_final",
+  "paper_code": "Paper 5",
+  "paper_name": "Indirect Tax Laws",
+  "author": "Rahul kp",
+  "topic": "Tax Invoice vs Bill of Supply (GST)",
+  "title": "Tax Invoice",
+  "title_highlight": "vs Bill of Supply",
+  "hook": "which bill, when?",
+  "simple_words": "Taxable supply gets a tax invoice. Exempt supply or composition supply gets a bill of supply.",
+  "definitions": [
+    {
+      "term": "Tax Invoice",
+      "meaning": "Document issued by a registered person for a ==taxable supply== of goods or services. It shows the GST charged separately.",
+      "note": "Recipient uses it to claim ITC"
+    },
+    {
+      "term": "Bill of Supply",
+      "meaning": "Document issued for exempt supplies, or by a composition person for his outward supplies. It shows no GST.",
+      "note": "Not a base for ITC"
+    }
+  ],
+  "key_points": [
+    "Tax invoice is for ==taxable supply== by a registered person; GST is shown separately.",
+    "Bill of supply is for exempt supply, and for outward supplies of a composition person.",
+    "!!A composition person issues a bill of supply for outward supplies, never a tax invoice.!!",
+    "Bill of supply carries no tax amount, so the recipient gets no ITC from it."
+  ],
+  "formula_heading": "The Comparison",
+  "formula_hook": "same seller, different paper",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Tax Invoice",
+      "Bill of Supply"
+    ],
+    "rows": [
+      [
+        "Issued for",
+        "Taxable supply",
+        "Exempt / composition supply"
+      ],
+      [
+        "GST shown",
+        "Yes, separately",
+        "No"
+      ],
+      [
+        "Issued by",
+        "Registered person",
+        "Registered person (incl. composition)"
+      ],
+      [
+        "ITC to recipient",
+        "Available if conditions met",
+        "Not available on it"
+      ],
+      [
+        "Tax collected",
+        "Yes",
+        "No"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Taxable = invoice; exempt = bill!",
+    "text": "Taxable supply needs a tax invoice; exempt supply or composition supply needs a bill of supply."
+  },
+  "trick_hook": "tax or no tax?",
+  "memory_trick": {
+    "mnemonic": "Invoice = I charge; Bill = Barred",
+    "explanation": "Invoice: I charge GST on taxable supply. Bill: tax is Barred, as the supply is exempt or made under composition."
+  },
+  "steps": [
+    "Is the supplier registered?",
+    "Is it a taxable supply?",
+    "Is supplier under composition?",
+    "Taxable and normal: tax invoice",
+    "Exempt or composition: bill of supply"
+  ],
+  "exam_tip": "For outward supplies, a composition person issues a bill of supply, never a tax invoice, and cannot collect tax.",
+  "doubt": {
+    "question": "Taxable and exempt goods both sold: which document?",
+    "answer": "Normally a tax invoice for taxable supplies and a bill of supply for exempt ones. For an unregistered recipient, one invoice-cum-bill of supply may be issued (Rule 46A)."
+  },
+  "mistakes_hook": "don't mix the papers",
+  "mistakes": [
+    {
+      "wrong": "Composition person issues a tax invoice with GST",
+      "right": "For outward supplies he issues a bill of supply and collects no tax."
+    },
+    {
+      "wrong": "Bill of supply is for any unregistered person's sales",
+      "right": "An unregistered person issues neither; bill of supply is issued by a registered person."
+    },
+    {
+      "wrong": "Exempt supply needs a tax invoice",
+      "right": "Exempt supply needs a bill of supply, as no tax is charged."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "CGST Act s.31 and CGST Rules, as applicable for next attempt",
+  "confidence": "medium",
+  "reviewer_note": "Verify Rule 46A (invoice-cum-bill of supply) is in force for the attempt. Reverse-charge self-invoice by composition person (s.31(3)(f)) and the below Rs 200 bill-of-supply relaxation were deliberately left out.",
+  "law_sensitive": true,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Verify Rule 46A (invoice-cum-bill of supply) is in force for the attempt. Reverse-charge self-invoice by composition person (s.31(3)(f)) and the below Rs 200 bill-of-supply relaxation were deliberately left out.",
+    "Checker 1: Insight punchline 'Taxable = invoice; exempt = bill!' oversimplifies: a composition person's outward supplies are taxable but still need a bill of supply (Sec 31(3)(c)). Suggested wording: 'Taxable (normal) = invoice; exempt or composition = bill!'",
+    "Checker 1: Table row 5 (Tax collected – Tax Invoice: 'Yes'): this is not true for reverse charge supplies. There the tax invoice must state that tax is payable on reverse charge, and the supplier does not collect GST. Suggested wording: 'Yes (except supplies under reverse charge)'.",
+    "Checker 1: Memory trick 'Bill = Barred': for composition supplies, tax is still paid by the supplier out of his own pocket. Only collecting it from the recipient is barred. Suggested wording: 'tax cannot be collected, as the supply is exempt or made under composition.'"
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 5: Indirect Tax Laws\nTax Invoice vs Bill of Supply (GST)\n\nIn simple words: Taxable supply gets a tax invoice. Exempt supply or composition supply gets a bill of supply.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on CGST Act s.31 and CGST Rules, as applicable for next attempt.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept-261204",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -3,7 +3,7 @@
   "course_id": "cma_inter",
   "topic": "Void vs Voidable Contract",
   "concept_topic": "Void vs Voidable Contract",
-  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 4: board right_on 'Voidable' is not a word of the line",
+  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 15: board lines needs 1-2 lines of at most 14 characters",
   "hold": false,
   "hold_reason": ""
 }

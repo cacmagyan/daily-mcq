@@ -1,0 +1,36 @@
+name: "Z. Probe the Instagram API (read-only)"
+# A read-only GET to the Instagram API with the account's token, for checking what a token can see.
+# The token is never printed (Instagram._redact).
+on:
+  workflow_dispatch:
+    inputs:
+      path: {description: "Path, e.g. 18158608381520691 or me", required: true}
+      fields: {description: "fields=", default: "id"}
+      account: {description: "cacmagyan or decode", default: "cacmagyan"}
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pyyaml
+      - env:
+          T1: ${{ secrets.IG_ACCESS_TOKEN }}
+          T2: ${{ secrets.IG_ACCESS_TOKEN_DECODE }}
+          P: ${{ inputs.path }}
+          F: ${{ inputs.fields }}
+          A: ${{ inputs.account }}
+        run: |
+          python - <<'PY'
+          import os, json
+          from mcq_agent.instagram import Instagram
+          tok = os.environ["T2" if os.environ["A"] == "decode" else "T1"].strip()
+          ig = Instagram(host="graph.instagram.com", version="v26.0", token=tok, user_id="me")
+          try:
+              print(json.dumps(ig._call("GET", os.environ["P"], fields=os.environ["F"]), indent=1)[:3000])
+          except Exception as e:
+              print("ERROR:", e)
+          PY

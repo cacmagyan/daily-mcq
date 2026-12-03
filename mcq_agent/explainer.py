@@ -377,6 +377,16 @@ def story_tidy(cfg: Config | None, script: dict) -> dict:
         lines[-1].update(who="teacher", say=follow_line(cfg) if cfg else FOLLOW_LINE)
         lines[-1].pop("board", None)
     script["lines"] = lines
+    # a board drawing timed to a word the line doesn't say: drop the timing (it then appears at its usual
+    # moment) instead of failing the whole explainer (3 Dec: right_on 'Voidable')
+    from .cartoon_scenes import _words
+    for ln in lines:
+        b = ln.get("board")
+        if isinstance(b, dict):
+            words = _words(str(ln.get("say", "")))
+            for k in ("right_on", "to_on"):
+                if b.get(k) and str(b[k]).lower().strip(".,!?") not in words:
+                    b.pop(k)
     # the hook stamp: Claude sometimes leaves it out or makes it too long; build it from the title
     given = str(script.get("hook_label") or "").strip()
     hook = given or str(script.get("title") or "").strip().upper()

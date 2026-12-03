@@ -1,0 +1,170 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-03",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 2",
+ "paper_name": "Business Laws",
+ "topic": "Indemnity vs Guarantee",
+ "concept_topic": "Indemnity vs Guarantee",
+ "approved": true,
+ "script": {
+  "title": "Indemnity vs Guarantee",
+  "caption_hook": "Indemnity and guarantee sound the same. They are not!",
+  "hook_label": "TWO PROMISES, ONE",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Indemnity-യും guarantee-യും ഒരേ പോലെയാണല്ലോ! ഇവ എങ്ങനെ വേർതിരിച്ചറിയും?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! Indemnity നിങ്ങളുടെ സ്വന്തം loss cover ചെയ്യും. Guarantee വേറൊരാളുടെ default cover ചെയ്യും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Indemnity vs Guarantee",
+     "sub": "Own loss or another's default?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി Ma'am, indemnity-യുടെ ഒരു example പറയാമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഞാൻ നിങ്ങളോട് പറയുന്നു, ഈ work ചെയ്യൂ, ഏത് loss വന്നാലും ഞാൻ cover ചെയ്യാം. ഞാൻ indemnifier. രണ്ട് parties മാത്രം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Indemnity: Sec 124",
+     "lines": [
+      "Indemnifier: promises",
+      "Holder: gets cover",
+      "Two parties"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Guarantee-യിൽ മൂന്നാമത്തെ ആൾ എവിടെ വരും?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Ravi ഒരു bank-ിൽ നിന്ന് ₹50,000 borrow ചെയ്യുന്നു. Ravi അടച്ചില്ലെങ്കിൽ അച്ഛൻ അടയ്ക്കാമെന്ന് promise ചെയ്യുന്നു. മൂന്ന് parties!",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Guarantee: Sec 126",
+     "lines": [
+      "Creditor: the bank",
+      "Debtor: Ravi",
+      "Surety: his father"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോൾ guarantee-ക്ക് മൂന്ന് parties ആണ്. അതാണോ main difference?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Parties എണ്ണി നോക്കൂ! Indemnity-ക്ക് രണ്ട്. Guarantee-ക്ക് മൂന്ന്, കാരണം വേറൊരാളുടെ default ഉണ്ട്. Guarantee!",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Indemnity",
+      "lines": [
+       "Two parties",
+       "Loss is key"
+      ],
+      "icon": "doc",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Guarantee",
+      "lines": [
+       "Three parties",
+       "Default is key"
+      ],
+      "icon": "people",
+      "color": "green"
+     },
+     "right_on": "Guarantee"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓരോ case-ലും liability എപ്പോഴാണ് start ചെയ്യുന്നത്?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Indemnity: loss സംഭവിക്കുമ്പോൾ liability വരും, അത് primary ആണ്. Guarantee: debtor default ചെയ്യുമ്പോൾ വരും, അതുകൊണ്ട് secondary.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Liability starts",
+     "lines": [
+      "Indemnity: on loss",
+      "Guarantee: on default"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Ravi-യെ ആദ്യം പിന്തുടരാതെ bank-ിന് നേരെ അച്ഛന്റെ അടുത്ത് പോകാമോ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "Surety-യുടെ liability debtor-ന്റേതിന് co-extensive ആണ്. അതുകൊണ്ട് default-ന് ശേഷം bank-ിന് അദ്ദേഹത്തോട് claim ചെയ്യാം, contract വേറെ പറയുന്നില്ലെങ്കിൽ.",
+    "shot": "board",
+    "pose": "thumbs"
+   },
+   {
+    "who": "teacher",
+    "say": "Indemnity നിങ്ങളുടെ സ്വന്തം loss, Section 124. Guarantee വേറൊരാളുടെ default, Section 126.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Own loss: 124",
+      "Default: 126"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 85.37,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Indemnity vs Guarantee\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Business Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261203"
+}

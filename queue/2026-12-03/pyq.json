@@ -5,14 +5,210 @@
   "course_id": "ca_foundation",
   "paper_code": "Paper 4",
   "paper_name": "Business Economics: Determination of National Income",
-  "topic_key": "Equilibrium income",
-  "ref": "ca_foundation_eco|M26-75",
+  "topic_key": "Average propensity to save",
+  "ref": "ca_foundation_eco|J25-46",
   "tried": [
+    "ca_foundation_eco|J25-46",
     "ca_foundation_eco|J25-75",
     "ca_foundation_eco|J26-26",
     "ca_foundation_eco|M26-19",
     "ca_foundation_eco|M26-75",
     "ca_foundation_eco|S24-14"
   ],
-  "error": "Claude Code didn't return a usable answer: success: You've hit your weekly limit · resets 12am (UTC)"
+  "topic": "Average propensity to save",
+  "script": {
+    "theme": "teal",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION JANUARY 2025 · ECO"
+    },
+    "header": "CA Foundation January 2025 · Paper 4 · ECO",
+    "question": "Calculate the **average propensity to save** when C = 300 and **Y = 1,200**.",
+    "options": [
+      "0.25",
+      "0.50",
+      "0.75",
+      "0.80"
+    ],
+    "answer": 2,
+    "scene": {
+      "type": "bars",
+      "max": 1200,
+      "bars": [
+        {
+          "label": "Income Y",
+          "segments": [
+            {
+              "v": 300.0,
+              "label": "C 300"
+            },
+            {
+              "v": 900.0,
+              "label": "S ?"
+            }
+          ]
+        }
+      ],
+      "note": "APS = S ÷ Y"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation January 2025 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "January 2025",
+          "sub": "Paper 4 · Business Economics"
+        }
+      },
+      {
+        "say": "Consumption C is ₹300. Income Y is ₹1,200. Find the average propensity to save, that is APS.",
+        "card": {
+          "kind": "hook",
+          "small": "National income",
+          "big": "C = 300, Y = 1,200"
+        }
+      },
+      {
+        "say": "Quick working: 300 divided by 1,200 is 0.25. So the answer is 0.25. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "300 ÷ 1,200 = 0.25?"
+        }
+      },
+      {
+        "say": "Wrong. 0.25 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION JANUARY 2025 · ECO",
+          "big": "0.25 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 0.75. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "0.75"
+        }
+      },
+      {
+        "say": "Step one. That is not saving. 300 over 1,200 is consumption over income. It is APC, not APS.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Spot the mistake",
+          "rows": [
+            "300 ÷ 1,200 = C ÷ Y",
+            "That is **APC**, not APS"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1200,
+          "bars": [
+            {
+              "label": "Income Y",
+              "segments": [
+                {
+                  "v": 300.0,
+                  "label": "C 300"
+                },
+                {
+                  "v": 900.0,
+                  "label": "S 900"
+                }
+              ]
+            }
+          ],
+          "note": "Y = C + S"
+        }
+      },
+      {
+        "say": "Step two. Saving is income minus consumption. So 1,200 minus 300 gives ₹900 saved.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Find saving first",
+          "rows": [
+            "S = Y − C",
+            "S = 1,200 − 300 = **900**"
+          ]
+        }
+      },
+      {
+        "say": "Step three. APS is saving divided by income. 900 divided by 1,200 is 0.75.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Divide by income",
+          "rows": [
+            "APS = S ÷ Y",
+            "900 ÷ 1,200 = **0.75**"
+          ]
+        }
+      },
+      {
+        "say": "Step four. Check it. APC plus APS must equal 1. 0.25 plus 0.75 is 1.",
+        "card": {
+          "kind": "step",
+          "title": "Step 4 · Quick check",
+          "rows": [
+            "APC + APS = 1",
+            "0.25 + 0.75 = 1"
+          ]
+        }
+      },
+      {
+        "say": "The shortcut. Use APS equals 1 minus APC. APC is 0.25, so APS is 0.75.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "APS = 1 − APC",
+            "= 1 − 0.25 = **0.75**"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. Now try this. C is ₹600 and Y is ₹800. Find the APS and tell us in the comments.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "APC = 600 ÷ 800 = 0.75",
+            "APS = 1 − 0.75"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "APC = 600 ÷ 800 = 0.75",
+            "APS = 1 − 0.75"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "ECO TRAP",
+    "series_no": 3
+  },
+  "correct": "C",
+  "trap": "0.25",
+  "your_turn_answer": "0.25",
+  "asked_in": "January 2025",
+  "check_notes": [
+    "The opening line says the question came in the CA Foundation January 2025 exam. Nothing in the script supports this and I couldn't verify it, so it should be checked or reworded (for example, 'a commonly asked type of question').",
+    "The 'Your turn' and 'Comment your answer' cards show APC = 600 ÷ 800 = 0.75 and APS = 1 − 0.75 while asking viewers to work out the APS. That gives away most of the answer."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 78.2,
+  "thumb_ms": 22117,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "C = 300, Y = 1,200… so 0.25? That's the trap. 🪤\n\nCalculate the average propensity to save when C = 300 and Y = 1,200.\n\n(a) 0.25\n(b) 0.50\n(c) 0.75\n(d) 0.80\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation January 2025 · Paper 4 (ICAI's official answer key).\nSave 🔖 it for your Business Economics revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #BusinessEconomics #CAStudents #ICAI #Economics\n\nref pyq-261203",
+  "note": "pyq_note.pdf"
 }

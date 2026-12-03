@@ -1,0 +1,194 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-03",
+ "ref": "ca_foundation_eco|J25-46",
+ "topic": "Average propensity to save",
+ "subject": "eco",
+ "asked_in": "January 2025",
+ "approved": true,
+ "caption_ml": "C = 300, Y = 1,200… അപ്പോൾ 0.25 അല്ലേ? അതാണ് trap. 🪤\n\nC = 300, Y = 1,200 ആയാൽ average propensity to save കണ്ടുപിടിക്കൂ.\n\n(a) 0.25\n(b) 0.50\n(c) 0.75\n(d) 0.80\n\nനിങ്ങളും trap-ൽ വീണോ? Comments-ൽ പറയൂ 👇\nCA Foundation January 2025 · Paper 4-ൽ ചോദിച്ചത് (ICAI-യുടെ official answer key).\nBusiness Economics revision-നായി Save 🔖 ചെയ്യൂ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളുടെ answer comment ചെയ്യൂ!",
+ "script": {
+  "theme": "teal",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION JANUARY 2025 · ECO"
+  },
+  "header": "CA Foundation January 2025 · Paper 4 · ECO",
+  "question": "Calculate the **average propensity to save** when C = 300 and **Y = 1,200**.",
+  "options": [
+   "0.25",
+   "0.50",
+   "0.75",
+   "0.80"
+  ],
+  "answer": 2,
+  "scene": {
+   "type": "bars",
+   "max": 1200,
+   "bars": [
+    {
+     "label": "Income Y",
+     "segments": [
+      {
+       "v": 300.0,
+       "label": "C 300"
+      },
+      {
+       "v": 900.0,
+       "label": "S ?"
+      }
+     ]
+    }
+   ],
+   "note": "APS = S ÷ Y"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation January 2025 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "January 2025",
+     "sub": "Paper 4 · Business Economics"
+    }
+   },
+   {
+    "say": "Consumption C ₹300. Income Y ₹1,200. Average propensity to save, അതായത് APS, കണ്ടുപിടിക്കൂ.",
+    "card": {
+     "kind": "hook",
+     "small": "National income",
+     "big": "C = 300, Y = 1,200"
+    }
+   },
+   {
+    "say": "Quick working: 300 divided by 1,200 is 0.25. അപ്പോൾ answer 0.25. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "So...",
+     "big": "300 ÷ 1,200 = 0.25?"
+    }
+   },
+   {
+    "say": "Wrong! 0.25 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION JANUARY 2025 · ECO",
+     "big": "0.25 ×",
+     "sub": "that is the trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer 0.75 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "The right answer",
+     "big": "0.75"
+    }
+   },
+   {
+    "say": "Step one. ഇത് saving അല്ല. 300 over 1,200 എന്നത് consumption over income ആണ്. അത് APC ആണ്, APS അല്ല.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Spot the mistake",
+     "rows": [
+      "300 ÷ 1,200 = C ÷ Y",
+      "That is **APC**, not APS"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 1200,
+     "bars": [
+      {
+       "label": "Income Y",
+       "segments": [
+        {
+         "v": 300.0,
+         "label": "C 300"
+        },
+        {
+         "v": 900.0,
+         "label": "S 900"
+        }
+       ]
+      }
+     ],
+     "note": "Y = C + S"
+    }
+   },
+   {
+    "say": "Step two. Saving എന്നാൽ income minus consumption. അപ്പോൾ 1,200 minus 300, ₹900 saved.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Find saving first",
+     "rows": [
+      "S = Y − C",
+      "S = 1,200 − 300 = **900**"
+     ]
+    }
+   },
+   {
+    "say": "Step three. APS എന്നാൽ saving divided by income. 900 divided by 1,200 is 0.75.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Divide by income",
+     "rows": [
+      "APS = S ÷ Y",
+      "900 ÷ 1,200 = **0.75**"
+     ]
+    }
+   },
+   {
+    "say": "Step four. Check ചെയ്യൂ. APC plus APS equals 1 ആകണം. 0.25 plus 0.75 is 1.",
+    "card": {
+     "kind": "step",
+     "title": "Step 4 · Quick check",
+     "rows": [
+      "APC + APS = 1",
+      "0.25 + 0.75 = 1"
+     ]
+    }
+   },
+   {
+    "say": "Shortcut. APS equals 1 minus APC. APC 0.25 ആണ്, so APS 0.75.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "APS = 1 − APC",
+      "= 1 − 0.25 = **0.75**"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. ഇത് try ചെയ്യൂ. C ₹600, Y ₹800. APS കണ്ടുപിടിച്ച് comments-ൽ പറയൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "APC = 600 ÷ 800 = 0.75",
+      "APS = 1 − 0.75"
+     ]
+    }
+   },
+   {
+    "say": "നിങ്ങളുടെ answer comment ചെയ്യൂ. ദിവസവും ഒരു പുതിയ trap-നായി Follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "APC = 600 ÷ 800 = 0.75",
+      "APS = 1 − 0.75"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "ECO TRAP",
+  "series_no": 5,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 80.7,
+ "thumb_ms": 23537,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "C = 300, Y = 1,200… അപ്പോൾ 0.25 അല്ലേ? അതാണ് trap. 🪤\n\nC = 300, Y = 1,200 ആയാൽ average propensity to save കണ്ടുപിടിക്കൂ.\n\n(a) 0.25\n(b) 0.50\n(c) 0.75\n(d) 0.80\n\nനിങ്ങളും trap-ൽ വീണോ? Comments-ൽ പറയൂ 👇\nCA Foundation January 2025 · Paper 4-ൽ ചോദിച്ചത് (ICAI-യുടെ official answer key).\nBusiness Economics revision-നായി Save 🔖 ചെയ്യൂ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളുടെ answer comment ചെയ്യൂ!\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261203"
+}

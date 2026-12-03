@@ -97,7 +97,8 @@ jobs:
             NEED=reel
           elif [ "$INPUT_EXPLAINER" = "true" ]; then
             [[ "$INPUT_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::Explainer only needs the date, e.g. 2026-10-30"; exit 1; }
-            NEED=explainer,explainer2
+            # only the explainers that are missing or failed (a posted one is never made again)
+            NEED=$(python -c "import json,pathlib; d=pathlib.Path('queue/$INPUT_DATE'); print(','.join(k for k in ('explainer','explainer2') if not (d/f'{k}.json').exists() or not json.loads((d/f'{k}.json').read_text()).get('video')) or 'explainer,explainer2')")
           else
             NEED=all
           fi

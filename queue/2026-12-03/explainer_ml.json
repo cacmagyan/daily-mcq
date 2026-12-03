@@ -1,0 +1,179 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-03",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 5",
+ "paper_name": "Business Laws and Ethics",
+ "topic": "Void vs Voidable Contract",
+ "concept_topic": "Void vs Voidable Contract",
+ "approved": true,
+ "script": {
+  "title": "Void vs Voidable Contract",
+  "caption_hook": "A valid contract that can still be cancelled? Void vs voidable, explained.",
+  "hook_label": "VALID BUT CANCELLABLE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "ഒരു നിമിഷം, valid contract ആണെങ്കിലും പിന്നീട് cancel ചെയ്യാൻ പറ്റുമോ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! Void-ഉം voidable-ഉം തമ്മിലുള്ള വ്യത്യാസം contract-ന് legal force ഉണ്ടോ എന്നതും, ആർക്ക് rescind ചെയ്യാം എന്നതുമാണ്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Void vs Voidable",
+     "sub": "force and who rescinds"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Void agreement എന്നാൽ എന്താണ് Ma'am?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Void-ന് തുടക്കം മുതലേ legal force ഇല്ല, ഒരു minor-ന്റെ agreement പോലെ. Voidable ആണെങ്കിൽ victim cancel ചെയ്യുന്നത് വരെ valid ആണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Void",
+      "lines": [
+       "No legal force",
+       "Minor's deal"
+      ],
+      "icon": "cross",
+      "color": "red"
+     },
+     "right": {
+      "title": "Voidable",
+      "lines": [
+       "Valid till",
+       "rescinded"
+      ],
+      "icon": "check",
+      "color": "green"
+     },
+     "right_on": "Voidable"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Voidable ആയത് ആർക്കാ cancel ചെയ്യാൻ പറ്റുക?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Victim-ന് മാത്രം, അതായത് free consent ഇല്ലാതിരുന്ന ആൾക്ക്: coercion, undue influence, fraud അല്ലെങ്കിൽ misrepresentation.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Consent not free",
+     "lines": [
+      "Coercion",
+      "Undue influence",
+      "Fraud",
+      "Misrepresentation"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ചതിച്ച ആൾക്ക് cancel ചെയ്യാൻ പറ്റുമോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇല്ല, അവൻ bound ആയി തന്നെ നിൽക്കും. ഉദാഹരണത്തിന് Ravi fraud ഉപയോഗിച്ച് Meena-യുടെ phone വാങ്ങി. Meena-യ്ക്ക് മാത്രമേ rescind ചെയ്യാൻ പറ്റൂ.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "Ravi",
+     "from_note": "used fraud",
+     "to": "Meena",
+     "to_note": "can rescind",
+     "label": "phone deal"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അതിന് മുൻപ് Ravi ആ phone വേറെ ആൾക്ക് വിറ്റാലോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "Meena rescind ചെയ്യുന്നതിന് മുൻപ് Ravi resell ചെയ്താൽ, good faith-ൽ, notice ഇല്ലാതെ വാങ്ങിയ third party-ക്ക് good title കിട്ടും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Ravi resells first",
+     "lines": [
+      "Buyer in good faith",
+      "No notice of fraud",
+      "Gets good title",
+      "Sale of Goods Act, s.29"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Contract void ആയിരുന്നെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോൾ title ഒരിക്കലും pass ആകില്ല, good faith ഉള്ള buyer-ക്ക് പോലും.",
+    "shot": "board",
+    "pose": "think"
+   },
+   {
+    "who": "boy",
+    "say": "മനസ്സിലായി. Victim തീരുമാനിക്കുന്നത് വരെ voidable ജീവനോടെ ഇരിക്കും.",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "Void is dead; voidable is alive. തീരുമാനിക്കുന്നത് victim മാത്രം.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Void is dead",
+      "Voidable lives"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 77.58,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Void vs Voidable Contract\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 5: Business Laws and Ethics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261203"
+}

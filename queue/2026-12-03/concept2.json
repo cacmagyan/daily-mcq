@@ -1,0 +1,150 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Indemnity vs Guarantee",
+  "title": "Indemnity",
+  "title_highlight": "vs Guarantee",
+  "hook": "two promises, one big mix-up!",
+  "simple_words": "Indemnity covers your loss. Guarantee covers someone else's default.",
+  "definitions": [
+    {
+      "term": "Contract of Indemnity",
+      "meaning": "A contract where one party promises to save the other from loss caused by the promisor's own conduct or by any other person's conduct.",
+      "note": "Two parties: indemnifier and indemnity-holder"
+    },
+    {
+      "term": "Contract of Guarantee",
+      "meaning": "A contract to perform the promise or discharge the liability of a third person if he defaults.",
+      "note": "Three parties: creditor, principal debtor, surety"
+    }
+  ],
+  "key_points": [
+    "Indemnity is defined in ==Section 124==; guarantee in ==Section 126== of the Indian Contract Act, 1872.",
+    "Indemnity: the loss is the main concern; guarantee: a third person's default is the main concern.",
+    "The surety's liability is generally ==co-extensive== with the principal debtor's, unless the contract says otherwise.",
+    "!!Count the parties first!! Two parties means indemnity; three means guarantee."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "compare point by point",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Indemnity",
+      "Guarantee"
+    ],
+    "rows": [
+      [
+        "Parties",
+        "Two",
+        "Three"
+      ],
+      [
+        "Number of contracts",
+        "One",
+        "Three (one is implied)"
+      ],
+      [
+        "Liability arises",
+        "On a loss happening",
+        "On default by principal debtor"
+      ],
+      [
+        "Liability of promisor",
+        "Primary, independent",
+        "Secondary, depends on debtor's default"
+      ],
+      [
+        "Purpose",
+        "To make good a loss",
+        "To give security to creditor"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Own loss or another's default?",
+    "text": "Indemnity protects against loss; guarantee backs a third person's promise to the creditor."
+  },
+  "trick_hook": "Count heads, then decide!",
+  "memory_trick": {
+    "mnemonic": "I-N-D = Two; G = Group of 3",
+    "explanation": "Indemnity is you and me (2 parties). Guarantee is a group: Creditor, Debtor, Surety (3 parties)."
+  },
+  "steps": [
+    "Count the parties in the facts",
+    "Is a third person's debt involved?",
+    "Check who is liable first",
+    "Name the section and conclude"
+  ],
+  "exam_tip": "In case studies, write the parties' names (indemnifier, surety, principal debtor) and cite Section 124 or 126 for full marks.",
+  "doubt": {
+    "question": "Is the surety liable before the creditor asks the debtor?",
+    "answer": "Yes. The surety's liability is co-extensive with the debtor's, so the creditor can proceed against the surety directly after default, unless the contract provides otherwise."
+  },
+  "mistakes_hook": "Avoid these slips!",
+  "mistakes": [
+    {
+      "wrong": "Guarantee has only two parties, like indemnity",
+      "right": "Guarantee has three parties: creditor, principal debtor and surety."
+    },
+    {
+      "wrong": "Indemnifier's liability depends on a third person's default",
+      "right": "The indemnifier's liability arises on the loss itself; it is primary and independent."
+    },
+    {
+      "wrong": "Guarantee has only one contract",
+      "right": "Guarantee involves three contracts, though the one between surety and debtor is implied."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Contract Act, 1872: Sections 124 and 126",
+  "confidence": "high",
+  "reviewer_note": "Verify that the section numbers 124 and 126 are acceptable; the content follows the standard definitions. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Switched to a new concept because the first one couldn't be verified",
+    "Writer: Verify that the section numbers 124 and 126 are acceptable; the content follows the standard definitions. No past-paper list was given.",
+    "Checker 1: Key point 4: punctuation is missing between the two sentences. It should read: 'Count the parties first. Two parties means indemnity; three means guarantee.'",
+    "Checker 1: Memory trick 'I-N-D = Two; G = Group of 3': the letters I-N-D do not connect to the number two, so the trick is unclear. It isn't false, but rewording would help, e.g. 'Indemnity = I and you (2); Guarantee = Group of 3 (Creditor, Debtor, Surety)'."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.26,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 2: Business Laws\nIndemnity vs Guarantee\n\nIn simple words: Indemnity covers your loss. Guarantee covers someone else's default.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Contract Act, 1872: Sections 124 and 126.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept2-261203",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

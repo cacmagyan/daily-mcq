@@ -1,0 +1,149 @@
+{
+  "kind": "concept",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 5",
+  "paper_name": "Business Laws and Ethics",
+  "author": "Ranjith Shivahari",
+  "topic": "Void vs Voidable Contract",
+  "title": "Void vs",
+  "title_highlight": "Voidable Contract",
+  "hook": "who holds the cancel button?",
+  "simple_words": "Void has no legal force at all. Voidable is valid until the cheated party cancels it.",
+  "definitions": [
+    {
+      "term": "Void agreement / contract",
+      "meaning": "An agreement not enforceable by law (s.2(g)). A contract that stops being enforceable becomes void (s.2(j)).",
+      "note": "No one can enforce it"
+    },
+    {
+      "term": "Voidable contract",
+      "meaning": "An agreement enforceable by law at the option of one party or more, but not at the option of the other or others (s.2(i)).",
+      "note": "Only the victim can cancel"
+    }
+  ],
+  "key_points": [
+    "A ==void== agreement has no legal effect from the start, like a minor's agreement.",
+    "A ==voidable== contract is valid until the aggrieved party rescinds it.",
+    "Voidable arises when consent is not free: coercion, undue influence, fraud, misrepresentation.",
+    "!!The wrongdoer cannot cancel!! a voidable contract; only the aggrieved party can."
+  ],
+  "formula_heading": "Void vs Voidable Table",
+  "formula_hook": "compare point by point",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Void",
+      "Voidable"
+    ],
+    "rows": [
+      [
+        "Legal effect",
+        "Not enforceable",
+        "Valid till rescinded"
+      ],
+      [
+        "Usual cause",
+        "Unlawful object, minor party",
+        "Consent not free"
+      ],
+      [
+        "Who can cancel",
+        "No need; no effect",
+        "Aggrieved party only"
+      ],
+      [
+        "Third party in good faith",
+        "No title passes",
+        "Good title if before rescission"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Void is dead; voidable is alive!",
+    "text": "A voidable contract lives until the victim ends it; a void one never had legal life."
+  },
+  "trick_hook": "Who holds the remote?",
+  "memory_trick": {
+    "mnemonic": "Voidable: Victim decides",
+    "explanation": "Voidable contracts have a victim of bad consent, and only that victim can choose to cancel or keep the contract. Void has no one to choose."
+  },
+  "steps": [
+    "Check: is the contract enforceable?",
+    "Not enforceable at all: void",
+    "Enforceable but consent not free?",
+    "Then voidable; victim may rescind",
+    "Check third party in good faith"
+  ],
+  "exam_tip": "In MCQs, fraud, coercion, undue influence or misrepresentation usually means voidable. Unlawful object or minor means void.",
+  "doubt": {
+    "question": "Can the party who used fraud cancel the contract?",
+    "answer": "No. Only the party whose consent was not free can rescind. The other party stays bound until the victim decides."
+  },
+  "mistakes_hook": "Don't mix up the two!",
+  "mistakes": [
+    {
+      "wrong": "A contract induced by fraud is void.",
+      "right": "It is voidable at the option of the party whose consent was caused by fraud."
+    },
+    {
+      "wrong": "Either party can cancel a voidable contract.",
+      "right": "Only the aggrieved party can rescind it."
+    },
+    {
+      "wrong": "A voidable contract is invalid from the start.",
+      "right": "It stays valid and binding until the aggrieved party rescinds it."
+    },
+    {
+      "wrong": "A void agreement can be ratified later to make it valid.",
+      "right": "A void agreement cannot be made valid by ratification; the parties need to make a fresh valid contract."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Contract Act, 1872: ss. 2(g), 2(i), 2(j), 19, 19A",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given. Please confirm the third-party row (good title before rescission, bona fide purchaser) is acceptable for Inter level.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given. Please confirm the third-party row (good title before rescission, bona fide purchaser) is acceptable for Inter level.",
+    "Checker 1: Insight text ('a void one never had legal life') and table row 3 ('No need; no effect') are worded only for agreements that are void from the start (void ab initio). Definition 1 also covers a contract that becomes void under s.2(j), for example through supervening impossibility under s.56, and such a contract was valid and enforceable until then. Suggested wording: 'A void agreement never had legal life; a contract that becomes void loses its enforceability from that point.'",
+    "Checker 1: Steps 1–3 should be worded more precisely. Step 1 asks 'is the contract enforceable?', but a voidable contract is also enforceable until it is rescinded. Suggested wording: 'Step 1: Is the agreement enforceable by either party at all? If not, it is void. Step 3: If it is enforceable but one party's consent was caused by coercion, undue influence, fraud or misrepresentation, it is voidable at that party's option (ss.19, 19A).'"
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 5: Business Laws and Ethics\nVoid vs Voidable Contract\n\nIn simple words: Void has no legal force at all. Voidable is valid until the cheated party cancels it.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Contract Act, 1872: ss. 2(g), 2(i), 2(j), 19, 19A.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept-261203",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

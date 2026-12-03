@@ -1,0 +1,179 @@
+{
+  "kind": "explainer2",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "topic": "Indemnity vs Guarantee",
+  "concept_topic": "Indemnity vs Guarantee",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 73.03,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Indemnity vs Guarantee",
+    "caption_hook": "Indemnity and guarantee sound the same. They are not!",
+    "hook_label": "TWO PROMISES, ONE",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Indemnity and guarantee sound identical! How do I tell them apart?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Great question! Indemnity covers your own loss. Guarantee covers someone else's default.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Indemnity vs Guarantee",
+          "sub": "Own loss or another's default?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Okay, what's an example of indemnity?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "I tell you, do this work, and I'll cover any loss. I'm the indemnifier. Two parties only.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Indemnity: Sec 124",
+          "lines": [
+            "Indemnifier: promises",
+            "Holder: gets cover",
+            "Two parties"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And guarantee? Where does the third person come in?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Ravi borrows ₹50,000 from a bank. His father promises to pay if Ravi doesn't. Three parties!",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Guarantee: Sec 126",
+          "lines": [
+            "Creditor: the bank",
+            "Debtor: Ravi",
+            "Surety: his father"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So guarantee has three parties. Is that the main difference?",
+        "shot": "close",
+        "pose": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Count the parties! Indemnity has two. Guarantee has three, because someone else's default is involved.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Indemnity",
+            "lines": [
+              "Two parties",
+              "Loss is key"
+            ],
+            "icon": "doc",
+            "color": "blue"
+          },
+          "right": {
+            "title": "Guarantee",
+            "lines": [
+              "Three parties",
+              "Default is key"
+            ],
+            "icon": "people",
+            "color": "green"
+          },
+          "right_on": "Guarantee"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "When does the liability start in each case?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Indemnity: liability arises when loss happens, and it's primary. Guarantee: it arises when the debtor defaults, so it's secondary.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Liability starts",
+          "lines": [
+            "Indemnity: on loss",
+            "Guarantee: on default"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Can the bank go straight to the father, without chasing Ravi first?",
+        "shot": "close",
+        "pose": "shocked"
+      },
+      {
+        "who": "teacher",
+        "say": "Surety's liability is co-extensive with the debtor's, so after default the bank can claim from him, unless contract says otherwise.",
+        "shot": "board",
+        "pose": "thumbs"
+      },
+      {
+        "who": "teacher",
+        "say": "Indemnity is your own loss, Section 124. Guarantee is another's default, Section 126.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Own loss: 124",
+            "Default: 126"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Versus right_on 'Guarantee' appears in the teacher line. Word count about 170. Co-extensive liability stated per Section 128, with the \"unless contract provides otherwise\" caveat.",
+    "Checker: Hook stamp 'TWO PROMISES, ONE' is incomplete/truncated and conveys no clear claim; complete it, e.g. 'INDEMNITY VS GUARANTEE: COUNT THE PARTIES'."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Versus right_on 'Guarantee' appears in the teacher line. Word count about 170. Co-extensive liability stated per Section 128, with the \"unless contract provides otherwise\" caveat.",
+  "caption": "🎬 🟩 CA Foundation · Indemnity vs Guarantee\n\nIndemnity and guarantee sound the same. They are not!\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 2: Business Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAFoundation #ICAI #CAStudents #CAExams\n\nref explainer2-261203",
+  "hold": false,
+  "hold_reason": ""
+}

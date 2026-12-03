@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-03",
+  "day": 43,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-03T12:50:05+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Bills of Exchange - Renewal",
+      "question": "Rao's 3-month bill of ₹1,00,000 on Sen was renewed on the due date. Sen paid 20% of the bill in cash and accepted a new 3-month bill for the balance plus interest at 12% p.a. on the balance only. What is the amount of the new bill?",
+      "options": [
+        "₹82,400",
+        "₹1,02,400",
+        "₹83,000",
+        "₹80,000"
+      ],
+      "correct": "A",
+      "explanation": "Cash paid is ₹20,000, so the balance is ₹80,000. Interest for 3 months at 12% p.a. on ₹80,000 is ₹2,400. The new bill is the balance plus interest, ₹82,400.",
+      "working": [
+        {
+          "label": "Cash paid (20% of 1,00,000)",
+          "value": "₹20,000"
+        },
+        {
+          "label": "Balance of old bill",
+          "value": "₹80,000"
+        },
+        {
+          "label": "Interest 80,000 x 12% x 3/12",
+          "value": "₹2,400"
+        },
+        {
+          "label": "New bill = balance + interest",
+          "value": "₹82,400"
+        }
+      ],
+      "why_not": {
+        "D": "Ignores the interest on the balance, so the new bill is understated.",
+        "C": "Charges interest on the full ₹1,00,000 instead of on the balance only.",
+        "B": "Does not deduct the cash paid and adds interest on the balance."
+      },
+      "exam_tip": "On renewal: new bill = old bill - cash paid + interest. Check which amount the interest is charged on.",
+      "calculation": "cash = 100000*20/100\nbalance = 100000 - cash\ninterest = balance*12/100*3/12\nanswer = balance + interest",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Interest period (3 months, the new bill's term) is only implied by 'new 3-month bill'; stating it explicitly would be clearer.",
+        "Checker: Option B is a distractor (balance not reduced by cash paid), which is fine."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 43\nPaper 2A: Financial Accounting-2\nTopic: Bills of Exchange - Renewal\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261203",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 11",
+      "paper_name": "Financial Management and Business Data Analytics",
+      "topic": "Dividend Decision: Walter's Model",
+      "question": "Under Walter's model, a firm has EPS ₹10 and DPS ₹4. Return on investment (r) is 15% and cost of equity (Ke) is 10%. All assumptions of the model hold. What is the market price per share?",
+      "options": [
+        "₹100",
+        "₹130",
+        "₹40",
+        "₹80"
+      ],
+      "correct": "B",
+      "explanation": "Walter: P = [D + (r/Ke)(E − D)] / Ke. Retained earnings ₹6 earn 15% against Ke of 10%, so they are weighted 1.5 times. P = (4 + 9)/0.10 = ₹130.",
+      "working": [
+        {
+          "label": "Retained earnings (E − D)",
+          "value": "₹6"
+        },
+        {
+          "label": "r / Ke",
+          "value": "1.5"
+        },
+        {
+          "label": "(r/Ke) × (E − D)",
+          "value": "₹9"
+        },
+        {
+          "label": "D + above",
+          "value": "₹13"
+        },
+        {
+          "label": "P = 13 / 0.10",
+          "value": "₹130"
+        }
+      ],
+      "why_not": {
+        "A": "Ignored r/Ke and added retained earnings at face value: (4+6)/0.10.",
+        "D": "Inverted the ratio to Ke/r (0.667): (4+4)/0.10.",
+        "C": "Capitalised only the dividend: 4/0.10, ignoring the value of retained earnings."
+      },
+      "exam_tip": "Walter: when r > Ke, lower payout raises price. Always weight retention by r/Ke, not 1.",
+      "calculation": "D = 4\nE = 10\nr = 0.15\nke = 0.10\nanswer = round((D + (r/ke)*(E-D))/ke)",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 43\nPaper 11: Financial Management and Business Data Analytics\nTopic: Dividend Decision: Walter's Model\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261203",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 18",
+      "paper_name": "Corporate Financial Reporting",
+      "topic": "Ind AS 37 - Provisions and Contingencies",
+      "question": "Under Ind AS 37, at 31 March 2026 a company faces three matters: (P) a customer's damages claim, lawyers say outflow is probable; (Q) a supplier's claim, outflow only possible; (R) a company's own claim, inflow virtually certain. Correct treatment?",
+      "options": [
+        "P provision; Q disclose as contingent liability; R recognise as asset",
+        "P disclose as contingent liability; Q provision; R disclose only",
+        "P provision; Q no disclosure; R recognise as asset",
+        "P provision; Q provision; R disclose as contingent asset"
+      ],
+      "correct": "A",
+      "explanation": "Probable outflow with reliable estimate needs a provision. Possible outflow is a contingent liability, only disclosed. When inflow is virtually certain, the asset is not contingent and is recognised.",
+      "working": [],
+      "why_not": {
+        "B": "Reverses the treatment: probable outflow is provided, possible outflow is only disclosed.",
+        "D": "Provides for a merely possible outflow; also treats a virtually certain inflow as contingent.",
+        "C": "Possible outflow is not ignored; it is disclosed unless the chance of outflow is remote."
+      },
+      "exam_tip": "Probable: provide. Possible: disclose. Remote: ignore. Inflow virtually certain: it is an asset, not contingent.",
+      "calculation": "",
+      "applicability": "Ind AS 37",
+      "confidence": "high",
+      "reviewer_note": "Assumes a reliable estimate exists for P.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes a reliable estimate exists for P.",
+        "Checker: P does not state that a reliable estimate can be made, which Ind AS 37 requires for a provision (implied only).",
+        "Checker: Option A is the only one that fits; distractors are clearly wrong, so the item is easy.",
+        "Checker: R wording 'a company's own claim' is slightly vague; 'the company's own claim against a third party' would be clearer."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Provision vs Contingent Liability (Ind AS 37)",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 43\nPaper 18: Corporate Financial Reporting\nTopic: Ind AS 37 - Provisions and Contingencies\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Ind AS 37.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261203",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

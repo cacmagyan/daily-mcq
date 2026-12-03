@@ -1,9 +1,189 @@
 {
   "kind": "explainer",
   "course_id": "cma_inter",
+  "paper_code": "Paper 5",
+  "paper_name": "Business Laws and Ethics",
   "topic": "Void vs Voidable Contract",
   "concept_topic": "Void vs Voidable Contract",
-  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 15: board lines needs 1-2 lines of at most 14 characters",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 61.45,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Void vs Voidable Contract",
+    "caption_hook": "A valid contract that can still be cancelled? Void vs voidable, explained.",
+    "hook_label": "VALID BUT CANCELLABLE?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Wait, a valid contract can still be cancelled later?",
+        "shot": "close",
+        "pose": "shocked"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes! Void and voidable differ in whether the contract has legal force, and who can rescind it.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Void vs Voidable",
+          "sub": "force and who rescinds"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "What exactly is a void agreement, Ma'am?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Void has no legal force from the start, like a minor's agreement. Voidable is valid until the victim cancels it.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Void",
+            "lines": [
+              "No legal force",
+              "Minor's deal"
+            ],
+            "icon": "cross",
+            "color": "red"
+          },
+          "right": {
+            "title": "Voidable",
+            "lines": [
+              "Valid till",
+              "rescinded"
+            ],
+            "icon": "check",
+            "color": "green"
+          },
+          "right_on": "Voidable"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Who can cancel a voidable one?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Only the victim, whose consent wasn't free: coercion, undue influence, fraud or misrepresentation.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Consent not free",
+          "lines": [
+            "Coercion",
+            "Undue influence",
+            "Fraud",
+            "Misrepresentation"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Can the person who cheated cancel it?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "No, he stays bound. Say Ravi uses fraud to get Meena's phone. Only Meena can rescind.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "flow",
+          "from": "Ravi",
+          "from_note": "used fraud",
+          "to": "Meena",
+          "to_note": "can rescind",
+          "label": "phone deal",
+          "to_on": "Meena"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "What if Ravi sells the phone onward first?",
+        "shot": "close",
+        "pose": "worried"
+      },
+      {
+        "who": "teacher",
+        "say": "If Ravi resells before Meena rescinds, a third party buying in good faith, without notice, gets good title.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Ravi resells first",
+          "lines": [
+            "Buyer in good faith",
+            "No notice of fraud",
+            "Gets good title",
+            "Sale of Goods Act, s.29"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And if the contract was void instead?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Then no title passes, even to a good faith buyer.",
+        "shot": "board",
+        "pose": "think"
+      },
+      {
+        "who": "boy",
+        "say": "Got it. Voidable stays alive until the victim decides.",
+        "shot": "desk",
+        "pose": "aha",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Void is dead; voidable is alive. Only the victim decides.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Void is dead",
+            "Voidable lives"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Line 2 now says the two differ in legal force and who can rescind. The resale example makes clear that Ravi, who got the phone by fraud, resells before Meena rescinds. The third-party buyer in good faith without notice gets good title under Section 29, Sale of Goods Act, 1930. Please check the board text \"Sale of Goods Act, s.29\" fits the list limit.",
+    "Checker: Line 4 voice + board ('Void: No legal force' from the start) and Line 14 ('Void is dead'): this describes a void agreement (s.2(g)), such as a minor's agreement, which is void ab initio. Under s.2(j), a void contract can be valid when made and become void later when it stops being enforceable (e.g. impossibility under s.56). Since the title is 'Void vs Voidable Contract', clarify: 'A void agreement, like a minor's, has no legal force from the start; a contract can also become void later when it stops being enforceable (s.2(j)).'"
+  ],
+  "attempts": 3,
+  "reviewer_note": "Line 2 now says the two differ in legal force and who can rescind. The resale example makes clear that Ravi, who got the phone by fraud, resells before Meena rescinds. The third-party buyer in good faith without notice gets good title under Section 29, Sale of Goods Act, 1930. Please check the board text \"Sale of Goods Act, s.29\" fits the list limit.",
+  "caption": "🎬 🟧 CMA Inter · Void vs Voidable Contract\n\nA valid contract that can still be cancelled? Void vs voidable, explained.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 5: Business Laws and Ethics\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref explainer-261203",
   "hold": false,
   "hold_reason": ""
 }

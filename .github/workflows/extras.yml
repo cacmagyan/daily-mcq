@@ -17,6 +17,9 @@ on:
       date:
         description: "Date (YYYY-MM-DD, today or tomorrow)"
         default: "tomorrow"
+      ml_explainer:
+        description: "Only make that day's Malayalam explainer: 1 = evening, 2 = morning (any date)"
+        default: ""
 
 permissions:
   contents: write
@@ -69,10 +72,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_DATE: ${{ inputs.date }}
+          ML_EXPLAINER: ${{ inputs.ml_explainer }}
         run: |
           DAY="${INPUT_DATE:-tomorrow}"
           case "$SCHEDULE" in "2 0 * * *"|"17 1 * * *"|"47 1 * * *") DAY=today ;; esac
-          python -m mcq_agent extras --date "$DAY"
+          python -m mcq_agent extras --date "$DAY" ${ML_EXPLAINER:+--ml-explainer "$ML_EXPLAINER"}
           echo "date=$(python -c "from mcq_agent.config import Config; print(Config().resolve_date('$DAY'))")" >> "$GITHUB_OUTPUT"
 
       - name: Save

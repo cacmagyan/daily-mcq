@@ -94,6 +94,7 @@ def main(argv: list[str] | None = None) -> int:
 
     s = sub.add_parser("extras", help="make the PYQ of the day and the countdown Story for a date")
     s.add_argument("--date", default="tomorrow")
+    s.add_argument("--ml-explainer", default="", help="only (re)make that day's Malayalam explainer: 1 (evening) or 2 (morning)")
 
     s = sub.add_parser("news", help="make tonight's news carousel")
     s.add_argument("--date", default="today")
@@ -189,6 +190,10 @@ def main(argv: list[str] | None = None) -> int:
         _write_output(args.github_output, batch_date=date.isoformat())
         return 0
 
+    if args.cmd == "extras" and args.ml_explainer:   # on request, any date (even before the start date)
+        from . import malayalam_explainer as MX
+        item = MX.make(cfg, cfg.resolve_date(args.date), "" if args.ml_explainer == "1" else "2")
+        return 1 if item.get("error") else 0
     if args.cmd == "extras":
         from . import countdown as CD
         from . import pyqday as Q

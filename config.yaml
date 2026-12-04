@@ -52,6 +52,13 @@ concepts:
     enabled: true
     start_date: "2026-10-31"
     post_time: "13:00"          # IST, lunch break; keep matched to the 13:02 line in publish.yml
+  # 4 Dec: "Void vs Voidable Contract" got the most likes on Decode CA CMA, so for two weeks each course's
+  # law paper (Business Laws, Corporate Laws...; not the tax papers) gets the concept notes and explainers,
+  # in English and Malayalam. CA Final has no law paper, so it keeps its rotation.
+  law_focus:
+    enabled: true
+    from: "2026-12-05"
+    until: "2026-12-18"
   # How the writer picks a topic when it chooses one itself (not for /regen with your own topic).
   # Comes from the reels that reached most people: "Financial Audit vs Cost Audit" and "Blood Relations".
   topic_style: >-

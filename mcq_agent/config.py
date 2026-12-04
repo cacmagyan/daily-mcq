@@ -157,9 +157,23 @@ class Config:
         s2 = dt.date.fromisoformat(str(self._second().get("start_date") or start))
         return self.course(other[(date - s2).days % len(other)])
 
+    def law_focus_paper(self, course: dict, date: dt.date) -> dict | None:
+        """concepts.law_focus: until a date, the course's law paper (author ranjith, name with "Law")."""
+        lf = self.concepts.get("law_focus") or {}
+        if not lf.get("enabled") or not lf.get("until") or date > dt.date.fromisoformat(str(lf["until"])):
+            return None
+        if lf.get("from") and date < dt.date.fromisoformat(str(lf["from"])):
+            return None
+        for p in course.get("papers", []):
+            if "law" in p.get("name", "").lower() and not p.get("law"):   # law papers, not the tax ones
+                return p
+        return None
+
     def concept_paper(self, date: dt.date, slot: str = "") -> dict:
-        """The paper of tomorrow's MCQ for that course, so tomorrow's MCQ can test today's concept."""
-        return self.paper_for(self.concept_course(date, slot), date + dt.timedelta(days=1))
+        """The paper of tomorrow's MCQ for that course, so tomorrow's MCQ can test today's concept
+        (or the course's law paper while concepts.law_focus is on)."""
+        course = self.concept_course(date, slot)
+        return self.law_focus_paper(course, date) or self.paper_for(course, date + dt.timedelta(days=1))
 
     def concept_time(self, slot: str = "") -> str:
         if slot == "2":

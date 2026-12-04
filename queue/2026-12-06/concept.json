@@ -1,0 +1,151 @@
+{
+  "kind": "concept",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Sale vs Agreement to Sell",
+  "title": "Sale vs",
+  "title_highlight": "Agreement to Sell",
+  "hook": "ownership now or later?",
+  "simple_words": "In a sale, the buyer becomes owner now. In an agreement to sell, he becomes owner later or on a condition.",
+  "definitions": [
+    {
+      "term": "Sale",
+      "meaning": "A contract where the seller ==transfers property in goods== to the buyer for a price. Ownership passes at the time of the contract.",
+      "note": "Sale = transfer done"
+    },
+    {
+      "term": "Agreement to Sell",
+      "meaning": "A contract where the seller agrees to transfer property in goods for a price at a ==future time or on a condition== being fulfilled.",
+      "note": "Becomes a sale when time or condition is met"
+    }
+  ],
+  "key_points": [
+    "Both are contracts of sale under the Sale of Goods Act, 1930.",
+    "The test is !!when does property (ownership) pass!!: now or later.",
+    "A sale is an executed contract; an agreement to sell is executory.",
+    "An agreement to sell turns into a sale when the time lapses or the condition is fulfilled."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn the contrast",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Sale",
+      "Agreement to Sell"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Executed contract",
+        "Executory contract"
+      ],
+      [
+        "Property in goods",
+        "Passes to buyer at once",
+        "Passes later or on a condition"
+      ],
+      [
+        "Right created",
+        "Right in rem (against all)",
+        "Right in personam (against party)"
+      ],
+      [
+        "Risk (usual rule)",
+        "Follows property: buyer bears",
+        "Stays with seller until property passes"
+      ],
+      [
+        "Buyer's breach",
+        "Seller can sue for price",
+        "Seller generally sues for damages"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Ownership is the whole game!",
+    "text": "Check only one thing: has property in the goods passed to the buyer, or is it still to pass?"
+  },
+  "trick_hook": "Now or Later",
+  "memory_trick": {
+    "mnemonic": "Sale = Sold now; Agreement = Awaiting",
+    "explanation": "S for Sold: owner changes today, so executed. A for Awaiting: ownership waits for a date or condition, so executory."
+  },
+  "steps": [
+    "Read the words of the contract",
+    "Is property passing now?",
+    "Yes: Sale. Later or conditional: Agreement",
+    "Apply risk and remedy rules"
+  ],
+  "exam_tip": "Words like 'will sell', 'on delivery next month' or 'if the buyer pays' point to an agreement to sell. 'Sold' or 'hereby transfers' points to a sale.",
+  "doubt": {
+    "question": "Does an agreement to sell ever become a sale?",
+    "answer": "Yes. When the stated time expires or the condition is fulfilled, the agreement to sell becomes a sale and property passes."
+  },
+  "mistakes_hook": "don't mix up the two",
+  "mistakes": [
+    {
+      "wrong": "Both give the buyer ownership immediately",
+      "right": "Only a sale passes property at once. An agreement to sell passes it later or on a condition."
+    },
+    {
+      "wrong": "A sale is an executory contract",
+      "right": "A sale is executed. The agreement to sell is the executory one."
+    },
+    {
+      "wrong": "On buyer's breach, the seller can always sue for the price",
+      "right": "In a sale, he can sue for price. In an agreement to sell, generally only damages, unless price is payable on a fixed day."
+    },
+    {
+      "wrong": "Right in rem belongs to an agreement to sell",
+      "right": "Sale gives right in rem. Agreement to sell gives right in personam."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Sale of Goods Act, 1930",
+  "confidence": "high",
+  "reviewer_note": "Verify the buyer's-breach row (price vs damages) and the risk row wording against the current ICAI study material. No section numbers used. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Verify the buyer's-breach row (price vs damages) and the risk row wording against the current ICAI study material. No section numbers used. No past-paper list was given."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.26,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 2: Business Laws\nSale vs Agreement to Sell\n\nIn simple words: In a sale, the buyer becomes owner now. In an agreement to sell, he becomes owner later or on a condition.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Sale of Goods Act, 1930.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept-261206",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

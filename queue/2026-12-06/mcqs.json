@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-06",
+  "day": 46,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-05T03:01:54+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 4",
+      "paper_name": "Business Economics",
+      "topic": "Perfect Competition: Shutdown Decision",
+      "question": "A perfectly competitive firm faces a market price of ₹40 per unit. At its profit-maximising output of 500 units, ATC is ₹45 and AVC is ₹36 per unit. What is the firm's loss in the short run if it takes the best decision?",
+      "options": [
+        "₹2,500",
+        "₹2,000",
+        "₹0",
+        "₹4,500"
+      ],
+      "correct": "A",
+      "explanation": "Price (₹40) exceeds AVC (₹36), so the firm covers variable cost and part of fixed cost. It should keep producing. Loss = (ATC − P) × Q = ₹5 × 500 = ₹2,500, which is less than the ₹4,500 loss from shutting down.",
+      "working": [
+        {
+          "label": "Total cost = 45 × 500",
+          "value": "₹22,500"
+        },
+        {
+          "label": "Total revenue = 40 × 500",
+          "value": "₹20,000"
+        },
+        {
+          "label": "Loss if it produces",
+          "value": "₹2,500"
+        },
+        {
+          "label": "Loss if it shuts down = TFC",
+          "value": "₹4,500"
+        },
+        {
+          "label": "Loss under best decision",
+          "value": "₹2,500"
+        }
+      ],
+      "why_not": {
+        "D": "Takes shutdown loss (total fixed cost) as the answer, but shutting down is not the best choice here.",
+        "B": "Uses (P − AVC) × Q, which is the contribution towards fixed cost, not the loss.",
+        "C": "Thinks a firm in perfect competition earns only normal profit, so loss is nil, ignoring P below ATC."
+      },
+      "exam_tip": "Produce if P ≥ AVC. Loss = (ATC − P) × Q. Shutdown loss = total fixed cost.",
+      "calculation": "atc_total = 45 * 500\nrevenue = 40 * 500\nanswer = atc_total - revenue",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Switched to a new topic because the first one couldn't be verified"
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 78%; consider shortening"
+      ],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 46\nPaper 4: Business Economics\nTopic: Perfect Competition: Shutdown Decision\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261206",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 5",
+      "paper_name": "Auditing and Ethics",
+      "topic": "SA 580 Written Representations",
+      "question": "Under SA 580, management gives all other representations but refuses to give the written representation that it has fulfilled its responsibility for preparing the financial statements and given the auditor complete information. The auditor should:",
+      "options": [
+        "Accept oral confirmation and issue an unmodified opinion",
+        "Take the representation from an employee and proceed",
+        "Disclaim an opinion on the financial statements",
+        "Issue a qualified opinion for limitation of scope"
+      ],
+      "correct": "C",
+      "explanation": "Management's responsibility representations are basic to the audit. If management does not provide them, the auditor cannot get sufficient appropriate evidence. SA 580 requires a disclaimer of opinion, after discussing the matter and reassessing integrity.",
+      "working": [],
+      "why_not": {
+        "D": "Treats it as an ordinary scope limitation; here the effect is pervasive, so a qualified opinion is not enough.",
+        "A": "Oral representations cannot replace the required written ones on management's responsibilities.",
+        "B": "Representations must come from management or those with suitable responsibility, not any employee."
+      },
+      "exam_tip": "Refusal on management's responsibilities (FS and information) means disclaimer. Refusal on other matters may lead only to a qualification.",
+      "calculation": "",
+      "applicability": "SA 580, Written Representations",
+      "confidence": "high",
+      "reviewer_note": "Under SA 580, the disclaimer applies if management does not provide the responsibility representations (paras 19-20). Please verify the wording against the current text.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Under SA 580, the disclaimer applies if management does not provide the responsibility representations (paras 19-20). Please verify the wording against the current text."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 46\nPaper 5: Auditing and Ethics\nTopic: SA 580 Written Representations\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on SA 580, Written Representations.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261206",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 1",
+      "paper_name": "Financial Reporting",
+      "topic": "Ind AS 115 - Allocation of transaction price",
+      "question": "Under Ind AS 115, on 1 October 2026 Delta Ltd sells equipment and 2-year maintenance (24 months) in one contract for ₹9,00,000. Standalone prices: equipment ₹8,00,000, maintenance ₹2,00,000. Both are distinct; discount is allocated proportionately. Equipment is delivered on 1 October 2026; maintenance accrues evenly. Revenue for the year ended 31 March 2027 is:",
+      "options": [
+        "₹7,65,000",
+        "₹7,20,000",
+        "₹7,50,000",
+        "₹8,50,000"
+      ],
+      "correct": "A",
+      "explanation": "The discount is spread over both obligations in the ratio of standalone prices (8:2). Equipment gets ₹7,20,000, recognised at delivery. Maintenance gets ₹1,80,000, recognised evenly over 24 months, so 6 months give ₹45,000.",
+      "working": [
+        {
+          "label": "Equipment share of price",
+          "value": "₹7,20,000"
+        },
+        {
+          "label": "Maintenance share of price",
+          "value": "₹1,80,000"
+        },
+        {
+          "label": "Maintenance per month",
+          "value": "₹7,500"
+        },
+        {
+          "label": "Maintenance for 6 months",
+          "value": "₹45,000"
+        },
+        {
+          "label": "Total revenue FY 2026-27",
+          "value": "₹7,65,000"
+        }
+      ],
+      "why_not": {
+        "D": "Uses standalone prices and ignores the ₹1,00,000 discount (₹8,00,000 + ₹50,000).",
+        "C": "Gives the whole discount to equipment (₹7,00,000) and then adds ₹50,000 for maintenance.",
+        "B": "Recognises only the equipment share and leaves out maintenance revenue earned in 6 months."
+      },
+      "exam_tip": "Ind AS 115: allocate the discount in the ratio of standalone selling prices, then recognise each obligation by its own timing.",
+      "calculation": "equip = 900000*800000/1000000\nmaint = 900000*200000/1000000\nmaint6 = maint/24*6\nanswer = equip + maint6",
+      "applicability": "Ind AS 115, Revenue from Contracts with Customers",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 2,
+      "check_notes": [
+        "Checker: Option B (7,20,000) is the equipment-only distractor, which is fine.",
+        "Checker: Minor: it could state that maintenance starts on 1 October 2026 and is recognised over time. This is implied by 'accrues evenly'."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 78%; consider shortening"
+      ],
+      "caption": "🟪 CA Final · MCQ of the day · Day 46\nPaper 1: Financial Reporting\nTopic: Ind AS 115 - Allocation of transaction price\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Ind AS 115, Revenue from Contracts with Customers.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261206",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

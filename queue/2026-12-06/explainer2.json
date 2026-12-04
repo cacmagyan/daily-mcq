@@ -1,0 +1,9 @@
+{
+  "kind": "explainer2",
+  "course_id": "cma_cat",
+  "topic": "Bailment vs Pledge",
+  "concept_topic": "Bailment vs Pledge",
+  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 14: board lines needs 1-2 lines of at most 14 characters; the lines have 205 words; write 120-175; line 10: the teacher's line is too long (at most 22 words)",
+  "hold": false,
+  "hold_reason": ""
+}

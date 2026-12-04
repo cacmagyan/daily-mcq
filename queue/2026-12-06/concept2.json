@@ -1,0 +1,156 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Bailment vs Pledge",
+  "title": "Bailment vs",
+  "title_highlight": "Pledge",
+  "hook": "same delivery, different purpose!",
+  "simple_words": "Bailment is handing over goods for any purpose. Pledge is handing over goods only as security for a debt.",
+  "definitions": [
+    {
+      "term": "Bailment",
+      "meaning": "Delivery of goods by one person to another for a purpose, under a contract that the goods will be returned or disposed of as the bailor directs.",
+      "note": "Only possession moves, not ownership"
+    },
+    {
+      "term": "Pledge",
+      "meaning": "Bailment of goods as security for payment of a debt or performance of a promise.",
+      "note": "Every pledge is a bailment, not the reverse"
+    }
+  ],
+  "key_points": [
+    "Both involve ==delivery of possession==; ownership stays with the bailor or pledgor.",
+    "Pledge is a ==special kind of bailment==, made only for security.",
+    "Only a pledgee can sell the goods on default, and !!only after reasonable notice!! to the pledgor.",
+    "A bailee can ordinarily only retain goods (lien); he cannot sell them."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn it row by row",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Bailment",
+      "Pledge"
+    ],
+    "rows": [
+      [
+        "Purpose",
+        "Any: use, repair, custody",
+        "Security for debt or promise"
+      ],
+      [
+        "Parties",
+        "Bailor and bailee",
+        "Pledgor and pledgee"
+      ],
+      [
+        "Nature",
+        "General category",
+        "Special kind of bailment"
+      ],
+      [
+        "Right to sell",
+        "No, bailee cannot sell",
+        "Yes, after notice on default"
+      ],
+      [
+        "Goods returned",
+        "When purpose is over",
+        "On payment of debt or performance"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Pledge = bailment + security!",
+    "text": "Ask one question: was the delivery made to secure a loan or promise? If yes, it is a pledge; otherwise it is plain bailment."
+  },
+  "trick_hook": "Pledge = Pawn shop",
+  "memory_trick": {
+    "mnemonic": "Pledge = Pawn shop loan",
+    "explanation": "Gold given to a pawnbroker against a loan is a pledge; the broker may sell it after notice if you default. Cloth left with a tailor is plain bailment."
+  },
+  "steps": [
+    "Check goods are delivered",
+    "Find the purpose of delivery",
+    "Security for debt? Then pledge",
+    "Otherwise it is bailment",
+    "Apply the rights: sale or lien"
+  ],
+  "exam_tip": "In MCQs, look for words like loan, debt or security. They point to pledge; repair, hire or safe custody point to bailment.",
+  "doubt": {
+    "question": "Does the pledgee become owner of the goods?",
+    "answer": "No. The pledgee holds possession and a special interest in the goods. Ownership stays with the pledgor unless the goods are lawfully sold on default."
+  },
+  "mistakes_hook": "don't mix the two up",
+  "mistakes": [
+    {
+      "wrong": "Bailment and pledge are totally different things",
+      "right": "Pledge is a special kind of bailment, made for security."
+    },
+    {
+      "wrong": "Pledgee can sell the goods immediately on default",
+      "right": "Pledgee must give the pledgor reasonable notice of sale; he may also sue on the debt and retain the goods."
+    },
+    {
+      "wrong": "A bailee can sell goods if the bailor does not pay charges",
+      "right": "An ordinary bailee only has a right of retention (lien), not a right to sell."
+    },
+    {
+      "wrong": "Ownership passes to the bailee or pledgee on delivery",
+      "right": "Only possession passes; ownership stays with the bailor or pledgor."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Contract Act, 1872 (bailment and pledge)",
+  "confidence": "high",
+  "reviewer_note": "No section numbers used. Confirm Bailment and Pledge are in the Paper 1B syllabus. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No section numbers used. Confirm Bailment and Pledge are in the Paper 1B syllabus. No past-paper list was given.",
+    "Checker 1: Key point 3 ('Only a pledgee can sell the goods on default') is stated too absolutely. Under Section 169 of the Indian Contract Act, a finder of goods, who is treated as a bailee, may sell them if the owner cannot be found with reasonable diligence or refuses to pay lawful charges. This applies when the goods are perishable or the charges reach two-thirds of their value. Suggested wording: 'A pledgee can sell the pledged goods on default after giving reasonable notice (s.176). An ordinary bailee has no such right.'",
+    "Checker 1: Table row 4 (Right to sell | Bailment): 'No, bailee cannot sell' matches the usual study-material comparison, but it would be more accurate as 'Generally no; only lien (s.170/171), except a finder of goods under s.169'.",
+    "Checker 1: Mistake 3: the 'right' version correctly says 'ordinary bailee'. Add a note that a finder of goods can sell under s.169 in limited cases, such as when the owner refuses to pay lawful charges. Without it, students may take the 'wrong' statement as untrue in every case.",
+    "Checker 1: Section numbers would help. Bailment is defined in s.148 and pledge in s.172. Bailee's lien is in ss.170–171. Pledgee's rights are in ss.173–176, with sale after reasonable notice in s.176."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 1B: Applied Business and Industrial Laws\nBailment vs Pledge\n\nIn simple words: Bailment is handing over goods for any purpose. Pledge is handing over goods only as security for a debt.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Contract Act, 1872 (bailment and pledge).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept2-261206",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

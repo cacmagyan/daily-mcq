@@ -1,0 +1,171 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-11-11",
+ "course_id": "cma_final",
+ "paper_code": "Paper 17",
+ "paper_name": "Cost and Management Audit",
+ "topic": "Cost Audit vs Financial Audit",
+ "concept_topic": "Cost Audit vs Financial Audit",
+ "approved": true,
+ "script": {
+  "title": "Cost Audit vs Financial Audit",
+  "caption_hook": "Same company, two audits. Who checks what, and who reads the report?",
+  "hook_label": "2 AUDITS, ONE COMPANY?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "ഒരേ company-ക്ക് രണ്ട് audit? ഒന്ന് പോരേ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരേ company, പക്ഷേ വേറെ lens, മോനേ! Financial audit financial statements check ചെയ്യും. Cost audit cost records check ചെയ്യും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Cost Audit",
+     "sub": "vs Financial Audit"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Cost audit-ഉം true and fair opinion തരുമോ Ma'am?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! രണ്ടും തരും, പക്ഷേ വേറെ വേറെ കാര്യങ്ങളിൽ. Financial audit: financial statements. Cost audit: cost of production, cost of sales, margin.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Financial",
+      "icon": "doc",
+      "color": "navy",
+      "lines": [
+       "Statements",
+       "True and fair"
+      ]
+     },
+     "right": {
+      "title": "Cost",
+      "icon": "factory",
+      "color": "green",
+      "lines": [
+       "Cost & margin",
+       "True and fair"
+      ]
+     },
+     "right_on": "Cost"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഇത് രണ്ടും ചെയ്യുന്നത് ഒരേ ആളുകളാണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല. Financial auditor practice-ലുള്ള chartered accountant അല്ലെങ്കിൽ ഒരു firm ആണ്. Cost auditor practice-ലുള്ള cost accountant ആണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Who audits?",
+     "lines": [
+      "Financial: CA or CA firm",
+      "Cost: cost accountant",
+      "in practice"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അവരെ ആരാണ് appoint ചെയ്യുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Financial auditor-നെ members appoint ചെയ്യും. Cost auditor-നെ Audit Committee-യുടെ recommendation-ൽ Board appoint ചെയ്യും. Fee members ratify ചെയ്യും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "Board",
+     "from_note": "Audit Cttee",
+     "to": "Auditor",
+     "to_note": "Fee: members",
+     "label": "appoints",
+     "to_on": "cost"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ cost audit report എവിടെ പോകും?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Cost auditor Board-നാണ് report ചെയ്യുന്നത്. Company അത് Form CRA-4-ൽ Central Government-ന് file ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Cost audit report",
+     "lines": [
+      "Auditor to Board",
+      "Company files CRA-4",
+      "To Central Govt"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Financial audit report-ഓ?",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "അത് members-ന് പോകും. Cost audit management-നെ cost control-ലും efficiency-യിലും സഹായിക്കും.",
+    "shot": "board",
+    "pose": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർത്തോളൂ: financial audit members-ന്, cost audit Board-നും cost control-നും.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "F: Members",
+      "C: Board"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 75.69,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · Cost Audit vs Financial Audit\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 17: Cost and Management Audit\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261111"
+}

@@ -1,0 +1,235 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-04",
+ "ref": "ca_foundation_qt|J25-40",
+ "topic": "Combinations: at least condition",
+ "subject": "qt",
+ "asked_in": "January 2025",
+ "approved": true,
+ "caption_ml": "കുറഞ്ഞത് 2 women… അപ്പോൾ 30? അതാണ് trap. 🪤\n\nA committee of 3 members is formed from 5 women and 3 men in such a way that it consists of at least 2 members who are women. In how many different ways can it be done?\n\n(a) 40\n(b) 50\n(c) 60\n(d) 30\n\nനിങ്ങളും trap-ൽ വീണോ? 👇\nCA Foundation January 2025 · Paper 3-ൽ വന്ന question (ICAI-യുടെ official answer key പ്രകാരം).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തുവെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളുടെ answer താഴെ comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "navy",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION JANUARY 2025 · QT"
+  },
+  "header": "CA Foundation January 2025 · Paper 3 · QT",
+  "question": "A committee of 3 members is formed from 5 women and 3 men in such a way that it consists of **at least 2 members** who are **women**. In how many different ways can it be done?",
+  "options": [
+   "40",
+   "50",
+   "60",
+   "30"
+  ],
+  "answer": 0,
+  "scene": {
+   "type": "bars",
+   "max": 40,
+   "bars": [
+    {
+     "label": "2W + 1M",
+     "segments": [
+      {
+       "v": 30.0,
+       "label": "30"
+      }
+     ]
+    },
+    {
+     "label": "3W",
+     "segments": [
+      {
+       "v": 10.0,
+       "label": "10"
+      }
+     ]
+    },
+    {
+     "label": "Total",
+     "segments": [
+      {
+       "v": 30.0,
+       "label": "30"
+      },
+      {
+       "v": 10.0,
+       "label": "10"
+      }
+     ],
+     "top": "40"
+    }
+   ],
+   "note": "Add both cases"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation January 2025 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "January 2025",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "5 women-ഉം 3 men-ഉം ഉള്ളതിൽ നിന്ന് 3 പേരുടെ ഒരു committee ഉണ്ടാക്കണം. കുറഞ്ഞത് 2 women വേണം. എത്ര ways-ൽ ചെയ്യാം?",
+    "card": {
+     "kind": "hook",
+     "small": "Combinations",
+     "big": "കുറഞ്ഞത് 2 women"
+    }
+   },
+   {
+    "say": "2 women, 1 man. 5C2 times 3C1 എന്നാൽ 10 times 3, അതായത് 30. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോൾ...",
+     "big": "5C2 × 3C1 = 30?"
+    }
+   },
+   {
+    "say": "Wrong! 30 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION JANUARY 2025 · QT",
+     "big": "30 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer 40 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "ശരിയായ answer",
+     "big": "40"
+    }
+   },
+   {
+    "say": "Step one. At least 2 women എന്നാൽ 2 women, അല്ലെങ്കിൽ 3 women.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · At least 2 എന്നാൽ?",
+     "rows": [
+      "Case 1: 2 women + 1 man"
+     ]
+    }
+   },
+   {
+    "say": "രണ്ട് case-ഉം count ചെയ്യണം.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · At least 2 എന്നാൽ?",
+     "rows": [
+      "Case 1: 2 women + 1 man",
+      "Case 2: 3 women + 0 man"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. 5 women-ൽ നിന്ന് 2 പേരെയും, 3 men-ൽ നിന്ന് 1 ആളെയും choose ചെയ്യുക.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Case 1",
+     "rows": [
+      "5C2 × 3C1"
+     ]
+    }
+   },
+   {
+    "say": "അപ്പോൾ 10 times 3 കിട്ടും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Case 1",
+     "rows": [
+      "5C2 × 3C1",
+      "= 10 × 3 = **30**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. മൂന്നുപേരും women ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Case 2",
+     "rows": [
+      "5C3 = **10**"
+     ]
+    }
+   },
+   {
+    "say": "5-ൽ നിന്ന് 3 പേരെ choose ചെയ്യുക. അത് 10 ways.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Case 2",
+     "rows": [
+      "5C3 = **10**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step four. Case-കൾ separate ആണ്, അതുകൊണ്ട് നമ്മൾ add ചെയ്യും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 4 · Cases add ചെയ്യുക",
+     "rows": [
+      "30 + 10 = **40**"
+     ]
+    }
+   },
+   {
+    "say": "30 plus 10 എന്നാൽ 40.",
+    "card": {
+     "kind": "step",
+     "title": "Step 4 · Cases add ചെയ്യുക",
+     "rows": [
+      "30 + 10 = **40**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut ഇതാ. Subtraction വച്ച് check ചെയ്യാം. Total 8C3 എന്നാൽ 56. 2-ൽ കുറവ് women ഉള്ളത്: 15 plus 1, അതായത് 16. അപ്പോൾ 56 minus 16 equals 40.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "8C3 − (5C1×3C2 + 3C3)",
+      "56 − (15 + 1) = 40"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. 4 women-ഉം 3 men-ഉം ഉള്ളതിൽ നിന്ന് 3 പേരുടെ team ഉണ്ടാക്കണം, കുറഞ്ഞത് 2 women വേണം. എത്ര ways?",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "4C2×3C1 + 4C3",
+      "18 + 4"
+     ]
+    }
+   },
+   {
+    "say": "നിങ്ങളുടെ answer comment ചെയ്യൂ. ദിവസവും ഒരു പുതിയ trap-നായി follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "4C2×3C1 + 4C3",
+      "18 + 4"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 6,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 73.2,
+ "thumb_ms": 19985,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "കുറഞ്ഞത് 2 women… അപ്പോൾ 30? അതാണ് trap. 🪤\n\nA committee of 3 members is formed from 5 women and 3 men in such a way that it consists of at least 2 members who are women. In how many different ways can it be done?\n\n(a) 40\n(b) 50\n(c) 60\n(d) 30\n\nനിങ്ങളും trap-ൽ വീണോ? 👇\nCA Foundation January 2025 · Paper 3-ൽ വന്ന question (ICAI-യുടെ official answer key പ്രകാരം).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തുവെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളുടെ answer താഴെ comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261204"
+}

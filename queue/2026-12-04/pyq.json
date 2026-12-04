@@ -1,0 +1,247 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "qt",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Business Mathematics",
+  "topic_key": "Permutations and combinations",
+  "ref": "ca_foundation_qt|J25-40",
+  "tried": [
+    "ca_foundation_qt|J25-40"
+  ],
+  "topic": "Combinations: at least condition",
+  "script": {
+    "theme": "navy",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION JANUARY 2025 · QT"
+    },
+    "header": "CA Foundation January 2025 · Paper 3 · QT",
+    "question": "A committee of 3 members is formed from 5 women and 3 men in such a way that it consists of **at least 2 members** who are **women**. In how many different ways can it be done?",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "30"
+    ],
+    "answer": 0,
+    "scene": {
+      "type": "bars",
+      "max": 40,
+      "bars": [
+        {
+          "label": "2W + 1M",
+          "segments": [
+            {
+              "v": 30.0,
+              "label": "30"
+            }
+          ]
+        },
+        {
+          "label": "3W",
+          "segments": [
+            {
+              "v": 10.0,
+              "label": "10"
+            }
+          ]
+        },
+        {
+          "label": "Total",
+          "segments": [
+            {
+              "v": 30.0,
+              "label": "30"
+            },
+            {
+              "v": 10.0,
+              "label": "10"
+            }
+          ],
+          "top": "40"
+        }
+      ],
+      "note": "Add both cases"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation January 2025 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "January 2025",
+          "sub": "Paper 3 · Quantitative Aptitude"
+        }
+      },
+      {
+        "say": "A committee of 3 is formed from 5 women and 3 men. It must have at least 2 women. In how many ways can it be done?",
+        "card": {
+          "kind": "hook",
+          "small": "Combinations",
+          "big": "At least 2 women"
+        }
+      },
+      {
+        "say": "Two women and one man. 5C2 times 3C1 is 10 times 3, so 30. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "5C2 × 3C1 = 30?"
+        }
+      },
+      {
+        "say": "Wrong. 30 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION JANUARY 2025 · QT",
+          "big": "30 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 40. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "40"
+        }
+      },
+      {
+        "say": "Step one. At least 2 women means 2 women, or 3 women.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · What at least 2 means",
+          "rows": [
+            "Case 1: 2 women + 1 man"
+          ]
+        }
+      },
+      {
+        "say": "Both cases count.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · What at least 2 means",
+          "rows": [
+            "Case 1: 2 women + 1 man",
+            "Case 2: 3 women + 0 man"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. Choose 2 women from 5, and 1 man from 3.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Case 1",
+          "rows": [
+            "5C2 × 3C1"
+          ]
+        }
+      },
+      {
+        "say": "That gives 10 times 3.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Case 1",
+          "rows": [
+            "5C2 × 3C1",
+            "= 10 × 3 = **30**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. All three are women.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Case 2",
+          "rows": [
+            "5C3 = **10**"
+          ]
+        }
+      },
+      {
+        "say": "Choose 3 from 5. That is 10 ways.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Case 2",
+          "rows": [
+            "5C3 = **10**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step four. The cases are separate, so we add.",
+        "card": {
+          "kind": "step",
+          "title": "Step 4 · Add the cases",
+          "rows": [
+            "30 + 10 = **40**"
+          ]
+        }
+      },
+      {
+        "say": "30 plus 10 is 40.",
+        "card": {
+          "kind": "step",
+          "title": "Step 4 · Add the cases",
+          "rows": [
+            "30 + 10 = **40**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. Check by subtraction. Total 8C3 is 56. Fewer than 2 women: 15 plus 1 is 16. So 56 minus 16 is 40.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "8C3 − (5C1×3C2 + 3C3)",
+            "56 − (15 + 1) = 40"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. A team of 3 is formed from 4 women and 3 men, with at least 2 women. How many ways?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "4C2×3C1 + 4C3",
+            "18 + 4"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "4C2×3C1 + 4C3",
+            "18 + 4"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "QT TRAP",
+    "series_no": 9
+  },
+  "correct": "A",
+  "trap": "30",
+  "your_turn_answer": "22",
+  "asked_in": "January 2025",
+  "check_notes": [],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 65.9,
+  "thumb_ms": 19358,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "At least 2 women… so 30? That's the trap. 🪤\n\nA committee of 3 members is formed from 5 women and 3 men in such a way that it consists of at least 2 members who are women. In how many different ways can it be done?\n\n(a) 40\n(b) 50\n(c) 60\n(d) 30\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation January 2025 · Paper 3 (ICAI's official answer key).\nSave 🔖 it for your Quantitative Aptitude revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #QuantitativeAptitude #CAStudents #ICAI #MathsTricks\n\nref pyq-261204",
+  "note": "pyq_note.pdf"
+}

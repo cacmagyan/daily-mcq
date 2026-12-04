@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 30,
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: The privity claim is misleading. Under Indian law, the general rule is that a stranger to a contract cannot sue on it (privity of contract applies). Only privity of consideration is relaxed: under Sec"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

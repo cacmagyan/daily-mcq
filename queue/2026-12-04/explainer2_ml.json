@@ -1,0 +1,190 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-04",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 12",
+ "paper_name": "Management Accounting",
+ "topic": "Cost Control vs Cost Reduction",
+ "concept_topic": "Cost Control vs Cost Reduction",
+ "approved": true,
+ "script": {
+  "title": "Cost Control vs Cost Reduction",
+  "caption_hook": "Cost control or cost reduction: do you hit the target or move it?",
+  "hook_label": "HIT OR MOVE TARGET?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, നമ്മൾ target hit ചെയ്യണോ, അതോ target move ചെയ്യണോ? എന്താ difference?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Control cost-നെ target-ൽ തന്നെ നിർത്തും. Reduction target-നെ തന്നെ കുറയ്ക്കും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Control vs Reduction",
+     "sub": "Hit the target or move it?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ control ഒരു goalkeeper പോലെയാണോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! Control എന്നത് set ചെയ്ത goal കാക്കുന്ന keeper ആണ്. Reduction എന്നത് training നന്നാക്കുന്ന coach ആണ്.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Control",
+      "lines": [
+       "Keeper",
+       "Target fixed"
+      ],
+      "icon": "check",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Reduction",
+      "lines": [
+       "Coach",
+       "Target lowers"
+      ],
+      "icon": "chart_down",
+      "color": "green"
+     },
+     "right_on": "Reduction"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Numbers വച്ച് ഒന്ന് കാണിക്കാമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു shirt factory എടുക്കാം. Standard cost ഒരു unit-ന് ₹400, actual cost ഒരു unit-ന് ₹430.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "Adverse variance",
+     "big": "₹30/unit"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഇവിടെ control എന്താ ചെയ്യുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Control ₹30 adverse variance കണ്ടുപിടിക്കും, cause കണ്ടെത്തും, എന്നിട്ട് actual cost വീണ്ടും ₹400 ആക്കാൻ action എടുക്കും.",
+    "shot": "board",
+    "pose": "explain"
+   },
+   {
+    "who": "boy",
+    "say": "Reduction ആണെങ്കിൽ? ₹400 target തന്നെ മാറുമോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Reduction shirt cloth-ന് ഒരു better cutting method കണ്ടെത്തും, അങ്ങനെ standard cost ഒരു unit-ന് ₹380 ആയി കുറയും.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "flow",
+     "from": "₹400",
+     "from_note": "per unit",
+     "to": "₹380",
+     "to_note": "per unit",
+     "label": "Permanent",
+     "to_on": "₹380"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പക്ഷേ quality കുറയരുത്, അല്ലേ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാണ്. ഒരു unit-ന് ₹20 saving permanent ആയിരിക്കണം, quality-യിൽ ഒരു loss-ഉം പാടില്ല.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "list",
+     "title": "True cost reduction",
+     "lines": [
+      "Real fall in unit cost",
+      "Permanent: ₹20 per unit",
+      "Quality not hurt"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഏത് tools എവിടെയാ ഉപയോഗിക്കുന്നത്?",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "Control standard costing-ഉം budgetary control-ഉം ഉപയോഗിക്കും. Reduction value analysis, work study, Kaizen എന്നിവ ഉപയോഗിക്കും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Tools",
+     "lines": [
+      "Control: standard costing",
+      "Control: budgetary control",
+      "Reduction: value analysis",
+      "Reduction: work study, Kaizen"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർക്കുക: control target-നെ guard ചെയ്യും, reduction target-നെ improve ചെയ്യും.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Control guards,",
+      "Reduction improves"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 82.26,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Cost Control vs Cost Reduction\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 12: Management Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261204"
+}

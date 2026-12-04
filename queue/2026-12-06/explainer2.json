@@ -1,9 +1,183 @@
 {
   "kind": "explainer2",
   "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
   "topic": "Bailment vs Pledge",
   "concept_topic": "Bailment vs Pledge",
-  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 14: board lines needs 1-2 lines of at most 14 characters; the lines have 205 words; write 120-175; line 10: the teacher's line is too long (at most 22 words)",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 62.25,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Bailment vs Pledge",
+    "caption_hook": "Bailment and pledge both hand over goods. So what's different?",
+    "hook_label": "BAILMENT OR PLEDGE?",
+    "lines": [
+      {
+        "who": "girl",
+        "say": "Bailment and pledge both hand over goods. What's the difference?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Great question! Bailment means handing over goods for any purpose. Only possession moves, never ownership.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Bailment",
+          "sub": "Any purpose delivery"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Like giving my bike for repair?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Exactly! Repair, hire or safe custody. The mechanic is the bailee, you are the bailor.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "list",
+          "title": "Bailment examples",
+          "lines": [
+            "Repair",
+            "Hire",
+            "Safe custody"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So where does pledge come in?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Pledge is bailment only as security for a debt. Think of a pawn shop. Gold for a loan.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Bailment",
+            "lines": [
+              "Any purpose",
+              "Repair, hire"
+            ],
+            "icon": "doc",
+            "color": "navy"
+          },
+          "right": {
+            "title": "Pledge",
+            "lines": [
+              "Security",
+              "for a debt"
+            ],
+            "icon": "bank",
+            "color": "green"
+          },
+          "right_on": "pawn"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Wait, so every pledge is a bailment?",
+        "shot": "close",
+        "pose": "shocked"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes! Pledge is a special kind of bailment. Pledge equals bailment plus security.",
+        "shot": "board",
+        "pose": "excited",
+        "board": {
+          "kind": "formula",
+          "title": "Pledge",
+          "formula": "Pledge = Bailment + security",
+          "sub": "Security for a debt or promise"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "What if the loan isn't repaid? Can they sell my gold?",
+        "shot": "desk",
+        "pose": "worried",
+        "react": "worried"
+      },
+      {
+        "who": "teacher",
+        "say": "A pledgee can sell after giving you reasonable notice. A plain bailee cannot sell. He can only retain the goods.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Right to sell",
+          "lines": [
+            "Pledgee: sells, notice",
+            "Bailee: only retains"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Does the pledgee become the owner then?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "No. Only possession passes. Ownership stays with the pledgor, unless goods are lawfully sold on default.",
+        "shot": "board",
+        "pose": "thumbs"
+      },
+      {
+        "who": "girl",
+        "say": "Got it! Loan or security means pledge, otherwise bailment.",
+        "shot": "desk",
+        "pose": "aha",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Remember: pledge is bailment plus security.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Pawn shop =",
+            "pledge"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Checker: Line 6 (voice): 'Pledge is bailment only as security for a debt' is incomplete. Under s.172 of the Indian Contract Act, a pledge is the bailment of goods as security for payment of a debt OR performance of a promise. Say 'as security for a debt or the performance of a promise' (the Line 8 board already says this). The versus board in Line 6 ('Security / for a debt') should also add 'or promise'.",
+    "Checker: Line 10 (voice + board 'Bailee: only retains'): this implies every bailee may keep the goods. A bailee has a right to retain only under a lien: a particular lien under s.170 for labour or skill spent on the goods (such as the bike mechanic), or a general lien under s.171. A gratuitous custodian has no such lien. Also, 'cannot sell' has exceptions, such as a finder's right to sell under s.169. Better: 'An ordinary bailee has no general right to sell. A bailee such as a repairer may keep the goods under a lien until he is paid.'",
+    "Checker: Line 13 (voice): 'Loan or security means pledge, otherwise bailment' is loosely worded. Lending goods (for example, lending a book to a friend) is a gratuitous bailment, not a pledge. Also, a pledge is still a bailment. Better: 'Goods given as security for a loan or promise = pledge; given for any other purpose = ordinary bailment.'"
+  ],
+  "attempts": 3,
+  "caption": "🎬 🟨 CMA CAT · Bailment vs Pledge\n\nBailment and pledge both hand over goods. So what's different?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 1B: Applied Business and Industrial Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref explainer2-261206",
   "hold": false,
   "hold_reason": ""
 }

@@ -66,5 +66,12 @@
     "permalink": "https://www.instagram.com/p/DfnBTsYkTG7/",
     "image_host": "github_raw",
     "posted_at": "2026-11-11T22:59:57+05:30"
+  },
+  "explainer_ml": {
+    "media_id": "17892651591479537",
+    "permalink": "https://www.instagram.com/reel/DghfA-Lhnvf/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/0ef4f678bc3fdef452011ac439d147e9147acdc0/queue/2026-11-11/explainer_ml.mp4",
+    "posted_at": "2026-12-04T15:56:09+05:30",
+    "account": "@decodecacma"
   }
 }

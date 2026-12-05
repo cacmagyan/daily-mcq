@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-05",
+  "day": 45,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-05T13:29:58+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 1A",
+      "paper_name": "Fundamentals of Financial Accounting",
+      "topic": "Accounting Equation",
+      "question": "On 1 April 2025, a trader's assets were ₹8,00,000 and outside liabilities ₹3,00,000. During FY 2025-26 he brought in fresh capital ₹50,000, withdrew ₹30,000 for personal use and earned a net profit of ₹1,20,000. Closing capital is:",
+      "options": [
+        "₹6,10,000",
+        "₹6,40,000",
+        "₹6,70,000",
+        "₹5,20,000"
+      ],
+      "correct": "B",
+      "explanation": "Opening capital = assets − liabilities = ₹5,00,000. Closing capital = opening + capital introduced + profit − drawings = ₹6,40,000.",
+      "working": [
+        {
+          "label": "Opening capital (8,00,000 − 3,00,000)",
+          "value": "₹5,00,000"
+        },
+        {
+          "label": "Add: capital introduced",
+          "value": "₹50,000"
+        },
+        {
+          "label": "Add: net profit",
+          "value": "₹1,20,000"
+        },
+        {
+          "label": "Less: drawings",
+          "value": "₹30,000"
+        },
+        {
+          "label": "Closing capital",
+          "value": "₹6,40,000"
+        }
+      ],
+      "why_not": {
+        "C": "Ignores drawings, which reduce capital.",
+        "D": "Leaves out the net profit for the year.",
+        "A": "Deducts drawings twice."
+      },
+      "exam_tip": "Closing capital = opening + additions + profit − drawings. Drawings never touch profit.",
+      "calculation": "opening = 800000 - 300000\nclosing = opening + 50000 + 120000 - 30000\nanswer = closing",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 45\nPaper 1A: Fundamentals of Financial Accounting\nTopic: Accounting Equation\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261205",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 12",
+      "paper_name": "Management Accounting",
+      "topic": "Cost Control vs Cost Reduction",
+      "question": "A plant meets its standard material cost of ₹80 per unit every month. Management now redesigns the product to use cheaper packing, giving ₹72 per unit with the same quality. This action is best described as:",
+      "options": [
+        "Cost reduction, as it lowers the standard itself without hurting quality",
+        "Cost reduction, even if quality falls, as unit cost is lower",
+        "Cost control, as the cost is kept within a fixed target",
+        "Cost control, as the variance from standard is now favourable"
+      ],
+      "correct": "A",
+      "explanation": "Cost reduction challenges the existing standard and achieves a permanent lower cost without affecting quality. Redesign cuts the standard from ₹80 to ₹72, so it is cost reduction, not control.",
+      "working": [],
+      "why_not": {
+        "C": "Control works within the standard already set; here the standard itself is changed.",
+        "D": "Favourable variance comes from control; this is a new, lower standard, not a variance.",
+        "B": "Real cost reduction must not impair quality; a lower cost with poorer quality is not reduction."
+      },
+      "exam_tip": "Control asks, 'Are we meeting the standard?' Reduction asks, 'Can the standard be lowered, keeping quality?'",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Option A's wording 'without hurting quality' echoes the stem's 'same quality', which gives the answer away slightly.",
+        "Checker: Option B is clearly wrong, so it works as a weak distractor.",
+        "Checker: Cheaper packing keeping the same quality is an assumption the question states, so it is acceptable."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Cost Control vs Cost Reduction",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 45\nPaper 12: Management Accounting\nTopic: Cost Control vs Cost Reduction\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261205",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 15",
+      "paper_name": "Direct Tax Laws and International Taxation",
+      "topic": "Clubbing of Income - Spouse",
+      "question": "Mr. Mehta gifted ₹10,00,000 to his wife, who put it in a bank FD. In FY 2025-26 she earned FD interest ₹90,000, interest of ₹7,000 on earlier years' FD interest, and salary ₹3,00,000. What is clubbed in Mr. Mehta's income?",
+      "options": [
+        "₹90,000",
+        "₹3,90,000",
+        "₹97,000",
+        "₹7,000"
+      ],
+      "correct": "A",
+      "explanation": "Income from an asset gifted to the spouse is clubbed with the transferor. Income earned on that income (accretion) and the wife's own salary are not clubbed. Only the FD interest of ₹90,000 is clubbed.",
+      "working": [
+        {
+          "label": "FD interest on gifted sum",
+          "value": "90,000"
+        },
+        {
+          "label": "Interest on earlier interest (not clubbed)",
+          "value": "0"
+        },
+        {
+          "label": "Wife's salary (not clubbed)",
+          "value": "0"
+        },
+        {
+          "label": "Amount clubbed with Mr. Mehta",
+          "value": "90,000"
+        }
+      ],
+      "why_not": {
+        "C": "Clubs the second-generation income too; income on accretion is taxed in the wife's hands.",
+        "B": "Adds the wife's salary, which comes from her own efforts and is never clubbed.",
+        "D": "Clubs only the interest on interest, the very income that is excluded."
+      },
+      "exam_tip": "Clubbing covers income from the gifted asset only, not income from income, and not the spouse's own earnings.",
+      "calculation": "fd_interest = 90000\naccretion_income = 0\nsalary = 0\nanswer = fd_interest + accretion_income + salary",
+      "applicability": "Income-tax Act clubbing provisions; Finance Act, 2025",
+      "confidence": "high",
+      "reviewer_note": "Assumes gift without consideration, not under an agreement to live apart, and wife's salary is not from a concern in which the husband has a substantial interest.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes gift without consideration, not under an agreement to live apart, and wife's salary is not from a concern in which the husband has a substantial interest.",
+        "Checker: Minor wording: 'interest of ₹7,000 on earlier years' FD interest' could be phrased more clearly (e.g., earlier years' interest reinvested separately and earning ₹7,000); the treatment is the same either way.",
+        "Second checker: The question doesn't state when the gift was made. 'Earlier years' FD interest' implies it was made before FY 2025-26. Minor.",
+        "Second checker: The wording 'earlier years' FD interest' is slightly indirect. Stating that the FD was made in an earlier year would be clearer."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 45\nPaper 15: Direct Tax Laws and International Taxation\nTopic: Clubbing of Income - Spouse\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Income-tax Act clubbing provisions; Finance Act, 2025.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261205",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

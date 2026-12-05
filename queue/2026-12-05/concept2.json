@@ -1,0 +1,153 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_final",
+  "paper_code": "Paper 1",
+  "paper_name": "Financial Reporting",
+  "author": "Rahul kp",
+  "topic": "Change in Accounting Policy vs Estimate",
+  "title": "Policy Change vs",
+  "title_highlight": "Estimate Change",
+  "hook": "same books, different treatment!",
+  "simple_words": "Policy is the rule you follow. Estimate is the number you guess. Changing a rule is restated; changing a guess is not.",
+  "definitions": [
+    {
+      "term": "Accounting policy",
+      "meaning": "Specific principles, bases, conventions and rules an entity applies in preparing financial statements (Ind AS 8).",
+      "note": "Example: FIFO or weighted average"
+    },
+    {
+      "term": "Accounting estimate",
+      "meaning": "A monetary amount in the financial statements that is subject to measurement uncertainty, e.g. useful life, bad debts, warranty provision.",
+      "note": "Depreciation method change = estimate"
+    }
+  ],
+  "key_points": [
+    "A change in policy is allowed only if an Ind AS requires it or it gives ==more reliable and relevant== information.",
+    "A change in estimate comes from new information or new developments, so it is not a correction of an error.",
+    "Policy change is applied ==retrospectively==; estimate change is applied ==prospectively==.",
+    "!!If you cannot tell policy from estimate, Ind AS 8 treats it as an estimate change!!."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn the table, win the MCQ",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Policy change",
+      "Estimate change"
+    ],
+    "rows": [
+      [
+        "Example",
+        "Inventory cost formula changed",
+        "Useful life of asset revised"
+      ],
+      [
+        "Cause",
+        "Ind AS needs it or better info",
+        "New information or events"
+      ],
+      [
+        "Treatment",
+        "Retrospective",
+        "Prospective"
+      ],
+      [
+        "Past years",
+        "Comparatives restated",
+        "Not restated"
+      ],
+      [
+        "Effect shown in",
+        "Opening retained earnings",
+        "Profit or loss, current and future"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Rule changes rewrite the past!",
+    "text": "Changing the policy restates earlier years; changing an estimate only affects the year of change and later years."
+  },
+  "trick_hook": "P and E, remember like this",
+  "memory_trick": {
+    "mnemonic": "Policy = Past, Estimate = Ahead",
+    "explanation": "P for Policy and Past (retrospective, restate earlier years). E for Estimate and Ahead (prospective, only current and future years)."
+  },
+  "steps": [
+    "Is it a rule or a guessed amount?",
+    "Rule: is it required or more reliable?",
+    "Policy: restate comparatives",
+    "Estimate: change from this year on",
+    "Disclose nature and amount"
+  ],
+  "exam_tip": "Change in depreciation method, useful life or residual value is an estimate change. Do not restate earlier years.",
+  "doubt": {
+    "question": "Is a change in depreciation method a policy change?",
+    "answer": "No. Under Ind AS 8 and Ind AS 16 it is a change in accounting estimate, so apply it prospectively from the year of change."
+  },
+  "mistakes_hook": "avoid these mark-losers",
+  "mistakes": [
+    {
+      "wrong": "Restating prior years for a change in useful life",
+      "right": "Useful life change is an estimate; apply it prospectively. Do not restate comparatives."
+    },
+    {
+      "wrong": "Calling a change from FIFO to weighted average an estimate",
+      "right": "Change in cost formula is a change in accounting policy, applied retrospectively where practicable."
+    },
+    {
+      "wrong": "Treating a policy change as allowed whenever management likes",
+      "right": "Allowed only if an Ind AS requires it or it gives more reliable and relevant information."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Ind AS 8 (Accounting Policies, Changes in Estimates and Errors)",
+  "confidence": "high",
+  "reviewer_note": "Retrospective application is subject to practicability and specific transitional provisions of any new Ind AS; the note keeps this general.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Retrospective application is subject to practicability and specific transitional provisions of any new Ind AS; the note keeps this general.",
+    "Checker 1: Simple words: 'Changing a rule is restated' is ungrammatical, and 'guess' is too casual. Better: 'Changing a rule means restating past figures; changing an estimate (a judgement based on the latest information) does not.'",
+    "Checker 1: Definition 1: the Ind AS 8 definition is not complete. Correct version: 'the specific principles, bases, conventions, rules and practices applied by an entity in preparing and presenting financial statements.'",
+    "Checker 1: Definition 2 examples: under the amended Ind AS 8, the estimate is the monetary amount, such as the depreciation charge, the expected credit loss allowance or the warranty provision. The useful life or the bad debt percentage is an input to that estimate. Wording could be tightened.",
+    "Checker 1: Key point 3 / table row 3: retrospective application applies unless an Ind AS has specific transitional provisions, and only to the extent practicable. Add 'unless impracticable or transitional provisions apply' (mistake 2 already says 'where practicable').",
+    "Checker 1: Table row 5: for a policy change, the opening balance of each affected component of equity (usually retained earnings) is adjusted for the earliest prior period presented. For an estimate change, the effect goes to profit or loss, but if the change affects assets, liabilities or equity it is recognised by adjusting their carrying amount (Ind AS 8 para 37). Adding this would make the row complete."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 1: Financial Reporting\nChange in Accounting Policy vs Estimate\n\nIn simple words: Policy is the rule you follow. Estimate is the number you guess. Changing a rule is restated; changing a guess is not.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Ind AS 8 (Accounting Policies, Changes in Estimates and Errors).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept2-261205",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

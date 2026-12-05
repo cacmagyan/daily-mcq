@@ -1,0 +1,168 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-05",
+ "course_id": "cma_final",
+ "paper_code": "Paper 13",
+ "paper_name": "Corporate and Economic Laws",
+ "topic": "Ordinary vs Special Resolution",
+ "concept_topic": "Ordinary vs Special Resolution",
+ "approved": true,
+ "script": {
+  "title": "Ordinary vs Special Resolution",
+  "caption_hook": "Simple majority or three to one? Know which resolution needs what.",
+  "hook_label": "SIMPLE MAJORITY",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, simple majority aano three to one aano? ഏതാണ് ഏത് resolution?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ടും general meeting-ലെ members എടുക്കുന്ന decisions ആണ്. വ്യത്യാസം എത്ര votes വേണം എന്നതിലാണ്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Two Resolutions",
+     "sub": "Same meeting, different votes"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി Ma'am, അപ്പോ ordinary resolution എന്നുവെച്ചാൽ എന്താ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "60 votes favour, 40 against എന്ന് വിചാരിക്ക്. Favour against-നേക്കാൾ കൂടുതലാണ്, അതുകൊണ്ട് ordinary resolution pass ആകും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "For 60, Against 40",
+     "big": "Passes"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ special കുറച്ചുകൂടി tough ആയിരിക്കും, അല്ലേ?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Favour, against votes-ന്റെ at least 3 മടങ്ങ് വേണം. അതാണ് three to one.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "formula",
+     "title": "Special Resolution",
+     "formula": "Favour >= 3 x Against",
+     "sub": "Votes cast only, ratio 3 : 1"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ all members-ന്റെ 75% ആണോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല. Votes cast മാത്രം. 75 for, 25 against എന്നാൽ 3 മടങ്ങ് ആണ്, അതുകൊണ്ട് pass ആകും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "For 75, Against 25",
+     "big": "Passes"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "vote ചെയ്യാത്ത members-ന്റെ കാര്യമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Absentees-ഉം abstentions-ഉം votes cast അല്ല. ആദ്യം അവരെ ഒഴിവാക്കണം.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "list",
+     "title": "Not counted",
+     "lines": [
+      "Absent members",
+      "Abstentions"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓ! അപ്പോ എപ്പോഴാണ് Special വേണ്ടത്?",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "Ordinary ആണ് default, dividend പോലുള്ള routine കാര്യങ്ങൾക്ക്. Articles altering പോലുള്ള major changes-ന് Special വേണം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Ordinary",
+      "lines": [
+       "Dividend",
+       "Auditor"
+      ],
+      "icon": "check",
+      "color": "green"
+     },
+     "right": {
+      "title": "Special",
+      "lines": [
+       "Alter Articles",
+       "Reduce capital"
+      ],
+      "icon": "scale",
+      "color": "red"
+     },
+     "right_on": "Special"
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർത്തോ: ordinary-ക്ക് against-നേക്കാൾ കൂടുതൽ votes for വേണം. Special-ന് 3 മടങ്ങ് വേണം, notice-ലും special എന്ന് പറഞ്ഞിരിക്കണം.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Ordinary 1+",
+      "Special 3x"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 74.39,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · Ordinary vs Special Resolution\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 13: Corporate and Economic Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261205"
+}

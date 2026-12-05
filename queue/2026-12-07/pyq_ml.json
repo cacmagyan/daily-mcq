@@ -1,0 +1,276 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-07",
+ "ref": "ca_foundation_qt|S25-15",
+ "topic": "CI vs SI difference",
+ "subject": "qt",
+ "asked_in": "September 2025",
+ "approved": true,
+ "caption_ml": "Extra എത്ര കൊടുക്കണം?… അപ്പൊ ₹1,260 അല്ലേ? അതാണ് trap. 🪤\n\nMr. X, Mr. Y-യിൽ നിന്ന് ₹6,000 കടം വാങ്ങി, 10% per annum simple interest-ൽ. രണ്ട് years കഴിഞ്ഞ് Mr. X തിരിച്ചടയ്ക്കാൻ വന്നപ്പോൾ, Mr. Y അതേ rate-ൽ annually compounded ആയ compound interest വേണമെന്ന് നിർബന്ധം പിടിച്ചു. Mr. X എത്ര extra കൊടുക്കണം?\n\n(a) ₹60\n(b) ₹1,260\n(c) ₹1,200\n(d) ₹80\n\nനിങ്ങളും trap-ൽ വീണോ? \nAsked in CA Foundation September 2025 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തു വെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളുടെ answer താഴെ comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "green",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION SEPTEMBER 2025 · QT"
+  },
+  "header": "CA Foundation September 2025 · Paper 3 · QT",
+  "question": "Mr. X borrowed ₹6,000 from Mr. Y at 10% per annum simple interest. After two years Mr. X wanted to repay, but Mr. Y insisted on **compound interest** at the same rate, compounded annually. How much **extra** does Mr. X have to pay?",
+  "options": [
+   "₹60",
+   "₹1,260",
+   "₹1,200",
+   "₹80"
+  ],
+  "answer": 0,
+  "scene": {
+   "type": "bars",
+   "max": 1300,
+   "bars": [
+    {
+     "label": "SI",
+     "segments": [
+      {
+       "v": 1200.0,
+       "label": "₹1,200"
+      }
+     ]
+    },
+    {
+     "label": "CI",
+     "segments": [
+      {
+       "v": 1260.0,
+       "label": "₹1,260"
+      }
+     ]
+    }
+   ],
+   "note": "Extra = ?"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation September 2025 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "September 2025",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "X ₹6,000 കടം വാങ്ങി, 10% per annum, 2 years. അത് simple interest ആയിരുന്നു. ഇപ്പോൾ Y പറയുന്നു compound interest വേണം, annually compounded. X എത്ര extra കൊടുക്കണം?",
+    "card": {
+     "kind": "hook",
+     "small": "Compound interest",
+     "big": "Extra എത്ര കൊടുക്കണം?"
+    }
+   },
+   {
+    "say": "10% നിരക്കിൽ 2 years-ലെ compound interest ₹1,260 ആണ്. അപ്പൊ extra ₹1,260. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പൊ...",
+     "big": "Extra = CI = ₹1,260?"
+    }
+   },
+   {
+    "say": "Wrong! ₹1,260 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION SEPTEMBER 2025 · QT",
+     "big": "₹1,260 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "Correct answer ₹60 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "Correct answer",
+     "big": "₹60"
+    }
+   },
+   {
+    "say": "Step one. Simple interest ഓരോ year-ഉം ഒരുപോലെയാണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · ആദ്യം Simple interest",
+     "rows": [
+      "SI = 6000 × 10 × 2 / 100"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 1300,
+     "bars": [
+      {
+       "label": "SI",
+       "segments": [
+        {
+         "v": 1200.0,
+         "label": "₹1,200"
+        }
+       ]
+      }
+     ],
+     "note": "X already owed this"
+    }
+   },
+   {
+    "say": "₹6,000-ന്റെ 10% ₹600. 2 years-ന് ₹1,200.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · ആദ്യം Simple interest",
+     "rows": [
+      "SI = 6000 × 10 × 2 / 100",
+      "SI = **₹1,200**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. Year 1 interest ₹600. Amount ₹6,600 ആകും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · ഇനി compound interest",
+     "rows": [
+      "Year 1: ₹600"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 1300,
+     "bars": [
+      {
+       "label": "SI",
+       "segments": [
+        {
+         "v": 1200.0,
+         "label": "₹1,200"
+        }
+       ]
+      },
+      {
+       "label": "CI",
+       "segments": [
+        {
+         "v": 600.0,
+         "label": "₹600"
+        },
+        {
+         "v": 660.0,
+         "label": "₹660"
+        }
+       ]
+      }
+     ],
+     "note": "CI = 600 + 660"
+    }
+   },
+   {
+    "say": "Year 2 interest ₹6,600-ന്റെ 10%, അതായത് ₹660.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · ഇനി compound interest",
+     "rows": [
+      "Year 1: ₹600",
+      "Year 2: 6,600-ന്റെ 10% = ₹660"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. CI ₹1,260. X ഇതിനകം ₹1,200 കൊടുക്കാൻ തയ്യാറായിരുന്നു.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Extra എന്നാൽ gap മാത്രം",
+     "rows": [
+      "CI = 600 + 660 = ₹1,260"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 1300,
+     "bars": [
+      {
+       "label": "SI",
+       "segments": [
+        {
+         "v": 1200.0,
+         "label": "₹1,200"
+        }
+       ]
+      },
+      {
+       "label": "CI",
+       "segments": [
+        {
+         "v": 1200.0,
+         "label": "₹1,200"
+        },
+        {
+         "v": 60.0,
+         "label": "₹60"
+        }
+       ],
+       "top": "Extra ₹60"
+      }
+     ],
+     "note": "Only the top part"
+    }
+   },
+   {
+    "say": "Extra 1,260 minus 1,200, അതായത് ₹60.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Extra എന്നാൽ gap മാത്രം",
+     "rows": [
+      "CI = 600 + 660 = ₹1,260",
+      "Extra = 1260 − 1200 = **₹60**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut ഇതാ. 2 years-ന് CI minus SI equals P times r squared. ഇവിടെ 6,000 times 0.1 times 0.1 എന്നാൽ ₹60.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "CI − SI = P × (r/100)²",
+      "6000 × 0.1 × 0.1 = ₹60"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. ₹10,000 5% per annum-ൽ 2 years-ലേക്ക് കടം കൊടുത്തു. Compound interest-ഉം simple interest-ഉം തമ്മിലുള്ള difference എത്ര?",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "10000 × 0.05 × 0.05",
+      "= ₹25"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. ദിവസവും പുതിയ trap-ന് follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "10000 × 0.05 × 0.05",
+      "= ₹25"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 9,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 77.9,
+ "thumb_ms": 24599,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "Extra എത്ര കൊടുക്കണം?… അപ്പൊ ₹1,260 അല്ലേ? അതാണ് trap. 🪤\n\nMr. X, Mr. Y-യിൽ നിന്ന് ₹6,000 കടം വാങ്ങി, 10% per annum simple interest-ൽ. രണ്ട് years കഴിഞ്ഞ് Mr. X തിരിച്ചടയ്ക്കാൻ വന്നപ്പോൾ, Mr. Y അതേ rate-ൽ annually compounded ആയ compound interest വേണമെന്ന് നിർബന്ധം പിടിച്ചു. Mr. X എത്ര extra കൊടുക്കണം?\n\n(a) ₹60\n(b) ₹1,260\n(c) ₹1,200\n(d) ₹80\n\nനിങ്ങളും trap-ൽ വീണോ? \nAsked in CA Foundation September 2025 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തു വെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളുടെ answer താഴെ comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261207"
+}

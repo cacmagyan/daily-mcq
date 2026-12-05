@@ -1,0 +1,187 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-07",
+ "course_id": "cma_cat",
+ "paper_code": "Paper 1B",
+ "paper_name": "Applied Business and Industrial Laws",
+ "topic": "Partnership Firm vs LLP",
+ "concept_topic": "Partnership Firm vs LLP",
+ "approved": true,
+ "script": {
+  "title": "Partnership Firm vs LLP",
+  "caption_hook": "Same friends, same business, but only one shield protects your house",
+  "hook_label": "LOSE YOUR HOUSE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "ഒരേ business, ഒരേ friends, പക്ഷേ ഒരാൾക്ക് house പോകുന്നോ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇന്ന്: partnership firm versus LLP. business debts ആര് വഹിക്കും എന്നതാണ് question.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Firm vs LLP",
+     "sub": "Who bears the debts?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Firm ഒരു company പോലെ separate അല്ലേ Ma'am?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല. Partnership Act, 1932 പ്രകാരം firm എന്നാൽ partners എല്ലാവരും കൂടിയതാണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Partnership Firm",
+     "lines": [
+      "Act: 1932",
+      "Same as its partners"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോൾ firm-ന് കടം ഉണ്ടെങ്കിൽ ഞാൻ personally അടയ്ക്കണോ?",
+    "shot": "desk",
+    "pose": "worried",
+    "react": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Liability unlimited ആണ്, joint and several. Personal assets ഉപയോഗിക്കാം.",
+    "shot": "board",
+    "pose": "think",
+    "board": {
+     "kind": "list",
+     "title": "Firm liability",
+     "lines": [
+      "Unlimited",
+      "Joint and several"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോൾ LLP ആയാലോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "LLP Act, 2008 പ്രകാരം അത് ഒരു separate legal entity ആണ്. Liability agreed contribution വരെ മാത്രം.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Firm",
+      "lines": [
+       "Unlimited",
+       "Not separate"
+      ],
+      "icon": "cross",
+      "color": "red"
+     },
+     "right": {
+      "title": "LLP",
+      "lines": [
+       "Limited",
+       "Separate entity"
+      ],
+      "icon": "check",
+      "color": "green"
+     },
+     "right_on": "separate"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അവിടെ registration compulsory ആണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ, incorporation ആയാലേ LLP ഉണ്ടാകൂ. Firm-ന് registration optional ആണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Registration",
+     "lines": [
+      "Firm: optional",
+      "LLP: compulsory"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഒരു partner മരിച്ചാലോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "LLP-ക്ക് perpetual succession ഉണ്ട്, അതുകൊണ്ട് തുടരും. Firm-നെ ബാധിക്കാം, agree ചെയ്തില്ലെങ്കിൽ.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "formula",
+     "title": "LLP memory trick",
+     "formula": "Limited, Legal, Permanent",
+     "sub": "Firm has none of these three"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോൾ LLP partner ഒരിക്കലും personally liable ആകില്ലേ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരിക്കലും ആകില്ല എന്നില്ല. സ്വന്തം fraud-നോ wrongful act-നോ partner liable ആയിരിക്കും.",
+    "shot": "board",
+    "pose": "wink"
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർക്കണേ: LLP എന്നാൽ limited, legal person, permanent. Firm-ന് ഇതൊന്നുമില്ല.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Limited, Legal",
+      "and Permanent"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 73.86,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟨 CMA CAT · Partnership Firm vs LLP\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1B: Applied Business and Industrial Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261207"
+}

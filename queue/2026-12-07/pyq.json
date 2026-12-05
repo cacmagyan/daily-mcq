@@ -1,0 +1,292 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "qt",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Business Mathematics",
+  "topic_key": "Compound interest",
+  "ref": "ca_foundation_qt|S25-15",
+  "tried": [
+    "ca_foundation_qt|S25-15"
+  ],
+  "topic": "CI vs SI difference",
+  "script": {
+    "theme": "green",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION SEPTEMBER 2025 · QT"
+    },
+    "header": "CA Foundation September 2025 · Paper 3 · QT",
+    "question": "Mr. X borrowed ₹6,000 from Mr. Y at 10% per annum simple interest. After two years Mr. X wanted to repay, but Mr. Y insisted on **compound interest** at the same rate, compounded annually. How much **extra** does Mr. X have to pay?",
+    "options": [
+      "₹60",
+      "₹1,260",
+      "₹1,200",
+      "₹80"
+    ],
+    "answer": 0,
+    "scene": {
+      "type": "bars",
+      "max": 1300,
+      "bars": [
+        {
+          "label": "SI",
+          "segments": [
+            {
+              "v": 1200.0,
+              "label": "₹1,200"
+            }
+          ]
+        },
+        {
+          "label": "CI",
+          "segments": [
+            {
+              "v": 1260.0,
+              "label": "₹1,260"
+            }
+          ]
+        }
+      ],
+      "note": "Extra = ?"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation September 2025 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "September 2025",
+          "sub": "Paper 3 · Quantitative Aptitude"
+        }
+      },
+      {
+        "say": "X borrowed ₹6,000 at 10% per annum for 2 years. It was simple interest. Now Y wants compound interest, compounded annually. How much extra must X pay?",
+        "card": {
+          "kind": "hook",
+          "small": "Compound interest",
+          "big": "Extra to pay?"
+        }
+      },
+      {
+        "say": "Compound interest for 2 years at 10% is ₹1,260. So the extra is ₹1,260. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "Extra = CI = ₹1,260?"
+        }
+      },
+      {
+        "say": "Wrong. ₹1,260 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION SEPTEMBER 2025 · QT",
+          "big": "₹1,260 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is ₹60. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "₹60"
+        }
+      },
+      {
+        "say": "Step one. Simple interest is the same every year.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Simple interest first",
+          "rows": [
+            "SI = 6000 × 10 × 2 / 100"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1300,
+          "bars": [
+            {
+              "label": "SI",
+              "segments": [
+                {
+                  "v": 1200.0,
+                  "label": "₹1,200"
+                }
+              ]
+            }
+          ],
+          "note": "X already owed this"
+        }
+      },
+      {
+        "say": "10% of ₹6,000 is ₹600. For 2 years, it is ₹1,200.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Simple interest first",
+          "rows": [
+            "SI = 6000 × 10 × 2 / 100",
+            "SI = **₹1,200**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. Year 1 interest is ₹600. Amount becomes ₹6,600.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Now compound interest",
+          "rows": [
+            "Year 1: ₹600"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1300,
+          "bars": [
+            {
+              "label": "SI",
+              "segments": [
+                {
+                  "v": 1200.0,
+                  "label": "₹1,200"
+                }
+              ]
+            },
+            {
+              "label": "CI",
+              "segments": [
+                {
+                  "v": 600.0,
+                  "label": "₹600"
+                },
+                {
+                  "v": 660.0,
+                  "label": "₹660"
+                }
+              ]
+            }
+          ],
+          "note": "CI = 600 + 660"
+        }
+      },
+      {
+        "say": "Year 2 interest is 10% of ₹6,600, which is ₹660.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Now compound interest",
+          "rows": [
+            "Year 1: ₹600",
+            "Year 2: 10% of 6,600 = ₹660"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. CI is ₹1,260. X was already ready to pay ₹1,200.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Extra is only the gap",
+          "rows": [
+            "CI = 600 + 660 = ₹1,260"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1300,
+          "bars": [
+            {
+              "label": "SI",
+              "segments": [
+                {
+                  "v": 1200.0,
+                  "label": "₹1,200"
+                }
+              ]
+            },
+            {
+              "label": "CI",
+              "segments": [
+                {
+                  "v": 1200.0,
+                  "label": "₹1,200"
+                },
+                {
+                  "v": 60.0,
+                  "label": "₹60"
+                }
+              ],
+              "top": "Extra ₹60"
+            }
+          ],
+          "note": "Only the top part"
+        }
+      },
+      {
+        "say": "Extra is 1,260 minus 1,200, which is ₹60.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Extra is only the gap",
+          "rows": [
+            "CI = 600 + 660 = ₹1,260",
+            "Extra = 1260 − 1200 = **₹60**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. For 2 years, CI minus SI equals P times r squared. Here, 6,000 times 0.1 times 0.1 is ₹60.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "CI − SI = P × (r/100)²",
+            "6000 × 0.1 × 0.1 = ₹60"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. ₹10,000 is lent at 5% per annum for 2 years. What is the difference between compound interest and simple interest?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "10000 × 0.05 × 0.05",
+            "= ₹25"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "10000 × 0.05 × 0.05",
+            "= ₹25"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "QT TRAP",
+    "series_no": 11
+  },
+  "correct": "A",
+  "trap": "₹1,260",
+  "your_turn_answer": "₹25",
+  "asked_in": "September 2025",
+  "check_notes": [
+    "The 'Your turn' card shows the worked answer (10000 × 0.05 × 0.05 = ₹25) at the same moment the viewer is asked to solve it and comment, so the answer is given away before they can try.",
+    "The follow-up card has a stray '/' before '= ₹25', which is a formatting glitch.",
+    "The script says the question appeared in the CA Foundation September 2025 exam, but nothing in the script supports this, so it could not be checked."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 85.7,
+  "thumb_ms": 25120,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "Extra to pay?… so ₹1,260? That's the trap. 🪤\n\nMr. X borrowed ₹6,000 from Mr. Y at 10% per annum simple interest. After two years Mr. X wanted to repay, but Mr. Y insisted on compound interest at the same rate, compounded annually. How much extra does Mr. X have to pay?\n\n(a) ₹60\n(b) ₹1,260\n(c) ₹1,200\n(d) ₹80\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation September 2025 · Paper 3 (ICAI's official answer key).\nSave 🔖 it for your Quantitative Aptitude revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #QuantitativeAptitude #CAStudents #ICAI #MathsTricks\n\nref pyq-261207",
+  "note": "pyq_note.pdf"
+}

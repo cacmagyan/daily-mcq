@@ -1,0 +1,150 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Fraud vs Misrepresentation (Contract Act)",
+  "title": "Fraud vs",
+  "title_highlight": "Misrepresentation",
+  "hook": "lie on purpose, or lie by mistake?",
+  "simple_words": "Both are false statements that induce a contract. Fraud is a deliberate lie. Misrepresentation is an honest mistake.",
+  "definitions": [
+    {
+      "term": "Fraud",
+      "meaning": "A false statement or act made with ==intent to deceive== the other party or induce the contract, by one who knows it is false or does not care whether it is true.",
+      "note": "Guilty mind is a must"
+    },
+    {
+      "term": "Misrepresentation",
+      "meaning": "A false statement made ==innocently==, believing it to be true, which still misleads the other party into the contract.",
+      "note": "Honest but wrong"
+    }
+  ],
+  "key_points": [
+    "In both, the contract is ==voidable== at the option of the deceived party, not void.",
+    "The key difference is the maker's ==state of mind==: deceit or honest belief.",
+    "!!Mere silence is not fraud!! unless there is a duty to speak or silence equals speech.",
+    "The false statement must be about a fact, not mere opinion or a sales puff."
+  ],
+  "formula_heading": "The 4-Point Comparison",
+  "formula_hook": "same effect, different remedy",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Fraud",
+      "Misrepresentation"
+    ],
+    "rows": [
+      [
+        "Intention",
+        "Intends to deceive",
+        "No intent to deceive"
+      ],
+      [
+        "Belief in truth",
+        "Knows false or is reckless",
+        "Honestly believes it true"
+      ],
+      [
+        "Rescind contract",
+        "Yes, voidable",
+        "Yes, voidable"
+      ],
+      [
+        "Damages",
+        "Can also claim damages",
+        "Generally not available"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same exit, only fraud pays damages!",
+    "text": "Both let the victim rescind, but only fraud also gives a claim for compensation for loss."
+  },
+  "trick_hook": "Fraud has a Fixed plan",
+  "memory_trick": {
+    "mnemonic": "Fraud = Fixed plan to cheat",
+    "explanation": "Fraud is planned and knowing, so it carries damages too. Misrepresentation is a Mistake: honest, so only rescission."
+  },
+  "steps": [
+    "Spot the false statement of fact",
+    "Ask: did the maker know it was false?",
+    "Knew or reckless: fraud",
+    "Honest belief: misrepresentation",
+    "State remedy: rescind (+ damages if fraud)"
+  ],
+  "exam_tip": "In MCQs, look for words like 'knowingly' or 'recklessly' for fraud, and 'innocently' or 'believing it true' for misrepresentation.",
+  "doubt": {
+    "question": "Is keeping quiet about a defect always fraud?",
+    "answer": "No. Mere silence is not fraud unless there is a duty to speak, or the silence is itself equal to speech."
+  },
+  "mistakes_hook": "don't mix the minds",
+  "mistakes": [
+    {
+      "wrong": "Contract induced by fraud is void",
+      "right": "It is voidable at the option of the deceived party, who may rescind or affirm it."
+    },
+    {
+      "wrong": "Innocent misrepresentation also gives damages",
+      "right": "Generally only rescission is available; damages are a remedy for fraud."
+    },
+    {
+      "wrong": "Any silence about facts is fraud",
+      "right": "Silence is fraud only if there is a duty to speak or silence equals speech."
+    },
+    {
+      "wrong": "A false opinion or sales puff is fraud",
+      "right": "Fraud and misrepresentation need a false statement of fact, not mere opinion."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Contract Act, 1872",
+  "confidence": "high",
+  "reviewer_note": "No section numbers cited. Damages for innocent misrepresentation kept as 'generally not available'. Confirm the wording suits the syllabus.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No section numbers cited. Damages for innocent misrepresentation kept as 'generally not available'. Confirm the wording suits the syllabus.",
+    "Checker 1: Definition 1 (Fraud): it does not say who can commit fraud. Section 17 requires the act to be done 'by a party to a contract, or with his connivance, or by his agent'. It also leaves out the forms the section lists: active concealment, a promise made with no intention of performing it, any other act fitted to deceive, and any act or omission the law declares fraudulent.",
+    "Checker 1: Definition 2 (Misrepresentation): 'made innocently' is too narrow. Section 18 also covers (i) a positive assertion the maker believes true but the information does not support, (ii) a breach of duty that misleads without intent to deceive, and (iii) innocently causing a party to make a mistake about the substance of the agreement.",
+    "Checker 1: Key point 1 / table row 3 / insight: two Section 19 points are missing. (a) The exception: a contract caused by misrepresentation, or by fraud through silence, is not voidable if the deceived party could have discovered the truth with ordinary diligence. (b) The other option: in both fraud and misrepresentation, the deceived party may instead insist the contract be performed and be put in the position they would have been in if the representations had been true."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 2: Corporate and Other Laws\nFraud vs Misrepresentation (Contract Act)\n\nIn simple words: Both are false statements that induce a contract. Fraud is a deliberate lie. Misrepresentation is an honest mistake.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Contract Act, 1872.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept2-261207",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

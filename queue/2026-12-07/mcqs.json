@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-07",
+  "day": 47,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-06T02:51:28+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Consignment - Ownership of Unsold Stock",
+      "question": "Hari sent 500 units on consignment to Mohan, his agent. At the year-end 100 units remain unsold in Mohan's godown. Mohan has paid some expenses on them and has not yet sold them. In whose books is this unsold stock shown as inventory?",
+      "options": [
+        "Hari's books, as he remains the owner",
+        "Mohan's books, as he holds the goods",
+        "Mohan's books, as he has paid expenses on them",
+        "Both Hari's and Mohan's books, each at cost"
+      ],
+      "correct": "A",
+      "explanation": "In consignment, the consignee only holds possession as an agent. Ownership stays with the consignor until sale, so unsold stock is the consignor's inventory, valued at cost plus his proportionate expenses.",
+      "working": [],
+      "why_not": {
+        "B": "Confuses possession with ownership; the consignee is only an agent.",
+        "C": "Treats expenses paid as a purchase; they are only recoverable from the consignor.",
+        "D": "Double counting; one owner can show the goods as inventory only once."
+      },
+      "exam_tip": "Consignment: possession moves, ownership does not. Unsold stock always sits in the consignor's books.",
+      "calculation": "",
+      "applicability": "Consignment accounting principles; AS 2 / Ind AS 2",
+      "confidence": "high",
+      "reviewer_note": "Syllabus-safe adaptation of the bailment note: consignee holds goods like a bailee, ownership stays with the consignor.",
+      "attempts": 2,
+      "check_notes": [
+        "Writer: Syllabus-safe adaptation of the bailment note: consignee holds goods like a bailee, ownership stays with the consignor.",
+        "Checker: The stem's phrase 'as he remains the owner' in option A is a slight giveaway, but it is minor.",
+        "Checker: The stem does not say whether Mohan's expenses are non-recurring, but this does not affect the answer."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Bailment vs Pledge",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 47\nPaper 2A: Financial Accounting-2\nTopic: Consignment - Ownership of Unsold Stock\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Consignment accounting principles; AS 2 / Ind AS 2.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261207",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 10",
+      "paper_name": "Corporate Accounting and Auditing (Corporate Accounting)",
+      "topic": "Valuation of Goodwill: Super Profit",
+      "question": "Future maintainable profit (after tax, adjusted for abnormal items) is ₹3,00,000 per annum. Capital employed is ₹20,00,000 and the normal rate of return is 10%. Goodwill is valued at 3 years' purchase of super profit. Goodwill is:",
+      "options": [
+        "₹1,00,000",
+        "₹6,00,000",
+        "₹9,00,000",
+        "₹3,00,000"
+      ],
+      "correct": "D",
+      "explanation": "Normal profit = 10% of ₹20,00,000 = ₹2,00,000. Super profit = ₹3,00,000 − ₹2,00,000 = ₹1,00,000. Goodwill = 3 years' purchase × ₹1,00,000 = ₹3,00,000.",
+      "working": [
+        {
+          "label": "Normal profit (10% of ₹20,00,000)",
+          "value": "₹2,00,000"
+        },
+        {
+          "label": "Maintainable profit",
+          "value": "₹3,00,000"
+        },
+        {
+          "label": "Super profit",
+          "value": "₹1,00,000"
+        },
+        {
+          "label": "Years' purchase",
+          "value": "3"
+        },
+        {
+          "label": "Goodwill",
+          "value": "₹3,00,000"
+        }
+      ],
+      "why_not": {
+        "A": "Stops at super profit and forgets to multiply by the 3 years' purchase.",
+        "B": "Multiplies normal profit, not super profit, by 3 years.",
+        "C": "Multiplies the whole maintainable profit by 3 and ignores normal profit."
+      },
+      "exam_tip": "Goodwill (super profit method) = (Maintainable profit − Normal profit) × years' purchase.",
+      "calculation": "profit = 300000\ncapital = 2000000\nnormal = capital * 10 / 100\nsuper_profit = profit - normal\nanswer = super_profit * 3",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "Previous draft's key was reportedly wrong; here the correct goodwill is ₹3,00,000 and super profit ₹1,00,000 is distractor.",
+      "attempts": 2,
+      "check_notes": [
+        "Writer: Previous draft's key was reportedly wrong; here the correct goodwill is ₹3,00,000 and super profit ₹1,00,000 is distractor.",
+        "Checker: Capital employed is given as a single figure, so it doesn't matter whether it is opening or average. Wording could be polished, but only one option is correct."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 47\nPaper 10: Corporate Accounting and Auditing (Corporate Accounting)\nTopic: Valuation of Goodwill: Super Profit\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261207",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 19",
+      "paper_name": "Indirect Tax Laws and Practice",
+      "topic": "Customs - Assessable Value and Duty",
+      "question": "An importer buys goods at FOB price ₹10,00,000. Actual freight is ₹80,000 and actual insurance is ₹20,000. BCD is 10% and IGST is 18%. Ignoring SWS and other duties, what is the total customs duty (BCD + IGST) payable?",
+      "options": [
+        "₹3,27,800",
+        "₹2,17,800",
+        "₹2,98,000",
+        "₹3,08,000"
+      ],
+      "correct": "A",
+      "explanation": "Assessable value adds actual freight and insurance to the FOB price. BCD is on this value. IGST is on assessable value plus BCD, so BCD is part of the IGST base.",
+      "working": [
+        {
+          "label": "Assessable value (₹)",
+          "value": "11,00,000"
+        },
+        {
+          "label": "BCD at 10% (₹)",
+          "value": "1,10,000"
+        },
+        {
+          "label": "IGST base (₹)",
+          "value": "12,10,000"
+        },
+        {
+          "label": "IGST at 18% (₹)",
+          "value": "2,17,800"
+        },
+        {
+          "label": "Total duty (₹)",
+          "value": "3,27,800"
+        }
+      ],
+      "why_not": {
+        "D": "Charged IGST on assessable value only, leaving BCD out of the IGST base.",
+        "C": "Ignored freight and insurance; used FOB as assessable value.",
+        "B": "Counted IGST alone and forgot to add BCD."
+      },
+      "exam_tip": "Customs order: AV = FOB + freight + insurance; then BCD on AV; IGST on AV + BCD (cascading).",
+      "calculation": "fob = 1000000\nav = fob + 80000 + 20000\nbcd = av * 10 / 100\nigst = (av + bcd) * 18 / 100\nanswer = bcd + igst",
+      "applicability": "Customs Act, 1962; Customs Tariff Act (IGST levy); FA 2025",
+      "confidence": "high",
+      "reviewer_note": "Landing charges deliberately omitted from the stem. Rates are stated in the question; SWS ignored as stated.",
+      "attempts": 2,
+      "check_notes": [
+        "Writer: Landing charges deliberately omitted from the stem. Rates are stated in the question; SWS ignored as stated.",
+        "Second checker: Minor: the question doesn't say whether the goods come by sea or air. Freight is capped at 20% of FOB for air, but the actual figure is far below that, so the answer isn't affected.",
+        "Second checker: Minor: the question could say that IGST is levied on the value plus BCD, and that compensation cess is nil."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 47\nPaper 19: Indirect Tax Laws and Practice\nTopic: Customs - Assessable Value and Duty\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Customs Act, 1962; Customs Tariff Act (IGST levy); FA 2025.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261207",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

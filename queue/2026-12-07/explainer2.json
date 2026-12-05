@@ -1,0 +1,9 @@
+{
+  "kind": "explainer2",
+  "course_id": "ca_inter",
+  "topic": "Fraud vs Misrepresentation (Contract Act)",
+  "concept_topic": "Fraud vs Misrepresentation (Contract Act)",
+  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 2: board title is 26 characters; at most 18; the scene only explains: don't talk about traps, mistakes or examiners",
+  "hold": false,
+  "hold_reason": ""
+}

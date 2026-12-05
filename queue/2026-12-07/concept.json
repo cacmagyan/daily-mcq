@@ -1,0 +1,152 @@
+{
+  "kind": "concept",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Partnership Firm vs LLP",
+  "title": "Partnership",
+  "title_highlight": "vs LLP",
+  "hook": "same friends, different shield!",
+  "simple_words": "A firm is just its partners together. An LLP is a separate body, so partners' liability is limited.",
+  "definitions": [
+    {
+      "term": "Partnership Firm",
+      "meaning": "Relation between persons who agree to share profits of a business carried on by all or any of them acting for all.",
+      "note": "Firm is not separate from partners"
+    },
+    {
+      "term": "LLP",
+      "meaning": "A body corporate formed by registration under the LLP Act, 2008, with a legal identity separate from its partners.",
+      "note": "Hybrid: company shield + partnership flexibility"
+    }
+  ],
+  "key_points": [
+    "A firm has ==no separate legal entity==; an LLP is a ==separate legal entity==.",
+    "In a firm, partners have unlimited liability; in an LLP, liability is limited to agreed contribution.",
+    "Registration of a firm is optional; an LLP exists only on !!incorporation (registration)!!.",
+    "An LLP has perpetual succession; a firm is affected by a partner's death or retirement unless agreed."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn the table, win the MCQ",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Partnership",
+      "LLP"
+    ],
+    "rows": [
+      [
+        "Governing law",
+        "Indian Partnership Act, 1932",
+        "LLP Act, 2008"
+      ],
+      [
+        "Legal entity",
+        "Not separate from partners",
+        "Separate legal entity"
+      ],
+      [
+        "Registration",
+        "Optional",
+        "Compulsory (incorporation)"
+      ],
+      [
+        "Partners' liability",
+        "Unlimited, joint and several",
+        "Limited to agreed contribution"
+      ],
+      [
+        "Succession",
+        "No perpetual succession",
+        "Perpetual succession"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same business, different shield!",
+    "text": "The LLP separates the business from its partners; the firm does not, so personal assets stay exposed."
+  },
+  "trick_hook": "think of an umbrella",
+  "memory_trick": {
+    "mnemonic": "LLP = Limited, Legal person, Permanent",
+    "explanation": "L for limited liability, L for separate legal person, P for perpetual succession. Firm has none of these three."
+  },
+  "steps": [
+    "Read: is registration compulsory?",
+    "Check: separate legal entity or not",
+    "Check: partners' liability",
+    "Check: effect of partner change",
+    "Pick the law: 1932 or 2008"
+  ],
+  "exam_tip": "If the option says a partnership firm is a separate legal entity from its partners, it is wrong under the Partnership Act, 1932.",
+  "doubt": {
+    "question": "Does an LLP partner never become personally liable?",
+    "answer": "Not never. Liability is limited for the LLP's debts, but a partner stays personally liable for their own wrongful act or fraud."
+  },
+  "mistakes_hook": "dodge these traps",
+  "mistakes": [
+    {
+      "wrong": "A partnership firm is a separate legal entity like a company",
+      "right": "Under the Partnership Act, 1932, a firm is not separate from its partners; an LLP is a separate entity."
+    },
+    {
+      "wrong": "LLP is governed by the Partnership Act, 1932",
+      "right": "An LLP is governed by the Limited Liability Partnership Act, 2008."
+    },
+    {
+      "wrong": "Registration is compulsory for both",
+      "right": "Registration is optional for a firm, though unregistered firms face disabilities; an LLP must be incorporated."
+    },
+    {
+      "wrong": "LLP partners have no liability at all",
+      "right": "Liability is limited to agreed contribution, except for their own fraud or wrongful acts."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Partnership Act, 1932; LLP Act, 2008",
+  "confidence": "high",
+  "reviewer_note": "No section numbers used. Check against current ICMAI study material wording on LLP partner liability.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No section numbers used. Check against current ICMAI study material wording on LLP partner liability."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 1B: Applied Business and Industrial Laws\nPartnership Firm vs LLP\n\nIn simple words: A firm is just its partners together. An LLP is a separate body, so partners' liability is limited.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Partnership Act, 1932; LLP Act, 2008.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept-261207",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

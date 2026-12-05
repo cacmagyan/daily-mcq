@@ -1,0 +1,266 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "qt",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Business Mathematics",
+  "topic_key": "Permutations and combinations",
+  "ref": "ca_foundation_qt|M26-12",
+  "tried": [
+    "ca_foundation_qt|M26-12"
+  ],
+  "topic": "Permutations and combinations",
+  "script": {
+    "theme": "navy",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION MAY 2026 · QT"
+    },
+    "header": "CA Foundation May 2026 · Paper 3 · QT",
+    "question": "Find out the **number of 5-digit even numbers** that can be formed from digits 1 to 7 **without repetition** of any digit.",
+    "options": [
+      "720",
+      "360",
+      "1080",
+      "840"
+    ],
+    "answer": 2,
+    "scene": {
+      "type": "row",
+      "item": "box",
+      "n": 5,
+      "lit": [
+        4
+      ],
+      "note": "5-digit, last is even"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation May 2026 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "May 2026",
+          "sub": "Paper 3 · Quantitative Aptitude"
+        }
+      },
+      {
+        "say": "Make 5-digit even numbers using digits 1 to 7. No digit repeats. How many numbers are possible?",
+        "card": {
+          "kind": "hook",
+          "small": "Even numbers, no repeat",
+          "big": "5-digit even numbers"
+        }
+      },
+      {
+        "say": "Fix an even digit, say 6, at the end. Fill four places from the 6 left digits: 6 × 5 × 4 × 3 = 360. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "6 × 5 × 4 × 3 = 360?"
+        }
+      },
+      {
+        "say": "Wrong. 360 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION MAY 2026 · QT",
+          "big": "360 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 1080. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "1080"
+        }
+      },
+      {
+        "say": "Step one. A number is even when its last digit is even.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Even means last digit",
+          "rows": [
+            "Even digits: 2, 4, 6"
+          ]
+        },
+        "scene": {
+          "type": "row",
+          "item": "box",
+          "n": 5,
+          "lit": [
+            4
+          ],
+          "note": "Last place decides",
+          "counters": [
+            {
+              "label": "Last place",
+              "value": 3
+            }
+          ]
+        }
+      },
+      {
+        "say": "From 1 to 7, the even digits are 2, 4 and 6.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Even means last digit",
+          "rows": [
+            "Even digits: 2, 4, 6",
+            "Last place: **3 choices**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. After fixing the last digit, 6 digits remain.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Fill the other places",
+          "rows": [
+            "6 × 5 × 4 × 3"
+          ]
+        },
+        "scene": {
+          "type": "row",
+          "item": "box",
+          "n": 5,
+          "lit": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "note": "6 × 5 × 4 × 3",
+          "counters": [
+            {
+              "label": "Per even digit",
+              "value": 360
+            }
+          ]
+        }
+      },
+      {
+        "say": "Fill the four places one by one.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Fill the other places",
+          "rows": [
+            "6 × 5 × 4 × 3",
+            "= **360**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. That 360 is for one even digit only.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Multiply by the choices",
+          "rows": [
+            "3 × 360"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1080,
+          "bars": [
+            {
+              "label": "One digit",
+              "segments": [
+                {
+                  "v": 360.0,
+                  "label": "360"
+                }
+              ]
+            },
+            {
+              "label": "Three digits",
+              "segments": [
+                {
+                  "v": 360.0,
+                  "label": "360"
+                },
+                {
+                  "v": 360.0,
+                  "label": "360"
+                },
+                {
+                  "v": 360.0,
+                  "label": "360"
+                }
+              ],
+              "top": "1080"
+            }
+          ],
+          "note": "3 × 360"
+        }
+      },
+      {
+        "say": "There are 3 such digits, so multiply.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Multiply by the choices",
+          "rows": [
+            "3 × 360",
+            "= **1080**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. Fill the restricted place first. Then arrange the rest. Here it is 3 × 6P4, which is 1080.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Restricted place first",
+            "3 × 6P4 = 3 × 360 = 1080"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. How many 4-digit even numbers can be formed from digits 1 to 6 without repetition?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Last: 3 choices (2, 4, 6)",
+            "3 × (5 × 4 × 3) = 180"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Last: 3 choices (2, 4, 6)",
+            "3 × (5 × 4 × 3) = 180"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "QT TRAP",
+    "series_no": 10
+  },
+  "correct": "C",
+  "trap": "360",
+  "your_turn_answer": "180",
+  "asked_in": "May 2026",
+  "check_notes": [
+    "The opening line says the question 'came in the CA Foundation May 2026 exam'. This can't be verified, and the question is a standard textbook problem. The line should be checked or reworded."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 64.1,
+  "thumb_ms": 22869,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "5-digit even numbers… so 360? That's the trap. 🪤\n\nFind out the number of 5-digit even numbers that can be formed from digits 1 to 7 without repetition of any digit.\n\n(a) 720\n(b) 360\n(c) 1080\n(d) 840\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation May 2026 · Paper 3 (ICAI's official answer key).\nSave 🔖 it for your Quantitative Aptitude revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #QuantitativeAptitude #CAStudents #ICAI #MathsTricks\n\nref pyq-261206",
+  "note": "pyq_note.pdf"
+}

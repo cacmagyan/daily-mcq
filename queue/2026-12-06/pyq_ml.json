@@ -1,0 +1,252 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-06",
+ "ref": "ca_foundation_qt|M26-12",
+ "topic": "Permutations and combinations",
+ "subject": "qt",
+ "asked_in": "May 2026",
+ "approved": true,
+ "caption_ml": "5-digit even numbers… അപ്പോൾ 360? അതാണ് trap. 🪤\n\n1 മുതൽ 7 വരെയുള്ള digits വെച്ച്, ഒരു digit-ഉം repeat ചെയ്യാതെ ഉണ്ടാക്കാവുന്ന 5-digit even numbers എത്രയാണെന്ന് കണ്ടുപിടിക്കുക.\n\n(a) 720\n(b) 360\n(c) 1080\n(d) 840\n\nAsked in CA Foundation May 2026 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് ഇത് save 🔖 ചെയ്ത് വെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളും trap-ൽ വീണോ? നിങ്ങളുടെ answer comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "navy",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION MAY 2026 · QT"
+  },
+  "header": "CA Foundation May 2026 · Paper 3 · QT",
+  "question": "Find out the **number of 5-digit even numbers** that can be formed from digits 1 to 7 **without repetition** of any digit.",
+  "options": [
+   "720",
+   "360",
+   "1080",
+   "840"
+  ],
+  "answer": 2,
+  "scene": {
+   "type": "row",
+   "item": "box",
+   "n": 5,
+   "lit": [
+    4
+   ],
+   "note": "5-digit, last is even"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation May 2026 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "May 2026",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "1 മുതൽ 7 വരെയുള്ള digits വെച്ച് 5-digit even numbers ഉണ്ടാക്കണം. ഒരു digit-ഉം repeat ചെയ്യരുത്. എത്ര numbers possible ആണ്?",
+    "card": {
+     "kind": "hook",
+     "small": "Even numbers, repeat ഇല്ല",
+     "big": "5-digit even numbers"
+    }
+   },
+   {
+    "say": "അവസാനം ഒരു even digit, ഉദാഹരണം 6, fix ചെയ്യും. ബാക്കി 6 digits വെച്ച് നാല് places fill ചെയ്യും: 6 times 5 times 4 times 3 equals 360. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോൾ...",
+     "big": "6 × 5 × 4 × 3 = 360?"
+    }
+   },
+   {
+    "say": "Wrong! 360 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION MAY 2026 · QT",
+     "big": "360 ×",
+     "sub": "ഇതാണ് trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer 1080 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "ശരിയായ answer",
+     "big": "1080"
+    }
+   },
+   {
+    "say": "Step one. last digit even ആണെങ്കിലേ number even ആകൂ.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Even എന്നാൽ last digit",
+     "rows": [
+      "Even digits: 2, 4, 6"
+     ]
+    },
+    "scene": {
+     "type": "row",
+     "item": "box",
+     "n": 5,
+     "lit": [
+      4
+     ],
+     "note": "Last place decides",
+     "counters": [
+      {
+       "label": "Last place",
+       "value": 3
+      }
+     ]
+    }
+   },
+   {
+    "say": "1 മുതൽ 7 വരെ, even digits 2, 4, 6 ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Even എന്നാൽ last digit",
+     "rows": [
+      "Even digits: 2, 4, 6",
+      "Last place: **3 choices**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. last digit fix ചെയ്താൽ 6 digits ബാക്കിയുണ്ട്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · ബാക്കി places fill ചെയ്യുക",
+     "rows": [
+      "6 × 5 × 4 × 3"
+     ]
+    },
+    "scene": {
+     "type": "row",
+     "item": "box",
+     "n": 5,
+     "lit": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "note": "6 × 5 × 4 × 3",
+     "counters": [
+      {
+       "label": "Per even digit",
+       "value": 360
+      }
+     ]
+    }
+   },
+   {
+    "say": "നാല് places ഓരോന്നായി fill ചെയ്യുക.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · ബാക്കി places fill ചെയ്യുക",
+     "rows": [
+      "6 × 5 × 4 × 3",
+      "= **360**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. ഈ 360 ഒരു even digit-ന് മാത്രമാണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Choices കൊണ്ട് multiply ചെയ്യുക",
+     "rows": [
+      "3 × 360"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 1080,
+     "bars": [
+      {
+       "label": "One digit",
+       "segments": [
+        {
+         "v": 360.0,
+         "label": "360"
+        }
+       ]
+      },
+      {
+       "label": "Three digits",
+       "segments": [
+        {
+         "v": 360.0,
+         "label": "360"
+        },
+        {
+         "v": 360.0,
+         "label": "360"
+        },
+        {
+         "v": 360.0,
+         "label": "360"
+        }
+       ],
+       "top": "1080"
+      }
+     ],
+     "note": "3 × 360"
+    }
+   },
+   {
+    "say": "ഇങ്ങനെ 3 digits ഉണ്ട്, അതുകൊണ്ട് multiply ചെയ്യുക.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Choices കൊണ്ട് multiply ചെയ്യുക",
+     "rows": [
+      "3 × 360",
+      "= **1080**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut. restricted place ആദ്യം fill ചെയ്യുക. എന്നിട്ട് ബാക്കി arrange ചെയ്യുക. ഇവിടെ 3 times 6P4, അതായത് 1080.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "Restricted place ആദ്യം",
+      "3 × 6P4 = 3 × 360 = 1080"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. 1 മുതൽ 6 വരെയുള്ള digits വെച്ച്, repeat ഇല്ലാതെ, എത്ര 4-digit even numbers ഉണ്ടാക്കാം?",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "Last: 3 choices (2, 4, 6)",
+      "3 × (5 × 4 × 3) = 180"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. എല്ലാ ദിവസവും പുതിയ trap-ന് follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "Last: 3 choices (2, 4, 6)",
+      "3 × (5 × 4 × 3) = 180"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 8,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 67.6,
+ "thumb_ms": 23069,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "5-digit even numbers… അപ്പോൾ 360? അതാണ് trap. 🪤\n\n1 മുതൽ 7 വരെയുള്ള digits വെച്ച്, ഒരു digit-ഉം repeat ചെയ്യാതെ ഉണ്ടാക്കാവുന്ന 5-digit even numbers എത്രയാണെന്ന് കണ്ടുപിടിക്കുക.\n\n(a) 720\n(b) 360\n(c) 1080\n(d) 840\n\nAsked in CA Foundation May 2026 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് ഇത് save 🔖 ചെയ്ത് വെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളും trap-ൽ വീണോ? നിങ്ങളുടെ answer comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261206"
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 27,
+  "paper_code": "Paper 5",
+  "paper_name": "Auditing and Ethics",
+  "topic": "SA 315/330: Risk Assessment and Response",
+  "tip": "Risk of material misstatement = inherent risk x control risk; auditor assesses it, detection risk is the one auditor con",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-06",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 2",
+ "paper_name": "Business Laws",
+ "topic": "Sale vs Agreement to Sell",
+ "concept_topic": "Sale vs Agreement to Sell",
+ "approved": true,
+ "script": {
+  "title": "Sale vs Agreement to Sell",
+  "caption_hook": "When do you actually become the owner of what you buy?",
+  "hook_label": "OWNER NOW OR LATER?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഞാൻ വാങ്ങുന്ന സാധനത്തിന്റെ owner ഞാൻ ആകുന്നത് exactly എപ്പോഴാ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ടും contract of sale ആണ്. Key difference ownership pass ആകുന്ന സമയമാണ്; മറ്റ് differences അതിൽ നിന്ന് വരും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Sale vs Agreement",
+     "sub": "When does ownership pass?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഇന്ന് പണം കൊടുത്ത് phone എടുത്താൽ അത് sale ആണോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Sale-ൽ ownership ഇപ്പോൾ തന്നെ pass ആകും. Agreement to sell-ൽ later, അല്ലെങ്കിൽ ഒരു condition-ൽ.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Sale",
+      "lines": [
+       "Owner now"
+      ],
+      "icon": "check",
+      "color": "green"
+     },
+     "right": {
+      "title": "Agreement",
+      "lines": [
+       "Owner later"
+      ],
+      "icon": "calendar",
+      "color": "yellow"
+     },
+     "right_on": "later"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഒരു shop \"ഈ scooter അടുത്ത മാസം വിൽക്കാം\" എന്ന് പറയുന്ന പോലെയാണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Exactly, അത് agreement to sell ആണ്. സമയം കഴിയുമ്പോഴോ condition പാലിക്കുമ്പോഴോ അത് sale ആകും.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "flow",
+     "from": "Agreement",
+     "from_note": "Time passes",
+     "to": "Sale",
+     "to_note": "Cond. met",
+     "label": "Sec. 4(4)",
+     "to_on": "sale"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓ! അപ്പോ ഈ രണ്ടിനും ഇടയിൽ വേറെ എന്തൊക്കെ മാറും?",
+    "shot": "close",
+    "pose": "excited"
+   },
+   {
+    "who": "teacher",
+    "say": "Sale executed ആണ്; agreement executory ആണ്. Sale-ൽ right in rem, എല്ലാവർക്കും എതിരെ; agreement-ൽ right in personam.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Sale vs Agreement",
+     "lines": [
+      "Sale: executed, in rem",
+      "Agreement: executory",
+      "Agreement: in personam"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "buyer പണം കൊടുക്കാൻ refuse ചെയ്താലോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "Sale-ൽ seller-ക്ക് price-നായി sue ചെയ്യാം. Agreement to sell-ൽ സാധാരണ damages-ന് മാത്രം.",
+    "shot": "board",
+    "pose": "think",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Sale",
+      "lines": [
+       "Sue for price"
+      ],
+      "icon": "money",
+      "color": "green"
+     },
+     "right": {
+      "title": "Agreement",
+      "lines": [
+       "Usually damages"
+      ],
+      "icon": "scale",
+      "color": "blue"
+     }
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ownership pass ആയോ എന്ന് check ചെയ്താൽ മതി!",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "Ownership ഇപ്പോൾ ആണെങ്കിൽ sale; later അല്ലെങ്കിൽ condition-ൽ ആണെങ്കിൽ agreement to sell. sold പോലുള്ള words clues മാത്രം.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Now = Sale",
+      "Later = Agmt"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 65.62,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Sale vs Agreement to Sell\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Business Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261206"
+}

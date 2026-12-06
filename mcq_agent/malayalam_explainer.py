@@ -283,7 +283,8 @@ def publish(cfg: Config, date: dt.date, at: dt.time, dry_run: bool = False) -> i
         if item.get("thumb_ms"):
             opts["thumb_offset"] = int(item["thumb_ms"])
         try:
-            ref = f"{k}-{item['date'].replace('-', '')[2:]}"
+            m = re.search(r"ref (\S+)\s*$", item.get("caption", ""))
+            ref = m.group(1) if m else f"{k}-{item['date'].replace('-', '')[2:]}"   # a remake has its own ref
             already = ig.find_by_ref(ref)
             if already:
                 result = {"media_id": already["id"], "permalink": already.get("permalink", ""), "note": "found existing post"}

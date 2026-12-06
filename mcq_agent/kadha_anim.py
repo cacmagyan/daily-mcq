@@ -521,4 +521,9 @@ def render(series: str, part: str, preview: list | None = None) -> dict:
 
 if __name__ == "__main__":  # python -m mcq_agent.kadha_anim arjun part1
     import sys
-    print(render(sys.argv[1], sys.argv[2]))
+    spec = json.loads((ROOT / "stories" / sys.argv[1] / f"{sys.argv[2]}.json").read_text())
+    if "segments" in spec:                                  # made from AI video clips
+        from . import kadha_cut
+        print(kadha_cut.render(sys.argv[1], sys.argv[2]))
+    else:
+        print(render(sys.argv[1], sys.argv[2]))

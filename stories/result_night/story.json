@@ -1,0 +1,30 @@
+{
+ "title": "Result night",
+ "end_question": "നിങ്ങളുടെ result night എങ്ങനെയായിരുന്നു?",
+ "cast": {
+  "arjun": {"label": "Arjun", "color": [120, 200, 255], "voice": "Puck",
+            "style": "A 22-year-old CA student from Kerala, speaking natural Kerala Malayalam with English words. Real, emotional, like a short film: tired and anxious at night, broken after failing, then bursting with joy when he passes. Short natural pauses between lines."},
+  "amma": {"label": "Amma", "color": [255, 170, 200], "voice": "Gacrux",
+           "style": "A loving Kerala mother around 50, natural Kerala Malayalam. Soft whispered prayer late at night, later excited and impatient. Warm, real, like a short film. Short natural pauses between lines."},
+  "achan": {"label": "Achan", "color": [255, 214, 102], "voice": "Charon",
+            "style": "A quiet Kerala father around 55, few words, deep calm voice, natural Kerala Malayalam. Gentle and steady; at the end slightly embarrassed while hiding happy tears. Short natural pauses between lines."}
+ },
+ "scenes": [
+  {"img": "s1", "caption": "Result night · 1:55 AM", "move": "in",
+   "lines": [{"who": "arjun", "say": "1:55 ആയി... ICAI site ഇപ്പോഴും load ആകുന്നില്ല..."}]},
+  {"img": "s2", "move": "in",
+   "lines": [{"who": "amma", "say": "ദൈവമേ... ഇത്തവണ എങ്കിലും അവന്റെ result..."}]},
+  {"img": "s3", "move": "in", "hold": 3.2, "stamp": {"text": "FAIL", "good": false, "at": 0.4}},
+  {"img": "s4", "move": "left",
+   "lines": [{"who": "arjun", "say": "Acha... sorry."},
+             {"who": "achan", "say": "ചായ കുടിക്ക്. അടുത്ത തവണ."}]},
+  {"img": "s5", "caption": "6 മാസം കഴിഞ്ഞ്", "move": "out", "hold": 3.4},
+  {"img": "s6", "move": "in",
+   "lines": [{"who": "amma", "say": "Refresh ചെയ്യ്! വീണ്ടും ചെയ്യ്!"},
+             {"who": "achan", "say": "പതുക്കെ... പതുക്കെ."}]},
+  {"img": "s7", "move": "out", "stamp": {"text": "PASS", "good": true, "at": 0.1, "until": 2.6},
+   "lines": [{"who": "arjun", "say": "Pass! Amma, pass ആയി!"},
+             {"who": "arjun", "say": "Acha... കരയുവാണോ?"},
+             {"who": "achan", "say": "ഏയ്... കണ്ണിൽ പൊടി പോയതാ."}]}
+ ]
+}

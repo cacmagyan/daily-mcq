@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       name: {description: "Story folder under stories/", required: true, default: "result_night"}
+      part: {description: "For an animated series: the part file (e.g. part1). Empty = picture story.", required: false, default: ""}
 permissions:
   contents: write
 concurrency:
@@ -25,7 +26,9 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NAME: ${{ inputs.name }}
-        run: python -m mcq_agent.kadha "$NAME"
+          PART: ${{ inputs.part }}
+        run: |
+          if [ -n "$PART" ]; then python -m mcq_agent.kadha_anim "$NAME" "$PART"; else python -m mcq_agent.kadha "$NAME"; fi
       - name: Save
         env:
           NAME: ${{ inputs.name }}

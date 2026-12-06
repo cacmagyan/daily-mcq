@@ -161,7 +161,7 @@ def stamp(img, text: str, good: bool, k: float):
     w, h = int(560 * s), int(250 * s)
     col = (46, 204, 113) if good else (231, 76, 60)
     d = ImageDraw.Draw(img, "RGBA")
-    x0, y0 = W // 2 - w // 2, 620 - h // 2
+    x0, y0 = W // 2 - w // 2, 1200 - h // 2
     d.rounded_rectangle([x0 - 14, y0 - 14, x0 + w + 14, y0 + h + 14], radius=40, fill=col + (70,))
     d.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=32, fill=(250, 250, 252, 245), outline=col + (255,), width=8)
     if s > 0.6:
@@ -186,7 +186,7 @@ def _cover_fit(path: Path):
     from PIL import Image
     im = Image.open(path).convert("RGB")
     w, h = im.size
-    im = im.crop((0, 0, w, int(h * 0.955)))      # the sparkle sits in the bottom corner
+    im = im.crop((0, 0, w, int(h * 0.915)))      # Gemini's sparkle sits near the bottom edge
     w, h = im.size
     tw, th = int(W * 1.1), int(H * 1.1)
     s = max(tw / w, th / h)

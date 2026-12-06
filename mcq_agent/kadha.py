@@ -26,8 +26,11 @@ SILENT = 2.6          # a scene with no lines
 # ── sound ──
 def voices(story: dict) -> dict[tuple[int, int], np.ndarray]:
     """{(scene, line): clip} — each character's lines in one Gemini take, split at the pauses."""
+    from . import cartoon_video as V
     from . import gemini_tts as G
     from .qt3d import resample
+
+    ln_say = lambda si, li: story["scenes"][si]["lines"][li]["say"]  # noqa: E731
 
     cast = story["cast"]
     by_who: dict[str, list[tuple[int, int, str]]] = {}
@@ -46,8 +49,13 @@ def voices(story: dict) -> dict[tuple[int, int], np.ndarray]:
                 a1, rate, _ = G.one_take([s], voice=v, style=style)
                 segs.append(a1)
         for (si, li, _), seg in zip(items, segs):
-            seg = resample(seg, rate, SR) if rate != SR else seg
-            out[(si, li)] = np.asarray(seg, dtype=np.float32)
+            seg = np.asarray(resample(seg, rate, SR) if rate != SR else seg, dtype=np.float32)
+            lo, hi = V.voiced_span(seg)                     # no long silences around a line
+            seg = seg[max(0, lo - int(0.08 * SR)): hi + int(0.12 * SR)]
+            if len(seg) > 9 * SR:                           # a bad split: say this one line alone
+                a1, r1, _ = G.one_take([ln_say(si, li)], voice=v, style=style)
+                seg = np.asarray(resample(a1, r1, SR) if r1 != SR else a1, dtype=np.float32)
+            out[(si, li)] = seg
     return out
 
 

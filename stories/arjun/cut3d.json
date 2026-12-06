@@ -2,51 +2,325 @@
  "title": "അർജുന്റെ CA യാത്ര",
  "end_question": "നിങ്ങൾ എത്രാമത്തെ attempt-ലാണ്?",
  "cast": {
-  "narrator": {"label": "", "color": [255, 255, 255], "voice": "Enceladus",
-               "style": "A calm, soft-spoken Malayalam storyteller narrating a short emotional story late at night, like a bedtime story or a radio drama. Slow, gentle pace with natural pauses, warm and intimate, never dramatic or loud. Natural Kerala Malayalam with the English words said naturally."},
-  "arjun": {"label": "Arjun", "color": [143, 216, 255], "voice": "Puck",
-            "style": "A young CA student from Kerala, heartbroken, speaking very softly and in disbelief. Natural Kerala Malayalam."},
-  "achan": {"label": "Achan", "color": [255, 214, 102], "voice": "Charon",
-            "style": "A quiet Kerala father around 55, deep, calm, warm voice, speaking gently and slowly to his son. Natural Kerala Malayalam."}
+  "narrator": {
+   "label": "",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "voice": "Enceladus",
+   "style": "A calm, soft-spoken Malayalam storyteller narrating a short emotional story late at night, like a bedtime story or a radio drama. Slow, gentle pace with natural pauses, warm and intimate, never dramatic or loud. Natural Kerala Malayalam with the English words said naturally."
+  },
+  "arjun": {
+   "label": "Arjun",
+   "color": [
+    143,
+    216,
+    255
+   ],
+   "voice": "Puck",
+   "style": "A young CA student from Kerala, heartbroken, speaking very softly and in disbelief. Natural Kerala Malayalam."
+  },
+  "achan": {
+   "label": "Achan",
+   "color": [
+    255,
+    214,
+    102
+   ],
+   "voice": "Charon",
+   "style": "A quiet Kerala father around 55, deep, calm, warm voice, speaking gently and slowly to his son. Natural Kerala Malayalam."
+  }
  },
  "segments": [
-  {"clip": "c1.mp4", "from": 0, "to": 8, "caption": "Result day · രാത്രി 10 മണി",
-   "lines": [{"who": "narrator", "say": "രാത്രി പത്തുമണി. ഇന്നാണ് CA Inter result."},
-             {"who": "narrator", "say": "അർജുന്റെ രണ്ടാമത്തെ attempt."}]},
-  {"insert": {"kind": "result", "header": "CA Intermediate · Result", "at": 1.0, "stamp": "FAIL",
-              "rows": [["Name", "ARJUN K"], ["Attempt", "2"], ["Group I", "Not cleared"], ["Group II", "Not cleared"]]}, "dur": 3.4},
-  {"clip": "c2.mp4", "from": 0, "to": 4.5,
-   "lines": [{"who": "narrator", "say": "അപ്പോഴാണ് ഫോൺ ഒന്ന് മിന്നിയത്."}]},
-  {"insert": {"kind": "phone", "name": "Vishnu", "initial": "V", "big": "PASSED!", "small": "CA Inter · Both groups", "dur": 5}, "dur": 4,
-   "lines": [{"who": "narrator", "say": "കൂട്ടുകാരൻ വിഷ്ണുവിന്റെ status."}]},
-  {"clip": "c2.mp4", "from": 4.5, "to": 8,
-   "lines": [{"who": "narrator", "say": "എല്ലാവരും മുന്നോട്ട് പോകുന്നു... താൻ മാത്രം ഇവിടെ നിന്നുപോയി."}]},
-  {"clip": "c3.mp4", "from": 0, "to": 8,
-   "lines": [{"who": "narrator", "say": "അമ്മ ഒന്നും ചോദിച്ചില്ല."},
-             {"who": "narrator", "say": "ഒരു ഗ്ലാസ് ചായയും, ഒരു തലോടലും മാത്രം."}]},
-  {"clip": "c4.mp4", "from": 0, "to": 8,
-   "lines": [{"who": "narrator", "say": "ആ രാത്രി, ഉമ്മറത്ത് അച്ഛൻ ഉറങ്ങാതെ ഇരിപ്പുണ്ടായിരുന്നു."},
-             {"who": "narrator", "say": "ഒരു പഴയ കടലാസ് അച്ഛൻ അവന്റെ കയ്യിൽ വെച്ചു."}]},
-  {"clip": "c5.mp4", "from": 0, "to": 3.5, "grade": "night",
-   "lines": [{"who": "narrator", "say": "അതൊരു പഴയ marksheet ആയിരുന്നു."}]},
-  {"insert": {"kind": "oldsheet", "head": "UNIVERSITY OF KERALA", "sub": "B.Com Degree Examination", "name": "Name: RAJAN K",
-              "rows": [["March 1994", "FAILED", false], ["October 1994", "FAILED", false], ["March 1995", "PASSED", true]], "step": 2.4}, "dur": 8,
-   "lines": [{"who": "narrator", "say": "അച്ഛന്റെ degree marksheet."},
-             {"who": "narrator", "say": "ആദ്യത്തെ തവണ തോറ്റു. രണ്ടാമത്തെ തവണയും തോറ്റു."},
-             {"who": "narrator", "say": "മൂന്നാമത്തെ തവണ... ജയിച്ചു."}]},
-  {"clip": "c5.mp4", "from": 3.5, "to": 8, "grade": "night",
-   "lines": [{"who": "arjun", "say": "അച്ഛനും... തോറ്റിട്ടുണ്ടോ?", "at": 0.6}]},
-  {"clip": "c6.mp4", "from": 0, "to": 8,
-   "lines": [{"who": "achan", "say": "തോറ്റാൽ അല്ല മോനേ... നിർത്തിയാലേ തോൽവി ആവൂ."},
-             {"who": "narrator", "say": "ആ വാക്കുകൾ അവന്റെ ഉള്ളിൽ ഒരു തീ കത്തിച്ചു."}]},
-  {"clip": "c7.mp4", "from": 0, "to": 8, "caption": "Attempt 3",
-   "lines": [{"who": "narrator", "say": "പിറ്റേന്ന് മുതൽ അവൻ വീണ്ടും തുടങ്ങി."},
-             {"who": "narrator", "say": "ഫോൺ silent. ഓരോ ദിവസവും, ഒരു ചെറിയ target."}]},
-  {"clip": "c8.mp4", "from": 0, "to": 8, "caption": "6 മാസം കഴിഞ്ഞ് · Exam day",
-   "lines": [{"who": "narrator", "say": "ആറു മാസം കഴിഞ്ഞ്... പരീക്ഷയുടെ ദിവസം."},
-             {"who": "narrator", "say": "ഇത്തവണ അവന്റെ മുഖത്ത് പേടി ഇല്ലായിരുന്നു."}]},
-  {"insert": {"kind": "text", "texts": [["Result?", 90, [255, 214, 102], 0.3], ["അടുത്ത attempt-ൽ നമുക്ക് കാണാം", 62, [255, 255, 255], 1.8]]},
-   "dur": 6, "at": 2.6,
-   "lines": [{"who": "narrator", "say": "തോൽവി ഒരു അവസാനമല്ല... ഒരു വഴിത്തിരിവ് മാത്രം."}]}
+  {
+   "insert": {
+    "kind": "result",
+    "header": "CA Intermediate · Result",
+    "at": 0.1,
+    "stamp": "FAIL",
+    "rows": [
+     [
+      "Name",
+      "ARJUN K"
+     ],
+     [
+      "Attempt",
+      "2"
+     ],
+     [
+      "Group I",
+      "Not cleared"
+     ],
+     [
+      "Group II",
+      "Not cleared"
+     ]
+    ]
+   },
+   "dur": 1.5
+  },
+  {
+   "clip": "c1.mp4",
+   "from": 0,
+   "to": 8,
+   "caption": "Result day · രാത്രി 10 മണി",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "രാത്രി പത്തുമണി. ഇന്നാണ് CA Inter result."
+    },
+    {
+     "who": "narrator",
+     "say": "അർജുന്റെ രണ്ടാമത്തെ attempt."
+    }
+   ]
+  },
+  {
+   "insert": {
+    "kind": "result",
+    "header": "CA Intermediate · Result",
+    "at": 1.0,
+    "stamp": "FAIL",
+    "rows": [
+     [
+      "Name",
+      "ARJUN K"
+     ],
+     [
+      "Attempt",
+      "2"
+     ],
+     [
+      "Group I",
+      "Not cleared"
+     ],
+     [
+      "Group II",
+      "Not cleared"
+     ]
+    ]
+   },
+   "dur": 3.4
+  },
+  {
+   "clip": "c2.mp4",
+   "from": 0,
+   "to": 4.5,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "അപ്പോഴാണ് ഫോൺ ഒന്ന് മിന്നിയത്."
+    }
+   ]
+  },
+  {
+   "insert": {
+    "kind": "phone",
+    "name": "Vishnu",
+    "initial": "V",
+    "big": "PASSED!",
+    "small": "CA Inter · Both groups",
+    "dur": 5
+   },
+   "dur": 4,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "കൂട്ടുകാരൻ വിഷ്ണുവിന്റെ status."
+    }
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "from": 4.5,
+   "to": 8,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "എല്ലാവരും മുന്നോട്ട് പോകുന്നു... താൻ മാത്രം ഇവിടെ നിന്നുപോയി."
+    }
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "from": 0,
+   "to": 8,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "അമ്മ ഒന്നും ചോദിച്ചില്ല."
+    },
+    {
+     "who": "narrator",
+     "say": "ഒരു ഗ്ലാസ് ചായയും, ഒരു തലോടലും മാത്രം."
+    }
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "from": 0,
+   "to": 8,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ആ രാത്രി, ഉമ്മറത്ത് അച്ഛൻ ഉറങ്ങാതെ ഇരിപ്പുണ്ടായിരുന്നു."
+    },
+    {
+     "who": "narrator",
+     "say": "ഒരു പഴയ കടലാസ് അച്ഛൻ അവന്റെ കയ്യിൽ വെച്ചു."
+    }
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "from": 0,
+   "to": 3.5,
+   "grade": "night",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "അതൊരു പഴയ marksheet ആയിരുന്നു."
+    }
+   ]
+  },
+  {
+   "insert": {
+    "kind": "oldsheet",
+    "head": "UNIVERSITY OF KERALA",
+    "sub": "B.Com Degree Examination",
+    "name": "Name: RAJAN K",
+    "rows": [
+     [
+      "March 1994",
+      "FAILED",
+      false
+     ],
+     [
+      "October 1994",
+      "FAILED",
+      false
+     ],
+     [
+      "March 1995",
+      "PASSED",
+      true
+     ]
+    ],
+    "step": 2.4
+   },
+   "dur": 8,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "അച്ഛന്റെ degree marksheet."
+    },
+    {
+     "who": "narrator",
+     "say": "ആദ്യത്തെ തവണ തോറ്റു. രണ്ടാമത്തെ തവണയും തോറ്റു."
+    },
+    {
+     "who": "narrator",
+     "say": "മൂന്നാമത്തെ തവണ... ജയിച്ചു."
+    }
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "from": 3.5,
+   "to": 8,
+   "grade": "night",
+   "lines": [
+    {
+     "who": "arjun",
+     "say": "അച്ഛനും... തോറ്റിട്ടുണ്ടോ?",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "clip": "c6.mp4",
+   "from": 0,
+   "to": 8,
+   "lines": [
+    {
+     "who": "achan",
+     "say": "തോറ്റാൽ അല്ല മോനേ... നിർത്തിയാലേ തോൽവി ആവൂ."
+    },
+    {
+     "who": "narrator",
+     "say": "ആ വാക്കുകൾ അവന്റെ ഉള്ളിൽ ഒരു തീ കത്തിച്ചു."
+    }
+   ]
+  },
+  {
+   "clip": "c7.mp4",
+   "from": 0,
+   "to": 8,
+   "caption": "Attempt 3",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "പിറ്റേന്ന് മുതൽ അവൻ വീണ്ടും തുടങ്ങി."
+    },
+    {
+     "who": "narrator",
+     "say": "ഫോൺ silent. ഓരോ ദിവസവും, ഒരു ചെറിയ target."
+    }
+   ]
+  },
+  {
+   "clip": "c8.mp4",
+   "from": 0,
+   "to": 8,
+   "caption": "6 മാസം കഴിഞ്ഞ് · Exam day",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ആറു മാസം കഴിഞ്ഞ്... പരീക്ഷയുടെ ദിവസം."
+    },
+    {
+     "who": "narrator",
+     "say": "ഇത്തവണ അവന്റെ മുഖത്ത് പേടി ഇല്ലായിരുന്നു."
+    }
+   ]
+  },
+  {
+   "insert": {
+    "kind": "text",
+    "texts": [
+     [
+      "Result?",
+      90,
+      [
+       255,
+       214,
+       102
+      ],
+      0.3
+     ],
+     [
+      "അടുത്ത attempt-ൽ നമുക്ക് കാണാം",
+      62,
+      [
+       255,
+       255,
+       255
+      ],
+      1.8
+     ]
+    ]
+   },
+   "dur": 6,
+   "at": 2.6,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "തോൽവി ഒരു അവസാനമല്ല... ഒരു വഴിത്തിരിവ് മാത്രം."
+    }
+   ],
+   "fade": false
+  }
  ]
 }

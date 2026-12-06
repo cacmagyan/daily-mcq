@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 26,
+  "paper_code": "Paper 1",
+  "paper_name": "Accounting",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: 'Start from the correct balance' is misleading: a BRS starts from either the Cash Book balance or the Pass Book balance, as given. Neither one is treated as the 'correct' balance.; 'Cheques issued but"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

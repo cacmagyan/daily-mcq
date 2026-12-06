@@ -1,0 +1,316 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "tax",
+  "course_id": "ca_inter",
+  "paper_code": "Direct Tax",
+  "paper_name": "Income-tax Act, 2025",
+  "date": "2026-12-08",
+  "ref": "tax|ltcg-shares",
+  "topic": "LTCG on listed shares: 12.5% above ₹1.25 lakh",
+  "script": {
+    "theme": "tax",
+    "look": "tax",
+    "sting_style": "receipt",
+    "sting_sub": "ITA 2025 · TY 2026-27",
+    "badge": {
+      "tag": "DIRECT TAX",
+      "text": "ITA 2025 · CAPITAL GAINS"
+    },
+    "header": "Income-tax Act, 2025 · LTCG on listed shares: 12.5% above ₹1.25 lakh",
+    "question": "",
+    "options": [],
+    "scene": {
+      "type": "desk",
+      "prop": null
+    },
+    "series": "TAX TRAP",
+    "lines": [
+      {
+        "say": "Most students tax the whole gain. But the first ₹1.25 lakh is free.",
+        "card": {
+          "kind": "hook",
+          "small": "Capital gains · ITA 2025",
+          "big": "12.5% of WHAT?"
+        }
+      },
+      {
+        "say": "This is section 198 of the Income-tax Act, 2025, tax year 2026-27.",
+        "card": {
+          "kind": "attempt",
+          "tag": "AS PER",
+          "exam": "Income-tax Act, 2025",
+          "when": "Tax year 2026-27",
+          "sub": "Section 198 · Capital gains"
+        }
+      },
+      {
+        "say": "Listed shares held for two years, securities transaction tax paid. Long-term gain, ₹3,25,000.",
+        "card": {
+          "kind": "step",
+          "title": "The facts",
+          "rows": [
+            "Listed shares, held 2 years",
+            "STT paid",
+            "Long-term gain: **₹3,25,000**"
+          ]
+        }
+      },
+      {
+        "say": "Most students take 12.5% of the whole ₹3,25,000. That's ₹40,625.",
+        "card": {
+          "kind": "stmt",
+          "title": "LTCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Long-term capital gain",
+              "sec": "s.198",
+              "a": "3,25,000"
+            },
+            {
+              "l": "12.5% of ₹3,25,000",
+              "a": "40,625",
+              "trap": true
+            }
+          ],
+          "from": 0
+        }
+      },
+      {
+        "say": "Wrong. Section 198 taxes only the gain above ₹1.25 lakh. Taxable gain: ₹2 lakh.",
+        "card": {
+          "kind": "stmt",
+          "title": "LTCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Long-term capital gain",
+              "sec": "s.198",
+              "a": "3,25,000"
+            },
+            {
+              "l": "12.5% of ₹3,25,000",
+              "a": "40,625",
+              "trap": true,
+              "struck": true
+            },
+            {
+              "op": "Less:",
+              "l": "Not taxed: first ₹1.25 lakh",
+              "sec": "s.198",
+              "a": "1,25,000",
+              "ok": true
+            },
+            {
+              "l": "Taxable LTCG",
+              "a": "2,00,000",
+              "tot": true
+            }
+          ],
+          "from": 1
+        }
+      },
+      {
+        "say": "12.5% of ₹2 lakh is ₹25,000, plus cess. And the ₹12 lakh rebate does not cover this tax.",
+        "card": {
+          "kind": "stmt",
+          "title": "LTCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Long-term capital gain",
+              "sec": "s.198",
+              "a": "3,25,000"
+            },
+            {
+              "l": "12.5% of ₹3,25,000",
+              "a": "40,625",
+              "trap": true,
+              "struck": true
+            },
+            {
+              "op": "Less:",
+              "l": "Not taxed: first ₹1.25 lakh",
+              "sec": "s.198",
+              "a": "1,25,000",
+              "ok": true
+            },
+            {
+              "l": "Taxable LTCG",
+              "a": "2,00,000",
+              "tot": true
+            },
+            {
+              "l": "Tax @ 12.5% (+ cess)",
+              "a": "25,000",
+              "tot": true,
+              "final": true
+            }
+          ],
+          "from": 4
+        }
+      },
+      {
+        "say": "Save this for your capital gains revision.",
+        "card": {
+          "kind": "cta",
+          "text": "Save this for your **capital gains revision**"
+        }
+      }
+    ],
+    "series_no": 4
+  },
+  "tax": {
+    "id": "ltcg-shares",
+    "badge": "ITA 2025 · CAPITAL GAINS",
+    "topic": "LTCG on listed shares: 12.5% above ₹1.25 lakh",
+    "hook": "Most students tax the whole gain. The first ₹1.25 lakh is free.",
+    "facts": "Listed shares held for 2 years, STT paid, long-term capital gain ₹3,25,000. Income-tax Act, 2025, tax year 2026-27.",
+    "ask": "₹40,625 or ₹25,000? Watch till the end 👀",
+    "law": "Section 198, Income-tax Act, 2025.",
+    "lines": [
+      {
+        "say": "Most students tax the whole gain. But the first ₹1.25 lakh is free.",
+        "card": {
+          "kind": "hook",
+          "small": "Capital gains · ITA 2025",
+          "big": "12.5% of WHAT?"
+        }
+      },
+      {
+        "say": "This is section 198 of the Income-tax Act, 2025, tax year 2026-27.",
+        "card": {
+          "kind": "attempt",
+          "tag": "AS PER",
+          "exam": "Income-tax Act, 2025",
+          "when": "Tax year 2026-27",
+          "sub": "Section 198 · Capital gains"
+        }
+      },
+      {
+        "say": "Listed shares held for two years, securities transaction tax paid. Long-term gain, ₹3,25,000.",
+        "card": {
+          "kind": "step",
+          "title": "The facts",
+          "rows": [
+            "Listed shares, held 2 years",
+            "STT paid",
+            "Long-term gain: **₹3,25,000**"
+          ]
+        }
+      },
+      {
+        "say": "Most students take 12.5% of the whole ₹3,25,000. That's ₹40,625.",
+        "card": {
+          "kind": "stmt",
+          "title": "LTCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Long-term capital gain",
+              "sec": "s.198",
+              "a": "3,25,000"
+            },
+            {
+              "l": "12.5% of ₹3,25,000",
+              "a": "40,625",
+              "trap": true
+            }
+          ],
+          "from": 0
+        }
+      },
+      {
+        "say": "Wrong. Section 198 taxes only the gain above ₹1.25 lakh. Taxable gain: ₹2 lakh.",
+        "card": {
+          "kind": "stmt",
+          "title": "LTCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Long-term capital gain",
+              "sec": "s.198",
+              "a": "3,25,000"
+            },
+            {
+              "l": "12.5% of ₹3,25,000",
+              "a": "40,625",
+              "trap": true,
+              "struck": true
+            },
+            {
+              "op": "Less:",
+              "l": "Not taxed: first ₹1.25 lakh",
+              "sec": "s.198",
+              "a": "1,25,000",
+              "ok": true
+            },
+            {
+              "l": "Taxable LTCG",
+              "a": "2,00,000",
+              "tot": true
+            }
+          ],
+          "from": 1
+        }
+      },
+      {
+        "say": "12.5% of ₹2 lakh is ₹25,000, plus cess. And the ₹12 lakh rebate does not cover this tax.",
+        "card": {
+          "kind": "stmt",
+          "title": "LTCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Long-term capital gain",
+              "sec": "s.198",
+              "a": "3,25,000"
+            },
+            {
+              "l": "12.5% of ₹3,25,000",
+              "a": "40,625",
+              "trap": true,
+              "struck": true
+            },
+            {
+              "op": "Less:",
+              "l": "Not taxed: first ₹1.25 lakh",
+              "sec": "s.198",
+              "a": "1,25,000",
+              "ok": true
+            },
+            {
+              "l": "Taxable LTCG",
+              "a": "2,00,000",
+              "tot": true
+            },
+            {
+              "l": "Tax @ 12.5% (+ cess)",
+              "a": "25,000",
+              "tot": true,
+              "final": true
+            }
+          ],
+          "from": 4
+        }
+      },
+      {
+        "say": "Save this for your capital gains revision.",
+        "card": {
+          "kind": "cta",
+          "text": "Save this for your **capital gains revision**"
+        }
+      }
+    ],
+    "prop": null
+  },
+  "tried": [],
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 47.1,
+  "thumb_ms": 22505,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "Most students tax the whole gain. The first ₹1.25 lakh is free. 🪤\n\nListed shares held for 2 years, STT paid, long-term capital gain ₹3,25,000. Income-tax Act, 2025, tax year 2026-27.\n\n₹40,625 or ₹25,000? Watch till the end 👀\nSection 198, Income-tax Act, 2025.\nSave 🔖 this for your tax revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for one tax computation every week.\n\n#IncomeTax #ITA2025 #CAInter #CMAInter #TaxComputation\n\nref pyq-261208",
+  "note": "pyq_note.pdf"
+}

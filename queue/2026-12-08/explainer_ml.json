@@ -1,0 +1,11 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-08",
+ "course_id": "ca_inter",
+ "paper_code": "Paper 2",
+ "paper_name": "Corporate and Other Laws",
+ "topic": "Equity vs Preference Shares",
+ "concept_topic": "Equity vs Preference Shares",
+ "approved": true,
+ "error": "gemini-3.8-flash-tts: HTTP 429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 8h33m28s or upgrade your tier; gemini-3.8-flash-tts: HTTP 429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (lim"
+}

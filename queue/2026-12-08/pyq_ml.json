@@ -1,0 +1,170 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-08",
+ "ref": "tax|ltcg-shares",
+ "topic": "LTCG on listed shares: 12.5% above ₹1.25 lakh",
+ "subject": "tax",
+ "asked_in": "",
+ "approved": true,
+ "caption_ml": "മിക്ക students-ഉം whole gain-നും tax ചെയ്യും. ആദ്യത്തെ ₹1.25 lakh free ആണ്. 🪤\n\nListed shares 2 വർഷം hold ചെയ്തു, STT അടച്ചു, long-term capital gain ₹3,25,000. Income-tax Act, 2025, tax year 2026-27.\n\n₹40,625 or ₹25,000? അവസാനം വരെ കാണൂ 👀\nSection 198, Income-tax Act, 2025.\nനിങ്ങളുടെ tax revision-ന് ഇത് save 🔖 ചെയ്തോ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.",
+ "script": {
+  "theme": "tax",
+  "look": "tax",
+  "sting_style": "receipt",
+  "sting_sub": "ITA 2025 · TY 2026-27",
+  "badge": {
+   "tag": "DIRECT TAX",
+   "text": "ITA 2025 · CAPITAL GAINS"
+  },
+  "header": "Income-tax Act, 2025 · LTCG on listed shares: 12.5% above ₹1.25 lakh",
+  "question": "",
+  "options": [],
+  "scene": {
+   "type": "desk",
+   "prop": null
+  },
+  "series": "TAX TRAP",
+  "lines": [
+   {
+    "say": "മിക്ക students-ഉം whole gain-നും tax ചെയ്യും. പക്ഷേ ആദ്യത്തെ ₹1.25 lakh free ആണ്.",
+    "card": {
+     "kind": "hook",
+     "small": "Capital gains · ITA 2025",
+     "big": "12.5% of എന്തിന്റെ?"
+    }
+   },
+   {
+    "say": "ഇത് Income-tax Act, 2025-ന്റെ section 198 ആണ്, tax year 2026-27.",
+    "card": {
+     "kind": "attempt",
+     "tag": "AS PER",
+     "exam": "Income-tax Act, 2025",
+     "when": "Tax year 2026-27",
+     "sub": "Section 198 · Capital gains"
+    }
+   },
+   {
+    "say": "Listed shares രണ്ട് വർഷം hold ചെയ്തു, securities transaction tax അടച്ചു. Long-term gain ₹3,25,000.",
+    "card": {
+     "kind": "step",
+     "title": "Facts",
+     "rows": [
+      "Listed shares, 2 വർഷം hold ചെയ്തു",
+      "STT അടച്ചു",
+      "Long-term gain: **₹3,25,000**"
+     ]
+    }
+   },
+   {
+    "say": "മിക്ക students-ഉം whole ₹3,25,000-ന്റെ 12.5% എടുക്കും. അതായത് ₹40,625.",
+    "card": {
+     "kind": "stmt",
+     "title": "Listed Shares-ലെ LTCG",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Long-term capital gain",
+       "sec": "s.198",
+       "a": "3,25,000"
+      },
+      {
+       "l": "12.5% of ₹3,25,000",
+       "a": "40,625",
+       "trap": true
+      }
+     ],
+     "from": 0
+    }
+   },
+   {
+    "say": "Wrong! Section 198 tax ചെയ്യുന്നത് ₹1.25 lakh-ന് മുകളിലുള്ള gain മാത്രം. Taxable gain: ₹2 lakh.",
+    "card": {
+     "kind": "stmt",
+     "title": "Listed Shares-ലെ LTCG",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Long-term capital gain",
+       "sec": "s.198",
+       "a": "3,25,000"
+      },
+      {
+       "l": "12.5% of ₹3,25,000",
+       "a": "40,625",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "op": "Less:",
+       "l": "Not taxed: first ₹1.25 lakh",
+       "sec": "s.198",
+       "a": "1,25,000",
+       "ok": true
+      },
+      {
+       "l": "Taxable LTCG",
+       "a": "2,00,000",
+       "tot": true
+      }
+     ],
+     "from": 1
+    }
+   },
+   {
+    "say": "₹2 lakh-ന്റെ 12.5% ₹25,000, plus cess. ₹12 lakh rebate ഈ tax-ന് ബാധകമല്ല.",
+    "card": {
+     "kind": "stmt",
+     "title": "Listed Shares-ലെ LTCG",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Long-term capital gain",
+       "sec": "s.198",
+       "a": "3,25,000"
+      },
+      {
+       "l": "12.5% of ₹3,25,000",
+       "a": "40,625",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "op": "Less:",
+       "l": "Not taxed: first ₹1.25 lakh",
+       "sec": "s.198",
+       "a": "1,25,000",
+       "ok": true
+      },
+      {
+       "l": "Taxable LTCG",
+       "a": "2,00,000",
+       "tot": true
+      },
+      {
+       "l": "Tax @ 12.5% (+ cess)",
+       "a": "25,000",
+       "tot": true,
+       "final": true
+      }
+     ],
+     "from": 4
+    }
+   },
+   {
+    "say": "Capital gains revision-ന് ഇത് save ചെയ്തോ.",
+    "card": {
+     "kind": "cta",
+     "text": "Save this for your **capital gains revision**"
+    }
+   }
+  ],
+  "series_no": 10,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 46.9,
+ "thumb_ms": 22785,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "മിക്ക students-ഉം whole gain-നും tax ചെയ്യും. ആദ്യത്തെ ₹1.25 lakh free ആണ്. 🪤\n\nListed shares 2 വർഷം hold ചെയ്തു, STT അടച്ചു, long-term capital gain ₹3,25,000. Income-tax Act, 2025, tax year 2026-27.\n\n₹40,625 or ₹25,000? അവസാനം വരെ കാണൂ 👀\nSection 198, Income-tax Act, 2025.\nനിങ്ങളുടെ tax revision-ന് ഇത് save 🔖 ചെയ്തോ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#IncomeTax #ITA2025 #CAInter #Malayalam #DecodeCACMA\n\nref pyq_ml-261208"
+}

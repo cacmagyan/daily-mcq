@@ -102,10 +102,19 @@ def _ml_font(size):
     from .story_video import ml_font_path
     p = ml_font_path()
     f = ImageFont.truetype(str(p), size)
-    try:
-        f.set_variation_by_axes([100, 800])
+    try:                                       # the variable font at its bold weight
+        axes = f.get_variation_axes()
+        vals = []
+        for a in axes:
+            nm = a.get("name", b"")
+            nm = nm.decode() if isinstance(nm, bytes) else str(nm)
+            vals.append(min(a["maximum"], 800) if "eight" in nm.lower() or "wght" in nm.lower() else a["default"])
+        f.set_variation_by_axes(vals)
     except Exception:  # noqa: BLE001
-        pass
+        try:
+            f.set_variation_by_name("Bold")
+        except Exception:  # noqa: BLE001
+            pass
     return f
 
 

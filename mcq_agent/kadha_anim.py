@@ -60,6 +60,7 @@ class Cast:
         if key in self.cache:
             return self.cache[key]
         im = Image.open(self.folder / f"{pose}.png").convert("RGBA")
+        im.putalpha(im.getchannel("A").filter(ImageFilter.MinFilter(5)).filter(ImageFilter.GaussianBlur(0.8)))
         s = h / im.height
         pic = im.resize((round(im.width * s), h), Image.LANCZOS)
         shut = None
@@ -199,7 +200,62 @@ def _insert_phone(t: float, ins: dict):
     return img
 
 
-INSERTS = {"result": _insert_result, "phone": _insert_phone}
+def _insert_oldsheet(t: float, ins: dict):
+    """An old, yellowed marksheet: the rows appear one by one."""
+    from PIL import Image, ImageDraw
+    img = Image.new("RGBA", (W, H), (18, 14, 10, 255))
+    _glow(img, W // 2, 900, 640, (255, 190, 110), 80)
+    d = ImageDraw.Draw(img, "RGBA")
+    z = 1 + 0.03 * min(1, t / 5)
+    x0, y0, w, h = W / 2 - 400 * z, 380, 800 * z, 1020 * z
+    d.polygon([(x0, y0 + 10), (x0 + w - 12, y0), (x0 + w, y0 + h - 8), (x0 + 8, y0 + h)], fill=(232, 214, 168))
+    from PIL import ImageFilter
+    st = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(st)
+    rnd = np.random.default_rng(2)
+    for _ in range(10):                                     # faint age stains
+        cx, cy, r = x0 + 60 + rnd.random() * (w - 120), y0 + 60 + rnd.random() * (h - 120), 30 + rnd.random() * 70
+        sd.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(170, 135, 70, 28))
+    img.alpha_composite(st.filter(ImageFilter.GaussianBlur(18)))
+    d = ImageDraw.Draw(img, "RGBA")
+    f = K._font
+    ink = (70, 50, 30)
+    d.text((W / 2, y0 + 90), ins.get("head", "UNIVERSITY OF KERALA"), font=f(40), fill=ink, anchor="mm")
+    d.text((W / 2, y0 + 150), ins.get("sub", "B.Com Degree Examination"), font=f(32, False), fill=ink, anchor="mm")
+    d.line([(x0 + 60, y0 + 200), (x0 + w - 60, y0 + 200)], fill=ink, width=3)
+    d.text((x0 + 70, y0 + 260), ins.get("name", "Name: RAJAN K"), font=f(34, False), fill=ink, anchor="lm")
+    for i, (when, res, good) in enumerate(ins.get("rows", [])):
+        at = 0.6 + i * ins.get("step", 1.6)
+        if t < at:
+            continue
+        k = min(1.0, (t - at) / 0.4)
+        y = y0 + 400 + i * 170
+        d.text((x0 + 70, y), when, font=f(40, False), fill=ink + (int(255 * k),), anchor="lm")
+        col = (40, 140, 70) if good else (190, 40, 40)
+        d.rounded_rectangle([x0 + w - 360, y - 50, x0 + w - 70, y + 50], 14, outline=col + (int(255 * k),), width=6)
+        d.text((x0 + w - 215, y), res, font=f(48), fill=col + (int(255 * k),), anchor="mm")
+    return img
+
+
+def _insert_text(t: float, ins: dict):
+    """Dark screen with a line or two of text fading in, one after another."""
+    from PIL import Image, ImageDraw
+    img = Image.new("RGBA", (W, H), (8, 10, 20, 255))
+    _glow(img, W // 2, 960, 520, (255, 200, 90), 50 + 20 * math.sin(t * 1.5))
+    d = ImageDraw.Draw(img, "RGBA")
+    y = 820
+    for i, (txt, size, col, at) in enumerate(ins["texts"]):
+        if t < at:
+            continue
+        k = min(1.0, (t - at) / 0.7)
+        for ln in K._wrap(d, txt, size, W - 200):
+            K._text_runs(d, (W / 2, y + 20 * (1 - k)), ln, size, tuple(col) + (int(255 * k),), anchor="ms")
+            y += int(size * 1.5)
+        y += 40
+    return img
+
+
+INSERTS = {"result": _insert_result, "phone": _insert_phone, "oldsheet": _insert_oldsheet, "text": _insert_text}
 
 
 # ── text on top ──

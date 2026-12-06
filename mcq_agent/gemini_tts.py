@@ -65,7 +65,29 @@ def _decode(raw: bytes):
 
 
 def one_take(lines: list[str], voice: str = "Charon", style: str = STYLE_ML):
-    """All lines in one request (one per paragraph). Returns (samples, rate, model used)."""
+    """All lines in one request (one per paragraph). Returns (samples, rate, model used).
+    Takes are kept in $TTS_CACHE (if set), so a re-render reuses the same voices instead of asking again."""
+    import hashlib
+    import numpy as np
+    cache = os.environ.get("TTS_CACHE", "")
+    f = None
+    if cache:
+        h = hashlib.sha1(json.dumps([lines, voice, style], ensure_ascii=False).encode()).hexdigest()[:16]
+        f = os.path.join(cache, f"{h}.npz")
+        if os.path.exists(f):
+            z = np.load(f)
+            print(f"voice: cached take ({voice}, {len(lines)} lines)", flush=True)
+            return z["a"].astype(np.float32), int(z["rate"]), "cache"
+    t0 = time.time()
+    a, rate, model = _one_take(lines, voice, style)
+    print(f"voice: {voice}, {len(lines)} lines, {time.time() - t0:.0f}s", flush=True)
+    if f:
+        os.makedirs(cache, exist_ok=True)
+        np.savez_compressed(f, a=(np.asarray(a) * 32767).astype(np.int16).astype(np.float32) / 32767, rate=rate)
+    return a, rate, model
+
+
+def _one_take(lines: list[str], voice: str, style: str):
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise GeminiTTSError("GEMINI_API_KEY is not set")
@@ -80,7 +102,7 @@ def one_take(lines: list[str], voice: str = "Charon", style: str = STYLE_ML):
         for attempt in range(2):
             try:
                 r = requests.post(URL, headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                                  data=json.dumps(body), timeout=300)
+                                  data=json.dumps(body), timeout=120)
             except requests.RequestException as exc:
                 problems.append(f"{model}: network {str(exc)[:120]}")
                 time.sleep(5)

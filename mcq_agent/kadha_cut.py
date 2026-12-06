@@ -177,8 +177,11 @@ def render(series: str, cut: str) -> dict:
 
     cover = None
     nxt_first = {}
+    print(f"voices done; drawing {int(total * FPS)} frames", flush=True)
     for f in range(int(total * FPS)):
         tt = f / FPS
+        if f % 600 == 0:
+            print(f"frame {f}", flush=True)
         if tt >= end0:
             img = endc.copy()
         else:

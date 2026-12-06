@@ -75,6 +75,13 @@
      "who": "narrator",
      "say": "അർജുന്റെ രണ്ടാമത്തെ attempt."
     }
+   ],
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.22
+    }
    ]
   },
   {
@@ -113,6 +120,19 @@
      "who": "narrator",
      "say": "അപ്പോഴാണ് ഫോൺ ഒന്ന് മിന്നിയത്."
     }
+   ],
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.18
+    },
+    {
+     "name": "vibrate",
+     "at": 0.7,
+     "vol": 0.7,
+     "dur": 2
+    }
    ]
   },
   {
@@ -133,6 +153,24 @@
    ]
   },
   {
+   "clip": "c2b.mp4",
+   "from": 0,
+   "to": 8,
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.15
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "അവൻ ഒന്ന് ചിരിക്കാൻ ശ്രമിച്ചു. 'Congrats da' എന്ന് type ചെയ്തു."
+    }
+   ]
+  },
+  {
    "clip": "c2.mp4",
    "from": 4.5,
    "to": 8,
@@ -140,6 +178,13 @@
     {
      "who": "narrator",
      "say": "എല്ലാവരും മുന്നോട്ട് പോകുന്നു... താൻ മാത്രം ഇവിടെ നിന്നുപോയി."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.18
     }
    ]
   },
@@ -156,6 +201,19 @@
      "who": "narrator",
      "say": "ഒരു ഗ്ലാസ് ചായയും, ഒരു തലോടലും മാത്രം."
     }
+   ],
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.15
+    },
+    {
+     "name": "door",
+     "at": 0.1,
+     "vol": 0.45,
+     "dur": 3
+    }
    ]
   },
   {
@@ -171,19 +229,63 @@
      "who": "narrator",
      "say": "ഒരു പഴയ കടലാസ് അച്ഛൻ അവന്റെ കയ്യിൽ വെച്ചു."
     }
+   ],
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.3
+    }
    ]
   },
   {
-   "clip": "c5.mp4",
+   "clip": "c5n.mp4",
    "from": 0,
    "to": 3.5,
-   "grade": "night",
    "lines": [
     {
      "who": "narrator",
      "say": "അതൊരു പഴയ marksheet ആയിരുന്നു."
     }
-   ]
+   ],
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.25
+    },
+    {
+     "name": "paper",
+     "at": 0.6,
+     "vol": 0.8,
+     "dur": 3
+    }
+   ],
+   "else": {
+    "clip": "c5.mp4",
+    "from": 0,
+    "to": 3.5,
+    "grade": "night",
+    "lines": [
+     {
+      "who": "narrator",
+      "say": "അതൊരു പഴയ marksheet ആയിരുന്നു."
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crickets",
+      "loop": true,
+      "vol": 0.25
+     },
+     {
+      "name": "paper",
+      "at": 0.6,
+      "vol": 0.8,
+      "dur": 3
+     }
+    ]
+   }
   },
   {
    "insert": {
@@ -224,35 +326,109 @@
      "who": "narrator",
      "say": "മൂന്നാമത്തെ തവണ... ജയിച്ചു."
     }
+   ],
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 3
+    },
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.15
+    }
    ]
   },
   {
-   "clip": "c5.mp4",
+   "clip": "c5n.mp4",
    "from": 3.5,
    "to": 8,
-   "grade": "night",
    "lines": [
     {
      "who": "arjun",
      "say": "അച്ഛനും... തോറ്റിട്ടുണ്ടോ?",
      "at": 0.6
     }
-   ]
+   ],
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.25
+    }
+   ],
+   "else": {
+    "clip": "c5.mp4",
+    "from": 3.5,
+    "to": 8,
+    "grade": "night",
+    "lines": [
+     {
+      "who": "arjun",
+      "say": "അച്ഛനും... തോറ്റിട്ടുണ്ടോ?",
+      "at": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crickets",
+      "loop": true,
+      "vol": 0.25
+     }
+    ]
+   }
   },
   {
-   "clip": "c6.mp4",
+   "clip": "c6n.mp4",
    "from": 0,
    "to": 8,
+   "amb": 7.0,
+   "music": 0.0,
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.2
+    }
+   ],
    "lines": [
     {
      "who": "achan",
-     "say": "തോറ്റാൽ അല്ല മോനേ... നിർത്തിയാലേ തോൽവി ആവൂ."
+     "say": "തോറ്റാൽ അല്ല മോനേ... നിർത്തിയാലേ തോൽവി ആവൂ.",
+     "silent": true,
+     "at": 1.0,
+     "dur": 4.5
     },
     {
      "who": "narrator",
      "say": "ആ വാക്കുകൾ അവന്റെ ഉള്ളിൽ ഒരു തീ കത്തിച്ചു."
     }
-   ]
+   ],
+   "else": {
+    "clip": "c6.mp4",
+    "from": 0,
+    "to": 8,
+    "lines": [
+     {
+      "who": "achan",
+      "say": "തോറ്റാൽ അല്ല മോനേ... നിർത്തിയാലേ തോൽവി ആവൂ."
+     },
+     {
+      "who": "narrator",
+      "say": "ആ വാക്കുകൾ അവന്റെ ഉള്ളിൽ ഒരു തീ കത്തിച്ചു."
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crickets",
+      "loop": true,
+      "vol": 0.25
+     }
+    ],
+    "music": 0.0
+   }
   },
   {
    "clip": "c7.mp4",
@@ -267,6 +443,19 @@
     {
      "who": "narrator",
      "say": "ഫോൺ silent. ഓരോ ദിവസവും, ഒരു ചെറിയ target."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "crickets",
+     "loop": true,
+     "vol": 0.12
+    },
+    {
+     "name": "pencil",
+     "loop": true,
+     "vol": 0.35,
+     "at": 0.3
     }
    ]
   },
@@ -283,6 +472,37 @@
     {
      "who": "narrator",
      "say": "ഇത്തവണ അവന്റെ മുഖത്ത് പേടി ഇല്ലായിരുന്നു."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "birds",
+     "loop": true,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "clip": "c9.mp4",
+   "from": 0,
+   "to": 8,
+   "caption": "Exam hall",
+   "sfx": [
+    {
+     "name": "pencil",
+     "loop": true,
+     "vol": 0.25,
+     "at": 3.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ചോദ്യപ്പേപ്പർ കയ്യിൽ കിട്ടി. അവൻ ഒന്ന് കണ്ണടച്ചു..."
+    },
+    {
+     "who": "narrator",
+     "say": "പിന്നെ, ധൈര്യത്തോടെ എഴുതിത്തുടങ്ങി."
     }
    ]
   },
@@ -312,15 +532,16 @@
      ]
     ]
    },
-   "dur": 6,
+   "dur": 7,
    "at": 2.6,
    "lines": [
     {
      "who": "narrator",
-     "say": "തോൽവി ഒരു അവസാനമല്ല... ഒരു വഴിത്തിരിവ് മാത്രം."
+     "say": "Result എന്തായാലും... ഇത്തവണ അവൻ തോൽക്കില്ല. കാരണം, അവൻ ഇനി നിർത്തില്ല."
     }
    ],
-   "fade": false
+   "fade": false,
+   "music": 1.8
   }
  ]
 }

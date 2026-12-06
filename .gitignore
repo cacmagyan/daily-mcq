@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 queue/*/preview.jpg
 templates/tmp*.html
+stories/*/sfx/

@@ -5,6 +5,7 @@ on:
     inputs:
       name: {description: "Story folder under stories/", required: true, default: "result_night"}
       part: {description: "For an animated series: the part file (e.g. part1). Empty = picture story.", required: false, default: ""}
+      sfx: {description: "Sound effects for this render: JSON {name: download link}. Fetched for this run only, never saved.", required: false, default: ""}
 permissions:
   contents: write
 concurrency:
@@ -22,6 +23,20 @@ jobs:
           pip install -r requirements.txt
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           mkdir -p ~/.fonts && curl -sfL -o ~/.fonts/NotoSansMalayalam.ttf "https://github.com/google/fonts/raw/main/ofl/notosansmalayalam/NotoSansMalayalam%5Bwdth,wght%5D.ttf" && fc-cache -f >/dev/null
+      - name: Sound effects
+        if: ${{ inputs.sfx != '' }}
+        env:
+          SFX: ${{ inputs.sfx }}
+          NAME: ${{ inputs.name }}
+        run: |
+          mkdir -p "stories/$NAME/sfx"
+          python - <<'PY'
+          import json, os, urllib.request
+          d = f"stories/{os.environ['NAME']}/sfx"
+          for name, url in json.loads(os.environ["SFX"]).items():
+              urllib.request.urlretrieve(url, f"{d}/{name}.mp3")
+              print("got", name)
+          PY
       - name: Render
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

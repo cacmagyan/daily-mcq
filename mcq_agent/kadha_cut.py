@@ -57,8 +57,24 @@ def render(series: str, cut: str) -> dict:
     story = json.loads((base / f"{cut}.json").read_text())
     segs = story["segments"]
     # voices: reuse kadha.voices (scenes -> lines)
-    clips = K.voices({"cast": story["cast"], "scenes": [{"lines": s.get("lines", [])} for s in segs]})
+    for i, s in enumerate(segs):
+        if s.get("clip") and not (base / "clips" / s["clip"]).exists() and s.get("else"):
+            segs[i] = s["else"]
+    spoken = [{"lines": [ln for ln in s.get("lines", []) if not ln.get("silent")]} for s in segs]
+    said = K.voices({"cast": story["cast"], "scenes": spoken})
+    clips = {}
+    for si, s in enumerate(segs):                           # silent lines: words already in the clip
+        k = 0
+        for li, ln in enumerate(s.get("lines", [])):
+            if ln.get("silent"):
+                clips[(si, li)] = np.zeros(int(ln.get("dur", 3) * SR), dtype=np.float32)
+            else:
+                clips[(si, li)] = said[(si, k)]
+                k += 1
 
+    for i, s in enumerate(segs):                            # a clip not made yet: use its stand-in
+        if s.get("clip") and not (base / "clips" / s["clip"]).exists() and s.get("else"):
+            segs[i] = s["else"]
     t, plan = 0.0, []
     for si, s in enumerate(segs):
         if s.get("clip") and not (base / "clips" / s["clip"]).exists():
@@ -68,7 +84,7 @@ def render(series: str, cut: str) -> dict:
         for li, ln in enumerate(s.get("lines", [])):
             a = clips[(si, li)]
             t0 = max(cur, t + ln.get("at", 0.0))
-            lines.append({"t0": t0, "t1": t0 + len(a) / SR, "who": ln["who"], "say": ln.get("shown", ln["say"]), "audio": a})
+            lines.append({"t0": t0, "t1": t0 + len(a) / SR, "who": ln["who"], "say": ln.get("shown", ln["say"]), "audio": a, "silent": ln.get("silent", False)})
             cur = t0 + len(a) / SR + s.get("gap", 0.35)
         need = (lines[-1]["t1"] + s.get("tail", 0.45) - t) if lines else 0
         dur = max(base_dur, need)
@@ -86,7 +102,8 @@ def render(series: str, cut: str) -> dict:
         if "clip" in s:
             a = _clip_audio(base / "clips" / s["clip"], s["from"], s["to"], s.get("speed", 1.0))
             st = int(p["start"] * SR)
-            amb[st:st + len(a)] += a[: len(amb) - st] * s.get("amb", 0.5)
+            a = a / (abs(a).max() + 1e-9) * 0.12 * s.get("amb", 1.0)   # amb > 1 when the clip's own voice is used
+            amb[st:st + len(a)] += a[: len(amb) - st]
         ins = s.get("insert") or {}
         if ins.get("kind") == "phone":
             fx[:n] += 0.35 * A._ding(p["start"] + 0.15, total)[:n]
@@ -95,11 +112,27 @@ def render(series: str, cut: str) -> dict:
         for ln in p["lines"]:
             st = int(ln["t0"] * SR)
             voice[st:st + len(ln["audio"])] += ln["audio"][: len(voice) - st]
-            duck[int(ln["t0"] * SR): int(ln["t1"] * SR)] = 0.5
+            if not ln.get("silent"):
+                duck[int(ln["t0"] * SR): int(ln["t1"] * SR)] *= 0.5
+        for e in s.get("sfx", []):                           # sound effects (stories/<series>/sfx/<name>.mp3)
+            f = base / "sfx" / f"{e['name']}.mp3"
+            if not f.exists():
+                continue
+            seg_len = p["end"] - p["start"]
+            want = seg_len - e.get("at", 0) if e.get("loop") else e.get("dur", 30)
+            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1" if e.get("loop") else "0",
+                                "-ss", str(e.get("from", 0)), "-i", str(f), "-t", f"{want:.2f}", "-ac", "1", "-ar", str(SR),
+                                "-af", "afade=t=in:d=0.3,areverse,afade=t=in:d=0.6,areverse", "-f", "s16le", "-"], capture_output=True)
+            a = np.frombuffer(r.stdout, "<i2").astype(np.float32) / 32768 * e.get("vol", 0.4)
+            st = int((p["start"] + e.get("at", 0)) * SR)
+            fx[st:st + len(a)] += a[: max(0, len(fx) - st)]
+        if "music" in s:
+            a, b = int(p["start"] * SR), int(p["end"] * SR)
+            duck[a:b] *= s["music"]
     voice, amb, duck, fx = voice[:n], amb[:n], duck[:n], fx[:n]
     voice = voice / (abs(voice).max() + 1e-9) * 0.9
-    amb = amb / (abs(amb).max() + 1e-9) * 0.12 if abs(amb).max() > 0 else amb
-    mix = voice + K.music(total)[:n] * 0.13 * duck + amb * duck + fx
+    amb_duck = np.minimum(1.0, duck * 2)                    # clips' own sound is only lowered, never cut
+    mix = voice + K.music(total)[:n] * 0.13 * duck + amb * amb_duck + fx
     mix = (mix / max(1.0, abs(mix).max()) * 32000).astype(np.int16)
     out = base / "out"
     out.mkdir(exist_ok=True)

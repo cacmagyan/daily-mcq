@@ -1,0 +1,236 @@
+{
+  "kind": "explainer",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "topic": "Equity vs Preference Shares",
+  "concept_topic": "Equity vs Preference Shares",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 69.93,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Equity vs Preference Shares",
+    "caption_hook": "Who gets paid first: equity or preference shareholders?",
+    "hook_label": "WHO GETS PAID FIRST?",
+    "lines": [
+      {
+        "who": "girl",
+        "say": "Who gets paid first, equity or preference shareholders?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "It's a wedding feast. Preference is the VIP queue. VIPs eat first, but don't run the event.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Equity vs Preference",
+          "sub": "Who gets paid first?"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So VIPs get dividend first? How much?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "They get a fixed amount or fixed rate of dividend, with priority over equity when a dividend is declared.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Equity",
+            "lines": [
+              "Not fixed",
+              "Paid after"
+            ],
+            "icon": "chart_down",
+            "color": "red"
+          },
+          "right": {
+            "title": "Preference",
+            "lines": [
+              "Fixed amt/rate",
+              "Paid first"
+            ],
+            "icon": "check",
+            "color": "green"
+          },
+          "right_on": "fixed"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And equity holders get whatever is left?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes, equity is the residual owner. On winding up too, preference capital is repaid first.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "On winding up",
+          "lines": [
+            "1. Preference capital",
+            "2. Equity capital"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Then why buy equity? Sounds risky!",
+        "shot": "close",
+        "pose": "worried"
+      },
+      {
+        "who": "teacher",
+        "say": "Higher risk, but equity gets control and the surplus. Preference is lower risk, fixed return.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Equity",
+            "lines": [
+              "Higher risk",
+              "Variable return"
+            ],
+            "icon": "chart_up",
+            "color": "blue"
+          },
+          "right": {
+            "title": "Preference",
+            "lines": [
+              "Lower risk",
+              "Fixed return"
+            ],
+            "icon": "scale",
+            "color": "yellow"
+          },
+          "right_on": "Preference"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Do preference holders vote at all?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Equity votes on every resolution. Preference holders vote only in Section 47(2) cases, like resolutions affecting their rights.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Equity",
+            "lines": [
+              "Votes on every",
+              "resolution"
+            ],
+            "icon": "door",
+            "color": "navy"
+          },
+          "right": {
+            "title": "Preference",
+            "lines": [
+              "Sec 47(2) only",
+              "Limited vote"
+            ],
+            "icon": "doc",
+            "color": "yellow"
+          },
+          "right_on": "Preference"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Never on everything? Even if dividend isn't paid?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "If preference dividend is unpaid for two years or more, they vote on all resolutions.",
+        "shot": "board",
+        "pose": "excited",
+        "board": {
+          "kind": "list",
+          "title": "Dividend in arrears",
+          "lines": [
+            "Unpaid 2 years or more",
+            "Vote on all resolutions"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Can preference shares last forever?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "No. Irredeemable preference shares cannot be issued. The usual maximum term is twenty years.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "Redemption",
+          "lines": [
+            "No irredeemable shares",
+            "Usual maximum: 20 years"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Remember: preference is paid first, heard less.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Paid first,",
+            "heard less"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Line 4 and the dividend board now use the examiner's wording: fixed amount or fixed rate, with priority over equity when a dividend is declared. Line 10 now says \"Equity votes on every resolution\", and the board says \"Votes on every resolution\". That is the general rule under Sec 47(1). Equity shares with differential voting rights (Sec 43(a)(ii)) are not covered. Please check that the 20-year limit is described as the usual maximum, and that the arrears rule is described as 2 years or more.",
+    "Checker: Line 10 (voice and board 'Votes on every resolution'): stated too broadly. Equity shares with differential voting rights (Section 43(a)(ii)) may carry different or limited votes. Suggested wording: 'Ordinary equity shares vote on every resolution; equity shares with differential voting rights may vote differently.'",
+    "Checker: Line 14 (voice and board 'Usual maximum: 20 years'): this is correct but leaves out the exception. Under Section 55, preference shares must be redeemed within 20 years. Companies doing infrastructure projects may issue them for up to 30 years, provided at least 10% is redeemed each year from the 21st year. Suggested wording: 'Maximum 20 years (up to 30 years for infrastructure projects)'.",
+    "Checker: Line 12: to be precise, Section 47(2) applies when dividend on a class of preference shares has not been paid for a period of not less than two years. Only the holders of that class then vote on every resolution. Suggested wording: 'If dividend on their class is unpaid for two years or more, that class votes on every resolution.'"
+  ],
+  "attempts": 3,
+  "reviewer_note": "Line 4 and the dividend board now use the examiner's wording: fixed amount or fixed rate, with priority over equity when a dividend is declared. Line 10 now says \"Equity votes on every resolution\", and the board says \"Votes on every resolution\". That is the general rule under Sec 47(1). Equity shares with differential voting rights (Sec 43(a)(ii)) are not covered. Please check that the 20-year limit is described as the usual maximum, and that the arrears rule is described as 2 years or more.",
+  "caption": "🎬 🟦 CA Inter · Equity vs Preference Shares\n\nWho gets paid first: equity or preference shareholders?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 2: Corporate and Other Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAInter #CAIntermediate #ICAI #CAStudents\n\nref explainer-261208",
+  "hold": false,
+  "hold_reason": ""
+}

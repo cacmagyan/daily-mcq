@@ -1,0 +1,147 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_final",
+  "paper_code": "Paper 13",
+  "paper_name": "Corporate and Economic Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Authorised vs Paid-up Capital",
+  "title": "Authorised vs",
+  "title_highlight": "Paid-up Capital",
+  "hook": "limit on paper vs cash in bank!",
+  "simple_words": "Authorised is the ceiling the company may raise; paid-up is the money shareholders have actually paid.",
+  "definitions": [
+    {
+      "term": "Authorised Capital",
+      "meaning": "The maximum share capital a company can issue, as stated in its Memorandum of Association. Also called nominal or registered capital.",
+      "note": "A ceiling, not money received"
+    },
+    {
+      "term": "Paid-up Capital",
+      "meaning": "The part of the face value of shares that shareholders have actually paid to the company.",
+      "note": "Real money in hand"
+    }
+  ],
+  "key_points": [
+    "==Authorised capital== is fixed by the MOA; the company cannot issue shares beyond it.",
+    "Paid-up capital can never be more than the called-up capital.",
+    "Between the two sit issued, subscribed and called-up capital.",
+    "!!Uncalled and unpaid amounts are not paid-up capital!!."
+  ],
+  "formula_heading": "The 5-Step Funnel",
+  "formula_hook": "big to small, like a funnel",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Capital",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "Authorised",
+        "Maximum limit stated in the MOA"
+      ],
+      [
+        "Issued",
+        "Part of authorised offered to investors"
+      ],
+      [
+        "Subscribed",
+        "Part of issued that investors agree to take"
+      ],
+      [
+        "Called-up",
+        "Part of face value the company demands"
+      ],
+      [
+        "Paid-up",
+        "Part of called-up actually received"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Each step is equal or smaller!",
+    "text": "Authorised ≥ Issued ≥ Subscribed ≥ Called-up ≥ Paid-up, always."
+  },
+  "trick_hook": "remember the funnel order",
+  "memory_trick": {
+    "mnemonic": "All Is Surely Coming, Pay",
+    "explanation": "Authorised, Issued, Subscribed, Called-up, Paid-up: the first letters give the funnel order from widest to narrowest."
+  },
+  "steps": [
+    "Read the limit in the MOA",
+    "Find shares actually offered",
+    "Find shares applied and allotted",
+    "Find the amount called on them",
+    "Deduct calls unpaid to get paid-up"
+  ],
+  "exam_tip": "In MCQs, if an option shows paid-up above called-up, or issued above authorised, it is wrong.",
+  "doubt": {
+    "question": "Can a company issue shares above its authorised capital?",
+    "answer": "No. It must first increase the authorised capital by altering the MOA as the law and its Articles allow, then issue the shares."
+  },
+  "mistakes_hook": "don't mix the ceiling with cash",
+  "mistakes": [
+    {
+      "wrong": "Authorised capital is the money the company has received",
+      "right": "Authorised capital is only the maximum limit in the MOA; money received is paid-up capital."
+    },
+    {
+      "wrong": "Paid-up capital equals issued capital",
+      "right": "Paid-up equals called-up less calls in arrears; it equals issued only if the full face value is called and paid."
+    },
+    {
+      "wrong": "Raising paid-up capital by calls needs a change in the MOA",
+      "right": "Calls within the authorised limit need no MOA change; only raising the authorised capital does."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Companies Act, 2013 (share capital provisions)",
+  "confidence": "high",
+  "reviewer_note": "No section numbers cited. No past-paper list was given, so past_papers is empty.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No section numbers cited. No past-paper list was given, so past_papers is empty.",
+    "Checker 1: Definition 2 (Paid-up Capital), its note 'Real money in hand' and simple_words: under Section 2(64) of the Companies Act, 2013, paid-up capital is the amount received as paid-up on shares issued, plus any amount credited as paid-up (for example, bonus shares or shares issued for consideration other than cash). It does not include any other amount received on those shares, such as calls in advance. Suggested wording: 'The amount received or credited as paid-up on shares issued (Section 2(64)), excluding calls in advance.' Change the note to 'Amount received or credited as paid-up', not 'Real money in hand'.",
+    "Checker 1: Definition 1 (Authorised Capital): cite Section 2(8) (the maximum capital authorised by the MOA). Suggested wording: 'Authorised, nominal or registered capital – Section 2(8)'.",
+    "Checker 1: Doubt answer: name the procedure. Under Section 61(1)(a), the company increases its authorised capital by an ordinary resolution in general meeting, if its Articles authorise it. It then files Form SH-7 with the Registrar within 30 days (Section 64), and only after that issues the extra shares.",
+    "Checker 1: Mistake 3 right: the wording is unclear. Calls are made on shares already subscribed, within the face value of those shares. The authorised limit has nothing to do with calls. Suggested wording: 'Making calls on shares already subscribed needs only a Board resolution (Section 179(3)(a)), with no MOA change. Only issuing shares beyond the authorised capital needs an increase under Section 61.'",
+    "Checker 1: Step 3: subscribed capital is the part of issued capital that investors have subscribed for and that has been allotted. The step is acceptable, but for consistency with table row 3 it should read 'Find shares subscribed (taken up and allotted)'."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.08,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.22,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 13: Corporate and Economic Laws\nAuthorised vs Paid-up Capital\n\nIn simple words: Authorised is the ceiling the company may raise; paid-up is the money shareholders have actually paid.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Companies Act, 2013 (share capital provisions).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept2-261208",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

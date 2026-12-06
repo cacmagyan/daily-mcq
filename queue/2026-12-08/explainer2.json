@@ -1,0 +1,175 @@
+{
+  "kind": "explainer2",
+  "course_id": "cma_final",
+  "paper_code": "Paper 13",
+  "paper_name": "Corporate and Economic Laws",
+  "topic": "Authorised vs Paid-up Capital",
+  "concept_topic": "Authorised vs Paid-up Capital",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 73.57,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Authorised vs Paid-up Capital",
+    "caption_hook": "Company capital ₹10 lakh, but the bank shows less? Here's why.",
+    "hook_label": "LIMIT VS REAL CASH?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Company capital is ₹10 lakh, but the bank shows less. How?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "That's only a limit. Authorised capital is the ceiling set in the Memorandum.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Authorised Capital",
+          "sub": "The ceiling in the MOA"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So the limit isn't money the company has?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Exactly, it isn't. Cash shareholders actually pay is paid-up capital.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Authorised",
+            "lines": [
+              "Only a limit"
+            ],
+            "icon": "doc",
+            "color": "navy"
+          },
+          "right": {
+            "title": "Paid-up",
+            "lines": [
+              "Cash received"
+            ],
+            "icon": "money",
+            "color": "green"
+          },
+          "right_on": "paid-up"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Picture a funnel: authorised, issued, subscribed, called-up, paid-up. Each step is equal or smaller.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "The funnel",
+          "lines": [
+            "Authorised: the limit",
+            "Issued: offered",
+            "Subscribed: taken up",
+            "Called-up, then Paid-up"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Can a company issue shares above its authorised capital?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "No. Under Section 61, raise authorised capital: ordinary resolution if Articles allow, alter the Memorandum, file SH-7 within 30 days.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "flow",
+          "from": "Old limit",
+          "from_note": "Ceiling",
+          "to": "New limit",
+          "to_note": "After SH-7",
+          "label": "Section 61",
+          "to_on": "SH-7"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Face value ₹10. Authorised 1,00,000 shares. Issued 70,000. Investors take up 60,000, so ₹6,00,000.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "calc",
+          "top": "60,000 × ₹10",
+          "big": "₹6,00,000"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And if they call ₹8 per share, but holders don't pay ₹20,000 of it?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Called-up is ₹4,80,000. Shareholders haven't paid ₹20,000, calls-in-arrears. So paid-up is ₹4,60,000.",
+        "shot": "board",
+        "pose": "excited",
+        "board": {
+          "kind": "calc",
+          "top": "₹4,80,000−₹20,000",
+          "big": "₹4,60,000"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So paid-up can never be more than called-up!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Remember: authorised is the ceiling, paid-up is cash received. Big to small, like a funnel.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Ceiling ≠ cash",
+            "Big to small"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": false,
+  "serious": true,
+  "serious_reason": "The checker found errors that weren't fixed (Checker: Line 7 (voice): the 30-day SH-7 filing is put under Section 61. Section 61(1) only lets a company increase its authorised share capital by an ordinary )",
+  "check_notes": [
+    "Not confirmed after 3 attempts",
+    "Checker: Line 7 (voice): the 30-day SH-7 filing is put under Section 61. Section 61(1) only lets a company increase its authorised share capital by an ordinary resolution in general meeting, if its Articles allow it. The duty to file notice with the Registrar in Form SH-7 within 30 days comes from Section 64(1). Correct version: 'Under Section 61, pass an ordinary resolution if the Articles allow, which alters the capital clause of the Memorandum; then, under Section 64, file SH-7 with the Registrar within 30 days.'",
+    "Checker: Line 7 (board, flow): to_note 'After SH-7' suggests the new limit only takes effect once SH-7 is filed. That is misleading. The increase takes effect when the resolution is passed, and SH-7 is a notice filed afterwards. Change it to something like 'After ordinary resolution' or 'Resolution passed; SH-7 within 30 days (s.64)'."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Fixes applied: Line 4 now says \"Exactly, it isn't.\"; subscribed shown as \"taken up\"; unpaid ₹20,000 and ₹8 call now set up by the girl before the calc. Section 61 line now covers ordinary resolution, Articles, alteration of the Memorandum and Form SH-7 within 30 days. Numbers: 60,000×₹10=₹6,00,000; 60,000×₹8=₹4,80,000; less ₹20,000 = ₹4,60,000. Teacher line 12 does not repeat the 60,000×₹8 sum aloud, so check that the call is understood as on the 60,000 subscribed shares.",
+  "caption": "🎬 🟥 CMA Final · Authorised vs Paid-up Capital\n\nCompany capital ₹10 lakh, but the bank shows less? Here's why.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 13: Corporate and Economic Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref explainer2-261208",
+  "hold": true,
+  "hold_reason": "The checker found errors that weren't fixed (Checker: Line 7 (voice): the 30-day SH-7 filing is put under Section 61. Section 61(1) only lets a company increase its authorised share capital by an ordinary )"
+}

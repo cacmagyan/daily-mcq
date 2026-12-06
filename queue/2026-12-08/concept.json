@@ -1,0 +1,152 @@
+{
+  "kind": "concept",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Equity vs Preference Shares",
+  "title": "Equity vs",
+  "title_highlight": "Preference Shares",
+  "hook": "who gets paid first?",
+  "simple_words": "Preference holders get paid first but vote little. Equity holders get paid last but own the company's control and upside.",
+  "definitions": [
+    {
+      "term": "Preference share",
+      "meaning": "A share with a ==preferential right== to dividend (fixed amount or fixed rate) and to return of capital on winding up, over equity shares.",
+      "note": "Sec 43 of Companies Act, 2013"
+    },
+    {
+      "term": "Equity share",
+      "meaning": "A share that is not a preference share. Dividend is not fixed and depends on profits left after preference dividend.",
+      "note": "Residual owners of the company"
+    }
+  ],
+  "key_points": [
+    "Preference dividend is a ==fixed amount or fixed rate==, paid before any equity dividend.",
+    "On winding up, preference capital is repaid before equity capital.",
+    "Equity holders vote on every resolution; preference holders vote only in the cases listed in !!Sec 47(2)!!.",
+    "No company can issue irredeemable preference shares; the normal maximum term is 20 years."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn it row by row",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Equity",
+      "Preference"
+    ],
+    "rows": [
+      [
+        "Dividend",
+        "Not fixed; paid after preference",
+        "Fixed amount or rate; paid first"
+      ],
+      [
+        "Capital on winding up",
+        "Repaid after preference",
+        "Repaid before equity"
+      ],
+      [
+        "Voting",
+        "Every resolution",
+        "Only cases in Sec 47(2)"
+      ],
+      [
+        "Redemption",
+        "No fixed redemption date",
+        "Redeemable only; max 20 years"
+      ],
+      [
+        "Risk and return",
+        "Higher risk, variable return",
+        "Lower risk, fixed return"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Preference: paid first, heard less!",
+    "text": "Preference holders trade control for safety; equity holders take the last claim but the vote and the surplus."
+  },
+  "trick_hook": "think of a wedding feast",
+  "memory_trick": {
+    "mnemonic": "Preference = VIP queue",
+    "explanation": "VIPs eat first (dividend and capital back first) but do not run the event (limited vote). Equity guests eat last but make the decisions."
+  },
+  "steps": [
+    "Check dividend: fixed or variable",
+    "Check who is repaid first on winding up",
+    "Check voting rights (Sec 47)",
+    "Check redemption term (Sec 55)",
+    "Conclude: risk and return"
+  ],
+  "exam_tip": "In MCQs, tick the option saying preference holders have limited voting rights and no right to vote on every resolution, unless dividend is in arrears.",
+  "doubt": {
+    "question": "Do preference shareholders vote at all?",
+    "answer": "Only on resolutions affecting their rights, or on winding up or reducing or repaying share capital. They vote on all resolutions only if dividend is unpaid for 2 years or more."
+  },
+  "mistakes_hook": "small slips, big marks lost",
+  "mistakes": [
+    {
+      "wrong": "Preference holders vote on every resolution like equity holders",
+      "right": "They vote only on resolutions affecting their rights, or on winding up or reducing or repaying capital, unless dividend is in arrears."
+    },
+    {
+      "wrong": "Preference dividend is always paid, whatever the profits",
+      "right": "It has a priority claim on profits, but it can be paid only out of distributable profits; unpaid dividend carries forward only on cumulative shares."
+    },
+    {
+      "wrong": "A company may issue irredeemable preference shares",
+      "right": "Irredeemable preference shares cannot be issued. Max term is 20 years; infrastructure companies up to 30 years, with 10% redeemed yearly from year 21."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Companies Act, 2013: Secs 43, 47, 55; Share Capital Rules, 2014",
+  "confidence": "medium",
+  "reviewer_note": "Verify Sec 47(2) wording and proviso (2 years arrears), Sec 55 and Rule 10 infrastructure limit (30 years, 10% yearly from 21st year), and the cumulative-dividend point in Mistake 2.",
+  "law_sensitive": false,
+  "attempts": 3,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Verify Sec 47(2) wording and proviso (2 years arrears), Sec 55 and Rule 10 infrastructure limit (30 years, 10% yearly from 21st year), and the cumulative-dividend point in Mistake 2.",
+    "Checker 1: Table row 4 (Redemption, Preference column): 'Redeemable only; max 20 years' leaves out the exception. Correct version: 'Redeemable only; max 20 years (up to 30 years for infrastructure projects, Sec 55)'.",
+    "Checker 1: Mistake 3 right: 'infrastructure companies ... with 10% redeemed yearly from year 21' is loose. Correct version under Sec 55 and Rule 10 of the Share Capital Rules: a company engaged in infrastructure projects may issue preference shares for more than 20 years but not more than 30 years, with at least 10% of those shares redeemed each year from the 21st year onwards (or earlier), on a proportionate basis at the option of the preference shareholders.",
+    "Checker 1: Exam tip: 'unless dividend is in arrears' is vague. Correct version: 'unless dividend has remained unpaid for 2 years or more (Sec 47(2) proviso)'.",
+    "Checker 1: Key point 3 and Table row 3 (Equity column): 'Equity holders vote on every resolution' ignores equity shares with differential voting rights (Sec 43(a)(ii)). Correct version: 'Equity holders vote on every resolution (subject to differential voting rights, where issued)'."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 2: Corporate and Other Laws\nEquity vs Preference Shares\n\nIn simple words: Preference holders get paid first but vote little. Equity holders get paid last but own the company's control and upside.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Companies Act, 2013: Secs 43, 47, 55; Share Capital Rules, 2014.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept-261208",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

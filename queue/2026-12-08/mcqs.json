@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-08",
+  "day": 48,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-07T02:50:35+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 1",
+      "paper_name": "Accounting",
+      "topic": "Consignment: Valuation of Closing Stock",
+      "question": "A consignor sent 1,000 units at cost ₹200 per unit. He paid freight and insurance of ₹30,000. In transit, 100 units were lost by accident (abnormal loss). The consignee paid unloading expenses of ₹9,000 and sold 600 of the 900 units received. Closing stock is valued at:",
+      "options": [
+        "₹69,000",
+        "₹63,000",
+        "₹72,000",
+        "₹71,700"
+      ],
+      "correct": "C",
+      "explanation": "Abnormal loss takes its share of consignor's proportionate expenses (₹3,000) but not the consignee's later expenses. Cost of 900 units is ₹2,16,000, which is ₹240 per unit. Closing stock of 300 units is ₹72,000.",
+      "working": [
+        {
+          "label": "Cost of 900 units (900 × ₹200)",
+          "value": "180000"
+        },
+        {
+          "label": "Freight/insurance for 900 units",
+          "value": "27000"
+        },
+        {
+          "label": "Consignee unloading expenses",
+          "value": "9000"
+        },
+        {
+          "label": "Total cost of 900 units",
+          "value": "216000"
+        },
+        {
+          "label": "Cost per unit",
+          "value": "240"
+        },
+        {
+          "label": "Closing stock (300 units)",
+          "value": "72000"
+        }
+      ],
+      "why_not": {
+        "A": "Left out the consignee's unloading expenses when valuing closing stock.",
+        "D": "Spread all costs over 1,000 units, ignoring that the lost units took only their share.",
+        "B": "Left out freight and insurance; used only cost plus consignee expenses."
+      },
+      "exam_tip": "Abnormal loss: consignor's expenses up to the point of loss only. Later consignee expenses go to the stock that remains.",
+      "calculation": "goods = 900*200\nfreight = 30000*900/1000\nunload = 9000\ntotal = goods + freight + unload\nperunit = total/900\nanswer = perunit*300",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor: the question doesn't say that freight and insurance were incurred up to the point of loss and so cover all 1,000 units. The standard treatment is assumed.",
+        "Checker: Minor: the question doesn't state that the unloading expenses are a direct, inventoriable cost. The standard treatment is assumed."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 76%; consider shortening"
+      ],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 48\nPaper 1: Accounting\nTopic: Consignment: Valuation of Closing Stock\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261208",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6B",
+      "paper_name": "Strategic Management",
+      "topic": "Corporate Level Strategies: Retrenchment",
+      "question": "A diversified group sells its loss-making footwear division, as a going concern, to another firm. It uses the cash to strengthen its core electronics business. The footwear unit keeps operating under the new owner. Which retrenchment strategy is this?",
+      "options": [
+        "Divestment strategy",
+        "Turnaround strategy",
+        "Harvesting strategy",
+        "Liquidation strategy"
+      ],
+      "correct": "A",
+      "explanation": "Divestment means selling a business unit or a major part of it, as a going concern, to another firm. It is often done to raise funds and focus on the core business. The unit continues to operate under the new owner.",
+      "working": [],
+      "why_not": {
+        "B": "Turnaround means fixing the unit's own performance; here it is sold, not fixed.",
+        "D": "Liquidation means selling assets piecemeal and closing the business; here the unit keeps running.",
+        "C": "Harvesting means milking a business with minimal investment; here the unit is sold."
+      },
+      "exam_tip": "Divestment = sale as a going concern. Liquidation = break-up sale and closure of the business.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "The concept note on Fraud vs Misrepresentation (Contract Act) was not used. It is outside the Paper 6B Strategic Management syllabus, and the last draft was rejected for that reason. This question is on retrenchment strategies instead. Please confirm that is acceptable.",
+      "attempts": 2,
+      "check_notes": [
+        "Writer: The concept note on Fraud vs Misrepresentation (Contract Act) was not used. It is outside the Paper 6B Strategic Management syllabus, and the last draft was rejected for that reason. This question is on retrenchment strategies instead. Please confirm that is acceptable."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Fraud vs Misrepresentation (Contract Act)",
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 48\nPaper 6B: Strategic Management\nTopic: Corporate Level Strategies: Retrenchment\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261208",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 3",
+      "paper_name": "Advanced Auditing, Assurance and Professional Ethics",
+      "topic": "SA 560 - Subsequent Events",
+      "question": "Under SA 560, after the date of the auditor's report but before the financial statements are issued, the auditor learns of a fact that might have caused him to amend the report had he known it on that date. What should he do first?",
+      "options": [
+        "Take no action, as the report is already dated",
+        "Discuss with management and decide if the financial statements need amendment",
+        "Withdraw from the engagement immediately",
+        "Add an Emphasis of Matter paragraph without consulting management"
+      ],
+      "correct": "B",
+      "explanation": "SA 560 requires the auditor to discuss the matter with management and, where appropriate, those charged with governance, and to determine whether the financial statements need amendment. Other steps follow from the outcome.",
+      "working": [],
+      "why_not": {
+        "C": "Withdrawal is a later step, only if management does not amend and reliance cannot be prevented.",
+        "D": "Reporting without first discussing with management skips the required inquiry step.",
+        "A": "The report date does not end the duty; facts known before issue must be addressed."
+      },
+      "exam_tip": "SA 560: before issue, discuss with management first; after issue, act to stop reliance on the report.",
+      "calculation": "",
+      "applicability": "SA 560 (Subsequent Events)",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Option B leaves out 'those charged with governance, where appropriate', which paragraph 10 includes. This is a minor wording gap and does not change the key.",
+        "Checker: The wrong options are weak and easy to rule out. Option D's phrase 'without consulting management' and option C's 'immediately' make them obviously wrong."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 48\nPaper 3: Advanced Auditing, Assurance and Professional Ethics\nTopic: SA 560 - Subsequent Events\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on SA 560 (Subsequent Events).\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261208",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

@@ -14,39 +14,33 @@
   "lines": [
    {
     "who": "boy",
-    "say": "Ma'am, ഞാൻ വാങ്ങുന്ന സാധനത്തിന്റെ owner ഞാൻ ആകുന്നത് exactly എപ്പോഴാ?",
-    "shot": "close",
-    "pose": "ask"
+    "say": "Ma'am, ഞാൻ ഇന്ന് phone-ന് pay ചെയ്തു, പക്ഷേ അത് അടുത്ത ആഴ്ചയാ വരുന്നത്. അത് ഇപ്പോഴേ എന്റേതായോ?",
+    "shot": "close"
    },
    {
     "who": "teacher",
-    "say": "രണ്ടും contract of sale ആണ്. Key difference ownership pass ആകുന്ന സമയമാണ്; മറ്റ് differences അതിൽ നിന്ന് വരും.",
-    "shot": "board",
-    "pose": "explain",
+    "say": "ആ ഒരു ചോദ്യം, ഇത് ഇപ്പോഴേ എന്റേതായോ എന്നത്, ഒരു sale-ഉം agreement to sell-ഉം തമ്മിലുള്ള മുഴുവൻ വ്യത്യാസമാണ്.",
     "board": {
      "kind": "title",
      "title": "Sale vs Agreement",
-     "sub": "When does ownership pass?"
-    }
+     "sub": "Is it mine yet?"
+    },
+    "shot": "board"
    },
    {
     "who": "girl",
-    "say": "അപ്പോ ഇന്ന് പണം കൊടുത്ത് phone എടുത്താൽ അത് sale ആണോ?",
-    "shot": "desk",
-    "pose": "think",
-    "react": "listen"
+    "say": "അപ്പോ എപ്പഴാ അത് sale ആകുന്നത്?",
+    "shot": "desk"
    },
    {
     "who": "teacher",
-    "say": "അതെ. Sale-ൽ ownership ഇപ്പോൾ തന്നെ pass ആകും. Agreement to sell-ൽ later, അല്ലെങ്കിൽ ഒരു condition-ൽ.",
-    "shot": "board",
-    "pose": "present",
+    "say": "Phone ഇപ്പോൾ തന്നെ നിങ്ങളുടേതാകുന്നെങ്കിൽ അത് sale. അത് later ആണ് നിങ്ങളുടേതാകുന്നതെങ്കിൽ അത് agreement to sell.",
     "board": {
      "kind": "versus",
      "left": {
       "title": "Sale",
       "lines": [
-       "Owner now"
+       "Mine now"
       ],
       "icon": "check",
       "color": "green"
@@ -54,68 +48,88 @@
      "right": {
       "title": "Agreement",
       "lines": [
-       "Owner later"
+       "Mine later"
       ],
       "icon": "calendar",
       "color": "yellow"
      },
      "right_on": "later"
-    }
+    },
+    "shot": "board"
    },
    {
     "who": "boy",
-    "say": "ഒരു shop \"ഈ scooter അടുത്ത മാസം വിൽക്കാം\" എന്ന് പറയുന്ന പോലെയാണോ?",
-    "shot": "desk",
-    "pose": "ask",
-    "react": "think"
+    "say": "അപ്പോ അടുത്ത ആഴ്ച വരുന്ന എന്റെ phone agreement to sell ആണോ?",
+    "shot": "desk"
    },
    {
     "who": "teacher",
-    "say": "Exactly, അത് agreement to sell ആണ്. സമയം കഴിയുമ്പോഴോ condition പാലിക്കുമ്പോഴോ അത് sale ആകും.",
-    "shot": "board",
-    "pose": "happy",
+    "say": "അതെ. അടുത്ത ആഴ്ച അത് നിന്റേതാകുമ്പോൾ, agreement ഒരു sale ആയി മാറും.",
     "board": {
      "kind": "flow",
      "from": "Agreement",
-     "from_note": "Time passes",
+     "from_note": "Today",
      "to": "Sale",
-     "to_note": "Cond. met",
+     "to_note": "Next week",
      "label": "Sec. 4(4)",
      "to_on": "sale"
-    }
+    },
+    "shot": "board"
    },
    {
     "who": "girl",
-    "say": "ഓ! അപ്പോ ഈ രണ്ടിനും ഇടയിൽ വേറെ എന്തൊക്കെ മാറും?",
-    "shot": "close",
-    "pose": "excited"
+    "say": "പക്ഷേ ആരുടേതാണെന്ന് എന്തിനാ ഇത്ര പ്രധാനം?",
+    "shot": "close"
    },
    {
     "who": "teacher",
-    "say": "Sale executed ആണ്; agreement executory ആണ്. Sale-ൽ right in rem, എല്ലാവർക്കും എതിരെ; agreement-ൽ right in personam.",
-    "shot": "board",
-    "pose": "explain",
+    "say": "കാരണം സാധാരണ owner ആണ് loss സഹിക്കുന്നത്. ഇന്ന് രാത്രി shop-ന് തീ പിടിച്ചാൽ ആരുടെ phone ആണ് കത്തുന്നത്?",
     "board": {
-     "kind": "list",
-     "title": "Sale vs Agreement",
+     "kind": "words",
      "lines": [
-      "Sale: executed, in rem",
-      "Agreement: executory",
-      "Agreement: in personam"
+      "Owner bears",
+      "the loss"
      ]
-    }
+    },
+    "shot": "board"
    },
    {
     "who": "boy",
-    "say": "buyer പണം കൊടുക്കാൻ refuse ചെയ്താലോ?",
-    "shot": "close",
-    "pose": "worried"
+    "say": "Shop-ന്റേത്! അത് ഇതുവരെ എന്റേതായില്ലല്ലോ.",
+    "shot": "close"
    },
    {
     "who": "teacher",
-    "say": "Sale-ൽ seller-ക്ക് price-നായി sue ചെയ്യാം. Agreement to sell-ൽ സാധാരണ damages-ന് മാത്രം.",
-    "shot": "board",
-    "pose": "think",
+    "say": "ശരിയാണ്. Agreement to sell-ൽ seller-ക്കാണ് loss. Sale-ൽ phone ഇപ്പോഴും shop-ിൽ ആണെങ്കിലും buyer-ക്കാണ് loss.",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Sale",
+      "lines": [
+       "Buyer's loss"
+      ],
+      "icon": "money",
+      "color": "green"
+     },
+     "right": {
+      "title": "Agreement",
+      "lines": [
+       "Seller's loss"
+      ],
+      "icon": "scale",
+      "color": "yellow"
+     }
+    },
+    "shot": "board"
+   },
+   {
+    "who": "girl",
+    "say": "Buyer pay ചെയ്തില്ലെങ്കിലോ?",
+    "shot": "desk"
+   },
+   {
+    "who": "teacher",
+    "say": "Sale-ന് ശേഷം seller-ക്ക് price-ന് വേണ്ടി case കൊടുക്കാം. Agreement to sell-ൽ സാധാരണ damages-ന് മാത്രം.",
     "board": {
      "kind": "versus",
      "left": {
@@ -134,27 +148,20 @@
       "icon": "scale",
       "color": "blue"
      }
-    }
-   },
-   {
-    "who": "girl",
-    "say": "അപ്പോ ownership pass ആയോ എന്ന് check ചെയ്താൽ മതി!",
-    "shot": "desk",
-    "pose": "aha",
-    "react": "happy"
+    },
+    "shot": "board"
    },
    {
     "who": "teacher",
-    "say": "Ownership ഇപ്പോൾ ആണെങ്കിൽ sale; later അല്ലെങ്കിൽ condition-ൽ ആണെങ്കിൽ agreement to sell. sold പോലുള്ള words clues മാത്രം.",
-    "shot": "board",
-    "pose": "thumbs",
+    "say": "ലളിതമായ test: ഇത് ഇപ്പോഴേ എന്റേതായോ? ആയെങ്കിൽ sale. ഇല്ലെങ്കിൽ agreement to sell.",
     "board": {
      "kind": "words",
      "lines": [
-      "Now = Sale",
-      "Later = Agmt"
+      "Mine = Sale",
+      "Not yet = Agmt"
      ]
-    }
+    },
+    "shot": "follow"
    },
    {
     "who": "teacher",
@@ -166,7 +173,7 @@
  },
  "video": "explainer_ml.mp4",
  "cover": "explainer_ml_cover.jpg",
- "seconds": 65.62,
+ "seconds": 71.14,
  "thumb_ms": 1300,
  "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
  "caption": "🎬 Malayalam · 🟩 CA Foundation · Sale vs Agreement to Sell\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Business Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261206"

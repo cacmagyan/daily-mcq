@@ -8,7 +8,7 @@
   "video": "explainer2.mp4",
   "cover": "explainer2_cover.jpg",
   "style": "story",
-  "seconds": 67.75,
+  "seconds": 63.37,
   "thumb_ms": 1300,
   "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
   "script": {
@@ -167,5 +167,6 @@
   "attempts": 3,
   "reviewer_note": "Deciding test is now 'have shareholders actually paid it?' (not bank cash). Right card line 2 uses 'By members' because 'By shareholders' (15 chars) exceeds the 14-character limit. Numbers: issued 6,00,000 fully subscribed; called 5,00,000; unpaid 1,00,000; paid-up 4,00,000. Subscribed capital is folded into 'investors took all' (equal to issued); the funnel list omits it for space.",
   "caption": "🎬 🟥 CMA Final · Authorised vs Paid-up Capital\n\nLimit on paper or actually paid by shareholders? Authorised vs paid-up capital\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 13: Corporate and Economic Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref explainer2-261208",
-  "hold": false
+  "hold": false,
+  "hold_reason": ""
 }

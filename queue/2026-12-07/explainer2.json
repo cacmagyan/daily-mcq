@@ -1,9 +1,186 @@
 {
   "kind": "explainer2",
   "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
   "topic": "Fraud vs Misrepresentation (Contract Act)",
   "concept_topic": "Fraud vs Misrepresentation (Contract Act)",
-  "error": "Claude's explainer scripts didn't fit the format: Format problems: the scene only explains: don't talk about traps, mistakes or examiners",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 63.89,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Fraud vs Misrepresentation",
+    "caption_hook": "Both are false statements. So why is only one fraud?",
+    "hook_label": "LIE OR MISTAKE?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Both give a false statement. Why is one fraud and one not?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Both are false statements of fact that push someone into a contract. The difference is the speaker's mind.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Fraud or Not?",
+          "sub": "Same lie, different mind"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Mind? How does that change anything?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Say a seller calls a phone new, knowing it's refurbished. That's fraud. Even not caring whether it's true counts.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Fraud means",
+          "lines": [
+            "Knows it is false",
+            "Or does not care"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And if he honestly thought it was new?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Then it's misrepresentation. He's honestly wrong, but you're still misled.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Fraud",
+            "lines": [
+              "Knows it's false"
+            ],
+            "icon": "cross",
+            "color": "red"
+          },
+          "right": {
+            "title": "Misrep.",
+            "lines": [
+              "Honest belief"
+            ],
+            "icon": "check",
+            "color": "blue"
+          },
+          "right_on": "misrepresentation"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "In both, the contract is voidable. You may cancel it or keep it. Only in fraud can you also claim damages.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Your remedy",
+          "lines": [
+            "Both: rescind contract",
+            "Fraud: damages too"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Same exit, but only fraud pays damages. Got it!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "girl",
+        "say": "What if the seller just stays quiet about a defect?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Silence alone isn't fraud, unless there's a duty to speak, or silence equals speech. And it must be a fact, not opinion.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Silence and opinion",
+          "lines": [
+            "Silence: no, usually",
+            "Duty to speak: yes",
+            "Opinion or puff: no"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So 'best phone ever' is just a sales puff?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Right, that's opinion. Always ask: did he know it was false?",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "Spot the type",
+          "lines": [
+            "Is it a false fact?",
+            "Knew or reckless: fraud",
+            "Honest belief: misrep."
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Remember: fraud is a planned lie. Misrepresentation is an honest mistake. Both can rescind, only fraud pays damages.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Fraud = plan",
+            "Slip = honest"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Checker: Line 13 (voice): 'fraud is a planned lie' doesn't match Line 4, which correctly says that not caring whether a statement is true also counts as fraud. Fraud under s.17 also covers active concealment and promises made with no intention of keeping them. Suggested wording: 'Fraud is a deliberate or reckless deception meant to deceive. Misrepresentation is an honest but false statement.'",
+    "Checker: Line 13 board: 'Slip = honest' is vague because 'slip' isn't a legal term. Suggested: 'Fraud = knows or reckless, intends to deceive' / 'Misrep. = honest belief'.",
+    "Checker: Line 4 / board 'Fraud means': it leaves out the intent to deceive, or to induce the other party into the contract, which s.17 requires. Add 'with intent to deceive'.",
+    "Checker: Line 2: 'Both are false statements of fact' is too narrow. Under s.17, fraud also includes active concealment, a promise made without any intention of performing it, and other acts fitted to deceive. Suggested: 'Both involve a false representation of fact that induces the contract.'"
+  ],
+  "attempts": 3,
+  "caption": "🎬 🟦 CA Inter · Fraud vs Misrepresentation\n\nBoth are false statements. So why is only one fraud?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 2: Corporate and Other Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAInter #CAIntermediate #ICAI #CAStudents\n\nref explainer2-261207",
   "hold": false,
   "hold_reason": ""
 }

@@ -9,64 +9,51 @@
  "approved": true,
  "script": {
   "title": "Fraud vs Misrepresentation",
-  "caption_hook": "Both are false statements. So why is only one fraud?",
-  "hook_label": "LIE OR MISTAKE?",
+  "caption_hook": "He said 'brand new engine'. It wasn't. Fraud or not?",
+  "hook_label": "DID HE KNOW?",
   "lines": [
    {
     "who": "boy",
-    "say": "രണ്ടും false statement ആണല്ലോ. പിന്നെ എന്തിനാ ഒന്ന് fraud, ഒന്ന് അല്ല?",
+    "say": "Ma'am, ഞാൻ വാങ്ങിയ used bike-ന്റെ engine brand new ആണെന്ന് seller പറഞ്ഞു. പക്ഷേ അല്ല!",
     "shot": "close",
     "pose": "doubt"
    },
    {
-    "who": "teacher",
-    "say": "രണ്ടും contract-ലേക്ക് ഒരാളെ തള്ളിവിടുന്ന false statements of fact ആണ്. വ്യത്യാസം പറയുന്ന ആളുടെ mind-ലാണ്.",
-    "shot": "board",
-    "pose": "explain",
-    "board": {
-     "kind": "title",
-     "title": "Fraud or Not?",
-     "sub": "Same lie, different mind"
-    }
-   },
-   {
     "who": "girl",
-    "say": "Mind-ോ? അതെങ്ങനെ കാര്യം മാറ്റും?",
+    "say": "ഇതിനെതിരെ അവന് എന്തെങ്കിലും ചെയ്യാൻ പറ്റുമോ?",
     "shot": "desk",
     "pose": "ask",
     "react": "think"
    },
    {
     "who": "teacher",
-    "say": "ഒരു seller phone new ആണെന്ന് പറയുന്നു, പക്ഷേ അത് refurbished ആണെന്ന് അവന് അറിയാം. അത് fraud ആണ്. സത്യമാണോ എന്ന് ശ്രദ്ധിക്കാതെ പറഞ്ഞാലും fraud തന്നെ.",
+    "say": "പറ്റും. പക്ഷേ ആദ്യം ഒരു ചോദ്യം എല്ലാം തീരുമാനിക്കും: അത് false ആണെന്ന് seller-ക്ക് അറിയാമായിരുന്നോ?",
     "shot": "board",
-    "pose": "present",
+    "pose": "explain",
     "board": {
-     "kind": "list",
-     "title": "Fraud means",
-     "lines": [
-      "Knows it is false",
-      "Or does not care"
-     ]
+     "kind": "title",
+     "title": "Fraud or Misrep?",
+     "sub": "Did he know?"
     }
    },
    {
-    "who": "boy",
-    "say": "അവൻ ശരിക്കും new ആണെന്ന് വിചാരിച്ചാലോ?",
-    "shot": "close",
-    "pose": "ask"
+    "who": "girl",
+    "say": "അതെന്തിനാ ഇത്ര important? എന്തായാലും bike മോശമല്ലേ.",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
    },
    {
     "who": "teacher",
-    "say": "അപ്പോൾ അത് misrepresentation ആണ്. അവൻ honest ആയി തെറ്റിയതാണ്, പക്ഷേ നിങ്ങൾ misled ആയി.",
+    "say": "Engine old ആണെന്ന് അറിഞ്ഞിട്ടും new എന്ന് പറഞ്ഞെങ്കിൽ അത് fraud. New ആണെന്ന് സത്യമായും വിശ്വസിച്ചെങ്കിൽ അത് misrepresentation.",
     "shot": "board",
-    "pose": "explain",
+    "pose": "present",
     "board": {
      "kind": "versus",
      "left": {
       "title": "Fraud",
       "lines": [
-       "Knows it's false"
+       "He knew"
       ],
       "icon": "cross",
       "color": "red"
@@ -74,7 +61,7 @@
      "right": {
       "title": "Misrep.",
       "lines": [
-       "Honest belief"
+       "He believed it"
       ],
       "icon": "check",
       "color": "blue"
@@ -83,79 +70,87 @@
     }
    },
    {
-    "who": "teacher",
-    "say": "രണ്ടിലും contract voidable ആണ്. Cancel ചെയ്യാം, അല്ലെങ്കിൽ keep ചെയ്യാം. Fraud-ൽ മാത്രമേ damages claim ചെയ്യാൻ പറ്റൂ.",
-    "shot": "board",
-    "pose": "present",
-    "board": {
-     "kind": "list",
-     "title": "Your remedy",
-     "lines": [
-      "Both: rescind contract",
-      "Fraud: damages too"
-     ]
-    }
-   },
-   {
     "who": "boy",
-    "say": "Exit രണ്ടിലും same, പക്ഷേ fraud-ൽ മാത്രം damages കിട്ടും. മനസ്സിലായി!",
-    "shot": "close",
-    "pose": "aha"
-   },
-   {
-    "who": "girl",
-    "say": "Seller ഒരു defect-നെക്കുറിച്ച് മിണ്ടാതിരുന്നാലോ?",
+    "say": "അപ്പോ വാക്കുകൾ ഒരുപോലെ false, പക്ഷേ അവന്റെ mind വേറെ, അല്ലേ?",
     "shot": "desk",
-    "pose": "ask",
+    "pose": "think",
     "react": "listen"
    },
    {
     "who": "teacher",
-    "say": "Silence മാത്രം fraud അല്ല, പറയാൻ duty ഉണ്ടെങ്കിലോ silence speech-ന് തുല്യമാണെങ്കിലോ ഒഴികെ. പിന്നെ അത് fact ആയിരിക്കണം, opinion അല്ല.",
+    "say": "Exactly. Fraud എന്നാൽ planned ആയ നുണ. Misrepresentation എന്നാൽ അറിയാതെ പറഞ്ഞ തെറ്റായ statement.",
     "shot": "board",
     "pose": "explain",
     "board": {
-     "kind": "list",
-     "title": "Silence and opinion",
+     "kind": "words",
      "lines": [
-      "Silence: no, usually",
-      "Duty to speak: yes",
-      "Opinion or puff: no"
+      "Knew = Fraud",
+      "Believed = Misrep"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി. അപ്പോ അവന് ഇനി എന്ത് ചെയ്യാം?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ട് case-ലും contract voidable ആണ്. അവന് deal cancel ചെയ്ത് money തിരിച്ചു വാങ്ങാം, അല്ലെങ്കിൽ bike വെക്കാം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "His choice",
+     "lines": [
+      "Cancel the deal",
+      "Or keep the bike"
      ]
     }
    },
    {
     "who": "boy",
-    "say": "അപ്പോൾ 'best phone ever' വെറും sales puff ആണോ?",
-    "shot": "desk",
-    "pose": "think",
-    "react": "think"
+    "say": "Fraud ആണെങ്കിൽ extra ആയി എന്തെങ്കിലും ഉണ്ടോ?",
+    "shot": "close",
+    "pose": "ask"
    },
    {
     "who": "teacher",
-    "say": "ശരിയാണ്, അത് opinion ആണ്. എപ്പോഴും ചോദിക്കണം: ഇത് false ആണെന്ന് അവന് അറിയാമായിരുന്നോ?",
+    "say": "ഉണ്ട്. Fraud-ൽ only, അവന് loss-ന് damages-ഉം claim ചെയ്യാം.",
     "shot": "board",
     "pose": "thumbs",
     "board": {
-     "kind": "list",
-     "title": "Spot the type",
-     "lines": [
-      "Is it a false fact?",
-      "Knew or reckless: fraud",
-      "Honest belief: misrep."
-     ]
+     "kind": "versus",
+     "left": {
+      "title": "Fraud",
+      "lines": [
+       "Cancel + damages"
+      ],
+      "icon": "money",
+      "color": "green"
+     },
+     "right": {
+      "title": "Misrep.",
+      "lines": [
+       "Cancel only"
+      ],
+      "icon": "scale",
+      "color": "yellow"
+     },
+     "right_on": "only"
     }
    },
    {
     "who": "teacher",
-    "say": "ഓർത്തോളൂ: fraud എന്നത് planned lie ആണ്. Misrepresentation എന്നത് honest mistake ആണ്. രണ്ടിലും rescind ചെയ്യാം, fraud-ൽ മാത്രം damages.",
-    "shot": "board",
+    "say": "Simple test: false ആണെന്ന് അവന് അറിയാമായിരുന്നോ? Yes ആണെങ്കിൽ fraud. No ആണെങ്കിൽ misrepresentation.",
+    "shot": "follow",
     "pose": "happy",
     "board": {
      "kind": "words",
      "lines": [
-      "Fraud = plan",
-      "Slip = honest"
+      "Knew = Fraud",
+      "Honest = Misrep"
      ]
     }
    },
@@ -169,8 +164,8 @@
  },
  "video": "explainer2_ml.mp4",
  "cover": "explainer2_ml_cover.jpg",
- "seconds": 80.41,
+ "seconds": 66.77,
  "thumb_ms": 1300,
- "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "voice": "boy: Puck, girl: Leda, teacher: Sulafat (gemini-3.8-flash-tts)",
  "caption": "🎬 Malayalam · 🟦 CA Inter · Fraud vs Misrepresentation\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Corporate and Other Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261207"
 }

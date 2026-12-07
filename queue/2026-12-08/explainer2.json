@@ -1,0 +1,172 @@
+{
+  "kind": "explainer2",
+  "course_id": "cma_final",
+  "paper_code": "Paper 13",
+  "paper_name": "Corporate and Economic Laws",
+  "topic": "Authorised vs Paid-up Capital",
+  "concept_topic": "Authorised vs Paid-up Capital",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 67.75,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Authorised vs Paid-up Capital",
+    "caption_hook": "Limit on paper or actually paid by shareholders? Authorised vs paid-up capital",
+    "hook_label": "ACTUALLY PAID?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, our company's papers say ₹10,00,000 capital, but shareholders paid less. Which one counts?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question! Ask one thing: have shareholders actually paid it? Yes means paid-up. No means only a limit on paper.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Authorised vs Paid-up",
+          "sub": "Have they actually paid?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So what exactly is the ₹10,00,000 then?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Authorised capital is the maximum limit in the MOA, a ceiling. Paid-up is what shareholders actually paid.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Authorised",
+            "icon": "doc",
+            "color": "navy",
+            "lines": [
+              "Limit on paper",
+              "Set in the MOA"
+            ]
+          },
+          "right": {
+            "title": "Paid-up",
+            "icon": "money",
+            "color": "green",
+            "lines": [
+              "Actually paid",
+              "By members"
+            ]
+          },
+          "right_on": "Paid-up"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "But did shareholders pay all of it?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "No. It offered ₹6,00,000 of shares and investors took all: issued. Then it called ₹5,00,000 to be paid: called-up.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "flow",
+          "from": "₹6,00,000",
+          "from_note": "Issued",
+          "to": "₹5,00,000",
+          "to_note": "Called-up",
+          "label": "Ask to pay",
+          "to_on": "called-up"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And did everyone pay when asked?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Not everyone. ₹1,00,000 stayed unpaid. So called-up minus unpaid leaves paid-up capital of ₹4,00,000.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "calc",
+          "top": "5,00,000-1,00,000",
+          "big": "₹4,00,000"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So paid-up can never be more than called-up?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Right. The order is authorised, issued, called-up, paid-up. Each step is equal or smaller, like a funnel.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "The funnel",
+          "lines": [
+            "Authorised ₹10,00,000",
+            "Issued ₹6,00,000",
+            "Called-up ₹5,00,000",
+            "Paid-up ₹4,00,000"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Got it! Authorised is a limit on paper, paid-up is what's paid!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: have shareholders actually paid it? Yes means paid-up. No means only a limit on paper.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Actually paid?",
+            "Yes = paid-up"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": false,
+  "serious": true,
+  "serious_reason": "The checker found errors that weren't fixed (Checker: Lines 2 and 12 (voice): 'No means only a limit on paper' is wrong. The reel's own example shows unpaid amounts that are not just a limit on paper: ₹6,0)",
+  "check_notes": [
+    "Not confirmed after 3 attempts",
+    "Checker: Lines 2 and 12 (voice): 'No means only a limit on paper' is wrong. The reel's own example shows unpaid amounts that are not just a limit on paper: ₹6,00,000 was issued, and ₹1,00,000 was called up but not paid, so shareholders owe it. Only authorised capital is the limit on paper. Correct wording: 'Yes means paid-up. No means it isn't paid-up.'"
+  ],
+  "attempts": 3,
+  "reviewer_note": "Deciding test is now 'have shareholders actually paid it?' (not bank cash). Right card line 2 uses 'By members' because 'By shareholders' (15 chars) exceeds the 14-character limit. Numbers: issued 6,00,000 fully subscribed; called 5,00,000; unpaid 1,00,000; paid-up 4,00,000. Subscribed capital is folded into 'investors took all' (equal to issued); the funnel list omits it for space.",
+  "caption": "🎬 🟥 CMA Final · Authorised vs Paid-up Capital\n\nLimit on paper or actually paid by shareholders? Authorised vs paid-up capital\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 13: Corporate and Economic Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref explainer2-261208",
+  "hold": true,
+  "hold_reason": "The checker found errors that weren't fixed (Checker: Lines 2 and 12 (voice): 'No means only a limit on paper' is wrong. The reel's own example shows unpaid amounts that are not just a limit on paper: ₹6,0)"
+}

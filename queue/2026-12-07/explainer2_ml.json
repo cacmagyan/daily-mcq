@@ -1,171 +1,171 @@
 {
- "kind": "explainer2_ml",
- "date": "2026-12-07",
- "course_id": "ca_inter",
- "paper_code": "Paper 2",
- "paper_name": "Corporate and Other Laws",
- "topic": "Fraud vs Misrepresentation (Contract Act)",
- "concept_topic": "Fraud vs Misrepresentation (Contract Act)",
- "approved": true,
- "script": {
-  "title": "Fraud vs Misrepresentation",
-  "caption_hook": "He said 'brand new engine'. It wasn't. Fraud or not?",
-  "hook_label": "DID HE KNOW?",
-  "lines": [
-   {
-    "who": "boy",
-    "say": "Ma'am, ഞാൻ വാങ്ങിയ used bike-ന്റെ engine brand new ആണെന്ന് seller പറഞ്ഞു. പക്ഷേ അല്ല!",
-    "shot": "close",
-    "pose": "doubt"
-   },
-   {
-    "who": "girl",
-    "say": "ഇതിനെതിരെ അവന് എന്തെങ്കിലും ചെയ്യാൻ പറ്റുമോ?",
-    "shot": "desk",
-    "pose": "ask",
-    "react": "think"
-   },
-   {
-    "who": "teacher",
-    "say": "പറ്റും. പക്ഷേ ആദ്യം ഒരു ചോദ്യം എല്ലാം തീരുമാനിക്കും: അത് false ആണെന്ന് seller-ക്ക് അറിയാമായിരുന്നോ?",
-    "shot": "board",
-    "pose": "explain",
-    "board": {
-     "kind": "title",
-     "title": "Fraud or Misrep?",
-     "sub": "Did he know?"
-    }
-   },
-   {
-    "who": "girl",
-    "say": "അതെന്തിനാ ഇത്ര important? എന്തായാലും bike മോശമല്ലേ.",
-    "shot": "desk",
-    "pose": "ask",
-    "react": "think"
-   },
-   {
-    "who": "teacher",
-    "say": "Engine old ആണെന്ന് അറിഞ്ഞിട്ടും new എന്ന് പറഞ്ഞെങ്കിൽ അത് fraud. New ആണെന്ന് സത്യമായും വിശ്വസിച്ചെങ്കിൽ അത് misrepresentation.",
-    "shot": "board",
-    "pose": "present",
-    "board": {
-     "kind": "versus",
-     "left": {
-      "title": "Fraud",
-      "lines": [
-       "He knew"
-      ],
-      "icon": "cross",
-      "color": "red"
-     },
-     "right": {
-      "title": "Misrep.",
-      "lines": [
-       "He believed it"
-      ],
-      "icon": "check",
-      "color": "blue"
-     },
-     "right_on": "misrepresentation"
-    }
-   },
-   {
-    "who": "boy",
-    "say": "അപ്പോ വാക്കുകൾ ഒരുപോലെ false, പക്ഷേ അവന്റെ mind വേറെ, അല്ലേ?",
-    "shot": "desk",
-    "pose": "think",
-    "react": "listen"
-   },
-   {
-    "who": "teacher",
-    "say": "Exactly. Fraud എന്നാൽ planned ആയ നുണ. Misrepresentation എന്നാൽ അറിയാതെ പറഞ്ഞ തെറ്റായ statement.",
-    "shot": "board",
-    "pose": "explain",
-    "board": {
-     "kind": "words",
-     "lines": [
-      "Knew = Fraud",
-      "Believed = Misrep"
-     ]
-    }
-   },
-   {
-    "who": "girl",
-    "say": "ശരി. അപ്പോ അവന് ഇനി എന്ത് ചെയ്യാം?",
-    "shot": "close",
-    "pose": "ask"
-   },
-   {
-    "who": "teacher",
-    "say": "രണ്ട് case-ലും contract voidable ആണ്. അവന് deal cancel ചെയ്ത് money തിരിച്ചു വാങ്ങാം, അല്ലെങ്കിൽ bike വെക്കാം.",
-    "shot": "board",
-    "pose": "present",
-    "board": {
-     "kind": "list",
-     "title": "His choice",
-     "lines": [
-      "Cancel the deal",
-      "Or keep the bike"
-     ]
-    }
-   },
-   {
-    "who": "boy",
-    "say": "Fraud ആണെങ്കിൽ extra ആയി എന്തെങ്കിലും ഉണ്ടോ?",
-    "shot": "close",
-    "pose": "ask"
-   },
-   {
-    "who": "teacher",
-    "say": "ഉണ്ട്. Fraud-ൽ only, അവന് loss-ന് damages-ഉം claim ചെയ്യാം.",
-    "shot": "board",
-    "pose": "thumbs",
-    "board": {
-     "kind": "versus",
-     "left": {
-      "title": "Fraud",
-      "lines": [
-       "Cancel + damages"
-      ],
-      "icon": "money",
-      "color": "green"
-     },
-     "right": {
-      "title": "Misrep.",
-      "lines": [
-       "Cancel only"
-      ],
-      "icon": "scale",
-      "color": "yellow"
-     },
-     "right_on": "only"
-    }
-   },
-   {
-    "who": "teacher",
-    "say": "Simple test: false ആണെന്ന് അവന് അറിയാമായിരുന്നോ? Yes ആണെങ്കിൽ fraud. No ആണെങ്കിൽ misrepresentation.",
-    "shot": "follow",
-    "pose": "happy",
-    "board": {
-     "kind": "words",
-     "lines": [
-      "Knew = Fraud",
-      "Honest = Misrep"
-     ]
-    }
-   },
-   {
-    "who": "teacher",
-    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
-    "shot": "follow",
-    "pose": "wink"
-   }
-  ]
- },
- "video": "explainer2_ml.mp4",
- "cover": "explainer2_ml_cover.jpg",
- "seconds": 66.77,
- "thumb_ms": 1300,
- "voice": "boy: Puck, girl: Leda, teacher: Sulafat (gemini-3.8-flash-tts)",
- "caption": "🎬 Malayalam · 🟦 CA Inter · Fraud vs Misrepresentation\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Corporate and Other Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261207"
+  "kind": "explainer2_ml",
+  "date": "2026-12-07",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "topic": "Fraud vs Misrepresentation (Contract Act)",
+  "concept_topic": "Fraud vs Misrepresentation (Contract Act)",
+  "approved": true,
+  "script": {
+    "title": "Fraud vs Misrepresentation",
+    "caption_hook": "He said 'brand new engine'. It wasn't. Fraud or not?",
+    "hook_label": "DID HE KNOW?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, ഞാൻ വാങ്ങിയ used bike-ന്റെ engine brand new ആണെന്ന് seller പറഞ്ഞു. പക്ഷേ അല്ല!",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "girl",
+        "say": "ഇതിനെതിരെ അവന് എന്തെങ്കിലും ചെയ്യാൻ പറ്റുമോ?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "പറ്റും. പക്ഷേ ആദ്യം ഒരു ചോദ്യം എല്ലാം തീരുമാനിക്കും: അത് false ആണെന്ന് seller-ക്ക് അറിയാമായിരുന്നോ?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Fraud or Misrep?",
+          "sub": "Did he know?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "അതെന്തിനാ ഇത്ര important? എന്തായാലും bike മോശമല്ലേ.",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Engine old ആണെന്ന് അറിഞ്ഞിട്ടും new എന്ന് പറഞ്ഞെങ്കിൽ അത് fraud. New ആണെന്ന് സത്യമായും വിശ്വസിച്ചെങ്കിൽ അത് misrepresentation.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Fraud",
+            "lines": [
+              "He knew"
+            ],
+            "icon": "cross",
+            "color": "red"
+          },
+          "right": {
+            "title": "Misrep.",
+            "lines": [
+              "He believed it"
+            ],
+            "icon": "check",
+            "color": "blue"
+          },
+          "right_on": "misrepresentation"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "അപ്പോ വാക്കുകൾ ഒരുപോലെ false, പക്ഷേ അവന്റെ mind വേറെ, അല്ലേ?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Exactly. Fraud എന്നാൽ planned ആയ നുണ. Misrepresentation എന്നാൽ അറിയാതെ പറഞ്ഞ തെറ്റായ statement.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Knew = Fraud",
+            "Believed = Misrep"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "ശരി. അപ്പോ അവന് ഇനി എന്ത് ചെയ്യാം?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "രണ്ട് case-ലും contract voidable ആണ്. അവന് deal cancel ചെയ്ത് money തിരിച്ചു വാങ്ങാം, അല്ലെങ്കിൽ bike വെക്കാം.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "His choice",
+          "lines": [
+            "Cancel the deal",
+            "Or keep the bike"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Fraud ആണെങ്കിൽ extra ആയി എന്തെങ്കിലും ഉണ്ടോ?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "ഉണ്ട്. Fraud-ൽ only, അവന് loss-ന് damages-ഉം claim ചെയ്യാം.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Fraud",
+            "lines": [
+              "Cancel + damages"
+            ],
+            "icon": "money",
+            "color": "green"
+          },
+          "right": {
+            "title": "Misrep.",
+            "lines": [
+              "Cancel only"
+            ],
+            "icon": "scale",
+            "color": "yellow"
+          },
+          "right_on": "only"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: false ആണെന്ന് അവന് അറിയാമായിരുന്നോ? Yes ആണെങ്കിൽ fraud. No ആണെങ്കിൽ misrepresentation.",
+        "shot": "follow",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Knew = Fraud",
+            "Honest = Misrep"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "video": "explainer2_ml.mp4",
+  "cover": "explainer2_ml_cover.jpg",
+  "seconds": 66.77,
+  "thumb_ms": 1300,
+  "voice": "boy: Puck, girl: Leda, teacher: Sulafat (gemini-3.8-flash-tts)",
+  "caption": "🎬 Malayalam · 🟦 CA Inter · Fraud vs Misrepresentation\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Corporate and Other Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261207b"
 }

@@ -263,6 +263,7 @@ def write_script(cfg: Config, concept: dict, course: dict, paper: dict, date: dt
         draft = story_tidy(cfg, raw) if story else tidy(raw)
         if draft.get("scenes") and draft["scenes"][-1].get("template") == "follow":
             draft["scenes"][-1]["say"] = follow_line(cfg)
+        draft.setdefault("topic", concept.get("topic", ""))
         last = draft
         problems = check_fn(draft)
         if problems:
@@ -431,7 +432,11 @@ def story_validate(script: dict) -> list[str]:
     if not 105 <= n <= 190:
         out.append(f"the lines have {n} words; write 120-175")
     said = " ".join(ln.get("say", "") for ln in lines).lower()
-    if re.search(r"\btraps?\b|\bmistakes?\b|\bexaminers?\b", said):
+    banned = r"\btraps?\b|\bmistakes?\b|\bexaminers?\b"
+    topic = " ".join(str(script.get(k) or "") for k in ("topic", "concept_topic", "title")).lower()
+    if re.search(r"contract|misrepresent|fraud|mistake|consent", topic):
+        banned = r"\btraps?\b|\bexaminers?\b"            # "mistake" is a legal term here (Contract Act)
+    if re.search(banned, said):
         out.append("the scene only explains: don't talk about traps, mistakes or examiners")
     for i, ln in enumerate(lines, 1):
         words = len((ln.get("say") or "").split())

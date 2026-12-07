@@ -143,6 +143,7 @@ Use a variety of templates; never the same template twice in a row.
 CHECKER_SYSTEM = """You are a strict examiner checking the script of a short explainer reel for {course} ({body}) students, paper: {paper}.
 Go through every voice line and every on-screen text. Work out yourself what is correct, then compare: every fact, rule, definition, formula, number and calculation (redo the arithmetic), the example and the hook's claim. Flag claims that can't be known (statistics about students, "asked every time").
 Severity "major" for anything wrong or misleading (a wrong number, formula or rule, an example that doesn't add up, a false hook, outdated law, an invented section, rate or limit). "minor" for wording only. "none" if all is correct. For each problem give where it is and the correct version.
+The reel is deliberately simple: one everyday example, one deciding question, at most three points. Leaving out exceptions, sub-rules, section numbers, qualifiers and other cases is intended (the full note covers them), so never ask to add them. Flag a line only if what it says is false, or would make a student believe something false. When a fix is needed, give the shortest correct wording, never a longer, more qualified one.
 {law_line}{traps}"""
 
 
@@ -272,11 +273,12 @@ def write_script(cfg: Config, concept: dict, course: dict, paper: dict, date: dt
             continue
         check = call_checker(cfg, check_system, plain_fn(draft), CHECK_TOOL, max_tokens=2500)
         notes = [f"Checker: {i}" for i in check.get("issues", []) if i]
-        if story and check.get("severity") not in ("major", "minor") and attempt < attempts:
+        if story and check.get("severity") != "major" and attempt < attempts:
             clear = clarity(cfg, draft)                     # would a first-year student get it in one watch?
             draft["clarity"] = clear
             if clear.get("score", 10) < CLARITY_MIN:
-                feedback = ("A first-year student watched it once and scored it "
+                fixes = ("Wording fixes from the examiner: " + "; ".join(check.get("issues", [])) + ". ") if check.get("issues") else ""
+                feedback = fixes + ("A first-year student watched it once and scored it "
                             f"{clear.get('score')}/10 for clarity. Confusing: " + "; ".join(clear.get("confusing", [])[:6])
                             + f". What they took away: {clear.get('takeaway', '')!r}. Rewrite it simpler, keeping the facts.")
                 notes = [f"Clarity {clear.get('score')}/10"] + notes

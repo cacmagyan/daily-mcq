@@ -45,6 +45,9 @@ Rules:
   by equity shares").
 - Each line stays the speaker's: the students ask and react casually, the teacher explains warmly.
 - Short spoken sentences, about the same length as the English line; never much longer.
+- Say it the way a friend explains it at a tea shop: everyday spoken Malayalam (അപ്പോ, അല്ലേ, ശരിക്കും), never
+  formal, written or Sanskrit-heavy words (avoid words like പ്രതിനിധാനം, നിയമപരമായി, സംബന്ധിച്ച്). If a plain
+  English word is what students actually say (cancel, owner, loss, deal), keep it in English.
 - Where a line lists "keep" words, those exact English words must appear in your line (the chalkboard
   drawing appears when they are said)."""
 

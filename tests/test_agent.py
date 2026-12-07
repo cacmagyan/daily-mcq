@@ -1985,11 +1985,26 @@ class ExplainerMinorFixTests(TempQueue):
         good = X.story_tidy(self.cfg, json.loads(json.dumps(X.sample_script(self.cfg))))
         checks = iter([{"issues": ["say 'how much', not 'how fast'"], "severity": "minor"}, {"issues": [], "severity": "none"}])
         with mock.patch("mcq_agent.generator._call_claude", side_effect=lambda *a, **k: json.loads(json.dumps(good))) as write, \
-             mock.patch("mcq_agent.generator.call_checker", side_effect=lambda *a, **k: next(checks)):
+             mock.patch("mcq_agent.generator.call_checker", side_effect=lambda *a, **k: next(checks)), \
+             mock.patch.object(X, "clarity", return_value={"score": 9, "takeaway": "", "confusing": []}):
             course = self.cfg.course("cma_final")
             out = X.write_script(self.cfg, {"topic": "Target Costing", "simple_words": "x"}, course, course["papers"][1], self.DATE)
         self.assertEqual(write.call_count, 2)
         self.assertIn("wording fixes", write.call_args_list[1].args[2])
+        self.assertTrue(out["checked"])
+
+    def test_an_unclear_script_is_rewritten_simpler(self):
+        from mcq_agent import explainer as X
+        good = X.story_tidy(self.cfg, json.loads(json.dumps(X.sample_script(self.cfg))))
+        scores = iter([{"score": 5, "takeaway": "something about cost", "confusing": ["line 6: two examples"]},
+                       {"score": 9, "takeaway": "x", "confusing": []}])
+        with mock.patch("mcq_agent.generator._call_claude", side_effect=lambda *a, **k: json.loads(json.dumps(good))) as write, \
+             mock.patch("mcq_agent.generator.call_checker", return_value={"issues": [], "severity": "none"}), \
+             mock.patch.object(X, "clarity", side_effect=lambda *a, **k: next(scores)):
+            course = self.cfg.course("cma_final")
+            out = X.write_script(self.cfg, {"topic": "Target Costing", "simple_words": "x"}, course, course["papers"][1], self.DATE)
+        self.assertEqual(write.call_count, 2)
+        self.assertIn("first-year student", write.call_args_list[1].args[2])
         self.assertTrue(out["checked"])
 
     DATE = dt.date(2026, 11, 5)

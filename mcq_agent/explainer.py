@@ -272,6 +272,15 @@ def write_script(cfg: Config, concept: dict, course: dict, paper: dict, date: dt
             continue
         check = call_checker(cfg, check_system, plain_fn(draft), CHECK_TOOL, max_tokens=2500)
         notes = [f"Checker: {i}" for i in check.get("issues", []) if i]
+        if story and check.get("severity") not in ("major", "minor") and attempt < attempts:
+            clear = clarity(cfg, draft)                     # would a first-year student get it in one watch?
+            draft["clarity"] = clear
+            if clear.get("score", 10) < CLARITY_MIN:
+                feedback = ("A first-year student watched it once and scored it "
+                            f"{clear.get('score')}/10 for clarity. Confusing: " + "; ".join(clear.get("confusing", [])[:6])
+                            + f". What they took away: {clear.get('takeaway', '')!r}. Rewrite it simpler, keeping the facts.")
+                notes = [f"Clarity {clear.get('score')}/10"] + notes
+                continue
         minor_left = check.get("severity") == "minor" and check.get("issues") and attempt < attempts
         if check.get("severity") != "major" and not minor_left:
             draft.update(attempts=attempt, checked=True, serious=False,
@@ -285,6 +294,36 @@ def write_script(cfg: Config, concept: dict, course: dict, paper: dict, date: dt
                 serious_reason="The checker found errors that weren't fixed" + (f" ({notes[0][:160]})" if notes else ""),
                 check_notes=[f"Not confirmed after {attempts} attempts"] + notes)
     return last
+
+
+CLARITY_MIN = 8
+CLARITY_SYSTEM = """You are a first-year commerce student in Kerala who has never studied this topic. You watch a 60-second
+classroom cartoon reel once, at normal speed, on your phone, while scrolling. Judge only whether YOU understood it,
+not whether it is correct.
+Give: score (1-10: 10 = I got it fully in one watch and could explain it to a friend; 7 = I got the gist but some
+lines lost me; 4 = mostly confusing), takeaway (the one thing you'd tell a friend, in your own words), and confusing
+(each line or word that lost you: jargon not explained, a jump in logic, a second example, too many points, a long
+sentence). Be honest and strict: most reels are not a 10."""
+CLARITY_TOOL = {
+    "name": "clarity",
+    "description": "How clear the reel was to a beginner after one watch.",
+    "input_schema": {"type": "object", "properties": {
+        "score": {"type": "integer", "minimum": 1, "maximum": 10},
+        "takeaway": {"type": "string"},
+        "confusing": {"type": "array", "items": {"type": "string"}}},
+        "required": ["score", "takeaway", "confusing"]},
+}
+
+
+def clarity(cfg: Config, script: dict) -> dict:
+    """A beginner's one-watch clarity score for a story script (the writer model, playing a student)."""
+    from .generator import _call_claude
+    said = "\n".join(f"{ln.get('who')}: {ln.get('say')}" for ln in script.get("lines", []))
+    try:
+        return _call_claude(cfg.models.get("writer", "claude-sonnet-5-5"), CLARITY_SYSTEM,
+                            f"Topic: {script.get('topic', '')}\n\nThe reel's dialogue:\n{said}", CLARITY_TOOL, max_tokens=800)
+    except Exception as e:  # noqa: BLE001 - a failed clarity check never blocks the reel
+        return {"score": 10, "takeaway": "", "confusing": [], "error": str(e)[:200]}
 
 
 # ── story scripts ───────────────────────────────────────────
@@ -324,14 +363,17 @@ STORY_SYSTEM = """You write a 50-65 second cartoon scene for an Instagram page f
 
 The scene only explains the concept of the day (its checked note is given), so that a student who knows nothing about it gets it in one watch. It is not about exam traps or mistakes: never mention traps, mistakes, examiners or "students get this wrong".
 
-How it goes
-1. Line 1: a student's hook (shot "desk" or "close"): a surprised question or a relatable confusion that makes people want the answer, at most 12 words. hook_label shows it as a short stamp (at most 22 characters, e.g. "PRICE BEFORE PRODUCT?").
-2. The teacher answers at the board, and the students keep asking the natural next question, react ("Oh!", "Wait...", "Hmm,") or make a guess the teacher builds on. Step by step: a tiny everyday example an Indian student relates to (money, a shop, a phone, a job, a family business), the rule or formula, and for a numerical topic a small worked example whose numbers add up.
-3. One recap line from the teacher with a "words" board: the idea to remember in a few words.
-4. Last line: the teacher, shot "follow" (its words are added for you; write "Follow for one concept every day!").
+How it goes (one story, one question, one test: this is what makes it understood in one watch)
+1. Line 1: a student's hook (shot "desk" or "close"): a real everyday situation that has the concept inside it ("Ma'am, I paid for a phone today but it comes next week. Is it mine already?"), at most 14 words. hook_label shows the deciding question as a short stamp (at most 22 characters, e.g. "IS IT MINE YET?").
+2. Pick ONE everyday example an Indian student lives (a phone, a bike, a shop, a salary, a family business, a rent) and use that same example from the first line to the last. Never switch to a second example.
+3. Find the ONE question that decides the concept (sale or agreement: "is it mine yet?"; fraud or misrepresentation: "did he know it was false?"; capital or revenue: "does the benefit last beyond this year?"). The teacher states it early, and every later step answers it for the same example.
+4. Teach at most 3 points, each on its own board, each answering the student's previous question. Leave out exceptions, sub-rules, case names and extra cases (silence, opinions, special situations): a reel that says less is understood; the note has the rest.
+5. Any technical word (voidable, rescind, executory, in rem...) is said once in plain words right after it ("voidable, that means you can cancel it or keep it"), or replaced by the plain words. No legal Latin unless the topic is that word.
+6. One recap line from the teacher, always in this shape: "Simple test: <the deciding question>? Yes means <A>. No means <B>." with a "words" board.
+7. Last line: the teacher, shot "follow" (its words are added for you; write "Follow for one concept every day!").
 
 Lines
-- 11-16 lines, 120-175 words in all. Teacher lines at most 22 words. Student lines at most 14 words and sound like real Indian college students talking: contractions, short reactions, curiosity. The teacher is warm and clear, with short sentences.
+- 11-15 lines, 110-160 words in all. Teacher lines at most 22 words, one idea per line. Student lines at most 14 words and sound like real Indian college students talking: contractions, short reactions, curiosity. The teacher is warm and clear, with short sentences.
 - Write amounts and percentages normally (₹1,000, 10.38%): they are read out correctly. Say a formula in words ("target cost equals target selling price minus target profit"); the board shows the symbols. Acronyms in capitals (NPV, GST) are spelt out letter by letter; write ordinary words in normal case.
 - No emoji or hashtags. Every fact, number, formula and example must be correct for this paper under current ICAI/ICMAI study material, and every number must add up. {law_line}
 - Never claim what you can't know ("90% of students", "asked in every exam").

@@ -44,7 +44,7 @@ def _clip_frames(path: Path, t0: float, t1: float, speed: float):
 def _clip_audio(path: Path, t0: float, t1: float, speed: float):
     p = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-vn", "-af",
                         f"atrim={t0}:{t1},asetpts=PTS-STARTPTS,atempo={1 / speed:.4f}", "-ac", "1", "-ar", str(SR),
-                        "-f", "s16le", "-"], capture_output=True)
+                        "-f", "s16le", "-"], capture_output=True, stdin=subprocess.DEVNULL, timeout=120)
     if p.returncode or not p.stdout:
         return np.zeros(int((t1 - t0) * speed * SR), dtype=np.float32)
     return np.frombuffer(p.stdout, "<i2").astype(np.float32) / 32768
@@ -120,9 +120,11 @@ def render(series: str, cut: str) -> dict:
                 continue
             seg_len = p["end"] - p["start"]
             want = seg_len - e.get("at", 0) if e.get("loop") else e.get("dur", 30)
+            want = max(0.2, want)
             r = subprocess.run(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1" if e.get("loop") else "0",
-                                "-ss", str(e.get("from", 0)), "-i", str(f), "-t", f"{want:.2f}", "-ac", "1", "-ar", str(SR),
-                                "-af", "afade=t=in:d=0.3,areverse,afade=t=in:d=0.6,areverse", "-f", "s16le", "-"], capture_output=True)
+                                "-ss", str(e.get("from", 0)), "-t", f"{want:.2f}", "-i", str(f), "-ac", "1", "-ar", str(SR),
+                                "-af", f"atrim=0:{want:.2f},afade=t=in:d=0.3,afade=t=out:st={max(0, want - 0.6):.2f}:d=0.6",
+                                "-f", "s16le", "-"], capture_output=True, stdin=subprocess.DEVNULL, timeout=120)
             a = np.frombuffer(r.stdout, "<i2").astype(np.float32) / 32768 * e.get("vol", 0.4)
             st = int((p["start"] + e.get("at", 0)) * SR)
             fx[st:st + len(a)] += a[: max(0, len(fx) - st)]

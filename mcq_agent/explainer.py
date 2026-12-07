@@ -371,7 +371,7 @@ How it goes (one story, one question, one test: this is what makes it understood
 3. Find the ONE question that decides the concept (sale or agreement: "is it mine yet?"; fraud or misrepresentation: "did he know it was false?"; capital or revenue: "does the benefit last beyond this year?"). The teacher states it early, and every later step answers it for the same example.
 4. Teach at most 3 points, each on its own board, each answering the student's previous question. Leave out exceptions, sub-rules, case names and extra cases (silence, opinions, special situations): a reel that says less is understood; the note has the rest.
 5. Any technical word (voidable, rescind, executory, in rem...) is said once in plain words right after it ("voidable, that means you can cancel it or keep it"), or replaced by the plain words. No legal Latin unless the topic is that word.
-6. One recap line from the teacher, always in this shape: "Simple test: <the deciding question>? Yes means <A>. No means <B>." with a "words" board.
+6. One recap line from the teacher with a "words" board. For a two-way comparison (A vs B), use this shape: "Simple test: <the deciding question>? Yes means <A>. No means <B>." For anything else (a chain of steps, a formula, more than two kinds), give one plain rule to remember instead; never force a yes/no test that makes the idea wrong.
 7. Last line: the teacher, shot "follow" (its words are added for you; write "Follow for one concept every day!").
 
 Lines

@@ -35,33 +35,6 @@
  },
  "segments": [
   {
-   "insert": {
-    "kind": "result",
-    "header": "CA Intermediate · Result",
-    "at": 0.1,
-    "stamp": "FAIL",
-    "rows": [
-     [
-      "Name",
-      "ARJUN K"
-     ],
-     [
-      "Attempt",
-      "2"
-     ],
-     [
-      "Group I",
-      "Not cleared"
-     ],
-     [
-      "Group II",
-      "Not cleared"
-     ]
-    ]
-   },
-   "dur": 1.5
-  },
-  {
    "clip": "c1.mp4",
    "from": 0,
    "to": 8,

@@ -1,0 +1,191 @@
+{
+  "kind": "explainer",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "topic": "Equity vs Preference Shares",
+  "concept_topic": "Equity vs Preference Shares",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 62.98,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Equity vs Preference Shares",
+    "caption_hook": "Who gets paid first: equity or preference shareholders?",
+    "hook_label": "WHO GETS PAID FIRST?",
+    "lines": [
+      {
+        "who": "girl",
+        "say": "Ma'am, my uncle's sweet shop company needs money. Who gets paid first, the investors?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Say the company issues equity shares and preference shares. Our one question: who gets paid first?",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Equity, Preference",
+          "sub": "Who gets paid first?"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So which one gets paid first, Ma'am?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Preference does. Its dividend is fixed and paid before equity. Its capital is repaid first on winding up too.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Preference",
+            "lines": [
+              "Fixed dividend",
+              "Paid first"
+            ],
+            "icon": "check",
+            "color": "green"
+          },
+          "right": {
+            "title": "Equity",
+            "lines": [
+              "Paid last",
+              "Not fixed"
+            ],
+            "icon": "chart_down",
+            "color": "red"
+          },
+          "right_on": "equity"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Then why would anyone buy equity shares?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Equity gets the surplus and the control. It votes on every resolution. Last in the queue, but it runs the show.",
+        "shot": "board",
+        "pose": "excited",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Preference",
+            "lines": [
+              "Limited vote",
+              "Fixed return"
+            ],
+            "icon": "scale",
+            "color": "blue"
+          },
+          "right": {
+            "title": "Equity",
+            "lines": [
+              "Votes on all",
+              "Gets surplus"
+            ],
+            "icon": "people",
+            "color": "yellow"
+          },
+          "right_on": "equity"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So preference holders don't vote at all?",
+        "shot": "close",
+        "pose": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Only on their own rights or winding up. If dividend stays unpaid two years or more, they vote on everything.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Preference votes",
+          "lines": [
+            "Own rights affected",
+            "Winding up, capital cut",
+            "Dividend unpaid 2 yrs"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And does preference money stay in the company forever?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "No. A company can't issue irredeemable preference shares. They must be repaid, normally within twenty years.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "Redemption, Sec 55",
+          "lines": [
+            "Must be redeemed",
+            "Normal max: 20 years"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So preference is safe, but with little control.",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: does it get paid first? Yes means preference, the VIP queue. No means equity, last to eat but in control.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "YES = VIP",
+            "NO = EQUITY"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Words board on the recap uses \"YES = VIP\" (VIP = preference queue) and \"NO = EQUITY\" to fit 14 characters. Voting: Sec 47(2) cases summarised; dividend unpaid two years or more gives full voting. Redemption max 20 years (Sec 55); infrastructure exception left out on purpose.",
+    "Checker: Line 4 board ('Preference: Paid first') and Line 12 ('does it get paid first? Yes means preference'): 'paid first' with no qualifier is misleading. On winding up, creditors, including secured creditors and debenture holders, are paid before any shareholders. Correct version: 'Paid before equity' / 'Ahead of equity shareholders'.",
+    "Checker: Line 1 / Line 2: the question 'who gets paid first, the investors?' is never answered fully. Correct version: outside creditors and debenture holders come first, then preference shareholders, then equity shareholders.",
+    "Checker: Line 8 voice: 'Only on their own rights or winding up' leaves out the third Section 47(2) category. Correct version: preference holders vote on resolutions that directly affect their rights, on winding up, and on repayment or reduction of share capital (the board shows 'capital cut', but the voice line omits it).",
+    "Checker: Line 8: the two-year rule needs the source and the class context. Correct version: under Section 47(2), if dividend on that class has been unpaid for two years or more, its holders vote on every resolution.",
+    "Checker: Line 6: 'It votes on every resolution' is too absolute. Under Section 43, equity shares can carry differential voting rights. Correct version: 'Equity normally carries voting rights on all resolutions.'",
+    "Checker: Line 4: 'Its dividend is fixed and paid before equity' could suggest the dividend is guaranteed. Correct version: the dividend is at a fixed rate or amount and is paid before equity only when it is declared out of profits.",
+    "Checker: Line 10: 'normally within twenty years' is correct. If you add a qualifier, the exception is infrastructure projects, which can go up to 30 years with at least 10% redeemed each year from the 21st year."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Words board on the recap uses \"YES = VIP\" (VIP = preference queue) and \"NO = EQUITY\" to fit 14 characters. Voting: Sec 47(2) cases summarised; dividend unpaid two years or more gives full voting. Redemption max 20 years (Sec 55); infrastructure exception left out on purpose.",
+  "caption": "🎬 🟦 CA Inter · Equity vs Preference Shares\n\nWho gets paid first: equity or preference shareholders?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 2: Corporate and Other Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAInter #CAIntermediate #ICAI #CAStudents\n\nref explainer-261208",
+  "hold": false,
+  "hold_reason": ""
+}

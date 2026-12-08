@@ -1,0 +1,150 @@
+{
+  "kind": "concept",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 5",
+  "paper_name": "Business Laws and Ethics",
+  "author": "Ranjith Shivahari",
+  "topic": "Promissory Note vs Bill of Exchange",
+  "title": "Promissory Note",
+  "title_highlight": "vs Bill of Exchange",
+  "hook": "promise or order?",
+  "simple_words": "A note says \"I will pay you\". A bill says \"You (drawee) please pay him\".",
+  "definitions": [
+    {
+      "term": "Promissory Note (S.4)",
+      "meaning": "A written, signed, unconditional promise by the maker to pay a certain sum only to, or to the order of, a certain person. It cannot be payable to bearer (S.31, RBI Act).",
+      "note": "The maker himself promises to pay the payee"
+    },
+    {
+      "term": "Bill of Exchange (S.5)",
+      "meaning": "A written, signed, unconditional order by the drawer to the drawee to pay a certain sum to a certain person or order. A bill payable to bearer on demand is not allowed.",
+      "note": "Drawer orders, drawee pays"
+    }
+  ],
+  "key_points": [
+    "Both are ==negotiable instruments== under the NI Act, 1881, and both must be in writing and signed.",
+    "A note is a ==promise==; a bill is an ==order==.",
+    "Both need an !!unconditional!! undertaking or order for a certain sum of money only.",
+    "A cheque is a bill of exchange drawn on a banker and payable on demand."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn the table, win the marks",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Promissory Note",
+      "Bill of Exchange"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Promise to pay",
+        "Order to pay"
+      ],
+      [
+        "Parties",
+        "Maker and payee (2 roles)",
+        "Drawer, drawee, payee (3 roles)"
+      ],
+      [
+        "Acceptance",
+        "Not applicable",
+        "Drawee accepts to become liable"
+      ],
+      [
+        "Payable to bearer",
+        "Cannot be payable to bearer",
+        "Allowed, but not on demand"
+      ],
+      [
+        "Primary liability",
+        "Maker",
+        "Drawer till acceptance; then acceptor"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Note = I pay. Bill = You pay!",
+    "text": "A note has a maker who promises; a bill has a drawer who orders the drawee, who becomes liable only on acceptance."
+  },
+  "trick_hook": "two letters, two ideas",
+  "memory_trick": {
+    "mnemonic": "Note: Maker. Bill: Boss orders",
+    "explanation": "Note has a Maker who promises. In a Bill the drawer, like a boss, orders the drawee to pay. Drawee is liable only after accepting."
+  },
+  "steps": [
+    "Read: promise or order?",
+    "Count the parties involved",
+    "Check for drawee's acceptance",
+    "Check bearer rule, then liability"
+  ],
+  "exam_tip": "Promise and maker point to a note; order, drawee and acceptance point to a bill or cheque.",
+  "doubt": {
+    "question": "Can drawer and payee be the same person in a bill?",
+    "answer": "Yes. A drawer can name himself as payee, but the bill still has three roles: drawer, drawee and payee."
+  },
+  "mistakes_hook": "three slips to avoid",
+  "mistakes": [
+    {
+      "wrong": "A note has a drawee who accepts it",
+      "right": "A note has only a maker and a payee. Acceptance applies to bills."
+    },
+    {
+      "wrong": "Both can be made payable to bearer",
+      "right": "A note cannot be payable to bearer; a bill can, but not on demand (S.31, RBI Act)."
+    },
+    {
+      "wrong": "The drawer of a bill is always secondarily liable",
+      "right": "The drawer is primarily liable until acceptance. After acceptance, the acceptor is primary and the drawer secondary."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Negotiable Instruments Act, 1881 (Ss.4, 5); RBI Act, 1934 (S.31)",
+  "confidence": "high",
+  "reviewer_note": "Please verify the S.31 RBI Act bearer rule and the liability row wording against current ICMAI study material.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Please verify the S.31 RBI Act bearer rule and the liability row wording against current ICMAI study material.",
+    "Checker 1: Exam tip: 'order, drawee and acceptance point to a bill or cheque' suggests that a cheque needs acceptance. It does not: a cheque is payable on demand and is never accepted. Correct version: 'Promise and maker point to a note; order and drawee point to a bill or cheque; acceptance applies only to a bill (not a cheque).'",
+    "Checker 1: Definition 1 (S.4): the statutory definition does include 'or to the bearer of the instrument'. The bar on bearer notes comes from S.31 of the RBI Act, not from S.4. It is also worth adding the S.4 exclusion 'not being a bank note or currency note'. Suggested wording: 'S.4 includes bearer, but S.31 RBI Act prohibits anyone other than RBI/Central Government from making or issuing a note payable to bearer.'",
+    "Checker 1: Definition 2 / table row 4: be more precise that S.31 of the RBI Act bars bills payable to bearer on demand for everyone except the RBI and the Central Government."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.2,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 5: Business Laws and Ethics\nPromissory Note vs Bill of Exchange\n\nIn simple words: A note says \"I will pay you\". A bill says \"You (drawee) please pay him\".\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Negotiable Instruments Act, 1881 (Ss.4, 5); RBI Act, 1934 (S.31).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept-261209",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

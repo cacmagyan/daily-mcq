@@ -1,0 +1,163 @@
+{
+  "kind": "explainer2",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "topic": "Coercion vs Undue Influence",
+  "concept_topic": "Coercion vs Undue Influence",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 64.85,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Coercion vs Undue Influence",
+    "caption_hook": "Threat or misused trust? Know how consent gets spoiled.",
+    "hook_label": "WAS CONSENT FREE?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, a man threatened me to sell my scooter cheap. Is that contract valid?",
+        "shot": "close",
+        "pose": "worried"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question. Ask one thing: was your consent free? If not, the contract is voidable, meaning you can cancel it or keep it.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Was consent free?",
+          "sub": "Not free = voidable"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So how does consent stop being free?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Two ways. Way one, the cane. A threat of an act forbidden by law, like hurting you. That is coercion, section 15.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Coercion (S.15)",
+          "lines": [
+            "Threat of forbidden act",
+            "Or unlawful detention"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Even if a stranger threatens me, not the buyer?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes! Coercion can come from anyone, even a stranger. Your scooter sale is still spoiled.",
+        "shot": "board",
+        "pose": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Way two, the uncle. Someone trusted and powerful misuses his hold to get your scooter cheap. That is undue influence, section 16.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Cane",
+            "lines": [
+              "Threat, force",
+              "Anyone"
+            ],
+            "icon": "cross",
+            "color": "red"
+          },
+          "right": {
+            "title": "Uncle",
+            "lines": [
+              "Trust misused",
+              "A party"
+            ],
+            "icon": "people",
+            "color": "blue"
+          },
+          "right_on": "uncle"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Oh, so it's fear versus favour! Who can cancel the deal?",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Only you, the victim. In both ways, the contract is voidable at your option.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "flow",
+          "from": "Victim",
+          "from_note": "consent spoiled",
+          "to": "Cancel",
+          "to_note": "or keep it",
+          "label": "your option",
+          "to_on": "option"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Oh! Same result, different route!",
+        "shot": "close",
+        "pose": "excited"
+      },
+      {
+        "who": "teacher",
+        "say": "Exactly. Remember: fear of a forbidden act is coercion. Misused trust and power is undue influence. Both are voidable by the victim.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Coercion = Cane",
+            "UI = Uncle"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Cane or uncle, got it!",
+        "shot": "desk",
+        "pose": "happy",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: One scooter example throughout. Recap uses a rule, not a yes/no test, since \"no\" would not always mean undue influence. Coercion wording follows S.15 (act forbidden by IPC, or unlawful detention of property)."
+  ],
+  "attempts": 1,
+  "reviewer_note": "One scooter example throughout. Recap uses a rule, not a yes/no test, since \"no\" would not always mean undue influence. Coercion wording follows S.15 (act forbidden by IPC, or unlawful detention of property).",
+  "caption": "🎬 🟩 CA Foundation · Coercion vs Undue Influence\n\nThreat or misused trust? Know how consent gets spoiled.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 2: Business Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAFoundation #ICAI #CAStudents #CAExams\n\nref explainer2-261209",
+  "hold": false,
+  "hold_reason": ""
+}

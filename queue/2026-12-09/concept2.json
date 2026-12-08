@@ -1,0 +1,153 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Coercion vs Undue Influence",
+  "title": "Coercion vs",
+  "title_highlight": "Undue Influence",
+  "hook": "force or pressure?",
+  "simple_words": "Coercion is a threat or unlawful force. Undue influence is a stronger person misusing trust or power.",
+  "definitions": [
+    {
+      "term": "Coercion (S.15)",
+      "meaning": "Committing or threatening an act forbidden by IPC, or unlawfully detaining or threatening to detain property, to force consent.",
+      "note": "Even if IPC is not in force there, it counts"
+    },
+    {
+      "term": "Undue Influence (S.16)",
+      "meaning": "One party is in a position to dominate the other's will and uses it to get an unfair advantage.",
+      "note": "Think parent, guru, doctor, trustee"
+    }
+  ],
+  "key_points": [
+    "Both mean consent is ==not free==, so the contract is voidable.",
+    "Only the victim can avoid the contract; the other party cannot.",
+    "Coercion needs a ==forbidden act or unlawful detention==; undue influence needs a ==dominant position==.",
+    "!!Coercion can come from a stranger!!; undue influence comes from a party to the contract."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn it row by row",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Coercion",
+      "Undue Influence"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Unlawful force or threat",
+        "Moral or mental pressure"
+      ],
+      [
+        "Basis",
+        "Forbidden act or unlawful detention",
+        "Dominant position misused"
+      ],
+      [
+        "Done by",
+        "Any person, even a stranger",
+        "A party who dominates the other"
+      ],
+      [
+        "Effect",
+        "Voidable by the victim",
+        "Voidable by the victim"
+      ],
+      [
+        "Relief",
+        "Benefit received must be restored",
+        "Court may set aside on terms"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same result, different route!",
+    "text": "Both make the contract voidable; what differs is how consent was spoiled: fear of a wrong act or a dominant person's pressure."
+  },
+  "trick_hook": "Fear or Favour?",
+  "memory_trick": {
+    "mnemonic": "Coercion = Cane; UI = Uncle",
+    "explanation": "Cane: threat or force from anyone, even a stranger. Uncle: a trusted, powerful person (parent, guru, doctor) who misuses his hold."
+  },
+  "steps": [
+    "Spot the pressure in the facts",
+    "Forbidden act or detention? Coercion",
+    "Dominant relationship? Undue influence",
+    "State: voidable at victim's option",
+    "Add the relief or restoration"
+  ],
+  "exam_tip": "Name the section (15 or 16), then say the contract is voidable at the option of the party whose consent was not free.",
+  "doubt": {
+    "question": "Is a threat to file a civil suit coercion?",
+    "answer": "No. Coercion needs a threat of an act forbidden by IPC or unlawful detention of property. A threat to sue is not that."
+  },
+  "mistakes_hook": "Don't mix up the two!",
+  "mistakes": [
+    {
+      "wrong": "Coercion contracts are void",
+      "right": "They are ==voidable== at the option of the party whose consent was not free."
+    },
+    {
+      "wrong": "Coercion must be by a party to the contract",
+      "right": "Coercion can be by any person, even a stranger, and not only the other party."
+    },
+    {
+      "wrong": "Any pressure from a senior is undue influence",
+      "right": "The person must be in a position to dominate the will, and must use it to gain an unfair advantage."
+    },
+    {
+      "wrong": "Either party may avoid the contract",
+      "right": "Only the victim, whose consent was not free, may avoid it."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Contract Act, 1872 (ss. 15, 16, 19, 19A)",
+  "confidence": "high",
+  "reviewer_note": "Statute still says IPC in s.15 text; the BNS has replaced IPC, so check wording in the current ICAI study material. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Statute still says IPC in s.15 text; the BNS has replaced IPC, so check wording in the current ICAI study material. No past-paper list was given.",
+    "Checker 1: Definition 1 (Coercion, S.15): the note refers only to the IPC. The Indian Penal Code was replaced by the Bharatiya Nyaya Sanhita, 2023 from 1 July 2024. Section 15 of the Contract Act still says 'Indian Penal Code', so the note is not wrong, but it would help to add: 'an act forbidden by the Indian Penal Code (now the Bharatiya Nyaya Sanhita, 2023)'. Wording/currency polish only."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 2: Business Laws\nCoercion vs Undue Influence\n\nIn simple words: Coercion is a threat or unlawful force. Undue influence is a stronger person misusing trust or power.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Contract Act, 1872 (ss. 15, 16, 19, 19A).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept2-261209",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

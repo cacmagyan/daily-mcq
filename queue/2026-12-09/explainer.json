@@ -1,0 +1,174 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 5",
+  "paper_name": "Business Laws and Ethics",
+  "topic": "Promissory Note vs Bill of Exchange",
+  "concept_topic": "Promissory Note vs Bill of Exchange",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 59.14,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Promissory Note vs Bill of Exchange",
+    "caption_hook": "Promise or order? That one question separates a note from a bill.",
+    "hook_label": "PROMISE OR ORDER?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, my friend signed 'I will pay you ₹10,000'. Is that a bill?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Rohan borrowed ₹10,000 from Meera. He signs, 'I will pay Meera ₹10,000.' That's a promissory note.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Promissory Note",
+          "sub": "Rohan: I will pay Meera"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Two people, then?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Rohan promises, so he's the maker. Meera gets paid, so she's the payee.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "flow",
+          "from": "Rohan",
+          "from_note": "maker",
+          "to": "Meera",
+          "to_note": "payee",
+          "label": "I will pay",
+          "to_on": "payee"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And a bill?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Now Meera owes Kiran ₹10,000. She writes, 'Rohan, pay Kiran ₹10,000.' That's a bill.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "flow",
+          "from": "Meera",
+          "from_note": "orders",
+          "to": "Rohan",
+          "to_note": "told to pay",
+          "label": "Pay Kiran"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Who's who here?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Meera orders, so she's the drawer. Rohan must pay, so he's the drawee. Kiran receives, so he's the payee.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Bill: three people",
+          "lines": [
+            "Meera: drawer, orders",
+            "Rohan: drawee, pays",
+            "Kiran: payee, receives"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Does Rohan have to pay?",
+        "shot": "desk",
+        "pose": "worried",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Only after he accepts, by signing on the bill. Before that, he owes nothing on it.",
+        "shot": "board",
+        "pose": "think",
+        "board": {
+          "kind": "list",
+          "title": "Acceptance",
+          "lines": [
+            "Rohan signs on the bill",
+            "Now he must pay Kiran"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And if he doesn't pay?",
+        "shot": "close",
+        "pose": "worried"
+      },
+      {
+        "who": "teacher",
+        "say": "After accepting, Rohan pays first. Meera is the backup and pays only if he doesn't.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Who pays first?",
+          "lines": [
+            "Note: Rohan, the maker",
+            "Bill: Rohan, once accepted",
+            "Backup: Meera, the drawer"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: is the writer promising to pay himself? Yes means promissory note. No means bill of exchange.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Promise = Note",
+            "Order = Bill"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Drawer's liability is stated as backup (secondary) after acceptance, per the examiner's fix; primary/secondary jargon replaced with \"pays first\" and \"backup\". Bearer rule omitted to keep the reel short. Same example (Rohan, Meera, Kiran, ₹10,000) throughout. Check word count is within 110-160 (about 150).",
+    "Checker: Line 13 (voice): 'is the writer promising to pay himself?' can be read as 'promising to pay money to himself', which would point students to the wrong test. Correct wording: 'Is the writer himself promising to pay? Yes means promissory note. No means bill of exchange.'"
+  ],
+  "attempts": 3,
+  "reviewer_note": "Drawer's liability is stated as backup (secondary) after acceptance, per the examiner's fix; primary/secondary jargon replaced with \"pays first\" and \"backup\". Bearer rule omitted to keep the reel short. Same example (Rohan, Meera, Kiran, ₹10,000) throughout. Check word count is within 110-160 (about 150).",
+  "caption": "🎬 🟧 CMA Inter · Promissory Note vs Bill of Exchange\n\nPromise or order? That one question separates a note from a bill.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 5: Business Laws and Ethics\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref explainer-261209",
+  "hold": false,
+  "hold_reason": ""
+}

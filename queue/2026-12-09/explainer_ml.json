@@ -1,0 +1,165 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-09",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 5",
+ "paper_name": "Business Laws and Ethics",
+ "topic": "Promissory Note vs Bill of Exchange",
+ "concept_topic": "Promissory Note vs Bill of Exchange",
+ "approved": true,
+ "script": {
+  "title": "Promissory Note vs Bill of Exchange",
+  "caption_hook": "Promise or order? That one question separates a note from a bill.",
+  "hook_label": "PROMISE OR ORDER?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, എന്റെ friend \"I will pay you ₹10,000\" എന്ന് sign ചെയ്തു. അതൊരു bill ആണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Rohan Meera-യുടെ കയ്യിൽ നിന്ന് ₹10,000 കടം വാങ്ങി. അവൻ sign ചെയ്യുന്നു, \"I will pay Meera ₹10,000.\" അതാണ് promissory note.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Promissory Note",
+     "sub": "Rohan: I will pay Meera"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ രണ്ടു പേരല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Rohan പേയ്മെന്റ് promise ചെയ്യുന്നു, so അവൻ maker. Meera-ക്ക് പൈസ കിട്ടുന്നു, so അവൾ payee.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "flow",
+     "from": "Rohan",
+     "from_note": "maker",
+     "to": "Meera",
+     "to_note": "payee",
+     "label": "I will pay",
+     "to_on": "payee"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ bill ആണെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇനി Meera Kiran-ന് ₹10,000 കൊടുക്കാനുണ്ട്. അവൾ എഴുതുന്നു, \"Rohan, pay Kiran ₹10,000.\" അതാണ് bill.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "Meera",
+     "from_note": "orders",
+     "to": "Rohan",
+     "to_note": "told to pay",
+     "label": "Pay Kiran"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഇതിൽ ആരാ ആര്?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Meera order ചെയ്യുന്നു, so അവൾ drawer. Rohan കൊടുക്കണം, so അവൻ drawee. Kiran-ന് കിട്ടുന്നു, so അവൻ payee.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Bill: three people",
+     "lines": [
+      "Meera: drawer, orders",
+      "Rohan: drawee, pays",
+      "Kiran: payee, receives"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Rohan നിർബന്ധമായും pay ചെയ്യണോ?",
+    "shot": "desk",
+    "pose": "worried",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അവൻ accept ചെയ്തതിന് ശേഷം മാത്രം, bill-ൽ sign ചെയ്ത്. അതിന് മുമ്പ് അതിൽ അവൻ ഒന്നും കൊടുക്കാനില്ല.",
+    "shot": "board",
+    "pose": "think",
+    "board": {
+     "kind": "list",
+     "title": "Acceptance",
+     "lines": [
+      "Rohan signs on the bill",
+      "Now he must pay Kiran"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അവൻ pay ചെയ്തില്ലെങ്കിലോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "Accept ചെയ്ത ശേഷം Rohan ആദ്യം pay ചെയ്യും. Meera backup ആണ്, അവൻ കൊടുത്തില്ലെങ്കിൽ മാത്രം അവൾ pay ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Who pays first?",
+     "lines": [
+      "Note: Rohan, the maker",
+      "Bill: Rohan, once accepted",
+      "Backup: Meera, the drawer"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു simple test: എഴുതുന്നയാൾ സ്വയം pay ചെയ്യാമെന്ന് promise ചെയ്യുന്നുണ്ടോ? ഉണ്ടെങ്കിൽ promissory note. ഇല്ലെങ്കിൽ bill of exchange.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Promise = Note",
+      "Order = Bill"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 70.76,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Promissory Note vs Bill of Exchange\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 5: Business Laws and Ethics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261209"
+}

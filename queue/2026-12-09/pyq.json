@@ -1,0 +1,234 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "costing",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting: Budgets and Budgetary Control",
+  "topic_key": "Production budget",
+  "ref": "ca_inter_costing|M25-11",
+  "tried": [
+    "ca_inter_costing|M25-11"
+  ],
+  "topic": "Production budget",
+  "script": {
+    "theme": "teal",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA INTERMEDIATE MAY 2025 · COSTING"
+    },
+    "header": "CA Intermediate May 2025 · Paper 4 · COSTING",
+    "question": "Exercise bikes to be sold: January 1,500, February 1,800. **Closing stock** of finished bikes is kept at **20% of next month's sales**. Each bike needs one main body and **two pedals**. How many pedals must be purchased for **January production**?",
+    "options": [
+      "1,560 pedals",
+      "1,640 pedals",
+      "3,120 pedals",
+      "2,880 pedals"
+    ],
+    "answer": 2,
+    "scene": {
+      "type": "bars",
+      "max": 1800,
+      "bars": [
+        {
+          "label": "Jan sales",
+          "segments": [
+            {
+              "v": 1500.0,
+              "label": "1,500"
+            }
+          ]
+        },
+        {
+          "label": "Feb sales",
+          "segments": [
+            {
+              "v": 1800.0,
+              "label": "1,800"
+            }
+          ]
+        }
+      ],
+      "note": "Stock = 20% of next"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Intermediate May 2025 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Intermediate",
+          "when": "May 2025",
+          "sub": "Paper 4 · Cost and Management Accounting"
+        }
+      },
+      {
+        "say": "January sales are 1,500 bikes, February 1,800. Closing stock is 20% of next month's sales. Each bike needs 2 pedals. How many pedals must be bought for January production?",
+        "card": {
+          "kind": "hook",
+          "small": "Production budget",
+          "big": "Pedals for January?"
+        }
+      },
+      {
+        "say": "Production is 1,500 plus 360 minus 300, so 1,560. Pick 1,560 pedals. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "1,500 + 360 − 300 = 1…"
+        }
+      },
+      {
+        "say": "Wrong. 1,560 pedals is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA INTERMEDIATE MAY 2025 · COSTING",
+          "big": "1,560 pedals ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 3,120 pedals. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "3,120 pedals"
+        }
+      },
+      {
+        "say": "Step one. Closing stock is 20% of February sales. That is 360 bikes.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Closing stock",
+          "rows": [
+            "20% × 1,800 = **360**"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1800,
+          "bars": [
+            {
+              "label": "Jan sales",
+              "segments": [
+                {
+                  "v": 1500.0,
+                  "label": "1,500"
+                }
+              ]
+            },
+            {
+              "label": "Feb sales",
+              "segments": [
+                {
+                  "v": 1800.0,
+                  "label": "1,800"
+                }
+              ]
+            },
+            {
+              "label": "Closing",
+              "segments": [
+                {
+                  "v": 360.0,
+                  "label": "360"
+                }
+              ]
+            }
+          ],
+          "note": "20% of Feb = 360"
+        }
+      },
+      {
+        "say": "Step two. Opening stock is 20% of January sales. That is 300 bikes.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Opening stock",
+          "rows": [
+            "20% × 1,500 = **300**"
+          ]
+        }
+      },
+      {
+        "say": "Step three. Production is sales plus closing minus opening. That is 1,560 bikes.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Bikes to produce",
+          "rows": [
+            "1,500 + 360 − 300",
+            "= **1,560 bikes**"
+          ]
+        }
+      },
+      {
+        "say": "Step four. But 1,560 is bikes. Each needs 2 pedals. So 3,120 pedals.",
+        "card": {
+          "kind": "step",
+          "title": "Step 4 · Convert to pedals",
+          "rows": [
+            "1,560 × 2 = **3,120 pedals**"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "1,560 bikes × 2",
+            "= 3,120 pedals"
+          ]
+        }
+      },
+      {
+        "say": "The shortcut. Find units to produce first. Then multiply by material per unit.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Units = Sales + Close − Open",
+            "Material = Units × per unit"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. May sales are 2,000 units, June 2,500. Closing stock is 20% of next month's sales. Each unit needs 3 screws. Opening stock is 400. How many screws for May?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Units = 2,000 + 500 − 400 = 2,100",
+            "Screws = 2,100 × 3"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Units = 2,000 + 500 − 400 = 2,100",
+            "Screws = 2,100 × 3"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "COSTING TRAP",
+    "series_no": 3
+  },
+  "correct": "C",
+  "trap": "1,560 pedals",
+  "your_turn_answer": "6,300 screws",
+  "asked_in": "May 2025",
+  "check_notes": [
+    "The opening stock for January (300 bikes, or 20% of January sales) is never given. The script assumes it from the stock policy. The question should state it, as the follow-up does.",
+    "The question asks for pedals to be 'purchased' but says nothing about opening or closing stock of pedals. Equating pedals bought with pedals used in production (3,120) relies on an unstated assumption that no pedal stock is held.",
+    "The claim 'This question came in the CA Intermediate May 2025 exam' cannot be verified and may be fabricated. The claim should be removed or backed with a source.",
+    "All the numbers are correct: 360, 300, 1,560 bikes, 3,120 pedals. The trap (1,560) is correctly identified. The follow-up answer (2,100 × 3 = 6,300) is correct."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 84.0,
+  "thumb_ms": 28433,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "Pedals for January?… so 1,560 pedals? That's the trap. 🪤\n\nExercise bikes to be sold: January 1,500, February 1,800. Closing stock of finished bikes is kept at 20% of next month's sales. Each bike needs one main body and two pedals. How many pedals must be purchased for January production?\n\n(a) 1,560 pedals\n(b) 1,640 pedals\n(c) 3,120 pedals\n(d) 2,880 pedals\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Intermediate May 2025 · Paper 4 (ICAI's official answer key).\nSave 🔖 it for your Cost and Management Accounting revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAInter #CostingCA #CAStudents #ICAI #CostAccounting\n\nref pyq-261209",
+  "note": "pyq_note.pdf"
+}

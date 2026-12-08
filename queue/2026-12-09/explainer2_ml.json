@@ -1,0 +1,155 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-09",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 2",
+ "paper_name": "Business Laws",
+ "topic": "Coercion vs Undue Influence",
+ "concept_topic": "Coercion vs Undue Influence",
+ "approved": true,
+ "script": {
+  "title": "Coercion vs Undue Influence",
+  "caption_hook": "Threat or misused trust? Know how consent gets spoiled.",
+  "hook_label": "WAS CONSENT FREE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഒരാള് എന്നെ threaten ചെയ്ത് എന്റെ scooter വിലകുറച്ച് വിൽപ്പിച്ചു. ആ contract valid ആണോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം. ഒരു കാര്യം ചോദിക്ക്: നിന്റെ consent free ആയിരുന്നോ? അല്ലെങ്കിൽ contract voidable ആണ്. അതായത് നിനക്ക് cancel ചെയ്യാം, അല്ലെങ്കിൽ നിലനിർത്താം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Was consent free?",
+     "sub": "Not free = voidable"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ consent free അല്ലാതാകുന്നത് എങ്ങനെയാ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ട് വഴിയുണ്ട്. ഒന്നാമത്തെ വഴി, ചൂരൽ. നിയമം വിലക്കിയ ഒരു പ്രവൃത്തി ചെയ്യുമെന്ന് പേടിപ്പിക്കുക, ഉദാഹരണത്തിന് നിന്നെ ഉപദ്രവിക്കുമെന്ന്. അതാണ് coercion, section 15.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Coercion (S.15)",
+     "lines": [
+      "Threat of forbidden act",
+      "Or unlawful detention"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Buyer അല്ലാതെ, ഒരു stranger ആണ് threaten ചെയ്യുന്നതെങ്കിലും ഇത് ബാധകമാണോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! Coercion ആർക്കും ചെയ്യാം, stranger ആണെങ്കിലും. നിന്റെ scooter sale അപ്പോഴും ശരിയല്ലാതാകും.",
+    "shot": "board",
+    "pose": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ടാമത്തെ വഴി, uncle. വിശ്വാസമുള്ള, power ഉള്ള ഒരാൾ തന്റെ hold ദുരുപയോഗം ചെയ്ത് നിന്റെ scooter വിലകുറച്ച് വാങ്ങുന്നു. അതാണ് undue influence, section 16.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Cane",
+      "lines": [
+       "Threat, force",
+       "Anyone"
+      ],
+      "icon": "cross",
+      "color": "red"
+     },
+     "right": {
+      "title": "Uncle",
+      "lines": [
+       "Trust misused",
+       "A party"
+      ],
+      "icon": "people",
+      "color": "blue"
+     },
+     "right_on": "uncle"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓ, അപ്പോ പേടിയും favour ഉം തമ്മിലുള്ള വ്യത്യാസമാണല്ലേ! Deal ആർക്കാ cancel ചെയ്യാൻ പറ്റുക?",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "നിനക്ക് മാത്രം, victim ന്. രണ്ട് വഴിയിലും contract നിന്റെ option പോലെ voidable ആണ്.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "flow",
+     "from": "Victim",
+     "from_note": "consent spoiled",
+     "to": "Cancel",
+     "to_note": "or keep it",
+     "label": "your option",
+     "to_on": "option"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓ! Result ഒന്നുതന്നെ, route വേറെ!",
+    "shot": "close",
+    "pose": "excited"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. ഓർത്തോ: വിലക്കിയ പ്രവൃത്തിയുടെ പേടി coercion. ദുരുപയോഗം ചെയ്ത trust ഉം power ഉം undue influence. രണ്ടും victim ന് voidable ആക്കാം.",
+    "shot": "board",
+    "pose": "wink",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Coercion = Cane",
+      "UI = Uncle"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Cane or uncle, മനസ്സിലായി!",
+    "shot": "desk",
+    "pose": "happy",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 83.0,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Coercion vs Undue Influence\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Business Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261209"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "cma_final",
+  "exam": "CMA Final Dec 2026",
+  "exam_date": "2026-12-10",
+  "days": 1,
+  "paper_code": "Paper 14",
+  "paper_name": "Strategic Financial Management",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: Outside the syllabus: under the CMA Final 2022 syllabus, Business Valuation (DCF, EVA and market multiples) is taught in Paper 20A, Strategic Performance Management and Business Valuation. It is not p"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

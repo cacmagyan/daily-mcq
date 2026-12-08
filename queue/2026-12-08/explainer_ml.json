@@ -1,0 +1,180 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-08",
+ "course_id": "ca_inter",
+ "paper_code": "Paper 2",
+ "paper_name": "Corporate and Other Laws",
+ "topic": "Equity vs Preference Shares",
+ "concept_topic": "Equity vs Preference Shares",
+ "approved": true,
+ "script": {
+  "title": "Equity vs Preference Shares: who gets paid first",
+  "caption_hook": "Preference or equity: who gets paid first?",
+  "hook_label": "WHO GETS PAID FIRST?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, എന്റെ uncle-ന്റെ company-ക്ക് preference shares-ഉം equity shares-ഉം ഉണ്ട്. ആർക്കാ ആദ്യം പണം കിട്ടുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു tea company ആലോചിക്കൂ. Meera-ക്ക് preference shares ആണ്. Raj-ന് equity shares. ആർക്കാ ആദ്യം പണം കിട്ടുക?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Preference vs Equity",
+     "sub": "Who gets paid first?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ dividend ആദ്യം ആർക്കാ കിട്ടുന്നത്, Meera-ക്കോ Raj-നോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Meera-ക്ക്. Raj-ന് equity dividend കിട്ടുന്നതിന് മുൻപ് Meera-യുടെ fixed dividend കൊടുക്കും. ബാക്കി വരുന്നത് Raj-ന്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Meera",
+      "icon": "check",
+      "color": "green",
+      "lines": [
+       "Preference",
+       "Fixed, paid first"
+      ]
+     },
+     "right": {
+      "title": "Raj",
+      "icon": "scale",
+      "color": "navy",
+      "lines": [
+       "Equity",
+       "Paid after"
+      ]
+     }
+    }
+   },
+   {
+    "who": "boy",
+    "say": "company പൂട്ടിപ്പോയാലോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോഴും equity-ക്ക് മുൻപ് Meera-യുടെ capital തിരിച്ച് കിട്ടും. Raj-ന്റെ capital അവളുടേതിന് ശേഷമേ തിരിച്ചു കിട്ടൂ.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Shutdown",
+     "lines": [
+      "Preference capital",
+      "back before equity"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പിന്നെ ആരെങ്കിലും എന്തിനാ equity വാങ്ങുന്നേ? മോശം deal ആണല്ലോ.",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "കാരണം Raj ഓരോ resolution-ലും vote ചെയ്യും, surplus profit-ഉം പങ്കിടും. Meera-യുടെ vote limited ആണ്.",
+    "shot": "board",
+    "pose": "wink",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Meera",
+      "icon": "door",
+      "color": "blue",
+      "lines": [
+       "Limited vote",
+       "Fixed return"
+      ]
+     },
+     "right": {
+      "title": "Raj",
+      "icon": "people",
+      "color": "yellow",
+      "lines": [
+       "Votes on every",
+       "resolution"
+      ]
+     },
+     "right_on": "Raj"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ Meera safety-ക്ക് വേണ്ടി control കൊടുക്കുന്നു, അല്ലേ?",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Preference-ന് ആദ്യം പണം കിട്ടും, പക്ഷേ അഭിപ്രായം പറയാൻ കുറവേ പറ്റൂ.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Paid first,",
+      "heard less"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ preference എന്നാൽ safety, equity എന്നാൽ control.",
+    "shot": "desk",
+    "pose": "excited",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു simple test: ആദ്യം പണം കിട്ടുമോ? ഉണ്ടെങ്കിൽ preference: fixed return, limited vote. ഇല്ലെങ്കിൽ equity: അവസാനമേ കിട്ടൂ, പക്ഷേ full vote-ഉം upside-ഉം ഉണ്ട്.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes=Preference",
+      "No=Equity"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "മനസ്സിലായി! ആദ്യം പണം കിട്ടുന്നത് preference.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 74.67,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟦 CA Inter · Equity vs Preference Shares: who gets paid first\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Corporate and Other Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261208"
+}

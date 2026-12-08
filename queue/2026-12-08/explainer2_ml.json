@@ -1,0 +1,162 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-08",
+ "course_id": "cma_final",
+ "paper_code": "Paper 13",
+ "paper_name": "Corporate and Economic Laws",
+ "topic": "Authorised vs Paid-up Capital",
+ "concept_topic": "Authorised vs Paid-up Capital",
+ "approved": true,
+ "script": {
+  "title": "Authorised vs Paid-up Capital",
+  "caption_hook": "Limit on paper or actually paid by shareholders? Authorised vs paid-up capital",
+  "hook_label": "ACTUALLY PAID?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഞങ്ങളുടെ company-യുടെ papers-ൽ ₹10,00,000 capital എന്നാ. പക്ഷേ shareholders അതിലും കുറവാ അടച്ചത്. ഏതാ count ആകുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല question! ഒരു കാര്യം ചോദിക്ക്: ആ money ശരിക്കും വന്നോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Authorised vs Paid-up",
+     "sub": "Have they actually paid?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ആ ₹10,00,000 എന്താ ശരിക്കും?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Authorised capital എന്നത് MOA-ൽ പറഞ്ഞ maximum limit ആണ്, ഒരു ceiling. Paid-up എന്നാൽ shareholders ശരിക്കും അടച്ചത്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Authorised",
+      "icon": "doc",
+      "color": "navy",
+      "lines": [
+       "Limit on paper",
+       "Set in the MOA"
+      ]
+     },
+     "right": {
+      "title": "Paid-up",
+      "icon": "money",
+      "color": "green",
+      "lines": [
+       "Actually paid",
+       "By members"
+      ]
+     },
+     "right_on": "Paid-up"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "പക്ഷേ shareholders എല്ലാം അടച്ചോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇല്ല. ₹6,00,000-ന്റെ shares offer ചെയ്തു, investors എല്ലാം എടുത്തു: അത് issued. പിന്നെ ₹5,00,000 അടക്കാൻ പറഞ്ഞു: അത് called-up.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "flow",
+     "from": "₹6,00,000",
+     "from_note": "Issued",
+     "to": "₹5,00,000",
+     "to_note": "Called-up",
+     "label": "Ask to pay",
+     "to_on": "called-up"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ചോദിച്ചപ്പോ എല്ലാവരും അടച്ചോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "എല്ലാവരും അടച്ചില്ല. ₹1,00,000 unpaid ആയി. അപ്പോ called-up minus unpaid, paid-up capital ₹4,00,000.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "calc",
+     "top": "5,00,000-1,00,000",
+     "big": "₹4,00,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ paid-up ഒരിക്കലും called-up-ലും കൂടില്ല, അല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാ. Order ഇങ്ങനെ: authorised, issued, called-up, paid-up. ഓരോ step-ഉം equal അല്ലെങ്കിൽ കുറവ്, ഒരു funnel പോലെ.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "list",
+     "title": "The funnel",
+     "lines": [
+      "Authorised ₹10,00,000",
+      "Issued ₹6,00,000",
+      "Called-up ₹5,00,000",
+      "Paid-up ₹4,00,000"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! Authorised paper-ലെ limit ആണ്, paid-up അടച്ച പണവും!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "Simple rule: authorised എന്നത് paper-ലെ limit. Paid-up എന്നത് ശരിക്കും വന്ന money.",
+    "shot": "board",
+    "pose": "wink",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Actually paid?",
+      "Yes = paid-up"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 74.94,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · Authorised vs Paid-up Capital\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 13: Corporate and Economic Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261208"
+}

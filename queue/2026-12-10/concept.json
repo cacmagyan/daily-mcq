@@ -1,0 +1,149 @@
+{
+  "kind": "concept",
+  "course_id": "ca_final",
+  "paper_code": "Paper 1",
+  "paper_name": "Financial Reporting",
+  "author": "Rahul kp",
+  "topic": "Decode: Subsidiary, Associate or JV",
+  "title": "Subsidiary, Associate",
+  "title_highlight": "or Joint Arrangement",
+  "hook": "test it in the right order!",
+  "simple_words": "How much say you have in another entity decides how you show it: consolidate, equity method or own share.",
+  "definitions": [
+    {
+      "term": "Control (Ind AS 110)",
+      "meaning": "Investor has power over the investee, exposure to variable returns, and ability to use its power to affect those returns.",
+      "note": "All three parts must be present"
+    },
+    {
+      "term": "Significant influence (Ind AS 28)",
+      "meaning": "Power to take part in financial and operating policy decisions of the investee, without control or joint control of them.",
+      "note": ""
+    }
+  ],
+  "key_points": [
+    "==Control==: power, exposure to variable returns, and ability to use power to affect returns",
+    "==Joint control== = agreed sharing of control; needs unanimous consent of parties sharing control",
+    "Holding 20% or more of votes presumes significant influence, unless clearly shown otherwise",
+    "Joint arrangement is a ==joint venture== (net assets rights) or joint operation (assets and liabilities)"
+  ],
+  "formula_heading": "The 3-Test Comparison",
+  "formula_hook": "one test, one method",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Type",
+      "Test",
+      "Treatment"
+    ],
+    "rows": [
+      [
+        "Subsidiary",
+        "Control (Ind AS 110)",
+        "Consolidate line by line"
+      ],
+      [
+        "Associate",
+        "Significant influence, no control",
+        "Equity method (Ind AS 28)"
+      ],
+      [
+        "Joint venture",
+        "Joint control; rights to net assets",
+        "Equity method (Ind AS 28)"
+      ],
+      [
+        "Joint operation",
+        "Joint control; rights to assets, liabilities",
+        "Share of assets, liabilities, Rev, Exp"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Test first, then choose method!",
+    "text": "The same shareholding can be consolidated, equity accounted or shared, depending on which test it passes first."
+  },
+  "trick_hook": "C-J-I: ask in this order",
+  "memory_trick": {
+    "mnemonic": "C-J-I: Control-Joint-Influence",
+    "explanation": "Captain first (control), then co-captains (joint control), then adviser (influence). A joint operator just takes its share of assets, liabilities, revenue and expenses."
+  },
+  "steps": [
+    "1. Test control: subsidiary?",
+    "2. No control: test joint control",
+    "3. Net assets=JV; assets, liab=JO",
+    "4. No joint control: influence?",
+    "5. Pick method for the type"
+  ],
+  "exam_tip": "Write the test before the treatment. Order: control, then joint control, then significant influence. Marks follow the reasoning.",
+  "doubt": {
+    "question": "Does a 20% holding always make it an associate?",
+    "answer": "No. 20% or more only presumes significant influence, and the presumption can be rebutted. Control or joint control overrides it."
+  },
+  "mistakes_hook": "order and method slip-ups",
+  "mistakes": [
+    {
+      "wrong": "Using equity method for a subsidiary because holding is below 100%",
+      "right": "Control means consolidate line by line, and show non-controlling interest for the remaining holders."
+    },
+    {
+      "wrong": "Equity method = adding associate's assets and liabilities line by line",
+      "right": "Single-line investment, adjusted for investor's share of profit or loss and OCI; distributions reduce it."
+    },
+    {
+      "wrong": "Treating a joint operation like a joint venture under equity method",
+      "right": "Joint operator recognises its share of assets, liabilities, revenue and expenses."
+    },
+    {
+      "wrong": "Testing significant influence before joint control",
+      "right": "Test control first, then joint control, then significant influence."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Ind AS 110, Ind AS 111, Ind AS 28",
+  "confidence": "high",
+  "reviewer_note": "Table cells shortened to fit the 44-character limit. Joint operation treatment is detailed in the memory trick and mistake 3. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Table cells shortened to fit the 44-character limit. Joint operation treatment is detailed in the memory trick and mistake 3. No past-paper list was given.",
+    "Checker 1: Key point 2: the wording is incomplete. Ind AS 111 defines joint control as the 'contractually agreed sharing of control of an arrangement, which exists only when decisions about the relevant activities require the unanimous consent of the parties sharing control'. Add 'contractually' and 'decisions about relevant activities'.",
+    "Checker 1: Table rows 3–4 (Test column): the joint control test and the JV/JO classification come from Ind AS 111. Write 'Joint control (Ind AS 111)' so the source standard is cited, as it is for the other rows."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.22,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 1: Financial Reporting\nDecode: Subsidiary, Associate or JV\n\nIn simple words: How much say you have in another entity decides how you show it: consolidate, equity method or own share.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Ind AS 110, Ind AS 111, Ind AS 28.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept-261210",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -1,0 +1,151 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 5",
+  "paper_name": "Business Laws and Ethics",
+  "author": "Ranjith Shivahari",
+  "topic": "Law vs Ethics",
+  "title": "Law vs Ethics",
+  "title_highlight": "Must or Should?",
+  "hook": "legal is not always right!",
+  "simple_words": "Law is what you MUST do or face punishment. Ethics is what you SHOULD do because it is right.",
+  "definitions": [
+    {
+      "term": "Law",
+      "meaning": "Rules made by the State and enforced by courts or authorities. Breaking them brings a penalty, fine or other legal action.",
+      "note": "Enforced by the State"
+    },
+    {
+      "term": "Ethics",
+      "meaning": "Moral principles of right and wrong that guide conduct, based on values, conscience and society's expectations.",
+      "note": "Enforced by conscience"
+    }
+  ],
+  "key_points": [
+    "==Law== is written and made by the legislature; ethics is mostly unwritten and value-based.",
+    "Law is enforced by courts and authorities; ethics by conscience, society and professional bodies.",
+    "An act can be legal but unethical, and some unethical acts are not punished by law.",
+    "For CMAs, a ==Code of Ethics== sits between the two, as it is backed by the Institute's disciplinary action."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "same goal, different force",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Basis",
+      "Law",
+      "Ethics"
+    ],
+    "rows": [
+      [
+        "Source",
+        "Legislature, statutes",
+        "Values, conscience, society"
+      ],
+      [
+        "Form",
+        "Written, codified",
+        "Mostly unwritten"
+      ],
+      [
+        "Enforced by",
+        "Courts, authorities",
+        "Conscience, social pressure"
+      ],
+      [
+        "Breach leads to",
+        "Penalty, fine, legal action",
+        "Disapproval, loss of trust"
+      ],
+      [
+        "Scope",
+        "What you must do or avoid",
+        "What you should do"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "text": "Law sets the minimum standard of conduct; ethics goes beyond it to what is right.",
+    "punchline": "Legal is not always ethical!"
+  },
+  "trick_hook": "Lock vs Ethos",
+  "memory_trick": {
+    "mnemonic": "Law = Lock, Ethics = Ethos",
+    "explanation": "Law is a lock: the State forces it and punishes a break-in. Ethos means character: it lives inside you and no one forces it."
+  },
+  "steps": [
+    "Read the act described",
+    "Ask: is it banned by any law?",
+    "Ask: is it fair, honest, right?",
+    "Label: legal, ethical or both"
+  ],
+  "exam_tip": "For a comparison answer, give source, form, enforcement, punishment and scope. Add one legal-but-unethical example.",
+  "doubt": {
+    "question": "Is a Code of Ethics a law?",
+    "answer": "A code of ethics is not itself a law passed by the legislature, but for CMAs the Cost and Works Accountants Act, 1959 gives it legal backing, so a breach can lead to disciplinary action. That makes it stricter than plain ethics."
+  },
+  "mistakes_hook": "legal does not mean right",
+  "mistakes": [
+    {
+      "wrong": "Whatever is legal is also ethical",
+      "right": "An act can be within the law and still unethical, e.g. charging a very high (but legal) price to people in need during a shortage, or using legal loopholes to avoid tax."
+    },
+    {
+      "wrong": "Ethics is enforced by courts like law",
+      "right": "Ethics is enforced by conscience and social pressure. Courts enforce law."
+    },
+    {
+      "wrong": "Ethics has no consequence at all",
+      "right": "Breach may cost trust and reputation. For CMAs, professional misconduct can lead to disciplinary action by the Institute."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Cost and Works Accountants Act, 1959 (professional conduct)",
+  "confidence": "medium",
+  "reviewer_note": "Confirm that the CMA professional misconduct provisions are in the Schedules of the Cost and Works Accountants Act, 1959. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Confirm that the CMA professional misconduct provisions are in the Schedules of the Cost and Works Accountants Act, 1959. No past-paper list was given.",
+    "Checker 1: Step 4 ('Label: legal, ethical or both'): the labels leave out some cases, including the legal-but-unethical case the note itself stresses. Correct version: 'Label: legal and ethical / legal but unethical / illegal but ethical / illegal and unethical'.",
+    "Checker 1: Table row 1 (Source) and key point 1: 'Legislature, statutes' and 'Law is written and made by the legislature' are too narrow. Law also comes from delegated legislation, judicial precedents and customs, and customs are unwritten. Suggested wording: 'Mainly legislature/statutes (also precedents, customs)' and 'Law is mostly written/codified'.",
+    "Checker 1: Doubt answer: 'gives it legal backing' is a little loose. Suggested wording: 'the Cost and Works Accountants Act, 1959 (with its Schedules on professional and other misconduct) gives the Institute statutory power to take disciplinary action for breaches'.",
+    "Checker 2: Step 4: the labels 'legal, ethical or both' leave out 'neither' (an act that is illegal and unethical). Correct version: 'Label: legal, ethical, both, or neither'."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.2,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 5: Business Laws and Ethics\nLaw vs Ethics\n\nIn simple words: Law is what you MUST do or face punishment. Ethics is what you SHOULD do because it is right.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Cost and Works Accountants Act, 1959 (professional conduct).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept2-261210",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

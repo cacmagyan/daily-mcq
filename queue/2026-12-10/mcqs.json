@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-10",
+  "day": 50,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-09T05:39:58+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 1",
+      "paper_name": "Accounting",
+      "topic": "Free Consent: Coercion vs Undue Influence",
+      "question": "Gopal, a stranger, threatens to kidnap Hari's son unless Hari sells his plot to Imran for ₹10 lakh. Imran knows nothing of the threat. Hari signs the sale agreement. What is the legal position of this agreement?",
+      "options": [
+        "Valid, because Imran was innocent and the threat came from a stranger",
+        "Void, because consent obtained by a threat is no consent at all",
+        "Voidable at Hari's option, though the threat came from a stranger",
+        "Voidable at Hari's option only if Imran knew of the threat"
+      ],
+      "correct": "C",
+      "explanation": "Threatening an act forbidden by law (kidnapping) is coercion. Coercion may come from anyone, even a stranger, and the other party's ignorance does not matter. Consent is not free, so only Hari may avoid the contract.",
+      "working": [],
+      "why_not": {
+        "A": "Applies the undue influence idea; coercion needs no link between the wrongdoer and the contracting party.",
+        "B": "Confuses voidable with void; the contract stands until Hari chooses to avoid it.",
+        "D": "Adds a knowledge condition that applies to undue influence by third parties, not to coercion."
+      },
+      "exam_tip": "Coercion: anyone can coerce, even a stranger. Undue influence: dominant party to the contract. Both make the contract voidable.",
+      "calculation": "",
+      "applicability": "Indian Contract Act, 1872 – free consent, coercion",
+      "confidence": "high",
+      "reviewer_note": "Standard position: coercion by a stranger makes the contract voidable. If Hari avoids it, any benefit received must be restored.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Standard position: coercion by a stranger makes the contract voidable. If Hari avoids it, any benefit received must be restored.",
+        "Checker: The question belongs to Business Laws, not Paper 1 Accounting, so the subject tag looks wrong.",
+        "Checker: The question refers to 'forbidden by law' without citing the IPC or BNS. This is a minor point because kidnapping is clearly an offence."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Coercion vs Undue Influence",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 50\nPaper 1: Accounting\nTopic: Free Consent: Coercion vs Undue Influence\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Indian Contract Act, 1872 – free consent, coercion.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261210",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 4",
+      "paper_name": "Cost and Management Accounting",
+      "topic": "Joint Products: NRV Method",
+      "question": "Joint cost of ₹4,76,000 gives A (5,000 units) and B (3,000 units). Final price: A ₹80, B ₹100 per unit. Further processing after split-off: A ₹20, B ₹30 per unit. Using the NRV method, joint cost apportioned to A is:",
+      "options": [
+        "₹2,80,000",
+        "₹2,72,000",
+        "₹2,38,000",
+        "₹2,97,500"
+      ],
+      "correct": "A",
+      "explanation": "NRV = final sales value less further processing cost. A: 5,000 × 60 = ₹3,00,000. B: 3,000 × 70 = ₹2,10,000. Ratio 10:7, so A bears 10/17 of ₹4,76,000 = ₹2,80,000.",
+      "working": [
+        {
+          "label": "NRV of A (5,000 × ₹60)",
+          "value": "₹3,00,000"
+        },
+        {
+          "label": "NRV of B (3,000 × ₹70)",
+          "value": "₹2,10,000"
+        },
+        {
+          "label": "Total NRV",
+          "value": "₹5,10,000"
+        },
+        {
+          "label": "Joint cost per ₹ of NRV (4,76,000/5,10,000)",
+          "value": "₹0.9333"
+        },
+        {
+          "label": "Joint cost to A (3,00,000 × 0.9333)",
+          "value": "₹2,80,000"
+        }
+      ],
+      "why_not": {
+        "B": "Used final sales value ratio (4:3), ignoring further processing costs.",
+        "D": "Used physical units ratio (5:3) instead of NRV.",
+        "C": "Split the joint cost equally between the two products."
+      },
+      "exam_tip": "NRV method: final sales value minus further processing (and selling) cost, then apportion joint cost on that.",
+      "calculation": "nrvA = 5000*(80-20)\nnrvB = 3000*(100-30)\nanswer = 476000*nrvA/(nrvA+nrvB)",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor: 'Further processing ... A ₹20, B ₹30 per unit' could state explicitly that these are further processing costs per unit. The intended reading is clear.",
+        "Checker: Minor: 'Final price' could say 'final selling price'."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 50\nPaper 4: Cost and Management Accounting\nTopic: Joint Products: NRV Method\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261210",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 5",
+      "paper_name": "Indirect Tax Laws",
+      "topic": "GST - ITC reversal on sale of capital goods",
+      "question": "Mehra Ltd (regular taxpayer) bought a machine on invoice dated 1 July 2025 and took full ITC of ₹2,00,000. It sold the machine on 15 December 2026 for ₹5,00,000 plus GST at 18%. What amount must it pay or reverse on this sale for the ITC?",
+      "options": [
+        "₹1,30,000",
+        "₹1,40,000",
+        "₹1,50,000",
+        "₹90,000"
+      ],
+      "correct": "B",
+      "explanation": "On supply of capital goods, the person pays the higher of (i) ITC reduced by 5 percentage points per quarter or part thereof from invoice date, or (ii) GST on transaction value. Six quarters give 70% of ₹2,00,000 = ₹1,40,000, above ₹90,000.",
+      "working": [
+        {
+          "label": "Quarters or part, 1 Jul 25-15 Dec 26",
+          "value": "6"
+        },
+        {
+          "label": "Reduction at 5% per quarter",
+          "value": "30%"
+        },
+        {
+          "label": "ITC remaining (70% of ₹2,00,000)",
+          "value": "₹1,40,000"
+        },
+        {
+          "label": "GST on ₹5,00,000 at 18%",
+          "value": "₹90,000"
+        },
+        {
+          "label": "Higher amount payable",
+          "value": "₹1,40,000"
+        }
+      ],
+      "why_not": {
+        "D": "Pays only GST on transaction value; ignores that the reduced-ITC figure is higher.",
+        "C": "Counts only 5 completed quarters; a part quarter also counts as a full quarter.",
+        "A": "Counts 7 quarters, wrongly adding one extra quarter."
+      },
+      "exam_tip": "Capital goods sale: higher of ITC less 5% per quarter (or part) and tax on transaction value.",
+      "calculation": "itc = 200000\nquarters = 6\nremaining = itc*(100-5*quarters)/100\ntax = 500000*18/100\nanswer = max(remaining, tax)",
+      "applicability": "CGST Act and Rules, as per ICAI applicability for next attempt",
+      "confidence": "medium",
+      "reviewer_note": "Based on Section 18(6) and Rule 44(6): 'quarter or part thereof' from invoice date. Verify wording; sale price and tax rate are stated in question.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Based on Section 18(6) and Rule 44(6): 'quarter or part thereof' from invoice date. Verify wording; sale price and tax rate are stated in question."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 78%; consider shortening"
+      ],
+      "caption": "🟪 CA Final · MCQ of the day · Day 50\nPaper 5: Indirect Tax Laws\nTopic: GST - ITC reversal on sale of capital goods\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on CGST Act and Rules, as per ICAI applicability for next attempt.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261210",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

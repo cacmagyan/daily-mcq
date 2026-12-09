@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 23,
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting",
+  "topic": "Material Costing: EOQ, Reorder Level, Stock Leve",
+  "tip": "Revise EOQ = √(2AO/C), reorder level = max usage × max lead time, and EOQ's total cost with discounts.",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

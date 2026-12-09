@@ -1,0 +1,164 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-10",
+ "course_id": "ca_final",
+ "paper_code": "Paper 1",
+ "paper_name": "Financial Reporting",
+ "topic": "Decode: Subsidiary, Associate or JV",
+ "concept_topic": "Decode: Subsidiary, Associate or JV",
+ "approved": true,
+ "script": {
+  "title": "Subsidiary, Associate or Joint Arrangement",
+  "caption_hook": "Same 30% holding, three different treatments. Which test comes first?",
+  "hook_label": "WHO STEERS IT?",
+  "lines": [
+   {
+    "who": "girl",
+    "say": "Ma'am, uncle's firm-ന് ഒരു bakery company-യുടെ 30% ഉണ്ട്. അദ്ദേഹം അത് എങ്ങനെയാ show ചെയ്യുന്നേ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു test ആണ് decide ചെയ്യുന്നത്: bakery ആര് steer ചെയ്യുന്നു? Order-ൽ ചോദിക്കണം: control, joint control, influence.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Who steers it?",
+     "sub": "Control, Joint, Influence"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "എന്തിനാ order? Percentage നോക്കിയാൽ പോരേ!",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Percentage തെറ്റിക്കും. ആദ്യം control: അദ്ദേഹത്തിന്റെ firm തനിച്ച് steer ചെയ്യുന്നെങ്കിൽ അത് subsidiary ആണ്. Line by line consolidate ചെയ്യണം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "1. Control?",
+     "lines": [
+      "Alone steers the bakery",
+      "Subsidiary",
+      "Consolidate line by line"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അദ്ദേഹത്തിന് control ഇല്ലെങ്കിലോ?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ ചോദിക്ക്: അദ്ദേഹവും ഒരു partner-ഉം കൂടി mutual consent വേണ്ടി വരുന്ന രീതിയിൽ steer ചെയ്യുന്നുണ്ടോ? അതാണ് joint control.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "2. Joint control?",
+     "lines": [
+      "Steer it together",
+      "Needs mutual consent"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ഏത് method ആണ്?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Net assets-ൽ rights ആണെങ്കിൽ: joint venture, equity method. Assets-ലും liabilities-ലും rights ആണെങ്കിൽ: joint operation, രണ്ടിലും നിങ്ങളുടെ share എടുക്കണം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "JV",
+      "lines": [
+       "Net assets",
+       "Equity method"
+      ],
+      "icon": "scale",
+      "color": "blue"
+     },
+     "right": {
+      "title": "JO",
+      "lines": [
+       "Assets, liab.",
+       "Own share"
+      ],
+      "icon": "doc",
+      "color": "green"
+     },
+     "right_on": "operation"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Joint control ഇല്ലെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "worried",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അവസാന test: control ഇല്ലാതെ policy decisions-ൽ പങ്കെടുക്കാൻ പറ്റുമോ? അതാണ് significant influence: associate, equity method.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "3. Influence?",
+     "lines": [
+      "Joins policy decisions",
+      "Associate",
+      "Equity method"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ 30% മാത്രം കൊണ്ട് decide ആകില്ല അല്ലേ!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാണ്. C-J-I ഓർത്തോ: captain, co-captains, adviser. ആദ്യം test, എന്നിട്ട് method തിരഞ്ഞെടുക്കാം.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "C-J-I",
+      "Test, then method"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 70.75,
+ "thumb_ms": 1300,
+ "voice": "girl: Leda, teacher: Sulafat, boy: Puck (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · Subsidiary, Associate or Joint Arrangement\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1: Financial Reporting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261210"
+}

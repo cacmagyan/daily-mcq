@@ -1,0 +1,228 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "eco",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 4",
+  "paper_name": "Business Economics: Price Determination in Different Markets",
+  "topic_key": "Marginal revenue from a table",
+  "ref": "ca_foundation_eco|M26-62",
+  "tried": [
+    "ca_foundation_eco|M26-62"
+  ],
+  "topic": "Marginal revenue from a table",
+  "script": {
+    "theme": "navy",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION MAY 2026 · ECO"
+    },
+    "header": "CA Foundation May 2026 · Paper 4 · ECO",
+    "question": "Units 1–5 have **total revenue** ₹100, 180, 240, 300, 330 and **average revenue** ₹100, 90, 80, 75, 66. Calculate the **marginal revenue** of the 4th unit.",
+    "options": [
+      "₹75",
+      "₹80",
+      "₹66",
+      "₹60"
+    ],
+    "answer": 3,
+    "scene": {
+      "type": "board",
+      "lines": [
+        "TR: 100, 180, 240, 300, 330",
+        "AR: 100, 90, 80, 75, 66",
+        "MR of 4th unit = ?"
+      ]
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation May 2026 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "May 2026",
+          "sub": "Paper 4 · Business Economics"
+        }
+      },
+      {
+        "say": "Total revenue for units 1 to 5 is ₹100, 180, 240, 300 and 330. Average revenue is ₹100, 90, 80, 75 and 66. Find the marginal revenue of the 4th unit.",
+        "card": {
+          "kind": "hook",
+          "small": "Marginal revenue",
+          "big": "MR of the 4th unit?"
+        }
+      },
+      {
+        "say": "The 4th unit's average revenue is ₹75, so marginal revenue is ₹75. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "MR = AR = ₹75?"
+        }
+      },
+      {
+        "say": "Wrong. ₹75 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION MAY 2026 · ECO",
+          "big": "₹75 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is ₹60. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "₹60"
+        }
+      },
+      {
+        "say": "Step one. Marginal revenue is the extra revenue from one more unit.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · What MR means",
+          "rows": [
+            "MR = ΔTR"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 300,
+          "bars": [
+            {
+              "label": "TR of 3",
+              "segments": [
+                {
+                  "v": 240.0,
+                  "label": "₹240"
+                }
+              ]
+            },
+            {
+              "label": "TR of 4",
+              "segments": [
+                {
+                  "v": 240.0,
+                  "label": "₹240"
+                },
+                {
+                  "v": 60.0,
+                  "label": "+₹60"
+                }
+              ]
+            }
+          ],
+          "note": "Rise in TR = MR"
+        }
+      },
+      {
+        "say": "So it is the change in total revenue.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · What MR means",
+          "rows": [
+            "MR = ΔTR",
+            "Not the AR column"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. TR at 4 units is ₹300.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Pick the two TR values",
+          "rows": [
+            "TR4 = ₹300"
+          ]
+        }
+      },
+      {
+        "say": "TR at 3 units is ₹240.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Pick the two TR values",
+          "rows": [
+            "TR4 = ₹300",
+            "TR3 = ₹240"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. 300 minus 240 is ₹60.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Subtract",
+          "rows": [
+            "300 − 240"
+          ]
+        }
+      },
+      {
+        "say": "So MR of the 4th unit is ₹60.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Subtract",
+          "rows": [
+            "300 − 240",
+            "MR4 = **₹60**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. Ignore the AR column. MR is TR now minus TR before.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "MR(n) = TR(n) − TR(n−1)",
+            "MR4 = 300 − 240 = ₹60"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. Using the same table, find the marginal revenue of the 5th unit.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "MR5 = TR5 − TR4",
+            "= 330 − 300"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "MR5 = TR5 − TR4",
+            "= 330 − 300"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "ECO TRAP",
+    "series_no": 4
+  },
+  "correct": "D",
+  "trap": "₹75",
+  "your_turn_answer": "₹30",
+  "asked_in": "May 2026",
+  "check_notes": [
+    "The table is consistent: each AR equals TR divided by the number of units (for example, 330/5 = 66). MR4 = 300 − 240 = ₹60, so answer D is correct. The trap of ₹75 (the AR of the 4th unit) is a real and sensible trap. Every working row and the follow-up answer (₹30) are correct.",
+    "The line 'This question came in the CA Foundation May 2026 exam' is a source claim I can't check. It isn't backed up anywhere in the script. It should be removed or reworded so it doesn't suggest the question appeared in that exam."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 65.6,
+  "thumb_ms": 28914,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "MR of the 4th unit?… so ₹75? That's the trap. 🪤\n\nUnits 1–5 have total revenue ₹100, 180, 240, 300, 330 and average revenue ₹100, 90, 80, 75, 66. Calculate the marginal revenue of the 4th unit.\n\n(a) ₹75\n(b) ₹80\n(c) ₹66\n(d) ₹60\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation May 2026 · Paper 4 (ICAI's official answer key).\nSave 🔖 it for your Business Economics revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #BusinessEconomics #CAStudents #ICAI #Economics\n\nref pyq-261210",
+  "note": "pyq_note.pdf"
+}

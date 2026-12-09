@@ -1,0 +1,150 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-10",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 5",
+ "paper_name": "Business Laws and Ethics",
+ "topic": "Law vs Ethics",
+ "concept_topic": "Law vs Ethics",
+ "approved": true,
+ "script": {
+  "title": "Law vs Ethics: Must or Should?",
+  "caption_hook": "Legal is not always right! Must or Should?",
+  "hook_label": "MUST OR SHOULD?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഒരു shopkeeper flood ടൈമിൽ വെള്ളത്തിന്റെ price ഇരട്ടിയാക്കി. It's legal, പക്ഷേ എന്തോ ശരിയല്ല!",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല example. രണ്ട് കാര്യം ചോദിക്കണം: അയാൾ must stop ആണോ, should stop ആണോ?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Must or Should?",
+     "sub": "One shopkeeper, two questions"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി Ma'am, അപ്പോ must ഉം should ഉം തമ്മിൽ എന്താ difference?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Must എന്നാൽ law. State rule ഉണ്ടാക്കും, courts അത് enforce ചെയ്യും, break ചെയ്താൽ penalty അല്ലെങ്കിൽ fine കിട്ടും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Law = MUST",
+     "lines": [
+      "Made by the State",
+      "Courts enforce it",
+      "Breach: penalty or fine"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ഒരു law ഉം ശിക്ഷിക്കുന്നില്ലെങ്കിൽ അയാളെ എന്താ തടയുന്നത്?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Ethics. നമ്മൾ ചെയ്യേണ്ടത് എന്താണെന്ന് values ഉം conscience ഉം നോക്കി തീരുമാനിക്കുന്നതാണ്. Break ചെയ്താൽ trust പോകും, fine ഇല്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Ethics = SHOULD",
+     "lines": [
+      "Values and conscience",
+      "Society's expectations",
+      "Breach: lost trust"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ അയാൾ ഒരു law ഉം break ചെയ്തില്ല, പക്ഷേ ആളുകളുടെ trust പോകും, അല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Exactly. Law minimum മാത്രം വെക്കുന്നു. Ethics അതിനും മുകളിൽ, ശരിയായത് എന്താണോ അങ്ങോട്ട് പോകും.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Law",
+      "lines": [
+       "The minimum",
+       "Fine if broken"
+      ],
+      "icon": "scale",
+      "color": "navy"
+     },
+     "right": {
+      "title": "Ethics",
+      "lines": [
+       "Goes beyond",
+       "Trust if broken"
+      ],
+      "icon": "bulb",
+      "color": "green"
+     },
+     "right_on": "Ethics"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓ! അപ്പോ legal ആയാൽ എപ്പോഴും right ആകണമെന്നില്ല!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "Simple test: ഒരു law അതിനെ ശിക്ഷിക്കുന്നുണ്ടോ? ഉണ്ടെങ്കിൽ must not. ഇല്ലെങ്കിൽ should ആണോ എന്ന് ചോദിക്കൂ.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: must not",
+      "No: should I?"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി. Law എന്നാൽ ഞാൻ must ചെയ്യേണ്ടത്, ethics എന്നാൽ ഞാൻ should ചെയ്യേണ്ടത്.",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 74.5,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Law vs Ethics: Must or Should?\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 5: Business Laws and Ethics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261210"
+}

@@ -6,5 +6,208 @@
  "subject": "eco",
  "asked_in": "May 2026",
  "approved": true,
- "error": "the Malayalam script didn't keep the numbers: line 10: no Malayalam in the voice line"
+ "caption_ml": "4th unit-ന്റെ MR? അപ്പോ ₹75 അല്ലേ? അതാണ് trap. 🪤\n\nUnits 1–5-ന്റെ total revenue ₹100, 180, 240, 300, 330. Average revenue ₹100, 90, 80, 75, 66. 4th unit-ന്റെ marginal revenue കണ്ടുപിടിക്കൂ.\n\n(a) ₹75\n(b) ₹80\n(c) ₹66\n(d) ₹60\n\nCA Foundation May 2026 · Paper 4 ചോദ്യം (ICAI's official answer key).\nBusiness Economics revision-ന് Save 🔖 ചെയ്തു വയ്ക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളും trap-ിൽ വീണോ? നിങ്ങളുടെ answer താഴെ comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "navy",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION MAY 2026 · ECO"
+  },
+  "header": "CA Foundation May 2026 · Paper 4 · ECO",
+  "question": "Units 1–5 have **total revenue** ₹100, 180, 240, 300, 330 and **average revenue** ₹100, 90, 80, 75, 66. Calculate the **marginal revenue** of the 4th unit.",
+  "options": [
+   "₹75",
+   "₹80",
+   "₹66",
+   "₹60"
+  ],
+  "answer": 3,
+  "scene": {
+   "type": "board",
+   "lines": [
+    "TR: 100, 180, 240, 300, 330",
+    "AR: 100, 90, 80, 75, 66",
+    "MR of 4th unit = ?"
+   ]
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation May 2026 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "May 2026",
+     "sub": "Paper 4 · Business Economics"
+    }
+   },
+   {
+    "say": "Units 1 മുതൽ 5 വരെയുള്ള total revenue ₹100, 180, 240, 300, 330. Average revenue ₹100, 90, 80, 75, 66. 4th unit-ന്റെ marginal revenue കണ്ടുപിടിക്കൂ.",
+    "card": {
+     "kind": "hook",
+     "small": "Marginal revenue",
+     "big": "4th unit-ന്റെ MR?"
+    }
+   },
+   {
+    "say": "4th unit-ന്റെ average revenue ₹75 ആണ്, അപ്പോ marginal revenue-യും ₹75. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോ...",
+     "big": "MR = AR = ₹75?"
+    }
+   },
+   {
+    "say": "Wrong! ₹75 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION MAY 2026 · ECO",
+     "big": "₹75 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer ₹60. എന്തുകൊണ്ടാണെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "ശരിയായ answer",
+     "big": "₹60"
+    }
+   },
+   {
+    "say": "Step one. ഒരു unit കൂടി കൂട്ടുമ്പോൾ കിട്ടുന്ന extra revenue ആണ് marginal revenue.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · MR എന്നാൽ എന്ത്",
+     "rows": [
+      "MR = ΔTR"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 300,
+     "bars": [
+      {
+       "label": "TR of 3",
+       "segments": [
+        {
+         "v": 240.0,
+         "label": "₹240"
+        }
+       ]
+      },
+      {
+       "label": "TR of 4",
+       "segments": [
+        {
+         "v": 240.0,
+         "label": "₹240"
+        },
+        {
+         "v": 60.0,
+         "label": "+₹60"
+        }
+       ]
+      }
+     ],
+     "note": "Rise in TR = MR"
+    }
+   },
+   {
+    "say": "അതായത് total revenue-യിലെ change.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · MR എന്നാൽ എന്ത്",
+     "rows": [
+      "MR = ΔTR",
+      "AR column അല്ല"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. 4 units-ലെ TR ₹300.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · രണ്ട് TR values എടുക്കൂ",
+     "rows": [
+      "TR4 = ₹300"
+     ]
+    }
+   },
+   {
+    "say": "3 units-ലെ TR ₹240.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · രണ്ട് TR values എടുക്കൂ",
+     "rows": [
+      "TR4 = ₹300",
+      "TR3 = ₹240"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. 300 minus 240 എത്രയാ? ₹60 ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Subtract ചെയ്യൂ",
+     "rows": [
+      "300 − 240"
+     ]
+    }
+   },
+   {
+    "say": "അപ്പോ 4th unit-ന്റെ MR ₹60.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Subtract ചെയ്യൂ",
+     "rows": [
+      "300 − 240",
+      "MR4 = **₹60**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut ഇതാ. AR column മറന്നേക്കൂ. MR എന്നാൽ ഇപ്പോഴത്തെ TR minus തൊട്ടുമുമ്പത്തെ TR.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "MR(n) = TR(n) − TR(n−1)",
+      "MR4 = 300 − 240 = ₹60"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. ഇതേ table വച്ച് 5th unit-ന്റെ marginal revenue കണ്ടുപിടിക്കൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "MR5 = TR5 − TR4",
+      "= 330 − 300"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. എന്നും ഒരു പുതിയ trap-നായി follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "MR5 = TR5 − TR4",
+      "= 330 − 300"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "ECO TRAP",
+  "series_no": 11,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 70.3,
+ "thumb_ms": 28762,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "4th unit-ന്റെ MR? അപ്പോ ₹75 അല്ലേ? അതാണ് trap. 🪤\n\nUnits 1–5-ന്റെ total revenue ₹100, 180, 240, 300, 330. Average revenue ₹100, 90, 80, 75, 66. 4th unit-ന്റെ marginal revenue കണ്ടുപിടിക്കൂ.\n\n(a) ₹75\n(b) ₹80\n(c) ₹66\n(d) ₹60\n\nCA Foundation May 2026 · Paper 4 ചോദ്യം (ICAI's official answer key).\nBusiness Economics revision-ന് Save 🔖 ചെയ്തു വയ്ക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളും trap-ിൽ വീണോ? നിങ്ങളുടെ answer താഴെ comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261210"
 }

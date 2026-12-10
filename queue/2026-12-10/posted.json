@@ -33,5 +33,15 @@
     "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/4a82247e77430cf2059c5aca6391d9fe3b643fdf/queue/2026-12-10/pyq_ml.mp4",
     "posted_at": "2026-12-10T19:01:16+05:30",
     "account": "@decodecacma"
+  },
+  "explainer": {
+    "media_id": "18136081510751307",
+    "permalink": "https://www.instagram.com/reel/DgxWK61AbV5/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/65b48e95efea1d91be757eecb3426877f41b581c/queue/2026-12-10/explainer.mp4",
+    "posted_at": "2026-12-10T19:46:48+05:30"
+  },
+  "explainer:story": {
+    "media_id": "18117183335523127",
+    "posted_at": "2026-12-10T19:47:35+05:30"
   }
 }

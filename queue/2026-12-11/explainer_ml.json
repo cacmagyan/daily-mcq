@@ -1,0 +1,180 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-11",
+ "course_id": "cma_final",
+ "paper_code": "Paper 13",
+ "paper_name": "Corporate and Economic Laws",
+ "topic": "Board Meeting vs General Meeting",
+ "concept_topic": "Board Meeting vs General Meeting",
+ "approved": true,
+ "script": {
+  "title": "Board Meeting vs General Meeting",
+  "caption_hook": "Directors meet or members meet? One question decides it.",
+  "hook_label": "MEMBERS' APPROVAL?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഞങ്ങളുടെ family bakery company-ക്ക് ഒരു പുതിയ oven വേണം. ആര്ക്കാ decide ചെയ്യാൻ പറ്റുക, directors ആണോ shareholders ആണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Directors ആണ് company run ചെയ്യുന്നത്, oven വാങ്ങുന്നത് പോലെ. Law members-ന് മാത്രമായി reserves ചെയ്തിട്ടുള്ള കാര്യങ്ങളേ members decide ചെയ്യൂ.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Board",
+      "lines": [
+       "Runs company",
+       "Buys the oven"
+      ],
+      "icon": "people",
+      "color": "navy"
+     },
+     "right": {
+      "title": "Members",
+      "lines": [
+       "Reserved",
+       "matters"
+      ],
+      "icon": "scale",
+      "color": "green"
+     },
+     "right_on": "reserves"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഏതാണെന്ന് എങ്ങനെ അറിയും?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു question: members-ന്റെ approval law-ക്ക് വേണോ? വേണമെങ്കിൽ general meeting. ഇല്ലെങ്കിൽ board decide ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Deciding question",
+     "lines": [
+      "Members' approval needed?",
+      "Yes = General meeting",
+      "No = Board meeting"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ directors-ന് വെറുതെ meet ചെയ്ത് oven വാങ്ങാം, അല്ലേ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Board meeting-ന്റെ notice കുറഞ്ഞത് 7 days, writing-ൽ വേണം. Directors majority വെച്ച് decide ചെയ്യും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Board meeting",
+     "lines": [
+      "Notice: 7 days",
+      "In writing",
+      "Majority decides"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "members meet ചെയ്യുമ്പോഴോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "കുറഞ്ഞത് 21 clear days' notice വേണം, notice ദിവസവും meeting ദിവസവും count ചെയ്യില്ല. Directors-ന് 7, members-ന് 21.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Board",
+      "lines": [
+       "7 days"
+      ],
+      "icon": "clock",
+      "color": "navy"
+     },
+     "right": {
+      "title": "General",
+      "lines": [
+       "21 clear days"
+      ],
+      "icon": "calendar",
+      "color": "green"
+     },
+     "right_on": "21"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഇവർ എത്ര തവണ meet ചെയ്യും?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Board: വർഷത്തിൽ four times, രണ്ട് meeting തമ്മിൽ 120 days-ൽ കൂടരുത്. Members: എല്ലാ വർഷവും AGM.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "How often",
+     "lines": [
+      "Board: 4 a year",
+      "Gap: max 120 days",
+      "Members: AGM yearly"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Directors കൂടെക്കൂടെ meet ചെയ്യും, members വർഷത്തിൽ ഒരു തവണയെങ്കിലും!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "Simple test: members-ന്റെ approval law-ക്ക് വേണോ? Yes ആണെങ്കിൽ general meeting. No ആണെങ്കിൽ board meeting.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes = General",
+      "No = Board"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 72.4,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · Board Meeting vs General Meeting\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 13: Corporate and Economic Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261211"
+}

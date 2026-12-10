@@ -1,0 +1,212 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "qt",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Logical Reasoning",
+  "topic_key": "Coding and decoding",
+  "ref": "ca_foundation_qt|M25-45",
+  "tried": [
+    "ca_foundation_qt|M25-45"
+  ],
+  "topic": "Coding and decoding",
+  "script": {
+    "theme": "purple",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION MAY 2025 · QT"
+    },
+    "header": "CA Foundation May 2025 · Paper 3 · QT",
+    "question": "A certain code \"564\" means \"all the best\", \"736\" means \"best of luck\" and \"423\" means \"all is luck\". Which of the following is the code for \"**luck**\"?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "7"
+    ],
+    "answer": 2,
+    "scene": {
+      "type": "board",
+      "lines": [
+        "564 = all the best",
+        "736 = best of luck",
+        "423 = all is luck"
+      ]
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation May 2025 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "May 2025",
+          "sub": "Paper 3 · Quantitative Aptitude"
+        }
+      },
+      {
+        "say": "564 means all the best. 736 means best of luck. 423 means all is luck. What is the code for luck?",
+        "card": {
+          "kind": "hook",
+          "small": "Coding and decoding",
+          "big": "Code for \"luck\"?"
+        }
+      },
+      {
+        "say": "6 is in the first two codes, and both have luck or best. So 6 is luck. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "6 is common, so 6!"
+        }
+      },
+      {
+        "say": "Wrong. 6 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION MAY 2025 · QT",
+          "big": "6 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 3. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "3"
+        }
+      },
+      {
+        "say": "Step one. The first two sentences share the word best.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Find the common word",
+          "rows": [
+            "564 and 736",
+            "common word: best"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "564 = all the best",
+            "736 = best of luck",
+            "423 = all is luck"
+          ]
+        }
+      },
+      {
+        "say": "Their common digit is 6. So 6 is best, not luck.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Find the common word",
+          "rows": [
+            "564 and 736",
+            "common word: best",
+            "common digit: **6 = best**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. Luck is in the second and third sentences.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Use the luck sentences",
+          "rows": [
+            "736 and 423",
+            "common word: luck"
+          ]
+        }
+      },
+      {
+        "say": "Common digit of 736 and 423 is only 3.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Use the luck sentences",
+          "rows": [
+            "736 and 423",
+            "common word: luck",
+            "common digit: **3 = luck**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. All is common in 564 and 423. That digit is 4.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Cross-check",
+          "rows": [
+            "564 and 423: 4 = all",
+            "6 = best, 4 = all"
+          ]
+        }
+      },
+      {
+        "say": "So 6 is best, 4 is all, 3 is luck.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Cross-check",
+          "rows": [
+            "564 and 423: 4 = all",
+            "6 = best, 4 = all",
+            "**luck = 3**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. Pick two sentences with one common word. Then find the one common digit in their codes.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Common word = common digit",
+            "luck: 736 ∩ 423 = 3"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. 123 means red big car. 345 means big blue sky. 561 means sky red hat. What is the code for sky?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Sky: 345 and 561",
+            "Common digit = 5"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Sky: 345 and 561",
+            "Common digit = 5"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "QT TRAP",
+    "series_no": 12
+  },
+  "correct": "C",
+  "trap": "6",
+  "your_turn_answer": "5",
+  "asked_in": "May 2025",
+  "check_notes": [
+    "The opening line says the question came in the CA Foundation May 2025 exam. I could not verify this."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 70.0,
+  "thumb_ms": 21060,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "Code for \"luck\"?… so 6? That's the trap. 🪤\n\nA certain code \"564\" means \"all the best\", \"736\" means \"best of luck\" and \"423\" means \"all is luck\". Which of the following is the code for \"luck\"?\n\n(a) 6\n(b) 4\n(c) 3\n(d) 7\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation May 2025 · Paper 3 (ICAI's official answer key).\nSave 🔖 it for your Quantitative Aptitude revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #QuantitativeAptitude #CAStudents #ICAI #MathsTricks\n\nref pyq-261211",
+  "note": "pyq_note.pdf"
+}

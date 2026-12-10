@@ -1,0 +1,179 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-11",
+ "course_id": "ca_final",
+ "paper_code": "Paper 2",
+ "paper_name": "Advanced Financial Management",
+ "topic": "Systematic vs Unsystematic Risk",
+ "concept_topic": "Systematic vs Unsystematic Risk",
+ "approved": true,
+ "script": {
+  "title": "Systematic vs Unsystematic Risk",
+  "caption_hook": "One share, two kinds of risk. Which one can you escape?",
+  "hook_label": "CAN YOU ESCAPE IT?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഞാൻ ഒരു bike company-യുടെ share വാങ്ങി. അതിന്റെ ഏതൊക്കെ risk-ൽ നിന്ന് എനിക്ക് രക്ഷപ്പെടാൻ പറ്റും?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇങ്ങനെ ചോദിക്ക്: ഇത് whole market-നെ ബാധിക്കുമോ, അതോ നിന്റെ bike company-യെ മാത്രമോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Two kinds of risk",
+     "sub": "Whole market or one firm?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഒരു example തരാമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഉദാഹരണത്തിന് interest rates കൂടി എന്ന് വിചാരിക്ക്. എല്ലാ share-ഉം വീഴും, നിന്റെ bike share-ഉം. അതാണ് systematic risk.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Systematic risk",
+     "lines": [
+      "Interest rate rises",
+      "Hits every share",
+      "Hits your bike share too"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "എന്റെ bike company-യിൽ മാത്രം strike ആയാലോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അത് unsystematic risk ആണ്. പല companies-ന്റെ share വാങ്ങിയാൽ ഒരു strike കൊണ്ട് വലിയ കാര്യമില്ല. അതാണ് diversifying.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Unsystematic risk",
+     "lines": [
+      "Strike at one company",
+      "Hits only that firm",
+      "Many shares: it fades"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ diversifying ചെയ്താൽ strike risk പോകും, പക്ഷേ rate rise പോകില്ല, അല്ലേ?",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "Exactly! Rate rise നിന്റെ കയ്യിലുള്ള every share-നെയും ബാധിക്കും.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Systematic",
+      "lines": [
+       "Rate rise",
+       "Stays"
+      ],
+      "icon": "chart_down",
+      "color": "red"
+     },
+     "right": {
+      "title": "Unsystem.",
+      "lines": [
+       "Factory strike",
+       "Diversify away"
+      ],
+      "icon": "factory",
+      "color": "green"
+     },
+     "right_on": "every"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ beta എന്താ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "whole market നീങ്ങുമ്പോൾ ഒരു share എത്ര നീങ്ങും എന്നാണ് beta കാണിക്കുന്നത്. അതുകൊണ്ട് ഇത് systematic risk മാത്രമേ measure ചെയ്യൂ.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Beta",
+     "lines": [
+      "Share's move with market",
+      "Measures systematic risk"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Strike risk-ന് എന്തെങ്കിലും return കിട്ടുമോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇല്ല. അത് എളുപ്പത്തിൽ remove ചെയ്യാം. അതുകൊണ്ട് systematic risk-ന് മാത്രമേ safe rate-നെക്കാൾ extra return കിട്ടൂ.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "flow",
+     "from": "Beta risk",
+     "from_note": "market moves",
+     "to": "Extra pay",
+     "to_note": "over safe",
+     "label": "earns",
+     "to_on": "extra"
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു simple test: ഇത് whole market-നെ ബാധിക്കുമോ? Yes ആണെങ്കിൽ systematic, അത് ഉണ്ടാകും. No ആണെങ്കിൽ unsystematic, diversify ചെയ്ത് കളയാം.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes = Stays",
+      "No = Diversify"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 74.88,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · Systematic vs Unsystematic Risk\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Advanced Financial Management\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261211"
+}

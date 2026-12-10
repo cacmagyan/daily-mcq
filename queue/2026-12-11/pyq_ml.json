@@ -1,0 +1,198 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-11",
+ "ref": "ca_foundation_qt|M25-45",
+ "topic": "Coding and decoding",
+ "subject": "qt",
+ "asked_in": "May 2025",
+ "approved": true,
+ "caption_ml": "\"luck\"-ന്റെ code? അപ്പോ 6 ആണോ? അതാണ് trap. 🪤\n\nA certain code \"564\" means \"all the best\", \"736\" means \"best of luck\" and \"423\" means \"all is luck\". Which of the following is the code for \"luck\"?\n\n(a) 6\n(b) 4\n(c) 3\n(d) 7\n\nനീയും trap-ിൽ വീണോ? Comment-ൽ പറയൂ 👇\nAsked in CA Foundation May 2025 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് ഇത് Save 🔖 ചെയ്യൂ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.",
+ "script": {
+  "theme": "purple",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION MAY 2025 · QT"
+  },
+  "header": "CA Foundation May 2025 · Paper 3 · QT",
+  "question": "A certain code \"564\" means \"all the best\", \"736\" means \"best of luck\" and \"423\" means \"all is luck\". Which of the following is the code for \"**luck**\"?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "7"
+  ],
+  "answer": 2,
+  "scene": {
+   "type": "board",
+   "lines": [
+    "564 = all the best",
+    "736 = best of luck",
+    "423 = all is luck"
+   ]
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation May 2025 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "May 2025",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "564 means all the best. 736 means best of luck. 423 means all is luck. അപ്പോ luck-ന്റെ code എന്താ?",
+    "card": {
+     "kind": "hook",
+     "small": "Coding and decoding",
+     "big": "\"luck\"-ന്റെ code?"
+    }
+   },
+   {
+    "say": "ആദ്യത്തെ രണ്ട് code-ലും 6 ഉണ്ട്, രണ്ടിലും luck അല്ലെങ്കിൽ best ഉണ്ട്. അപ്പോ 6 ആണ് luck. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോ...",
+     "big": "6 common ആണ്, അപ്പോ 6!"
+    }
+   },
+   {
+    "say": "Wrong! 6 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION MAY 2025 · QT",
+     "big": "6 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer 3 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "ശരിയായ answer",
+     "big": "3"
+    }
+   },
+   {
+    "say": "Step one. ആദ്യത്തെ രണ്ട് sentence-ലും common ആയ word best ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Common word കണ്ടുപിടിക്കുക",
+     "rows": [
+      "564, 736",
+      "common word: best"
+     ]
+    },
+    "scene": {
+     "type": "board",
+     "lines": [
+      "564 = all the best",
+      "736 = best of luck",
+      "423 = all is luck"
+     ]
+    }
+   },
+   {
+    "say": "അവയുടെ common digit 6 ആണ്. അതുകൊണ്ട് 6 best ആണ്, luck അല്ല.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Common word കണ്ടുപിടിക്കുക",
+     "rows": [
+      "564, 736",
+      "common word: best",
+      "common digit: **6 = best**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. Luck രണ്ടാമത്തെയും മൂന്നാമത്തെയും sentence-ൽ ഉണ്ട്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Luck ഉള്ള sentences എടുക്കുക",
+     "rows": [
+      "736, 423",
+      "common word: luck"
+     ]
+    }
+   },
+   {
+    "say": "736-ന്റെയും 423-ന്റെയും common digit 3 മാത്രമാണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Luck ഉള്ള sentences എടുക്കുക",
+     "rows": [
+      "736, 423",
+      "common word: luck",
+      "common digit: **3 = luck**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. 564-ലും 423-ലും common ആയ word all ആണ്. ആ digit 4 ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Cross-check",
+     "rows": [
+      "564, 423: 4 = all",
+      "6 = best, 4 = all"
+     ]
+    }
+   },
+   {
+    "say": "അപ്പോ 6 best, 4 all, 3 luck.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Cross-check",
+     "rows": [
+      "564, 423: 4 = all",
+      "6 = best, 4 = all",
+      "**luck = 3**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut ഇതാണ്. ഒരു common word ഉള്ള രണ്ട് sentence എടുക്കുക. എന്നിട്ട് അവയുടെ code-ലെ ഒരേയൊരു common digit കണ്ടുപിടിക്കുക.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "Common word = common digit",
+      "luck: 736 ∩ 423 = 3"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. 123 means red big car. 345 means big blue sky. 561 means sky red hat. Sky-യുടെ code എന്താ?",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "Sky: 345, 561",
+      "Common digit = 5"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. എല്ലാ ദിവസവും പുതിയ trap-നായി follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "Sky: 345, 561",
+      "Common digit = 5"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 12,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 70.0,
+ "thumb_ms": 21773,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "\"luck\"-ന്റെ code? അപ്പോ 6 ആണോ? അതാണ് trap. 🪤\n\nA certain code \"564\" means \"all the best\", \"736\" means \"best of luck\" and \"423\" means \"all is luck\". Which of the following is the code for \"luck\"?\n\n(a) 6\n(b) 4\n(c) 3\n(d) 7\n\nനീയും trap-ിൽ വീണോ? Comment-ൽ പറയൂ 👇\nAsked in CA Foundation May 2025 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് ഇത് Save 🔖 ചെയ്യൂ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261211"
+}

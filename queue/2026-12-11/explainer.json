@@ -1,0 +1,188 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_final",
+  "paper_code": "Paper 13",
+  "paper_name": "Corporate and Economic Laws",
+  "topic": "Board Meeting vs General Meeting",
+  "concept_topic": "Board Meeting vs General Meeting",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 60.31,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Board Meeting vs General Meeting",
+    "caption_hook": "Directors meet or members meet? One question decides it.",
+    "hook_label": "MEMBERS' APPROVAL?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, our family bakery company needs a new oven. Who decides, directors or shareholders?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Directors run the company, like buying the oven. Members decide only what the law reserves for them.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Board",
+            "lines": [
+              "Runs company",
+              "Buys the oven"
+            ],
+            "icon": "people",
+            "color": "navy"
+          },
+          "right": {
+            "title": "Members",
+            "lines": [
+              "Reserved",
+              "matters"
+            ],
+            "icon": "scale",
+            "color": "green"
+          },
+          "right_on": "reserves"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So how do we know which one?",
+        "shot": "close",
+        "pose": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "One question: does the law need members' approval? If yes, general meeting. Otherwise, the board decides.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Deciding question",
+          "lines": [
+            "Members' approval needed?",
+            "Yes = General meeting",
+            "No = Board meeting"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So directors can just meet and buy the oven?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Board meeting notice is at least 7 days, in writing. Directors decide by majority.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Board meeting",
+          "lines": [
+            "Notice: 7 days",
+            "In writing",
+            "Majority decides"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And when members meet?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "At least 21 clear days' notice, not counting notice day and meeting day. Directors 7, members 21.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Board",
+            "lines": [
+              "7 days"
+            ],
+            "icon": "clock",
+            "color": "navy"
+          },
+          "right": {
+            "title": "General",
+            "lines": [
+              "21 clear days"
+            ],
+            "icon": "calendar",
+            "color": "green"
+          },
+          "right_on": "21"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "How often do they meet?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Board: four times a year, no more than 120 days apart. Members: the AGM every year.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "How often",
+          "lines": [
+            "Board: 4 a year",
+            "Gap: max 120 days",
+            "Members: AGM yearly"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Directors meet often, members at least once a year!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: does the law need members' approval? Yes means general meeting. No means board meeting.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Yes = General",
+            "No = Board"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Corrected per examiner: deciding test is now \"does the law need members' approval?\" (Yes = general meeting, otherwise board); members described as deciding only reserved matters; line 11 now says members meet at least once a year. AGM statement is for a normal company (not OPC) like the bakery company. Word count about 150."
+  ],
+  "attempts": 2,
+  "reviewer_note": "Corrected per examiner: deciding test is now \"does the law need members' approval?\" (Yes = general meeting, otherwise board); members described as deciding only reserved matters; line 11 now says members meet at least once a year. AGM statement is for a normal company (not OPC) like the bakery company. Word count about 150.",
+  "caption": "🎬 🟥 CMA Final · Board Meeting vs General Meeting\n\nDirectors meet or members meet? One question decides it.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 13: Corporate and Economic Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref explainer-261211",
+  "hold": false,
+  "hold_reason": ""
+}

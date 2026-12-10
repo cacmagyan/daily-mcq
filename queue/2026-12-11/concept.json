@@ -1,0 +1,147 @@
+{
+  "kind": "concept",
+  "course_id": "cma_final",
+  "paper_code": "Paper 13",
+  "paper_name": "Corporate and Economic Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Board Meeting vs General Meeting",
+  "title": "Board Meeting",
+  "title_highlight": "vs General Meeting",
+  "hook": "directors meet or members meet?",
+  "simple_words": "Board meeting = directors run the company. General meeting = shareholders decide the big matters.",
+  "definitions": [
+    {
+      "term": "Board Meeting",
+      "meaning": "A meeting of the directors to manage the company and take day-to-day decisions, held as per Sec 173.",
+      "note": "Directors decide"
+    },
+    {
+      "term": "General Meeting",
+      "meaning": "A meeting of the members of the company: the AGM every year and an EGM when needed.",
+      "note": "Members decide"
+    }
+  ],
+  "key_points": [
+    "Board meets at least ==4 times a year==, with !!no more than 120 days between two meetings!!",
+    "Board meeting notice: at least 7 days, in writing",
+    "General meeting notice: at least ==21 clear days==",
+    "AGM: all companies except OPC; first within 9 months of year end, later within 6 months, gap max 15 months"
+  ],
+  "formula_heading": "The 4-Point Comparison",
+  "formula_hook": "learn the numbers!",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Board Meeting",
+      "General Meeting"
+    ],
+    "rows": [
+      [
+        "Who attends",
+        "Directors",
+        "Members (shareholders)"
+      ],
+      [
+        "Notice",
+        "At least 7 days",
+        "At least 21 clear days"
+      ],
+      [
+        "How often",
+        "4 a year, gap max 120 days",
+        "AGM yearly (not OPC); EGM if needed"
+      ],
+      [
+        "Decides by",
+        "Majority of directors",
+        "Ordinary or special resolution"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Directors manage, members decide!",
+    "text": "The Board runs the business daily; members approve major matters through resolutions in general meetings."
+  },
+  "trick_hook": "two numbers, one story",
+  "memory_trick": {
+    "mnemonic": "Directors 7, Members 21",
+    "explanation": "Few directors, quick notice of 7 days. Many members, longer notice of 21 clear days. Board: 4 meetings, 120-day gap."
+  },
+  "steps": [
+    "Identify who is meeting",
+    "Check notice period: 7 or 21",
+    "Check frequency and gap",
+    "Check the type of decision",
+    "State the section"
+  ],
+  "exam_tip": "Write both notice periods side by side: 7 days for Board, 21 clear days for a general meeting. Examiners give marks for the numbers.",
+  "doubt": {
+    "question": "Can a general meeting be called at shorter notice?",
+    "answer": "Yes (Sec 101). AGM: consent of at least 95% of members entitled to vote. Other general meeting: majority in number holding at least 95% of paid-up voting capital."
+  },
+  "mistakes_hook": "numbers get swapped here",
+  "mistakes": [
+    {
+      "wrong": "Board meeting needs 21 days' notice",
+      "right": "Board meeting needs at least 7 days' notice; 21 clear days is for a general meeting (shorter notice with consent)."
+    },
+    {
+      "wrong": "Gap between Board meetings must be at least 120 days",
+      "right": "At least 4 meetings a year, gap at most 120 days. OPC, small, dormant cos: one per half year, 90+ days apart."
+    },
+    {
+      "wrong": "Every company must hold an AGM each year",
+      "right": "Every company except an OPC (Sec 96(1)); gap between two AGMs must not exceed 15 months."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Companies Act, 2013: Secs 96, 101, 173",
+  "confidence": "medium",
+  "reviewer_note": "Verify: Sec 173(5) concession (OPC with one director need not hold Board meetings, per proviso), Sec 101 shorter-notice consent, Sec 96 AGM timelines. Section 8 companies deliberately left out.",
+  "law_sensitive": false,
+  "attempts": 3,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Verify: Sec 173(5) concession (OPC with one director need not hold Board meetings, per proviso), Sec 101 shorter-notice consent, Sec 96 AGM timelines. Section 8 companies deliberately left out.",
+    "Checker 1: Table row 4 (Board Meeting, 'Decides by'): 'Majority of directors' is imprecise. Board resolutions are normally passed by a simple majority of the directors present and voting at a meeting where quorum is present. Some matters must be passed at a meeting, and others may be passed by circular resolution under Sec 175. Suggested wording: 'Simple majority of directors present and voting (or by circular resolution)'.",
+    "Checker 1: Definition 1: 'take day-to-day decisions' is loose. The Board makes policy and management decisions and exercises its powers under Sec 179. Day-to-day running is usually delegated to managerial personnel (MD, WTD or manager). Suggested wording: 'to manage the company's affairs and take policy decisions'.",
+    "Checker 1: Key point 4: 'first within 9 months of year end' should say 'first AGM within 9 months from the close of the first financial year; later AGMs within 6 months from the close of the financial year (Sec 96)'.",
+    "Checker 1: Mistake 1 right (wording only): it can also say that a Board meeting may be called at shorter notice for urgent business. In that case at least one independent director must be present; if none is present, decisions must be ratified by at least one independent director (Sec 173(3) proviso). This keeps students from thinking only general meetings can be held at shorter notice."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.06,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 13: Corporate and Economic Laws\nBoard Meeting vs General Meeting\n\nIn simple words: Board meeting = directors run the company. General meeting = shareholders decide the big matters.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Companies Act, 2013: Secs 96, 101, 173.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept-261211",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -1,0 +1,164 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_final",
+  "paper_code": "Paper 2",
+  "paper_name": "Advanced Financial Management",
+  "author": "Rahul kp",
+  "topic": "Systematic vs Unsystematic Risk",
+  "title": "Systematic vs",
+  "title_highlight": "Unsystematic Risk",
+  "hook": "which risk can you escape?",
+  "simple_words": "Market-wide risk hits every share. Company-only risk can be cut by holding many shares.",
+  "definitions": [
+    {
+      "term": "Systematic risk",
+      "meaning": "Risk from market-wide factors like inflation, interest rates, policy or recession. It affects all securities and cannot be diversified away.",
+      "note": "Also called market risk"
+    },
+    {
+      "term": "Unsystematic risk",
+      "meaning": "Risk specific to one firm or industry, such as a strike, fraud or product failure. It falls as the portfolio gets more securities.",
+      "note": "Also called diversifiable risk"
+    }
+  ],
+  "key_points": [
+    "Total risk = ==systematic== + ==unsystematic== risk.",
+    "Diversification removes unsystematic risk, not systematic risk.",
+    "Beta (β) measures only systematic risk.",
+    "!!Investors are paid only for systematic risk!! in CAPM."
+  ],
+  "formula_heading": "Risk Split and CAPM",
+  "formula_hook": "one risk stays, one goes",
+  "formulas": [
+    {
+      "name": "Total risk",
+      "lhs": "Total risk",
+      "rhs": "Systematic + Unsystematic",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "Systematic = market risk (non-diversifiable); Unsystematic = firm-specific (diversifiable)."
+    },
+    {
+      "name": "CAPM expected return",
+      "lhs": "Ke",
+      "rhs": "Rf + β × (Rm − Rf)",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "Ke = required return; Rf = risk-free return; β = beta; Rm = expected market return."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Point",
+      "Systematic",
+      "Unsystematic"
+    ],
+    "rows": [
+      [
+        "Cause",
+        "Whole-market factors",
+        "Firm or industry factors"
+      ],
+      [
+        "Diversifiable?",
+        "No",
+        "Yes"
+      ],
+      [
+        "Priced in CAPM?",
+        "Yes, through beta",
+        "No, diversified away"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Diversify the firm, not the market!",
+    "text": "A large well-spread portfolio keeps only market risk, so beta is the risk that earns return."
+  },
+  "trick_hook": "S for Stays, U for Unloaded",
+  "memory_trick": {
+    "mnemonic": "Systematic Stays, Unique Unloads",
+    "explanation": "Systematic risk stays even in a big portfolio. Unique (unsystematic) risk is unloaded by holding many different shares."
+  },
+  "steps": [
+    "Ask: does it hit the whole market?",
+    "Yes: systematic, measured by beta",
+    "No, only one firm: unsystematic",
+    "Diversify to remove only the second",
+    "Use beta in CAPM for required return"
+  ],
+  "exam_tip": "If a question says a risk is removed by diversification, answer unsystematic. If it says beta, answer systematic.",
+  "doubt": {
+    "question": "Does a portfolio of 30 shares have zero risk?",
+    "answer": "No. Unsystematic risk becomes very small, but systematic risk remains and is the part beta measures."
+  },
+  "mistakes_hook": "don't fall for these",
+  "mistakes": [
+    {
+      "wrong": "Diversification removes all risk of a portfolio",
+      "right": "Diversification removes only unsystematic risk; ==systematic risk== remains."
+    },
+    {
+      "wrong": "Beta measures total risk of a share",
+      "right": "Beta measures only systematic risk. Standard deviation measures total risk."
+    },
+    {
+      "wrong": "A firm-specific strike is systematic risk",
+      "right": "A strike in one firm is unsystematic. Inflation or a rate change is systematic."
+    },
+    {
+      "wrong": "CAPM rewards investors for unsystematic risk",
+      "right": "CAPM rewards only systematic risk, since the other can be diversified away."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given, so past_papers is empty. Four mistakes are included, which is allowed because no past papers are on slide 4.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given, so past_papers is empty. Four mistakes are included, which is allowed because no past papers are on slide 4.",
+    "Checker 1: Formula 1 (Total risk = Systematic + Unsystematic) and its legend: the split adds up only in variance terms, not in standard deviations. Students who add σ figures directly in numericals will get it wrong. Suggested legend addition: 'In numbers, add variances: σ²(total) = β²σ²m (systematic) + σ²e (unsystematic); standard deviations cannot be added.'"
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.14,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 2: Advanced Financial Management\nSystematic vs Unsystematic Risk\n\nIn simple words: Market-wide risk hits every share. Company-only risk can be cut by holding many shares.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept2-261211",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

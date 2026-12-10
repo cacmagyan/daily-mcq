@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-11",
+  "day": 51,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-10T09:43:03+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Sales Accounting - Credit Card Sales",
+      "question": "A shop sold goods for ₹4,50,000 in a month, all paid by customers' credit cards. The card company charges 2% commission on sales value and credits the net amount to the shop's bank account. What amount is debited to Bank A/c?",
+      "options": [
+        "₹4,59,000",
+        "₹4,50,000",
+        "₹9,000",
+        "₹4,41,000"
+      ],
+      "correct": "D",
+      "explanation": "Credit card sales are recorded at full sales value. The commission is an expense for the shop. Bank A/c is debited with sales less commission: 4,50,000 less 9,000.",
+      "working": [
+        {
+          "label": "Credit card sales",
+          "value": "₹4,50,000"
+        },
+        {
+          "label": "Commission at 2%",
+          "value": "₹9,000"
+        },
+        {
+          "label": "Net credited to bank",
+          "value": "₹4,41,000"
+        }
+      ],
+      "why_not": {
+        "B": "Ignores the commission deducted by the card company before crediting the bank.",
+        "A": "Adds the commission to sales instead of deducting it.",
+        "C": "Gives only the commission expense, not the bank receipt."
+      },
+      "exam_tip": "Card sales: Sales at gross, commission as expense, Bank gets the net amount.",
+      "calculation": "sales = 450000\ncommission = sales * 2 / 100\nanswer = sales - commission",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor: the question assumes the whole net amount is credited in the month; the settlement timing is not stated, but the question says the net amount is credited to the bank. This is fine.",
+        "Checker: Option C (9,000) is the commission, a plausible distractor. This is acceptable."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 51\nPaper 2A: Financial Accounting-2\nTopic: Sales Accounting - Credit Card Sales\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261211",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 8",
+      "paper_name": "Cost Accounting",
+      "topic": "Law vs Ethics",
+      "question": "A cost accountant in a company quietly inflates the closing stock value. No statute is breached in the way it is done, but it misleads the lenders. Which statement best describes the act?",
+      "options": [
+        "It may be legal, yet it is unethical and breaches the Code of Ethics",
+        "It is ethical because no law prohibits it",
+        "It is legal, so it cannot be unethical",
+        "It is unethical only if a court first punishes it"
+      ],
+      "correct": "A",
+      "explanation": "An act can be within the letter of law yet unethical. Misleading lenders violates integrity and professional behaviour. The Institute's Code of Ethics can lead to disciplinary action even without a court case.",
+      "working": [],
+      "why_not": {
+        "C": "Confuses legality with ethics; a legal act can still be unethical.",
+        "D": "Thinks ethics needs court enforcement; it rests on values and professional bodies.",
+        "B": "Treats absence of a prohibition as proof of ethical conduct."
+      },
+      "exam_tip": "Legal does not mean ethical. The Code of Ethics bridges both, backed by Institute discipline.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The stem says 'No statute is breached', but deliberately overstating stock to mislead lenders could in practice amount to fraud or misstatement under law. This is a minor realism point only.",
+        "Checker: Option A is longer and more nuanced than the distractors, and the distractors are absolute statements. This makes A easier to pick."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Law vs Ethics",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 51\nPaper 8: Cost Accounting\nTopic: Law vs Ethics\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261211",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 18",
+      "paper_name": "Corporate Financial Reporting",
+      "topic": "Ind AS 103 - Goodwill with NCI",
+      "question": "Under Ind AS 103, P Ltd buys 80% of S Ltd for ₹9,60,00,000 cash. Fair value of S's identifiable net assets is ₹10,00,00,000. Fair value of the 20% non-controlling interest is ₹2,30,00,000, and P chooses to measure NCI at fair value. Goodwill is:",
+      "options": [
+        "₹2,30,00,000",
+        "₹1,90,00,000",
+        "₹1,40,00,000",
+        "₹1,60,00,000"
+      ],
+      "correct": "B",
+      "explanation": "Goodwill = consideration + NCI at chosen measurement - fair value of identifiable net assets. With NCI at fair value: 9.60 + 2.30 - 10.00 = ₹1.90 crore.",
+      "working": [
+        {
+          "label": "Consideration transferred",
+          "value": "₹9,60,00,000"
+        },
+        {
+          "label": "NCI at fair value",
+          "value": "₹2,30,00,000"
+        },
+        {
+          "label": "Total",
+          "value": "₹11,90,00,000"
+        },
+        {
+          "label": "Less: identifiable net assets",
+          "value": "₹10,00,00,000"
+        },
+        {
+          "label": "Goodwill",
+          "value": "₹1,90,00,000"
+        }
+      ],
+      "why_not": {
+        "D": "Used NCI at proportionate share (20% x 10 crore = 2 crore), ignoring the fair value choice.",
+        "A": "Took NCI fair value alone as goodwill; forgot to deduct net assets and add consideration.",
+        "C": "Subtracted NCI from consideration instead of adding it (9.60 + 0.60 style mix-up)."
+      },
+      "exam_tip": "Full goodwill method: NCI at fair value. Proportionate method: NCI = share x net assets. Ind AS 103 allows both.",
+      "calculation": "consideration = 96000000\nnci = 23000000\nnetassets = 100000000\nanswer = consideration + nci - netassets",
+      "applicability": "Ind AS 103 Business Combinations; Ind AS 110",
+      "confidence": "high",
+      "reviewer_note": "Option D is arbitrary distractor (9.60 - 8.20 = 1.40).",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Option D is arbitrary distractor (9.60 - 8.20 = 1.40)."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 51\nPaper 18: Corporate Financial Reporting\nTopic: Ind AS 103 - Goodwill with NCI\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Ind AS 103 Business Combinations; Ind AS 110.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261211",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

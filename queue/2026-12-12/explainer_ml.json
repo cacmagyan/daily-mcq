@@ -1,0 +1,161 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-12",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 2",
+ "paper_name": "Business Laws",
+ "topic": "Void Agreement vs Illegal Agreement",
+ "concept_topic": "Void Agreement vs Illegal Agreement",
+ "approved": true,
+ "script": {
+  "title": "Void vs Illegal Agreement",
+  "caption_hook": "Void or illegal? One question tells you which.",
+  "hook_label": "CAN COURT MAKE HIM?",
+  "lines": [
+   {
+    "who": "girl",
+    "say": "Ma'am, അവൻ നമ്മുടെ ₹1,000 bet തോറ്റു, പക്ഷേ പൈസ തരുന്നില്ല. Court അവനെക്കൊണ്ട് കൊടുപ്പിക്കുമോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇല്ല. Bet ഒരു void agreement ആണ്. Void എന്നുവച്ചാൽ court അത് enforce ചെയ്യില്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Bet of ₹1,000",
+     "sub": "Void: court won't enforce"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ bet വച്ചതിന് അവന് punishment കിട്ടുമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ചോദിക്കേണ്ടത് ഇതാണ്: law ഇത് ban ചെയ്തിട്ടുണ്ടോ? Bet ban അല്ല, അതുകൊണ്ട് അത് void മാത്രം. Punishment ഇല്ല.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Void agreement",
+     "lines": [
+      "Court won't enforce it",
+      "No punishment for it"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ആ ₹1,000 ഒരു ഫോൺ മോഷ്ടിക്കാൻ ആയിരുന്നെങ്കിലോ?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ അത് illegal ആണ്: law ban ചെയ്തതുകൊണ്ട് ആളുകളെ punish ചെയ്യാം. അതും void ആണ്. നമ്മുടെ bet void മാത്രമാണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Bet",
+      "lines": [
+       "Not banned",
+       "Court ignores"
+      ],
+      "icon": "scale",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Theft deal",
+      "lines": [
+       "Banned by law",
+       "Punishable"
+      ],
+      "icon": "cross",
+      "color": "red"
+     },
+     "right_on": "illegal"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അവന്റെ brother ആണ് bet-ന് ആ ₹1,000 കടം കൊടുത്തത്. Brother-ന് അത് തിരിച്ചു കിട്ടുമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "കിട്ടും. Bet void ആണ്, പക്ഷേ loan വേറൊരു deal ആണ്, അതുകൊണ്ട് അത് valid ആണ്.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "list",
+     "title": "Loan for the bet",
+     "lines": [
+      "Bet is void",
+      "Loan stays valid"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ മോഷണത്തിന് വേണ്ടിയുള്ള loan ആണെങ്കിലോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Lender അറിഞ്ഞിരുന്നെങ്കിൽ ആ crime loan-നെയും ബാധിക്കും. അവന് അത് തിരിച്ചു കിട്ടില്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Loan for theft",
+     "lines": [
+      "Lender knew",
+      "Cannot recover it"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "Court enforce ചെയ്യാത്ത agreement-ന് ഒരു simple test: law ban ചെയ്തിട്ടുണ്ടോ? ഉണ്ടെങ്കിൽ illegal. ഇല്ലെങ്കിൽ void മാത്രം.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: illegal",
+      "No: just void"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "മനസ്സിലായി! Illegal deal എല്ലാം void ആണ്, പക്ഷേ തിരിച്ച് അങ്ങനെയില്ല.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 73.36,
+ "thumb_ms": 1300,
+ "voice": "girl: Leda, teacher: Sulafat, boy: Puck (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Void vs Illegal Agreement\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Business Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261212"
+}

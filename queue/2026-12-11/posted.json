@@ -26,5 +26,22 @@
     "permalink": "https://www.instagram.com/reel/DgzralJz9oJ/",
     "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/1458c1bfa336db3a9b03b637f4d7de855c2df4b4/queue/2026-12-11/pyq.mp4",
     "posted_at": "2026-12-11T17:30:54+05:30"
+  },
+  "explainer": {
+    "media_id": "17876723355641750",
+    "permalink": "https://www.instagram.com/reel/Dgz5VyzvabR/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/b5faba4393ddd392a118a0f08f721fce8ff45129/queue/2026-12-11/explainer.mp4",
+    "posted_at": "2026-12-11T19:32:33+05:30"
+  },
+  "explainer:story": {
+    "media_id": "17981817471171345",
+    "posted_at": "2026-12-11T19:33:30+05:30"
+  },
+  "pyq_ml": {
+    "media_id": "18114241202261640",
+    "permalink": "https://www.instagram.com/reel/Dgz5l0Sx2EZ/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/b5faba4393ddd392a118a0f08f721fce8ff45129/queue/2026-12-11/pyq_ml.mp4",
+    "posted_at": "2026-12-11T19:34:39+05:30",
+    "account": "@decodecacma"
   }
 }

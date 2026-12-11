@@ -3,5 +3,22 @@
     "media_id": "18474088576191577",
     "image_host": "github_raw",
     "posted_at": "2026-12-11T07:29:47+05:30"
+  },
+  "explainer2": {
+    "media_id": "18040625924904826",
+    "permalink": "https://www.instagram.com/reel/Dgy0i19t1Uq/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/39a9ee58096b18f0da4a1115172cce1323a67a39/queue/2026-12-11/explainer2.mp4",
+    "posted_at": "2026-12-11T09:31:21+05:30"
+  },
+  "explainer2:story": {
+    "media_id": "18000215694051699",
+    "posted_at": "2026-12-11T09:31:58+05:30"
+  },
+  "explainer2_ml": {
+    "media_id": "18139859362737554",
+    "permalink": "https://www.instagram.com/reel/Dgy0usxoJ5H/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/39a9ee58096b18f0da4a1115172cce1323a67a39/queue/2026-12-11/explainer2_ml.mp4",
+    "posted_at": "2026-12-11T09:32:59+05:30",
+    "account": "@decodecacma"
   }
 }

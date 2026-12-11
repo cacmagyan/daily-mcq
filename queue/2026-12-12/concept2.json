@@ -1,0 +1,153 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Sale vs Hire Purchase",
+  "title": "Sale vs",
+  "title_highlight": "Hire Purchase",
+  "hook": "buy now or buy later?",
+  "simple_words": "In a sale, ownership passes to you at once. In hire purchase, you only hire first and become owner after the last instalment.",
+  "definitions": [
+    {
+      "term": "Sale",
+      "meaning": "A contract where the seller transfers ==property in goods== to the buyer for a price. The buyer becomes owner as per the contract.",
+      "note": "Buyer is owner, not a bailee"
+    },
+    {
+      "term": "Hire Purchase",
+      "meaning": "Goods are delivered on hire with an option to buy. The hirer pays instalments and gets ownership only on ==paying the last instalment==.",
+      "note": "A bailment plus an option to buy"
+    }
+  ],
+  "key_points": [
+    "In sale, property passes when the parties intend it to, often at the contract itself.",
+    "In hire purchase, the hirer is a ==bailee== until the option to buy is exercised.",
+    "!!Hirer can return the goods and stop paying!!; a buyer cannot cancel a completed sale.",
+    "On default, the owner in hire purchase can take back the goods; a seller mainly sues for the price."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "spot the difference fast",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Sale",
+      "Hire Purchase"
+    ],
+    "rows": [
+      [
+        "Ownership passes",
+        "On sale as intended",
+        "After last instalment"
+      ],
+      [
+        "Position of taker",
+        "Owner (buyer)",
+        "Bailee (hirer)"
+      ],
+      [
+        "Can taker return goods?",
+        "No, once sale is complete",
+        "Yes, may end the hiring"
+      ],
+      [
+        "Risk of loss",
+        "Usually with owner of property",
+        "With owner until option exercised"
+      ],
+      [
+        "Seller's remedy on default",
+        "Sue for price or damages",
+        "Repossess goods, keep instalments as agreed"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Hire first, own later!",
+    "text": "The test is when ownership passes: at sale, it passes by intention; in hire purchase, only on the last instalment."
+  },
+  "trick_hook": "remember with a bike story",
+  "memory_trick": {
+    "mnemonic": "Sale = Own; HP = Hire, Pay, Own",
+    "explanation": "Sale: you own it straight away. Hire Purchase: Hire first, Pay all instalments, then Own."
+  },
+  "steps": [
+    "Is there an option to buy?",
+    "Is price paid in instalments?",
+    "When does ownership pass?",
+    "Can the taker return the goods?",
+    "Name the remedy on default"
+  ],
+  "exam_tip": "In MCQs, ask one question: does ownership pass at the contract or only after the last instalment? That decides the answer.",
+  "doubt": {
+    "question": "Instalment sale also has instalments. Is it hire purchase?",
+    "answer": "No. In an instalment sale, ownership passes at delivery and the buyer is bound to buy. In hire purchase, the hirer has only an option to buy."
+  },
+  "mistakes_hook": "don't mix hirer with buyer",
+  "mistakes": [
+    {
+      "wrong": "Hirer becomes owner on delivery of goods",
+      "right": "Hirer is a bailee and becomes owner only after paying the last instalment and exercising the option."
+    },
+    {
+      "wrong": "Hire purchase is just a sale on instalments",
+      "right": "Instalment sale passes ownership at delivery; hire purchase gives only an option to buy, so the two differ."
+    },
+    {
+      "wrong": "Hirer must keep paying all instalments, no way out",
+      "right": "Hirer can usually return the goods and end the hiring, as the agreement allows; a buyer has no such right."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Sale of Goods Act 1930; Indian Contract Act 1872 (bailment)",
+  "confidence": "medium",
+  "reviewer_note": "Hire Purchase Act 1972 is not in force; remedies depend on the agreement terms. Check the risk-of-loss row against the syllabus wording.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Hire Purchase Act 1972 is not in force; remedies depend on the agreement terms. Check the risk-of-loss row against the syllabus wording.",
+    "Checker 1: Doubt answer: 'In an instalment sale, ownership passes at delivery' is loosely worded. An instalment sale is an ordinary sale, so ownership passes at the time of the contract, or as the parties intend, just as in any sale. It does not pass at delivery as such. Better: 'In an instalment sale, ownership passes to the buyer at once, at the time of the contract (as in any sale), even though the price is paid later in instalments; the buyer is bound to pay. In hire purchase, the hirer has only an option to buy.'",
+    "Checker 1: Mistake 2 'right' version: same imprecision. 'Instalment sale passes ownership at delivery' should read 'Instalment sale passes ownership at once, at the time of the contract; hire purchase gives only an option to buy and passes ownership after the last instalment.'",
+    "Checker 1: Table row 5 header 'Seller's remedy on default': in hire purchase the party is the owner (hire vendor), not a seller. Better: 'Remedy of seller/owner on default'. This is wording only.",
+    "Checker 2: Doubt answer and Mistake 2: 'In an instalment sale, ownership passes at delivery' is stated as a fixed rule. Under the Sale of Goods Act, s.19, property passes when the parties intend it to. Say 'ownership passes on delivery or as agreed, and the buyer is bound to buy'. This is wording polish only.",
+    "Checker 2: Key point 3 and Mistake 3: 'return the goods and stop paying' should add that the hirer stays liable for instalments already due and for any breach before termination. This is wording polish only."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.28,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 1B: Applied Business and Industrial Laws\nSale vs Hire Purchase\n\nIn simple words: In a sale, ownership passes to you at once. In hire purchase, you only hire first and become owner after the last instalment.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Sale of Goods Act 1930; Indian Contract Act 1872 (bailment).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept2-261212",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

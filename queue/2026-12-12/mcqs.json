@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-12",
+  "day": 52,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-11T12:09:59+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 3",
+      "paper_name": "Quantitative Aptitude: Business Mathematics",
+      "topic": "Ratio: Mixture and Weighted Average",
+      "question": "A trader mixes rice costing ₹40 per kg with rice costing ₹60 per kg in the ratio 3 : 2 by weight. He sells the mixture at ₹60 per kg. What is his profit percentage on cost?",
+      "options": [
+        "30%",
+        "12%",
+        "20%",
+        "25%"
+      ],
+      "correct": "D",
+      "explanation": "Cost per kg of mixture is the weighted average: (3×40 + 2×60)/5 = ₹48. Profit = 60 − 48 = ₹12 per kg. Profit % on cost = 12/48 × 100 = 25%.",
+      "working": [
+        {
+          "label": "Cost of 3 kg at ₹40",
+          "value": "120"
+        },
+        {
+          "label": "Cost of 2 kg at ₹60",
+          "value": "120"
+        },
+        {
+          "label": "Cost per kg of mixture (₹)",
+          "value": "48"
+        },
+        {
+          "label": "Profit per kg (₹)",
+          "value": "12"
+        },
+        {
+          "label": "Profit % on cost",
+          "value": "25"
+        }
+      ],
+      "why_not": {
+        "C": "Used simple average ₹50 as cost, ignoring the 3 : 2 weights.",
+        "A": "Took profit on the cheaper rice cost ₹40 (12/40) instead of mixture cost.",
+        "B": "Treated the rupee profit of ₹12 as a percentage."
+      },
+      "exam_tip": "Mixture cost is a weighted average, never the simple average, unless the quantities are equal.",
+      "calculation": "cost = (3*40 + 2*60)/(3+2)\nprofit = 60 - cost\nanswer = profit/cost*100",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 52\nPaper 3: Quantitative Aptitude: Business Mathematics\nTopic: Ratio: Mixture and Weighted Average\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261212",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6A",
+      "paper_name": "Financial Management",
+      "topic": "Ratio Analysis: Debtors Collection Period",
+      "question": "Credit sales for FY 2025-26 were ₹36,00,000. Trade debtors were ₹3,00,000 on 1 April 2025 and ₹5,00,000 on 31 March 2026. Taking 360 days in a year and average debtors, the average collection period is:",
+      "options": [
+        "80 days",
+        "40 days",
+        "30 days",
+        "50 days"
+      ],
+      "correct": "B",
+      "explanation": "Average debtors = (3,00,000 + 5,00,000)/2 = ₹4,00,000. Debtors turnover = 36,00,000/4,00,000 = 9 times. Collection period = 360/9 = 40 days.",
+      "working": [
+        {
+          "label": "Average debtors (₹)",
+          "value": "4,00,000"
+        },
+        {
+          "label": "Credit sales (₹)",
+          "value": "36,00,000"
+        },
+        {
+          "label": "Debtors turnover (times)",
+          "value": "9"
+        },
+        {
+          "label": "Days in year",
+          "value": "360"
+        },
+        {
+          "label": "Collection period (days)",
+          "value": "40"
+        }
+      ],
+      "why_not": {
+        "D": "Used closing debtors only instead of average debtors.",
+        "C": "Used opening debtors only instead of average debtors.",
+        "A": "Added opening and closing debtors without dividing by two."
+      },
+      "exam_tip": "Collection period = average debtors / credit sales × days. Use average balances unless told otherwise.",
+      "calculation": "avg = (300000 + 500000) / 2\nturnover = 3600000 / avg\nanswer = 360 / turnover",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 52\nPaper 6A: Financial Management\nTopic: Ratio Analysis: Debtors Collection Period\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261212",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 2",
+      "paper_name": "Advanced Financial Management",
+      "topic": "Portfolio Mgmt - Systematic vs Unsystematic",
+      "question": "An investor holds shares of only one pharma company and adds shares of 25 companies from unrelated industries in equal amounts. Which risk is reduced most by this step, and is it rewarded by extra return under CAPM?",
+      "options": [
+        "Unsystematic risk is reduced; it earns no extra return",
+        "Systematic risk is reduced; it earns no extra return",
+        "Systematic risk is reduced; it earns extra return",
+        "Unsystematic risk is reduced; it earns extra return"
+      ],
+      "correct": "A",
+      "explanation": "Spreading across unrelated companies cancels firm-specific (unsystematic) risk. Market-wide (systematic) risk stays. CAPM pays only for systematic risk, measured by beta, so unsystematic risk earns no premium.",
+      "working": [],
+      "why_not": {
+        "D": "Thinks the investor is paid for taking diversifiable risk; CAPM rewards only beta risk.",
+        "C": "Confuses the two risks; diversification cannot remove market-wide risk.",
+        "B": "Thinks diversification removes systematic risk; it only removes firm-specific risk."
+      },
+      "exam_tip": "Diversify away the unsystematic; the market pays only for beta.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Wording 'reduced most' is slightly loose, since systematic risk is not reduced at all, but this does not affect the key.",
+        "Checker: The question is very basic for CA Final level."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Systematic vs Unsystematic Risk",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 52\nPaper 2: Advanced Financial Management\nTopic: Portfolio Mgmt - Systematic vs Unsystematic\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261212",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

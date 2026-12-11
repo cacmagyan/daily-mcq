@@ -1,0 +1,152 @@
+{
+  "kind": "concept",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Void Agreement vs Illegal Agreement",
+  "title": "Void vs Illegal",
+  "title_highlight": "Agreement",
+  "hook": "both fail, but not equally!",
+  "simple_words": "Void means the law will not enforce it. Illegal means the law forbids it, so the damage spreads wider.",
+  "definitions": [
+    {
+      "term": "Void agreement",
+      "meaning": "An agreement not enforceable by law (Section 2(g)). It has no legal effect, but it is not necessarily forbidden.",
+      "note": "Example: agreement in restraint of trade"
+    },
+    {
+      "term": "Illegal agreement",
+      "meaning": "An agreement whose object or consideration is forbidden by law, or defeats law, or is immoral or against public policy (Section 23).",
+      "note": "Every illegal agreement is void"
+    }
+  ],
+  "key_points": [
+    "Every ==illegal agreement== is void, but every void agreement is !!not illegal!!",
+    "Void: the law only refuses to enforce it",
+    "Illegal: the law forbids it, so wrongdoing is involved",
+    "The real difference shows in ==collateral transactions== and in penalties"
+  ],
+  "formula_heading": "The 4-Point Comparison",
+  "formula_hook": "learn the table, win the MCQ",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Basis",
+      "Void",
+      "Illegal"
+    ],
+    "rows": [
+      [
+        "Meaning",
+        "Not enforceable by law",
+        "Forbidden by law"
+      ],
+      [
+        "Scope",
+        "Void need not be illegal",
+        "Always void as well"
+      ],
+      [
+        "Collateral deals",
+        "Generally remain valid",
+        "Also tainted, not enforceable"
+      ],
+      [
+        "Punishment",
+        "None merely for making it",
+        "Parties may face penal action"
+      ],
+      [
+        "Example",
+        "Wagering agreement",
+        "Agreement to commit a crime"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Illegal is void plus guilt!",
+    "text": "Void only means no enforcement; illegal adds a legal prohibition that taints even related transactions."
+  },
+  "trick_hook": "think of a locked door",
+  "memory_trick": {
+    "mnemonic": "Void = Empty, Illegal = Evil",
+    "explanation": "Void is an empty shell with no legal force. Illegal is evil: also empty, but it infects collateral deals and invites penalty."
+  },
+  "steps": [
+    "Ask: is it enforceable?",
+    "If no, it is void",
+    "Ask: does law forbid its object?",
+    "If yes, it is also illegal",
+    "Check collateral deals and penalty"
+  ],
+  "exam_tip": "In MCQs, the option saying all void agreements are illegal is wrong. The reverse statement is correct.",
+  "doubt": {
+    "question": "Is a wagering agreement illegal or void?",
+    "answer": "Under the Contract Act it is void, not illegal. Collateral transactions to it remain enforceable, subject to any state law that treats it differently."
+  },
+  "mistakes_hook": "don't mix the two up",
+  "mistakes": [
+    {
+      "wrong": "All void agreements are illegal",
+      "right": "Only some are. Void agreements like wagers or restraint of trade are not forbidden crimes."
+    },
+    {
+      "wrong": "Collateral deals fail in both cases",
+      "right": "Collateral deals to a void agreement are generally valid. Those to an illegal agreement are tainted."
+    },
+    {
+      "wrong": "Illegal agreements can be enforced if parties agree",
+      "right": "An illegal agreement is void; the parties cannot make it enforceable."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Contract Act, 1872 (ss. 2(g), 23, 24)",
+  "confidence": "medium",
+  "reviewer_note": "No past-paper list was given. Please check the collateral-transaction row and the wagering example against the ICAI study material.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given. Please check the collateral-transaction row and the wagering example against the ICAI study material.",
+    "Checker 1: Definition 2 (Illegal agreement): the list of Section 23 grounds is incomplete. It leaves out 'fraudulent' and 'involves or implies injury to the person or property of another'. Suggested wording: 'An agreement whose object or consideration is forbidden by law, would defeat the provisions of any law, is fraudulent, involves or implies injury to the person or property of another, or is immoral or opposed to public policy (Section 23).'",
+    "Checker 1: Key point 1: 'every void agreement is not illegal' can be read as 'no void agreement is illegal'. Better wording: 'Every illegal agreement is void, but not every void agreement is illegal.'",
+    "Checker 1: Mistake 1 right: 'Only some are' is vague. Suggested wording: 'Only those whose object or consideration is unlawful under Section 23 are illegal. Void agreements such as wagers (Section 30) or restraint of trade (Section 27) are not illegal.'",
+    "Checker 1: Doubt answer: to match ICAI material, it could name the states. For example: 'In Maharashtra and Gujarat, wagering agreements are illegal, so collateral transactions to them are also void.'"
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.08,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.22,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 2: Business Laws\nVoid Agreement vs Illegal Agreement\n\nIn simple words: Void means the law will not enforce it. Illegal means the law forbids it, so the damage spreads wider.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Contract Act, 1872 (ss. 2(g), 23, 24).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept-261212",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -6,5 +6,233 @@
  "subject": "qt",
  "asked_in": "September 2024",
  "approved": true,
- "error": "the Malayalam script didn't keep the numbers: line 8: no Malayalam in the voice line"
+ "caption_ml": "Mean proportional? അപ്പോൾ 19.5xy അല്ലേ? അതാണ് trap. 🪤\n\n12x² നും 27y² നും ഇടയിലുള്ള mean proportional ഏതാണ്?\n\n(a) 18xy\n(b) 81xy\n(c) 8xy\n(d) 19.5xy\n\nAsked in CA Foundation September 2024 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് ഇത് save ചെയ്തുവെക്കൂ 🔖\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളും trap-ിൽ വീണോ? നിങ്ങളുടെ answer comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "purple",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION SEPTEMBER 2024 · QT"
+  },
+  "header": "CA Foundation September 2024 · Paper 3 · QT",
+  "question": "The **mean proportional** between 12x² and 27y² is",
+  "options": [
+   "18xy",
+   "81xy",
+   "8xy",
+   "19.5xy"
+  ],
+  "answer": 0,
+  "scene": {
+   "type": "bars",
+   "max": 30,
+   "bars": [
+    {
+     "label": "12x²",
+     "segments": [
+      {
+       "v": 12.0,
+       "label": "12x²"
+      }
+     ]
+    },
+    {
+     "label": "Mean",
+     "segments": [
+      {
+       "v": 18.0,
+       "label": "18xy"
+      }
+     ]
+    },
+    {
+     "label": "27y²",
+     "segments": [
+      {
+       "v": 27.0,
+       "label": "27y²"
+      }
+     ]
+    }
+   ],
+   "note": "Not the average"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation September 2024 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "September 2024",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "12x² നും 27y² നും ഇടയിലുള്ള mean proportional കണ്ടുപിടിക്കുക.",
+    "card": {
+     "kind": "hook",
+     "small": "Ratio and proportion",
+     "big": "Mean proportional?"
+    },
+    "scene": {
+     "type": "board",
+     "lines": [
+      "Mean proportional",
+      "12x² and 27y²"
+     ]
+    }
+   },
+   {
+    "say": "Mean എന്നാൽ average. 12 plus 27 equals 39, half 19.5. അപ്പോൾ answer 19.5xy. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോൾ...",
+     "big": "(12 + 27) ÷ 2 = 19.5"
+    }
+   },
+   {
+    "say": "Wrong! 19.5xy ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION SEPTEMBER 2024 · QT",
+     "big": "19.5xy ×",
+     "sub": "ഇതാണ് trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer 18xy ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "ശരിയായ answer",
+     "big": "18xy"
+    }
+   },
+   {
+    "say": "Step one. a : m = m : b ആണെങ്കിൽ, m ആണ് mean proportional.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Mean proportional എന്നാൽ എന്ത്",
+     "rows": [
+      "a : m = m : b"
+     ]
+    },
+    "scene": {
+     "type": "board",
+     "lines": [
+      "a : m = m : b",
+      "m² = a × b"
+     ]
+    }
+   },
+   {
+    "say": "അപ്പോൾ m squared equals a times b.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Mean proportional എന്നാൽ എന്ത്",
+     "rows": [
+      "a : m = m : b",
+      "m² = a × b"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. 12x² times 27y² എന്നാൽ 324x²y².",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · രണ്ട് terms multiply ചെയ്യുക",
+     "rows": [
+      "12x² × 27y²",
+      "= 324x²y²"
+     ]
+    },
+    "scene": {
+     "type": "board",
+     "lines": [
+      "m² = 12x² × 27y²",
+      "m² = 324x²y²"
+     ]
+    }
+   },
+   {
+    "say": "Step three. 324-ന്റെ root 18. x²y²-ന്റെ root xy.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Square root എടുക്കുക",
+     "rows": [
+      "m = √(324x²y²)"
+     ]
+    },
+    "scene": {
+     "type": "board",
+     "lines": [
+      "m = √(324x²y²)",
+      "m = 18xy"
+     ]
+    }
+   },
+   {
+    "say": "അപ്പോൾ m എന്നാൽ 18xy.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Square root എടുക്കുക",
+     "rows": [
+      "m = √(324x²y²)",
+      "m = **18xy**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step four. 12x² divided by 18xy equals 2x by 3y. 18xy divided by 27y² ഉം 2x by 3y തന്നെ. Equal!",
+    "card": {
+     "kind": "step",
+     "title": "Step 4 · Quick check",
+     "rows": [
+      "12x²/18xy = 2x/3y",
+      "18xy/27y² = 2x/3y"
+     ]
+    }
+   },
+   {
+    "say": "Shortcut ഇതാണ്. Mean proportional എന്നാൽ product-ന്റെ square root. ഒരിക്കലും average അല്ല.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "Mean proportional = √(a × b)",
+      "√(12 × 27) = √324 = 18"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. 8a² നും 18b² നും ഇടയിലുള്ള mean proportional കണ്ടുപിടിക്കൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "8 × 18 = 144",
+      "√144 = 12, so 12ab"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. എല്ലാ ദിവസവും ഒരു പുതിയ trap-നായി follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "8 × 18 = 144",
+      "√144 = 12, so 12ab"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 14,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 72.4,
+ "thumb_ms": 19649,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "Mean proportional? അപ്പോൾ 19.5xy അല്ലേ? അതാണ് trap. 🪤\n\n12x² നും 27y² നും ഇടയിലുള്ള mean proportional ഏതാണ്?\n\n(a) 18xy\n(b) 81xy\n(c) 8xy\n(d) 19.5xy\n\nAsked in CA Foundation September 2024 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് ഇത് save ചെയ്തുവെക്കൂ 🔖\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളും trap-ിൽ വീണോ? നിങ്ങളുടെ answer comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261213"
 }

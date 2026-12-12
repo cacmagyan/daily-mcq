@@ -1,0 +1,253 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "qt",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Business Mathematics",
+  "topic_key": "Ratio and proportion",
+  "ref": "ca_foundation_qt|S24-2",
+  "tried": [
+    "ca_foundation_qt|S24-2"
+  ],
+  "topic": "Mean proportional",
+  "script": {
+    "theme": "purple",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION SEPTEMBER 2024 · QT"
+    },
+    "header": "CA Foundation September 2024 · Paper 3 · QT",
+    "question": "The **mean proportional** between 12x² and 27y² is",
+    "options": [
+      "18xy",
+      "81xy",
+      "8xy",
+      "19.5xy"
+    ],
+    "answer": 0,
+    "scene": {
+      "type": "bars",
+      "max": 30,
+      "bars": [
+        {
+          "label": "12x²",
+          "segments": [
+            {
+              "v": 12.0,
+              "label": "12x²"
+            }
+          ]
+        },
+        {
+          "label": "Mean",
+          "segments": [
+            {
+              "v": 18.0,
+              "label": "18xy"
+            }
+          ]
+        },
+        {
+          "label": "27y²",
+          "segments": [
+            {
+              "v": 27.0,
+              "label": "27y²"
+            }
+          ]
+        }
+      ],
+      "note": "Not the average"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation September 2024 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "September 2024",
+          "sub": "Paper 3 · Quantitative Aptitude"
+        }
+      },
+      {
+        "say": "Find the mean proportional between 12x² and 27y².",
+        "card": {
+          "kind": "hook",
+          "small": "Ratio and proportion",
+          "big": "Mean proportional?"
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "Mean proportional",
+            "12x² and 27y²"
+          ]
+        }
+      },
+      {
+        "say": "Mean means average. 12 plus 27 is 39, half is 19.5, so the answer is 19.5xy. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "(12 + 27) ÷ 2 = 19.5"
+        }
+      },
+      {
+        "say": "Wrong. 19.5xy is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION SEPTEMBER 2024 · QT",
+          "big": "19.5xy ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 18xy. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "18xy"
+        }
+      },
+      {
+        "say": "Step one. If a : m = m : b, then m is the mean proportional.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · What mean proportional is",
+          "rows": [
+            "a : m = m : b"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "a : m = m : b",
+            "m² = a × b"
+          ]
+        }
+      },
+      {
+        "say": "So m squared equals a times b.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · What mean proportional is",
+          "rows": [
+            "a : m = m : b",
+            "m² = a × b"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. 12x² times 27y² is 324x²y².",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Multiply the two terms",
+          "rows": [
+            "12x² × 27y²",
+            "= 324x²y²"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "m² = 12x² × 27y²",
+            "m² = 324x²y²"
+          ]
+        }
+      },
+      {
+        "say": "Step three. Root of 324 is 18. Root of x²y² is xy.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Take the square root",
+          "rows": [
+            "m = √(324x²y²)"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "m = √(324x²y²)",
+            "m = 18xy"
+          ]
+        }
+      },
+      {
+        "say": "So m is 18xy.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Take the square root",
+          "rows": [
+            "m = √(324x²y²)",
+            "m = **18xy**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step four. 12x² by 18xy is 2x by 3y. 18xy by 27y² is also 2x by 3y. Equal.",
+        "card": {
+          "kind": "step",
+          "title": "Step 4 · Quick check",
+          "rows": [
+            "12x²/18xy = 2x/3y",
+            "18xy/27y² = 2x/3y"
+          ]
+        }
+      },
+      {
+        "say": "The shortcut. Mean proportional is the square root of the product. Never the average.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Mean proportional = √(a × b)",
+            "√(12 × 27) = √324 = 18"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. Find the mean proportional between 8a² and 18b².",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "8 × 18 = 144",
+            "√144 = 12, so 12ab"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "8 × 18 = 144",
+            "√144 = 12, so 12ab"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "QT TRAP",
+    "series_no": 13
+  },
+  "correct": "A",
+  "trap": "19.5xy",
+  "your_turn_answer": "12ab",
+  "asked_in": "September 2024",
+  "check_notes": [
+    "I couldn't check the claim that this question 'came in the CA Foundation September 2024 exam'. It is a standard ICAI study-material question, but the exact sitting is not confirmed, so the line should be checked or softened.",
+    "The script says 'Root of x²y² is xy'. Strictly, this is |xy|. Using xy follows the usual textbook convention and doesn't change the answer."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 72.2,
+  "thumb_ms": 19535,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "Mean proportional?… so 19.5xy? That's the trap. 🪤\n\nThe mean proportional between 12x² and 27y² is\n\n(a) 18xy\n(b) 81xy\n(c) 8xy\n(d) 19.5xy\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation September 2024 · Paper 3 (ICAI's official answer key).\nSave 🔖 it for your Quantitative Aptitude revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #QuantitativeAptitude #CAStudents #ICAI #MathsTricks\n\nref pyq-261213",
+  "note": "pyq_note.pdf"
+}

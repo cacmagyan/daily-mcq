@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 21,
+  "paper_code": "Paper 4",
+  "paper_name": "Business Economics",
+  "topic": "Market Forms: Perfect Competition vs Monopoly",
+  "tip": "Firm is in equilibrium where MC = MR and MC cuts MR from below; in perfect competition P = MR = AR.",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

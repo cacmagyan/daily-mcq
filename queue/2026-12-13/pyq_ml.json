@@ -1,0 +1,10 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-13",
+ "ref": "ca_foundation_qt|S24-2",
+ "topic": "Mean proportional",
+ "subject": "qt",
+ "asked_in": "September 2024",
+ "approved": true,
+ "error": "the Malayalam script didn't keep the numbers: line 8: no Malayalam in the voice line"
+}

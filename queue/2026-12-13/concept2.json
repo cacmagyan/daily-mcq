@@ -1,0 +1,159 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Cheque vs Bill of Exchange",
+  "title": "Cheque vs",
+  "title_highlight": "Bill of Exchange",
+  "hook": "a cheque is a special bill!",
+  "simple_words": "Every cheque is a bill, but every bill is not a cheque. A cheque is a bill on a bank, payable on demand.",
+  "definitions": [
+    {
+      "term": "Bill of Exchange (S.5)",
+      "meaning": "A written, signed, unconditional order by the maker directing a certain person to pay a certain sum to a certain person or to the bearer.",
+      "note": "Drawee can be anyone"
+    },
+    {
+      "term": "Cheque (S.6)",
+      "meaning": "A bill drawn on a specified banker, payable on demand only. It includes the electronic image of a truncated cheque and a cheque in electronic form.",
+      "note": "Banker + on demand"
+    }
+  ],
+  "key_points": [
+    "A cheque is a ==bill of exchange== with two extra conditions: drawn on a banker, payable on demand.",
+    "The drawee of a bill can be any person; the drawee of a cheque is !!always a banker!!.",
+    "A bill may be payable on demand or after a time; a cheque is payable on demand only.",
+    "A time bill needs acceptance by the drawee; a cheque never does."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn it row by row",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Cheque",
+      "Bill of Exchange"
+    ],
+    "rows": [
+      [
+        "Drawee",
+        "Only a banker",
+        "Any person"
+      ],
+      [
+        "Payable",
+        "On demand only",
+        "On demand or after a time"
+      ],
+      [
+        "Acceptance",
+        "Never needed",
+        "Time bill needs it"
+      ],
+      [
+        "Days of grace",
+        "None",
+        "3 days on a time bill"
+      ],
+      [
+        "Crossing",
+        "Can be crossed",
+        "Cannot be crossed"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Cheque = bill + banker + demand!",
+    "text": "Remove either the banker or the on-demand condition and the instrument is only a bill of exchange."
+  },
+  "trick_hook": "B for Bank, D for Demand",
+  "memory_trick": {
+    "mnemonic": "Cheque = Bank + Demand",
+    "explanation": "A cheque needs both: a Bank as drawee and payment on Demand. If either is missing, it is just a bill."
+  },
+  "steps": [
+    "Check the drawee: is it a banker?",
+    "Check payment: on demand only?",
+    "Both yes? Cheque",
+    "Drawee not a banker, or payable after a period? Bill"
+  ],
+  "exam_tip": "In MCQs, a drawee who is not a banker, or an order payable a period after date or sight (e.g. 60 days after date), means a bill, not a cheque.",
+  "doubt": {
+    "question": "Is a post-dated cheque a bill of exchange?",
+    "answer": "No. It is still a cheque. It carries a future date and becomes payable on demand on that date."
+  },
+  "mistakes_hook": "don't mix the two up",
+  "mistakes": [
+    {
+      "wrong": "A cheque can be drawn on any person",
+      "right": "A cheque is drawn only on a specified banker."
+    },
+    {
+      "wrong": "A cheque needs acceptance like a bill",
+      "right": "A cheque needs no acceptance; only a time bill is accepted by the drawee."
+    },
+    {
+      "wrong": "A post-dated cheque is a bill because of the future date",
+      "right": "It is still a cheque, payable on demand on the date it bears."
+    },
+    {
+      "wrong": "A bill must always be payable after a time",
+      "right": "A bill may be payable on demand or after a time."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Negotiable Instruments Act, 1881 (Ss. 5 and 6)",
+  "confidence": "high",
+  "reviewer_note": "Please confirm the 3 days of grace applies only to time bills and that crossing applies only to cheques, as stated in the table.",
+  "law_sensitive": false,
+  "attempts": 3,
+  "needs_check": true,
+  "serious": true,
+  "check_notes": [
+    "Not confirmed after 3 attempts",
+    "Checker 1: Doubt answer: wrong. It says a post-dated cheque is still a cheque. Per the Supreme Court in Anil Kumar Sawhney v. Gulshan Rai (1993), a post-dated cheque is only a bill of exchange when drawn and becomes a cheque on the date it bears, when it becomes payable on demand. Correct answer: 'Until its date, it is a bill of exchange; it becomes a cheque on the date written on it.'",
+    "Checker 1: Mistake 3: the 'wrong' statement ('A post-dated cheque is a bill because of the future date') is actually correct law until that date. The 'right' line ('It is still a cheque') is wrong. Correct version: 'A post-dated cheque is a bill of exchange until its date and becomes a cheque on that date.'",
+    "Checker 1: Definition 1 (S.5): minor wording gap. The statute says 'a certain sum of money only to, or to the order of, a certain person or to the bearer of the instrument'. Add 'only' and 'or to the order of'.",
+    "Checker 1: Key point 4 / Table row 3: imprecise. Under S.61, presentment for acceptance is compulsory only for a bill payable after sight. A bill payable after date need not be presented, though the drawee is liable only on acceptance. Better: 'A bill (other than on demand) is accepted by the drawee; a bill payable after sight must be presented for acceptance; a cheque never needs acceptance.'",
+    "Checker 2: Doubt answer: it says a post-dated cheque is not a bill of exchange and is still a cheque. This is wrong. A post-dated cheque is treated as a bill of exchange payable on demand until the date it bears (Ashok Yeshwant Badave v. Surendra Madhavrao Nighojakar, SC). It becomes a cheque on that date. The correct answer is: until the date arrives it is a bill of exchange, and on that date it becomes a cheque.",
+    "Checker 2: Mistake 3: it calls 'A post-dated cheque is a bill because of the future date' a mistake. That statement is in substance correct, because the instrument is a bill until its date. The 'right' version, 'It is still a cheque', is wrong. Remove the point or rewrite it. For example, the wrong belief could be 'A post-dated cheque is a cheque from the day it is drawn'. The right version is 'Until the date it bears, it is a bill of exchange. On that date it becomes a cheque.'",
+    "Checker 2: Definition 1 (S.5): the wording is incomplete. The section says an unconditional order in writing, signed by the maker, directing a certain person to pay a certain sum of money only to, or to the order of, a certain person or to the bearer. The note leaves out 'money only' and 'to the order of'. This is a minor point."
+  ],
+  "serious_reason": "The checkers found errors that weren't fixed (Checker 1: Doubt answer: wrong. It says a post-dated cheque is still a cheque. Per the Supreme Court in Anil Kumar Sawhney v. Gulshan Rai (1993), a post-dated c)",
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.02,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 2: Corporate and Other Laws\nCheque vs Bill of Exchange\n\nIn simple words: Every cheque is a bill, but every bill is not a cheque. A cheque is a bill on a bank, payable on demand.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Negotiable Instruments Act, 1881 (Ss. 5 and 6).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept2-261213",
+  "story": "concept2_story.jpg",
+  "hold": true,
+  "hold_reason": "The checkers found errors that weren't fixed (Checker 1: Doubt answer: wrong. It says a post-dated cheque is still a cheque. Per the Supreme Court in Anil Kumar Sawhney v. Gulshan Rai (1993), a post-dated c)"
+}

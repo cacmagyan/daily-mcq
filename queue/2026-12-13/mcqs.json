@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-13",
+  "day": 53,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-12T12:07:06+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 1A",
+      "paper_name": "Fundamentals of Financial Accounting",
+      "topic": "Depreciation - Asset on Hire Purchase",
+      "question": "On 1 April 2026, Rao Ltd got a machine under a hire purchase agreement. Cash price ₹5,00,000; down payment ₹1,00,000; total interest ₹60,000. Ownership passes after the last instalment. Straight-line depreciation is 10% p.a. Depreciation for FY 2026-27 in Rao's books is:",
+      "options": [
+        "₹56,000",
+        "₹50,000",
+        "Nil, as ownership has not yet passed",
+        "₹10,000"
+      ],
+      "correct": "B",
+      "explanation": "The hirer is only a bailee in law, but the asset is recorded at cash price and the hirer claims depreciation from delivery. Interest is a finance charge, not part of cost. Depreciation = 10% of ₹5,00,000.",
+      "working": [
+        {
+          "label": "Cash price (asset cost)",
+          "value": "₹5,00,000"
+        },
+        {
+          "label": "Rate (straight line)",
+          "value": "10%"
+        },
+        {
+          "label": "Depreciation for FY 2026-27",
+          "value": "₹50,000"
+        }
+      ],
+      "why_not": {
+        "A": "Added interest of ₹60,000 to cost; interest is a finance charge, not asset cost.",
+        "D": "Applied the rate to the down payment only, ignoring the full cash price.",
+        "C": "Thought only a legal owner can depreciate; the hirer records the asset and depreciates it."
+      },
+      "exam_tip": "In hire purchase books, asset at cash price, interest separate, depreciation from delivery even before ownership passes.",
+      "calculation": "cash_price = 500000\nrate = 0.10\nanswer = cash_price * rate",
+      "applicability": "",
+      "confidence": "medium",
+      "reviewer_note": "Hire purchase is not listed in the Paper 1A syllabus as such; the question is anchored in depreciation (AS 6) for the hirer. Confirm it is acceptable for the concept-note override.",
+      "attempts": 2,
+      "check_notes": [
+        "Writer: Hire purchase is not listed in the Paper 1A syllabus as such; the question is anchored in depreciation (AS 6) for the hirer. Confirm it is acceptable for the concept-note override."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Sale vs Hire Purchase",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 53\nPaper 1A: Fundamentals of Financial Accounting\nTopic: Depreciation - Asset on Hire Purchase\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261213",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 11",
+      "paper_name": "Financial Management and Business Data Analytics",
+      "topic": "Cost of Capital: Cost of Debt",
+      "question": "A company issues perpetual debentures of face value ₹100 with 10% coupon at ₹90 each. Flotation cost is ₹2.50 per debenture. Tax rate is 30%. Using the net proceeds, what is the after-tax cost of debt (Kd)?",
+      "options": [
+        "8.00%",
+        "7.78%",
+        "7.00%",
+        "11.43%"
+      ],
+      "correct": "A",
+      "explanation": "For perpetual debt, Kd = I(1 - t) / net proceeds. Net proceeds = 90 - 2.50 = ₹87.50. Interest is on face value: ₹10. After-tax interest ₹7. Kd = 7 / 87.50 = 8%.",
+      "working": [
+        {
+          "label": "Annual interest (10% of ₹100)",
+          "value": "₹10"
+        },
+        {
+          "label": "After-tax interest (10 x 0.70)",
+          "value": "₹7"
+        },
+        {
+          "label": "Net proceeds (90 - 2.50)",
+          "value": "₹87.50"
+        },
+        {
+          "label": "Kd = 7 / 87.50",
+          "value": "8%"
+        }
+      ],
+      "why_not": {
+        "C": "Divides by face value ₹100 and ignores issue price and flotation cost.",
+        "B": "Uses issue price ₹90 and ignores flotation cost in the denominator.",
+        "D": "Pre-tax cost: ignores the tax shield on interest."
+      },
+      "exam_tip": "Coupon is always on face value; the denominator is net proceeds (issue price less flotation cost).",
+      "calculation": "interest = 100*0.10\nafter_tax = interest*(1-0.30)\nnet_proceeds = 90-2.5\nanswer = after_tax/net_proceeds*100",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 2,
+      "check_notes": [
+        "Checker: The wording 'Using the net proceeds' hints at the denominator, which is a minor giveaway.",
+        "Checker: The question doesn't say that the coupon is paid annually, though 10% coupon is conventionally annual."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 53\nPaper 11: Financial Management and Business Data Analytics\nTopic: Cost of Capital: Cost of Debt\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261213",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 15",
+      "paper_name": "Direct Tax Laws and International Taxation",
+      "topic": "Capital Gains - Slump Sale",
+      "question": "In FY 2025-26, X Ltd sold a business undertaking, held for 5 years, as a going concern for a lump sum of ₹9,00,00,000. WDV of depreciable assets per Income-tax Act ₹2,50,00,000 (book value ₹3,10,00,000); other assets at book value ₹4,00,00,000; liabilities ₹1,50,00,000. Capital gain is?",
+      "options": [
+        "₹2,50,00,000",
+        "₹4,00,00,000",
+        "₹3,40,00,000",
+        "₹5,00,00,000"
+      ],
+      "correct": "B",
+      "explanation": "In a slump sale, the cost of acquisition is the net worth. Depreciable assets are taken at Income-tax WDV, other assets at book value, less liabilities. Gain is consideration minus net worth. No indexation applies.",
+      "working": [
+        {
+          "label": "Depreciable assets (IT WDV)",
+          "value": "₹2,50,00,000"
+        },
+        {
+          "label": "Other assets (book value)",
+          "value": "₹4,00,00,000"
+        },
+        {
+          "label": "Less: liabilities",
+          "value": "₹1,50,00,000"
+        },
+        {
+          "label": "Net worth",
+          "value": "₹5,00,00,000"
+        },
+        {
+          "label": "Sale consideration",
+          "value": "₹9,00,00,000"
+        },
+        {
+          "label": "Long-term capital gain",
+          "value": "₹4,00,00,000"
+        }
+      ],
+      "why_not": {
+        "C": "Used book value of depreciable assets instead of Income-tax WDV in net worth.",
+        "A": "Ignored liabilities, so net worth was taken as ₹6,50,00,000.",
+        "D": "Treated net worth as the gain, or forgot to subtract it from consideration."
+      },
+      "exam_tip": "Slump sale: net worth = IT WDV of depreciable assets + book value of others - liabilities. No revaluation, no indexation.",
+      "calculation": "dep = 25000000\nother = 40000000\nliab = 15000000\nnetworth = dep + other - liab\nsale = 90000000\nanswer = sale - networth",
+      "applicability": "Income-tax Act, 1961 as per Finance Act, 2025",
+      "confidence": "high",
+      "reviewer_note": "Slump sale net worth method per the Income-tax Act provisions on slump sale; no section number cited. Undertaking held over 36 months so gain is long-term.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Slump sale net worth method per the Income-tax Act provisions on slump sale; no section number cited. Undertaking held over 36 months so gain is long-term.",
+        "Checker: Since FA 2021, the full value of consideration u/s 50B(2) is FMV per Rule 11UAE where that is higher than the actual consideration. The question doesn't say that the FMV does not exceed ₹9 crore or that the lump sum equals FMV. It should state this.",
+        "Checker: It should state that no revaluation was made and that 'other assets' contain no self-generated goodwill, so that book value is clearly what goes into net worth.",
+        "Second checker: Minor: the question does not say the gain is long-term, but that follows from the 5-year holding period.",
+        "Second checker: Minor: it does not say that 'liabilities' are as shown in the books, though that is the usual reading."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 76%; consider shortening"
+      ],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 53\nPaper 15: Direct Tax Laws and International Taxation\nTopic: Capital Gains - Slump Sale\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Income-tax Act, 1961 as per Finance Act, 2025.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261213",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "kind": "concept",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Holder vs Holder in Due Course (NI Act)",
+  "title": "Holder vs",
+  "title_highlight": "Holder in Due Course",
+  "hook": "same cheque, better title!",
+  "simple_words": "Every HDC is a holder, but a holder is an HDC only if he paid value, in good faith, before maturity.",
+  "definitions": [
+    {
+      "term": "Holder",
+      "meaning": "Person entitled in his own name to possess the instrument and to receive or recover the amount due on it from the parties.",
+      "note": "Even a person who got it as a gift is a holder"
+    },
+    {
+      "term": "Holder in Due Course (HDC)",
+      "meaning": "A holder who took the instrument for ==consideration==, before maturity, with no reason to believe the transferor's title was defective.",
+      "note": "Three tests: value, before maturity, good faith"
+    }
+  ],
+  "key_points": [
+    "A holder's title is only as good as his transferor's title.",
+    "An ==HDC== gets a clean title, free from defects of earlier parties.",
+    "Against an HDC, defences like want of consideration between earlier parties are generally not available.",
+    "!!A gift receiver can be a holder but never an HDC!!, as he gave no value."
+  ],
+  "formula_heading": "The 4-Point Comparison",
+  "formula_hook": "test him on every row",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Holder",
+      "HDC"
+    ],
+    "rows": [
+      [
+        "Consideration",
+        "Not required",
+        "Must have paid value"
+      ],
+      [
+        "Time of taking",
+        "Any time",
+        "Before maturity"
+      ],
+      [
+        "Good faith",
+        "Not tested",
+        "No doubt on transferor's title"
+      ],
+      [
+        "Title",
+        "Same as transferor's",
+        "Free from prior defects"
+      ],
+      [
+        "Gift receiver",
+        "Can be holder",
+        "Cannot be HDC"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "HDC = holder + clean hands!",
+    "text": "Value, before maturity and good faith turn an ordinary holder into an HDC with a defect-free title."
+  },
+  "trick_hook": "pay, early, honest",
+  "memory_trick": {
+    "mnemonic": "V-B-G: Value, Before, Good faith",
+    "explanation": "Tick all three letters to upgrade a holder to HDC. One missing letter means he stays a plain holder."
+  },
+  "steps": [
+    "Is he entitled in his own name?",
+    "Did he give value for it?",
+    "Did he take it before maturity?",
+    "Was he free of doubt on title?",
+    "All yes: HDC; else plain holder"
+  ],
+  "exam_tip": "In MCQs, spot the gift or the overdue instrument: that person is a holder, not an HDC.",
+  "doubt": {
+    "question": "Does an HDC get good title even on a forged signature?",
+    "answer": "No. A forged signature passes no title, so even an HDC cannot claim through it. HDC protection covers other defects like fraud or no consideration."
+  },
+  "mistakes_hook": "holder is not always HDC",
+  "mistakes": [
+    {
+      "wrong": "Every holder has a clean title like an HDC",
+      "right": "Only an HDC takes free of prior defects; a plain holder has the transferor's title."
+    },
+    {
+      "wrong": "A person who received the cheque as a gift is an HDC",
+      "right": "A donee gave no consideration, so he is only a holder."
+    },
+    {
+      "wrong": "Taking an overdue instrument still makes one an HDC",
+      "right": "An HDC must take it before maturity, so a person taking it overdue is not an HDC."
+    },
+    {
+      "wrong": "HDC is safe even when the signature is forged",
+      "right": "A forged signature passes no title, even to an HDC."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Negotiable Instruments Act, 1881 (holder and HDC)",
+  "confidence": "medium",
+  "reviewer_note": "No section numbers cited by design. Verify the wording on HDC defences and the forged-signature point against the NI Act text. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No section numbers cited by design. Verify the wording on HDC defences and the forged-signature point against the NI Act text. No past-paper list was given.",
+    "Checker 1: Step 4 and table row 3 (HDC column), 'Was he free of doubt on title?' / 'No doubt on transferor's title': this is loosely worded. Section 9 sets a test of 'without having sufficient cause to believe that any defect existed in the title of the person from whom he derived his title'. Suggested wording: 'Did he take it without sufficient cause to believe the transferor's title was defective?'",
+    "Checker 1: Definition 2 (HDC): you could add the Section 9 wording that, for a bearer instrument, the HDC is the possessor, and for an order instrument he is the payee or indorsee. You could also note that 'before maturity' means before the amount became payable. These are optional additions; the definition is not wrong without them."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 1B: Applied Business and Industrial Laws\nHolder vs Holder in Due Course (NI Act)\n\nIn simple words: Every HDC is a holder, but a holder is an HDC only if he paid value, in good faith, before maturity.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Negotiable Instruments Act, 1881 (holder and HDC).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept-261213",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

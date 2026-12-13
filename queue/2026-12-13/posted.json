@@ -13,5 +13,12 @@
   "explainer2:story": {
     "media_id": "17955729390053362",
     "posted_at": "2026-12-13T08:43:21+05:30"
+  },
+  "explainer2_ml": {
+    "media_id": "17944262874400601",
+    "permalink": "https://www.instagram.com/reel/Dg3-AlaBiQb/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/41dd00202d540b4ee513ce64bb8db220750c0e3a/queue/2026-12-13/explainer2_ml.mp4",
+    "posted_at": "2026-12-13T09:30:21+05:30",
+    "account": "@decodecacma"
   }
 }

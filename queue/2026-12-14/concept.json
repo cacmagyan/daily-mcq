@@ -1,0 +1,145 @@
+{
+  "kind": "concept",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "General vs Special Crossing of Cheque",
+  "title": "General vs",
+  "title_highlight": "Special Crossing",
+  "hook": "two lines or a banker's name?",
+  "simple_words": "A crossed cheque is paid only through a bank, never in cash at the counter. Crossing decides which bank can collect it.",
+  "definitions": [
+    {
+      "term": "General crossing",
+      "meaning": "Two ==parallel transverse lines== on the face of the cheque, with or without words like '& Co.' or 'Not Negotiable'.",
+      "note": "No banker's name written"
+    },
+    {
+      "term": "Special crossing",
+      "meaning": "The ==name of a banker== is written across the face of the cheque, with or without the words 'Not Negotiable'.",
+      "note": "Only that banker can collect"
+    }
+  ],
+  "key_points": [
+    "A crossed cheque is paid only to a banker, !!not in cash over the counter!!.",
+    "General crossing: any banker can collect it for the payee.",
+    "Special crossing: only the ==named banker== (or his agent bank) can collect it.",
+    "Crossing is a safety device against theft or loss of the cheque."
+  ],
+  "formula_heading": "The 4-Point Comparison",
+  "formula_hook": "spot the difference fast",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "General",
+      "Special"
+    ],
+    "rows": [
+      [
+        "Marking",
+        "Two parallel lines across face",
+        "Banker's name across face"
+      ],
+      [
+        "Who can collect",
+        "Any banker",
+        "Only the named banker"
+      ],
+      [
+        "Paying banker pays",
+        "Only to a banker",
+        "Only to the named banker"
+      ],
+      [
+        "Change later",
+        "Holder can make it special",
+        "!!Cannot be made general!!"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Lines = any bank, name = one bank!",
+    "text": "Special crossing is stricter, so it gives the drawer more safety than general crossing."
+  },
+  "trick_hook": "lines vs name",
+  "memory_trick": {
+    "mnemonic": "General = Gate open; Special = Single",
+    "explanation": "General crossing: the gate is open to any banker. Special crossing: a Single named banker only. Special never goes back to general."
+  },
+  "steps": [
+    "Look at the face of the cheque",
+    "Two lines only? General crossing",
+    "Banker's name written? Special",
+    "Check who may collect and be paid",
+    "Remember: general can become special"
+  ],
+  "exam_tip": "If the question has a banker's name across the cheque, answer special crossing at once, whatever other words are written.",
+  "doubt": {
+    "question": "Does crossing stop a cheque from being transferred?",
+    "answer": "No. A crossed cheque can still be negotiated. Crossing only controls how it is paid, that is, through a bank."
+  },
+  "mistakes_hook": "lines, names and cash",
+  "mistakes": [
+    {
+      "wrong": "'& Co.' must be written for a general crossing",
+      "right": "Two parallel transverse lines are enough. '& Co.' is optional and has no special effect."
+    },
+    {
+      "wrong": "A special crossing can be changed to a general crossing",
+      "right": "A general crossing can be made special by the holder, but a special crossing cannot be made general."
+    },
+    {
+      "wrong": "A crossed cheque cannot be endorsed or transferred",
+      "right": "Crossing does not stop transfer. It only requires payment to a banker, not in cash at the counter."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Negotiable Instruments Act, 1881 (crossing of cheques)",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given. Section numbers were left out on purpose. Please check the crossing provisions of the NI Act before posting.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Switched to a new concept because the first one couldn't be verified",
+    "Writer: No past-paper list was given. Section numbers were left out on purpose. Please check the crossing provisions of the NI Act before posting.",
+    "Checker 1: Table row 3 (Paying banker pays, Special): 'Only to the named banker' leaves out the agent. Under Section 126 of the NI Act, the paying banker pays only to the banker named or to that banker's agent for collection. Correct cell: 'Only to the named banker or its agent for collection' (this would also match key point 3)."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.02,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 2: Corporate and Other Laws\nGeneral vs Special Crossing of Cheque\n\nIn simple words: A crossed cheque is paid only through a bank, never in cash at the counter. Crossing decides which bank can collect it.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Negotiable Instruments Act, 1881 (crossing of cheques).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept-261214",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

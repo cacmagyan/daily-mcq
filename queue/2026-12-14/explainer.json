@@ -1,0 +1,162 @@
+{
+  "kind": "explainer",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "topic": "General vs Special Crossing of Cheque",
+  "concept_topic": "General vs Special Crossing of Cheque",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 54.32,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "General vs Special Crossing of Cheque",
+    "caption_hook": "Two lines or a banker's name? That decides who can collect your cheque.",
+    "hook_label": "LINES OR A NAME?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, uncle's cheque has two lines across it. Can I get cash?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Not at the counter. Those lines mean crossing. A crossed cheque is paid only through a bank, never in cash.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Crossed Cheque",
+          "sub": "Paid only through a bank"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So which bank can collect it?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "That's decided by one question: is a banker's name written across it? Crossing decides which bank collects.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Banker's name",
+            "written?"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Mine has only two lines. No name.",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Then it's general crossing. Two parallel lines, no name. Any banker can collect it for you.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "General crossing",
+          "lines": [
+            "Two parallel lines",
+            "No banker's name",
+            "Any banker collects"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And if a bank's name is written across it?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Then it's special crossing. Only that named banker can collect it. One chosen bank.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Special crossing",
+          "lines": [
+            "Banker's name written",
+            "Only that banker collects"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So special is stricter than general?",
+        "shot": "close",
+        "pose": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. It gives the drawer more safety if the cheque is lost or stolen.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "General",
+            "lines": [
+              "Any bank"
+            ],
+            "icon": "door",
+            "color": "blue"
+          },
+          "right": {
+            "title": "Special",
+            "lines": [
+              "One bank"
+            ],
+            "icon": "bank",
+            "color": "green"
+          }
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Got it! Lines mean any bank, a name means one bank.",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: is a banker's name written across it? Yes means special crossing. No means general crossing.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Yes = Special",
+            "No = General"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "attempts": 1,
+  "caption": "🎬 🟦 CA Inter · General vs Special Crossing of Cheque\n\nTwo lines or a banker's name? That decides who can collect your cheque.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 2: Corporate and Other Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAInter #CAIntermediate #ICAI #CAStudents\n\nref explainer-261214",
+  "hold": false,
+  "hold_reason": ""
+}

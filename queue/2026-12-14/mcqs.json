@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-14",
+  "day": 54,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-13T10:47:47+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 3",
+      "paper_name": "Quantitative Aptitude: Statistics",
+      "topic": "Statistics: Coefficient of Variation",
+      "question": "The monthly sales of a shop have an arithmetic mean of ₹40,000 and a variance of 64 (in ₹ lakh² is not used; take both in thousands, so mean = 40 and variance = 64). What is the coefficient of variation?",
+      "options": [
+        "20%",
+        "8%",
+        "160%",
+        "500%"
+      ],
+      "correct": "A",
+      "explanation": "Standard deviation is the square root of variance = 8. Coefficient of variation = (SD ÷ mean) × 100 = (8 ÷ 40) × 100 = 20%.",
+      "working": [
+        {
+          "label": "Variance",
+          "value": "64"
+        },
+        {
+          "label": "SD = sqrt(64)",
+          "value": "8"
+        },
+        {
+          "label": "Mean",
+          "value": "40"
+        },
+        {
+          "label": "CV = 8/40 × 100 (%)",
+          "value": "20"
+        }
+      ],
+      "why_not": {
+        "B": "Wrote the SD (8) as a percentage without dividing by the mean.",
+        "C": "Divided variance by mean (64/40) instead of SD by mean.",
+        "D": "Inverted the ratio: mean ÷ SD = 5, then × 100."
+      },
+      "exam_tip": "CV = (SD ÷ Mean) × 100. Take the square root of variance first.",
+      "calculation": "sd = sqrt(64)\nmean = 40\nanswer = sd / mean * 100",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "Question stem wording is clumsy; consider simplifying to: mean ₹40 thousand, variance 64 (₹ thousand squared).",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Question stem wording is clumsy; consider simplifying to: mean ₹40 thousand, variance 64 (₹ thousand squared).",
+        "Checker: Awkward, confusing parenthetical: '(in ₹ lakh² is not used; take both in thousands...)' is unclear and reads like drafting notes.",
+        "Checker: Variance of 64 in thousands² is unit-inconsistent in wording; it should say variance = 64 (₹ thousand)² and mean = ₹40 thousand.",
+        "Checker: Distractor B (8%) is the SD divided by 100, and D (500%) is mean/SD×100. These are fine. The answer is not given away."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 54\nPaper 3: Quantitative Aptitude: Statistics\nTopic: Statistics: Coefficient of Variation\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261214",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 5",
+      "paper_name": "Auditing and Ethics",
+      "topic": "Vouching of Payments: Cheque vs Bill",
+      "question": "While vouching payments of Mehta Ltd, an auditor sees a written, signed order by Mehta Ltd directing its banker, Bank X, to pay ₹50,000 to Rao Ltd or order, on demand. How should the auditor classify this instrument?",
+      "options": [
+        "Bill of exchange, but not a cheque, as it is drawn by a company",
+        "Time bill, as the banker must first accept it",
+        "Cheque, as it is drawn on a banker and payable on demand",
+        "Promissory note, as it is a signed written undertaking to pay"
+      ],
+      "correct": "C",
+      "explanation": "A cheque is a bill of exchange with two extra features: it is drawn on a specified banker and is payable on demand. This order has both features, so it is a cheque. No acceptance by the banker is needed.",
+      "working": [],
+      "why_not": {
+        "D": "Confuses an order to pay (drawer orders another party) with a promise to pay by the maker.",
+        "B": "Thinks every bill needs acceptance; an on-demand order on a banker never does.",
+        "A": "Thinks the type of drawer decides the instrument; drawee being a banker and demand payment decide it."
+      },
+      "exam_tip": "Order on a banker + payable on demand = cheque. Order on anyone, payable after a period = bill needing acceptance.",
+      "calculation": "",
+      "applicability": "Negotiable Instruments Act, 1881 (concept used in vouching)",
+      "confidence": "medium",
+      "reviewer_note": "NI Act is not formally in the CA Inter Auditing syllabus; the question is framed as vouching of payments because the concept note was mandated. Confirm this is acceptable for the paper.",
+      "attempts": 2,
+      "check_notes": [
+        "Writer: NI Act is not formally in the CA Inter Auditing syllabus; the question is framed as vouching of payments because the concept note was mandated. Confirm this is acceptable for the paper.",
+        "Checker: The stem does not say the order is 'unconditional', which is part of the statutory definition of a bill of exchange and a cheque; it is only implied.",
+        "Checker: The question tests Negotiable Instruments Act definitions rather than auditing principles, so it fits the Auditing paper only loosely through the vouching context."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Cheque vs Bill of Exchange",
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 54\nPaper 5: Auditing and Ethics\nTopic: Vouching of Payments: Cheque vs Bill\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Negotiable Instruments Act, 1881 (concept used in vouching).\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261214",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 4",
+      "paper_name": "Direct Tax Laws and International Taxation",
+      "topic": "Transfer Pricing - Associated Enterprises",
+      "question": "Enterprise A holds shares in enterprise B directly. Considering only the voting power test of section 92A(2) for transfer pricing, what is the minimum voting power in B that makes A and B associated enterprises?",
+      "options": [
+        "10% of voting power",
+        "26% of voting power",
+        "20% of voting power",
+        "51% of voting power"
+      ],
+      "correct": "B",
+      "explanation": "Two enterprises are associated if one holds, directly or indirectly, shares carrying at least 26% of the voting power in the other. Control (above 50%) is not needed, so 26% is the minimum.",
+      "working": [],
+      "why_not": {
+        "A": "Confuses with the 10% substantial-interest idea used in other provisions of the Act.",
+        "C": "Uses the 20% significant-influence level of accounting standards, not the tax test.",
+        "D": "Thinks control or majority is needed; that is a higher level, not the minimum."
+      },
+      "exam_tip": "Associated enterprise by shares: 26% voting power, not 10%, 20% or 51%.",
+      "calculation": "",
+      "applicability": "Income-tax Act, 1961 - Sec 92A (A.Y. 2026-27)",
+      "confidence": "high",
+      "reviewer_note": "Question now asks for the minimum threshold. Section 92A(2)(a) uses 'not less than 26%' voting power; please confirm.",
+      "attempts": 2,
+      "check_notes": [
+        "Writer: Question now asks for the minimum threshold. Section 92A(2)(a) uses 'not less than 26%' voting power; please confirm.",
+        "Checker: Minor wording point: the law says 'not less than 26%', and the question says 'minimum' and 'directly'. Both fit the law, since direct holding is a subset of 'directly or indirectly', so the answer stays the same."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 54\nPaper 4: Direct Tax Laws and International Taxation\nTopic: Transfer Pricing - Associated Enterprises\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Income-tax Act, 1961 - Sec 92A (A.Y. 2026-27).\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261214",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

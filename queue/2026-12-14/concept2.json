@@ -1,0 +1,154 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_final",
+  "paper_code": "Paper 13",
+  "paper_name": "Corporate and Economic Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Private Company vs Public Company",
+  "title": "Private Company",
+  "title_highlight": "vs Public Company",
+  "hook": "members, directors, public money!",
+  "simple_words": "A private company keeps shares within a small circle. A public company can invite the public to put money in.",
+  "definitions": [
+    {
+      "term": "Private Company (S.2(68))",
+      "meaning": "Articles restrict share transfer, limit members to 200, and bar any invitation to the public to subscribe to its securities.",
+      "note": "One Person Company is a private company too"
+    },
+    {
+      "term": "Public Company (S.2(71))",
+      "meaning": "A company that is not a private company. A subsidiary of a public company is also deemed public.",
+      "note": "Even if its articles say private"
+    }
+  ],
+  "key_points": [
+    "A private company needs ==2 members== minimum; a One Person Company (S.3(1)(c)) needs only 1.",
+    "Maximum 200 members for private; joint holders count as one; present and ex-employee members are excluded.",
+    "A public company needs ==7 members== minimum and has no maximum limit.",
+    "Only a public company can invite the public to subscribe to its shares or debentures."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn the numbers, win the marks",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Private",
+      "Public"
+    ],
+    "rows": [
+      [
+        "Minimum members",
+        "2 (OPC: 1)",
+        "7"
+      ],
+      [
+        "Maximum members",
+        "200 excl. present/ex-employee members",
+        "No limit"
+      ],
+      [
+        "Minimum directors",
+        "2 (OPC: 1)",
+        "3"
+      ],
+      [
+        "Invite public to subscribe",
+        "Not allowed",
+        "Allowed"
+      ],
+      [
+        "Share transfer",
+        "Restricted by articles",
+        "Freely transferable"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Private is closed, public is open!",
+    "text": "The numbers differ, but the real test is whether the company may invite the public to subscribe."
+  },
+  "trick_hook": "two numbers to remember",
+  "memory_trick": {
+    "mnemonic": "Private 2-200, Public 7+",
+    "explanation": "Private runs from 2 to 200 members and 2 directors; public starts at 7 members and 3 directors. OPC is the one-member exception."
+  },
+  "steps": [
+    "Read the clue: members or directors?",
+    "Check minimum and maximum limits",
+    "Check public invitation and transfer",
+    "Check if it is a subsidiary of a public co.",
+    "State the answer with the section"
+  ],
+  "exam_tip": "Write the member limits with exceptions: OPC has 1 member, and employee-members are excluded from the 200 limit.",
+  "doubt": {
+    "question": "Is a private subsidiary of a public company still private?",
+    "answer": "Yes, in its articles. But under the proviso to Section 2(71), a subsidiary of a public company is deemed to be a public company for the Act, even if it stays private in its articles."
+  },
+  "mistakes_hook": "small slips, lost marks",
+  "mistakes": [
+    {
+      "wrong": "A private company needs 7 members and 3 directors",
+      "right": "Private needs 2 members and 2 directors; a One Person Company needs 1 member and 1 director."
+    },
+    {
+      "wrong": "Private company can have maximum 200 members, no exceptions",
+      "right": "Joint holders count as one member; present employees and ex-employees who were members while employed are excluded."
+    },
+    {
+      "wrong": "A private subsidiary of a public company is always private",
+      "right": "Under the proviso to S.2(71) it is deemed public for the Act, even if its articles keep it private."
+    },
+    {
+      "wrong": "A public company has a maximum of 200 members",
+      "right": "A public company has no maximum limit on members; the 200 cap is only for private companies."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Companies Act, 2013: S.2(68), 2(71), 3(1), 149(1)",
+  "confidence": "high",
+  "reviewer_note": "Verify: no minimum paid-up capital now for either type; S.3(1)(c) OPC; S.149(1) minimum directors; proviso to S.2(71) wording.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Verify: no minimum paid-up capital now for either type; S.3(1)(c) OPC; S.149(1) minimum directors; proviso to S.2(71) wording.",
+    "Checker 1: Key point 2 and table row 2 ('present and ex-employee members are excluded'): too loose. Under the proviso to S.2(68), the people left out of the 200 count are present employees who are members, and former employees who became members while employed and are still members after leaving. Suggested wording: 'excluding present employee-members and ex-employees who were members during employment and continue as members'. Mistake 2 already says it this way.",
+    "Checker 1: Definition 1 (S.2(68)): the 200-member limit in S.2(68)(ii) applies 'except in case of One Person Company'. The note does mention OPC, but the meaning line could add 'limit members to 200 (except OPC)' to match the statute's wording."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.1,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.26,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 13: Corporate and Economic Laws\nPrivate Company vs Public Company\n\nIn simple words: A private company keeps shares within a small circle. A public company can invite the public to put money in.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Companies Act, 2013: S.2(68), 2(71), 3(1), 149(1).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept2-261214",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

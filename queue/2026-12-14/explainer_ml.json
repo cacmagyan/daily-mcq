@@ -1,0 +1,158 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-14",
+ "course_id": "ca_inter",
+ "paper_code": "Paper 2",
+ "paper_name": "Corporate and Other Laws",
+ "topic": "General vs Special Crossing of Cheque",
+ "concept_topic": "General vs Special Crossing of Cheque",
+ "approved": true,
+ "script": {
+  "title": "General vs Special Crossing of Cheque",
+  "caption_hook": "Two lines or a banker's name? That decides who can collect your cheque.",
+  "hook_label": "LINES OR A NAME?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, uncle-ടെ cheque-ൽ കുറുകെ രണ്ട് lines ഉണ്ട്. എനിക്ക് cash കിട്ടുമോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "counter-ൽ നിന്ന് കിട്ടില്ല. ആ lines-ന്റെ അർത്ഥം crossing എന്നാണ്. crossed cheque bank വഴി മാത്രമേ pay ചെയ്യൂ, ഒരിക്കലും cash ആയി തരില്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Crossed Cheque",
+     "sub": "Paid only through a bank"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഏത് bank-ന് അത് collect ചെയ്യാൻ പറ്റും?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അത് ഒരു ചോദ്യം വെച്ചാണ് തീരുമാനിക്കുന്നത്: കുറുകെ ഒരു banker-ടെ പേര് എഴുതിയിട്ടുണ്ടോ? ഏത് bank collect ചെയ്യണമെന്ന് crossing ആണ് തീരുമാനിക്കുന്നത്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Banker's name",
+      "written?"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "എന്റെതിൽ രണ്ട് lines മാത്രമേ ഉള്ളൂ. പേരില്ല.",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "എങ്കിൽ അത് general crossing ആണ്. രണ്ട് parallel lines, പേരില്ല. ഏത് banker-ക്കും നിനക്ക് വേണ്ടി collect ചെയ്യാം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "General crossing",
+     "lines": [
+      "Two parallel lines",
+      "No banker's name",
+      "Any banker collects"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഒരു bank-ന്റെ പേര് കുറുകെ എഴുതിയിട്ടുണ്ടെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ അത് special crossing ആണ്. ആ പേരുള്ള banker-ക്ക് മാത്രമേ collect ചെയ്യാൻ പറ്റൂ. തിരഞ്ഞെടുത്ത ഒരു bank മാത്രം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Special crossing",
+     "lines": [
+      "Banker's name written",
+      "Only that banker collects"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ general-നേക്കാൾ strict ആണ് special, അല്ലേ?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. cheque കളഞ്ഞുപോയാലോ മോഷണം പോയാലോ drawer-ക്ക് കൂടുതൽ safety കിട്ടും.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "General",
+      "lines": [
+       "Any bank"
+      ],
+      "icon": "door",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Special",
+      "lines": [
+       "One bank"
+      ],
+      "icon": "bank",
+      "color": "green"
+     }
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! lines എന്നാൽ ഏത് bank-ഉം, പേര് എന്നാൽ ഒരു bank മാത്രം.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ test: കുറുകെ banker-ടെ പേര് എഴുതിയിട്ടുണ്ടോ? ഉണ്ടെങ്കിൽ special crossing. ഇല്ലെങ്കിൽ general crossing.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes = Special",
+      "No = General"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 70.1,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟦 CA Inter · General vs Special Crossing of Cheque\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Corporate and Other Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261214"
+}

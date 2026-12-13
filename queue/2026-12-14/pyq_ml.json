@@ -1,0 +1,284 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-14",
+ "ref": "ca_foundation_qt|J26-8",
+ "topic": "Compound interest",
+ "subject": "qt",
+ "asked_in": "January 2026",
+ "approved": true,
+ "caption_ml": "₹3,200, 15%, 2 വർഷം… അപ്പോ ₹960 അല്ലേ? അതാണ് trap. 🪤\n\nBank B 15% per annum compound interest-ന് loan കൊടുക്കുന്നു. Mr. XYZ Bank B-യിൽ നിന്ന് ₹3,200 രണ്ട് വർഷത്തേക്ക് borrow ചെയ്താൽ, അദ്ദേഹം bank-ന് എത്ര interest അടയ്ക്കണം?\n\n(a) ₹400\n(b) ₹960\n(c) ₹4,232\n(d) ₹1,032\n\nCA Foundation January 2026 · Paper 3-ൽ വന്ന question (ICAI-യുടെ official answer key പ്രകാരം).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തു വെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളും trap-ൽ വീണോ? Answer comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "green",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION JANUARY 2026 · QT"
+  },
+  "header": "CA Foundation January 2026 · Paper 3 · QT",
+  "question": "Bank B provides loans at 15% per annum **compound interest**. If Mr. XYZ borrowed ₹3,200 for **2 years** from Bank B, then how much **interest** must Mr. XYZ pay to his bank?",
+  "options": [
+   "₹400",
+   "₹960",
+   "₹4,232",
+   "₹1,032"
+  ],
+  "answer": 3,
+  "scene": {
+   "type": "bars",
+   "max": 4400,
+   "bars": [
+    {
+     "label": "Principal",
+     "segments": [
+      {
+       "v": 3200.0,
+       "label": "₹3,200"
+      }
+     ]
+    },
+    {
+     "label": "Simple, 2 y…",
+     "segments": [
+      {
+       "v": 3200.0,
+       "label": "₹3,200"
+      },
+      {
+       "v": 960.0,
+       "label": "₹960"
+      }
+     ]
+    }
+   ],
+   "note": "15% for 2 years"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation January 2026 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "January 2026",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "Mr. XYZ ₹3,200 രണ്ട് വർഷത്തേക്ക് 15% per annum compound interest-ന് borrow ചെയ്യുന്നു. അദ്ദേഹം എത്ര interest അടയ്ക്കണം?",
+    "card": {
+     "kind": "hook",
+     "small": "Compound interest",
+     "big": "₹3,200, 15%, 2 വർഷം"
+    }
+   },
+   {
+    "say": "3,200-ന്റെ 15% ഒരു വർഷം ₹480. രണ്ട് വർഷം ₹960. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോ...",
+     "big": "480 × 2 = ₹960?"
+    }
+   },
+   {
+    "say": "Wrong! ₹960 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION JANUARY 2026 · QT",
+     "big": "₹960 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer ₹1,032 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "ശരിയായ answer",
+     "big": "₹1,032"
+    }
+   },
+   {
+    "say": "Step one. ഒന്നാം വർഷത്തെ interest 3,200-ന്റെ 15%, അതായത് ₹480.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · ഒന്നാം വർഷ interest",
+     "rows": [
+      "15% of 3,200 = ₹480",
+      "Amount = 3,200 + 480"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 4400,
+     "bars": [
+      {
+       "label": "Start",
+       "segments": [
+        {
+         "v": 3200.0,
+         "label": "₹3,200"
+        }
+       ]
+      },
+      {
+       "label": "Year 1",
+       "segments": [
+        {
+         "v": 3200.0,
+         "label": "₹3,200"
+        },
+        {
+         "v": 480.0,
+         "label": "₹480"
+        }
+       ]
+      }
+     ],
+     "note": "Year 1 adds ₹480"
+    }
+   },
+   {
+    "say": "അപ്പോ amount ₹3,680 ആകും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · ഒന്നാം വർഷ interest",
+     "rows": [
+      "15% of 3,200 = ₹480",
+      "Amount = 3,200 + 480",
+      "= **₹3,680**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. ഇപ്പോ interest ₹3,680-ന്മേലാണ് വരുന്നത്, ₹3,200-ന്മേൽ അല്ല.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · രണ്ടാം വർഷ interest",
+     "rows": [
+      "15% of 3,680 = **₹552**",
+      "Amount = 3,680 + 552"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 4400,
+     "bars": [
+      {
+       "label": "Start",
+       "segments": [
+        {
+         "v": 3200.0,
+         "label": "₹3,200"
+        }
+       ]
+      },
+      {
+       "label": "Year 1",
+       "segments": [
+        {
+         "v": 3200.0,
+         "label": "₹3,200"
+        },
+        {
+         "v": 480.0,
+         "label": "₹480"
+        }
+       ]
+      },
+      {
+       "label": "Year 2",
+       "segments": [
+        {
+         "v": 3200.0,
+         "label": "₹3,200"
+        },
+        {
+         "v": 480.0,
+         "label": "₹480"
+        },
+        {
+         "v": 552.0,
+         "label": "₹552"
+        }
+       ]
+      }
+     ],
+     "note": "Year 2 adds ₹552"
+    }
+   },
+   {
+    "say": "3,680-ന്റെ 15% ₹552 ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · രണ്ടാം വർഷ interest",
+     "rows": [
+      "15% of 3,680 = **₹552**",
+      "Amount = 3,680 + 552",
+      "= ₹4,232"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. രണ്ട് interest-ഉം കൂട്ടുക: 480 plus 552 equals ₹1,032.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Total interest",
+     "rows": [
+      "480 + 552 = **₹1,032**"
+     ]
+    }
+   },
+   {
+    "say": "4,232 minus 3,200 തന്നെ.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Total interest",
+     "rows": [
+      "480 + 552 = **₹1,032**",
+      "4,232 − 3,200 = ₹1,032"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut ഇതാ. 1.15 കൊണ്ട് രണ്ട് തവണ multiply ചെയ്യുക. അതായത് 3,200 times 1.3225, 4,232 കിട്ടും. എന്നിട്ട് principal minus ചെയ്യുക.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "3,200 × 1.15 × 1.15 = 4,232",
+      "CI = 4,232 − 3,200 = **1,032**"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. ₹2,000 രണ്ട് വർഷത്തേക്ക് 10% per annum compound interest-ന് borrow ചെയ്തു. Interest കണ്ടുപിടിക്കൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "2,000 × 1.1 × 1.1 = 2,420",
+      "CI = 2,420 − 2,000"
+     ]
+    }
+   },
+   {
+    "say": "നിങ്ങളുടെ answer comment ചെയ്യൂ. എല്ലാ ദിവസവും പുതിയ trap-ന് follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "2,000 × 1.1 × 1.1 = 2,420",
+      "CI = 2,420 − 2,000"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 15,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 82.7,
+ "thumb_ms": 21878,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "₹3,200, 15%, 2 വർഷം… അപ്പോ ₹960 അല്ലേ? അതാണ് trap. 🪤\n\nBank B 15% per annum compound interest-ന് loan കൊടുക്കുന്നു. Mr. XYZ Bank B-യിൽ നിന്ന് ₹3,200 രണ്ട് വർഷത്തേക്ക് borrow ചെയ്താൽ, അദ്ദേഹം bank-ന് എത്ര interest അടയ്ക്കണം?\n\n(a) ₹400\n(b) ₹960\n(c) ₹4,232\n(d) ₹1,032\n\nCA Foundation January 2026 · Paper 3-ൽ വന്ന question (ICAI-യുടെ official answer key പ്രകാരം).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തു വെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളും trap-ൽ വീണോ? Answer comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261214"
+}

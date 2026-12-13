@@ -1,0 +1,296 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "qt",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Business Mathematics",
+  "topic_key": "Compound interest",
+  "ref": "ca_foundation_qt|J26-8",
+  "tried": [
+    "ca_foundation_qt|J26-8"
+  ],
+  "topic": "Compound interest",
+  "script": {
+    "theme": "green",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION JANUARY 2026 · QT"
+    },
+    "header": "CA Foundation January 2026 · Paper 3 · QT",
+    "question": "Bank B provides loans at 15% per annum **compound interest**. If Mr. XYZ borrowed ₹3,200 for **2 years** from Bank B, then how much **interest** must Mr. XYZ pay to his bank?",
+    "options": [
+      "₹400",
+      "₹960",
+      "₹4,232",
+      "₹1,032"
+    ],
+    "answer": 3,
+    "scene": {
+      "type": "bars",
+      "max": 4400,
+      "bars": [
+        {
+          "label": "Principal",
+          "segments": [
+            {
+              "v": 3200.0,
+              "label": "₹3,200"
+            }
+          ]
+        },
+        {
+          "label": "Simple, 2 y…",
+          "segments": [
+            {
+              "v": 3200.0,
+              "label": "₹3,200"
+            },
+            {
+              "v": 960.0,
+              "label": "₹960"
+            }
+          ]
+        }
+      ],
+      "note": "15% for 2 years"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation January 2026 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "January 2026",
+          "sub": "Paper 3 · Quantitative Aptitude"
+        }
+      },
+      {
+        "say": "Mr. XYZ borrows ₹3,200 for 2 years at 15% per annum compound interest. How much interest must he pay?",
+        "card": {
+          "kind": "hook",
+          "small": "Compound interest",
+          "big": "₹3,200 at 15%, 2 years"
+        }
+      },
+      {
+        "say": "15% of 3,200 is ₹480 a year. Two years gives ₹960. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "480 × 2 = ₹960?"
+        }
+      },
+      {
+        "say": "Wrong. ₹960 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION JANUARY 2026 · QT",
+          "big": "₹960 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is ₹1,032. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "₹1,032"
+        }
+      },
+      {
+        "say": "Step one. Year 1 interest is 15% of 3,200, which is ₹480.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Year 1 interest",
+          "rows": [
+            "15% of 3,200 = ₹480",
+            "Amount = 3,200 + 480"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 4400,
+          "bars": [
+            {
+              "label": "Start",
+              "segments": [
+                {
+                  "v": 3200.0,
+                  "label": "₹3,200"
+                }
+              ]
+            },
+            {
+              "label": "Year 1",
+              "segments": [
+                {
+                  "v": 3200.0,
+                  "label": "₹3,200"
+                },
+                {
+                  "v": 480.0,
+                  "label": "₹480"
+                }
+              ]
+            }
+          ],
+          "note": "Year 1 adds ₹480"
+        }
+      },
+      {
+        "say": "So the amount becomes ₹3,680.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Year 1 interest",
+          "rows": [
+            "15% of 3,200 = ₹480",
+            "Amount = 3,200 + 480",
+            "= **₹3,680**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. Now interest is charged on ₹3,680, not ₹3,200.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Year 2 interest",
+          "rows": [
+            "15% of 3,680 = **₹552**",
+            "Amount = 3,680 + 552"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 4400,
+          "bars": [
+            {
+              "label": "Start",
+              "segments": [
+                {
+                  "v": 3200.0,
+                  "label": "₹3,200"
+                }
+              ]
+            },
+            {
+              "label": "Year 1",
+              "segments": [
+                {
+                  "v": 3200.0,
+                  "label": "₹3,200"
+                },
+                {
+                  "v": 480.0,
+                  "label": "₹480"
+                }
+              ]
+            },
+            {
+              "label": "Year 2",
+              "segments": [
+                {
+                  "v": 3200.0,
+                  "label": "₹3,200"
+                },
+                {
+                  "v": 480.0,
+                  "label": "₹480"
+                },
+                {
+                  "v": 552.0,
+                  "label": "₹552"
+                }
+              ]
+            }
+          ],
+          "note": "Year 2 adds ₹552"
+        }
+      },
+      {
+        "say": "15% of 3,680 is ₹552.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Year 2 interest",
+          "rows": [
+            "15% of 3,680 = **₹552**",
+            "Amount = 3,680 + 552",
+            "= ₹4,232"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. Add the two interests: 480 plus 552 is ₹1,032.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Total interest",
+          "rows": [
+            "480 + 552 = **₹1,032**"
+          ]
+        }
+      },
+      {
+        "say": "Same as 4,232 minus 3,200.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Total interest",
+          "rows": [
+            "480 + 552 = **₹1,032**",
+            "4,232 − 3,200 = ₹1,032"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. Multiply by 1.15 twice. That is 3,200 × 1.3225, which gives 4,232. Subtract the principal.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "3,200 × 1.15 × 1.15 = 4,232",
+            "CI = 4,232 − 3,200 = **1,032**"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. A sum of ₹2,000 is borrowed for 2 years at 10% per annum compound interest. Find the interest.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "2,000 × 1.1 × 1.1 = 2,420",
+            "CI = 2,420 − 2,000"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "2,000 × 1.1 × 1.1 = 2,420",
+            "CI = 2,420 − 2,000"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "QT TRAP",
+    "series_no": 14
+  },
+  "correct": "D",
+  "trap": "₹960",
+  "your_turn_answer": "₹420",
+  "asked_in": "January 2026",
+  "check_notes": [],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 79.7,
+  "thumb_ms": 21323,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "₹3,200 at 15%, 2 years… so ₹960? That's the trap. 🪤\n\nBank B provides loans at 15% per annum compound interest. If Mr. XYZ borrowed ₹3,200 for 2 years from Bank B, then how much interest must Mr. XYZ pay to his bank?\n\n(a) ₹400\n(b) ₹960\n(c) ₹4,232\n(d) ₹1,032\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation January 2026 · Paper 3 (ICAI's official answer key).\nSave 🔖 it for your Quantitative Aptitude revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #QuantitativeAptitude #CAStudents #ICAI #MathsTricks\n\nref pyq-261214",
+  "note": "pyq_note.pdf"
+}

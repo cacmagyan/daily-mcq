@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 19,
+  "paper_code": "Paper 5",
+  "paper_name": "Auditing and Ethics",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: The tip is incomplete and misleading. It names disclaimer but never says when one applies, and 'pervasive is adverse' suggests every pervasive case leads to an adverse opinion. Under SA 705, an advers"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-14",
+ "course_id": "cma_final",
+ "paper_code": "Paper 13",
+ "paper_name": "Corporate and Economic Laws",
+ "topic": "Private Company vs Public Company",
+ "concept_topic": "Private Company vs Public Company",
+ "approved": true,
+ "script": {
+  "title": "Private Company vs Public Company",
+  "caption_hook": "Can your company ask the public for money? That decides private or public.",
+  "hook_label": "INVITE THE PUBLIC?",
+  "lines": [
+   {
+    "who": "girl",
+    "say": "Ma'am, ഞാനും എന്റെ cousin-ഉം കൂടി ഒരു bakery തുടങ്ങി. ഞങ്ങൾക്ക് പുറത്തുള്ളവരോട് invest ചെയ്യാൻ പറയാൻ പറ്റുമോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! എല്ലാം തീരുമാനിക്കുന്നത് ഒറ്റ ചോദ്യമാണ്: company-ക്ക് public-നെ പണം ഇടാൻ ക്ഷണിക്കാൻ പറ്റുമോ?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Private or Public?",
+     "sub": "Can it invite the public?"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ഒരു company private ആകുന്നത് എങ്ങനെയാ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "public-നെ ക്ഷണിക്കാൻ പറ്റില്ലെങ്കിൽ അത് private: ഒരു closed circle. പറ്റുമെങ്കിൽ അത് public: എല്ലാവർക്കും open.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Private",
+      "icon": "door",
+      "color": "navy",
+      "lines": [
+       "Closed circle",
+       "No public"
+      ]
+     },
+     "right": {
+      "title": "Public",
+      "icon": "people",
+      "color": "green",
+      "lines": [
+       "Open to all",
+       "Can invite"
+      ]
+     },
+     "right_on": "open"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി. അപ്പോ ഞങ്ങളുടെ bakery-ക്ക് എത്ര members വരെ ആകാം?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു private company-ക്ക് കുറഞ്ഞത് 2 members-ഉം 2 directors-ഉം വേണം. പരമാവധി 200 members വരെ ആകാം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Private bakery",
+     "lines": [
+      "Members: 2 to 200",
+      "Directors: at least 2"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "പിന്നെ ഞങ്ങൾ public ആയാലോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു public company-ക്ക് കുറഞ്ഞത് 7 members-ഉം 3 directors-ഉം വേണം. members-ന് maximum limit ഇല്ല.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Public bakery",
+     "lines": [
+      "Members: 7 or more",
+      "Directors: at least 3",
+      "Maximum: no limit"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓ! അപ്പോ private closed ആണ്, public open ആണ്!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിക്കും! നമ്പർ ഓർത്തിരിക്കാൻ: private-ന് 2 മുതൽ 200 members വരെ. Public-ന് 7 plus.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "PRIVATE 2-200",
+      "PUBLIC 7+"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "കൊള്ളാം. ഈ test ഒറ്റ വരിയിൽ പറയാമോ?",
+    "shot": "desk",
+    "pose": "happy",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ test: public-നെ പണം ഇടാൻ ക്ഷണിക്കാൻ പറ്റുമോ? പറ്റും എങ്കിൽ public. ഇല്ലെങ്കിൽ private.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "YES = PUBLIC",
+      "NO = PRIVATE"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 72.0,
+ "thumb_ms": 1300,
+ "voice": "girl: Leda, teacher: Sulafat, boy: Puck (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · Private Company vs Public Company\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 13: Corporate and Economic Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261214"
+}

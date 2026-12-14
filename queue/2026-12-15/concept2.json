@@ -1,0 +1,151 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Lien vs Stoppage in Transit",
+  "title": "Lien vs",
+  "title_highlight": "Stoppage in Transit",
+  "hook": "same seller, goods in different place!",
+  "simple_words": "Lien: seller holds the goods and refuses to hand over. Stoppage: goods already left, seller pulls them back.",
+  "definitions": [
+    {
+      "term": "Unpaid Seller's Lien",
+      "meaning": "Right of an unpaid seller who is still in possession of the goods to retain them until the price is paid or tendered.",
+      "note": "Seller must HAVE the goods"
+    },
+    {
+      "term": "Stoppage in Transit",
+      "meaning": "Right of an unpaid seller, who has parted with possession, to stop goods on the way and regain possession when the buyer becomes insolvent.",
+      "note": "Buyer insolvent = must"
+    }
+  ],
+  "key_points": [
+    "Both are rights of an ==unpaid seller== against the goods themselves, even if ownership has passed to the buyer.",
+    "Lien works while the goods are in the ==seller's possession==.",
+    "Stoppage works while goods are with a ==carrier== or other bailee, and only if the buyer is insolvent.",
+    "!!Stoppage needs buyer's insolvency; lien does not always need it!!"
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "spot the difference fast",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Lien",
+      "Stoppage"
+    ],
+    "rows": [
+      [
+        "Goods are with",
+        "Seller himself",
+        "Carrier / bailee in transit"
+      ],
+      [
+        "Nature of right",
+        "Right to retain goods",
+        "Right to regain, then retain"
+      ],
+      [
+        "Buyer's insolvency",
+        "Not always needed",
+        "Must be insolvent"
+      ],
+      [
+        "When available",
+        "No credit, credit expired or insolvent",
+        "Only when buyer is insolvent"
+      ],
+      [
+        "Ends when",
+        "Goods given to carrier; buyer takes; waiver",
+        "Buyer or his agent takes delivery"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Lien = hold. Stoppage = pull back!",
+    "text": "Lien is a right of retaining goods in hand; stoppage is a right of recovering goods already sent out."
+  },
+  "trick_hook": "picture the goods' location",
+  "memory_trick": {
+    "mnemonic": "Lien = Lock; Stoppage = Stop",
+    "explanation": "Lien: seller keeps goods locked in his godown. Stoppage: seller raises a hand to stop the lorry, but only if the buyer is bankrupt."
+  },
+  "steps": [
+    "Is the seller unpaid?",
+    "Where are the goods now?",
+    "With seller: think Lien",
+    "With carrier: check buyer insolvent",
+    "Stoppage only if insolvent"
+  ],
+  "exam_tip": "In MCQs, if goods are with a carrier and the buyer is solvent, stoppage is not available. Look for the word insolvent.",
+  "doubt": {
+    "question": "Can the seller use lien after ownership has passed to the buyer?",
+    "answer": "Yes. Both lien and stoppage can be used even if property in the goods has passed, as long as the seller is unpaid."
+  },
+  "mistakes_hook": "don't mix the two rights",
+  "mistakes": [
+    {
+      "wrong": "Stoppage in transit is available whenever the buyer delays payment",
+      "right": "Stoppage is available only when the buyer has become insolvent and the goods are in transit."
+    },
+    {
+      "wrong": "Lien is lost once ownership passes to the buyer",
+      "right": "Lien continues even after ownership passes, while the unpaid seller still holds the goods."
+    },
+    {
+      "wrong": "Lien continues after goods are handed to a carrier with no right of disposal reserved",
+      "right": "Lien ends then. Only stoppage can be tried, and only if the buyer is insolvent."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Sale of Goods Act, 1930 (unpaid seller's rights)",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given. Please check that the lien conditions (no credit, credit expired, buyer insolvent) match the current study material.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given. Please check that the lien conditions (no credit, credit expired, buyer insolvent) match the current study material.",
+    "Checker 1: Table row 5 (Stoppage – Ends when) is incomplete. It lists only 'Buyer or his agent takes delivery'. Under Section 51 transit also ends, and with it the right of stoppage, when: (a) the buyer or his agent takes the goods before they reach their destination; (b) the carrier or other bailee tells the buyer or his agent that he now holds the goods on the buyer's behalf, even if the goods are still on the way; (c) the carrier wrongfully refuses to deliver to the buyer. Under Section 53, a lawful transfer of the document of title to a person who buys in good faith for value can also defeat the right. Suggested cell: 'Transit ends: buyer or his agent takes delivery, carrier acknowledges holding for the buyer, or carrier wrongfully refuses delivery'.",
+    "Checker 1: Hook wording: 'same seller, goods in different place!' should read 'same seller, goods in a different place!'.",
+    "Checker 1: Memory trick explanation says 'bankrupt'. The Act uses 'insolvent' (Section 2(8): a person who has stopped paying his debts in the ordinary course of business or cannot pay them as they fall due). Use 'insolvent' so the trick matches the exam wording."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 2: Business Laws\nLien vs Stoppage in Transit\n\nIn simple words: Lien: seller holds the goods and refuses to hand over. Stoppage: goods already left, seller pulls them back.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Sale of Goods Act, 1930 (unpaid seller's rights).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept2-261215",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

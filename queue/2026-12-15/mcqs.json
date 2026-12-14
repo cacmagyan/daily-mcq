@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-15",
+  "day": 55,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-14T10:00:26+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Payroll - Gratuity",
+      "question": "An employee covered by the Payment of Gratuity Act retires after exactly 10 years of service. Last drawn basic plus DA is ₹26,000 per month. Using 15 days' wages per year with a month taken as 26 days, gratuity payable is:",
+      "options": [
+        "₹1,30,000",
+        "₹1,50,000",
+        "₹3,90,000",
+        "₹2,60,000"
+      ],
+      "correct": "B",
+      "explanation": "Gratuity = last drawn wages (basic + DA) ÷ 26 × 15 × completed years. One day's wage is ₹1,000; 15 days is ₹15,000 per year; for 10 years it is ₹1,50,000.",
+      "working": [
+        {
+          "label": "Monthly basic + DA",
+          "value": "₹26,000"
+        },
+        {
+          "label": "Wage per day (÷ 26)",
+          "value": "₹1,000"
+        },
+        {
+          "label": "15 days' wages per year",
+          "value": "₹15,000"
+        },
+        {
+          "label": "Years of service",
+          "value": "10"
+        },
+        {
+          "label": "Gratuity payable",
+          "value": "₹1,50,000"
+        }
+      ],
+      "why_not": {
+        "A": "Used 30 days for the month (15/30), giving half a month's pay per year.",
+        "D": "Paid one full month's wages per year instead of 15 days.",
+        "C": "Multiplied monthly wages by 15 instead of dividing by 26 first."
+      },
+      "exam_tip": "Gratuity = last wages × 15/26 × years. Under the Act, use 26 days, not 30.",
+      "calculation": "daily = 26000 / 26\nper_year = daily * 15\nanswer = per_year * 10",
+      "applicability": "Payment of Gratuity Act, 1972 formula",
+      "confidence": "high",
+      "reviewer_note": "Formula given in stem; the 15/26 method applies to employees covered by the Act.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Formula given in stem; the 15/26 method applies to employees covered by the Act."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 55\nPaper 2A: Financial Accounting-2\nTopic: Payroll - Gratuity\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Payment of Gratuity Act, 1972 formula.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261215",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 12",
+      "paper_name": "Management Accounting",
+      "topic": "Decision Making: Special Order",
+      "question": "A firm sells a product at ₹120 per unit. Variable cost is ₹70 and absorbed fixed cost is ₹30 per unit. It has idle capacity. A special order for 2,000 units at ₹85 per unit needs no extra fixed cost. What is the change in profit if accepted?",
+      "options": [
+        "Increase of ₹30,000",
+        "Increase of ₹1,70,000",
+        "Increase of ₹1,10,000",
+        "Decrease of ₹30,000"
+      ],
+      "correct": "A",
+      "explanation": "With idle capacity and no extra fixed cost, fixed cost is irrelevant. Only the contribution per unit (₹85 - ₹70 = ₹15) matters, so profit rises by ₹15 × 2,000 units.",
+      "working": [
+        {
+          "label": "Special order price per unit",
+          "value": "₹85"
+        },
+        {
+          "label": "Variable cost per unit",
+          "value": "₹70"
+        },
+        {
+          "label": "Contribution per unit",
+          "value": "₹15"
+        },
+        {
+          "label": "Units in special order",
+          "value": "2,000"
+        },
+        {
+          "label": "Increase in profit",
+          "value": "₹30,000"
+        }
+      ],
+      "why_not": {
+        "D": "Compares price with full cost of ₹100 and treats absorbed fixed cost as relevant.",
+        "C": "Deducts only fixed cost ₹30 from price and ignores variable cost.",
+        "B": "Takes total sales revenue of the order as profit."
+      },
+      "exam_tip": "With idle capacity, accept a special order if price exceeds variable cost; ignore absorbed fixed cost.",
+      "calculation": "contribution = 85 - 70\nunits = 2000\nanswer = contribution * units",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The question doesn't say the special order leaves regular sales and prices unaffected. This is the standard assumption, so it isn't a real ambiguity.",
+        "Checker: Distractor D (decrease of ₹30,000) comes from using full cost, which is a plausible trap and is fine.",
+        "Checker: The question could state explicitly that regular sales are unaffected (minor polish)."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 55\nPaper 12: Management Accounting\nTopic: Decision Making: Special Order\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261215",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 19",
+      "paper_name": "Indirect Tax Laws and Practice",
+      "topic": "GST - Time of Supply of Services",
+      "question": "A registered consultant completed a service on 10 November 2026 for a fee of ₹5,00,000. The client paid ₹2,00,000 in advance on 25 October 2026 and the rest on 20 December 2026. Invoice for the full fee was issued on 15 November 2026. Time of supply is?",
+      "options": [
+        "25 Oct 2026 for ₹2,00,000; 20 Dec 2026 for ₹3,00,000",
+        "10 Nov 2026 for the full ₹5,00,000",
+        "25 Oct 2026 for ₹2,00,000; 15 Nov 2026 for ₹3,00,000",
+        "15 Nov 2026 for the full ₹5,00,000"
+      ],
+      "correct": "C",
+      "explanation": "The invoice was issued within the prescribed 30 days of the service. So time of supply is the earlier of invoice date and payment date, applied part by part. Advance part: payment date is earlier. Balance: invoice date is earlier.",
+      "working": [],
+      "why_not": {
+        "B": "Uses date of completion of service; it is not the test when the invoice is issued in time.",
+        "D": "Ignores that the advance received earlier fixes the time of supply for that part.",
+        "A": "Uses payment date for the balance, but the invoice date is earlier."
+      },
+      "exam_tip": "Services, invoice issued in time: earlier of invoice date or payment date, part by part.",
+      "calculation": "",
+      "applicability": "CGST Act, 2017 as amended up to 30 Nov 2025",
+      "confidence": "high",
+      "reviewer_note": "Assumes forward charge and the 30-day invoice period for ordinary services (not banking/insurance). Advances for services are taxable on receipt.",
+      "attempts": 1,
+      "check_notes": [
+        "Switched to a new topic because the first one couldn't be verified",
+        "Writer: Assumes forward charge and the 30-day invoice period for ordinary services (not banking/insurance). Advances for services are taxable on receipt.",
+        "Checker: The stem doesn't name the law (GST, CGST Act section 13) or say the 'time of supply' is for GST purposes; it's implied but should be stated.",
+        "Checker: The stem doesn't say the invoice met the Rule 47 deadline; the answer depends on the reader knowing the 30-day rule. A phrase like 'within the prescribed time' would make it self-contained."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept_missed": "Private Company vs Public Company",
+      "linked_concept": "Private Company vs Public Company",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 55\nPaper 19: Indirect Tax Laws and Practice\nTopic: GST - Time of Supply of Services\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on CGST Act, 2017 as amended up to 30 Nov 2025.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261215",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

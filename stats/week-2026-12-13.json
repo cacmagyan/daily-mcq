@@ -1,0 +1,570 @@
+{
+ "start": "2026-12-07",
+ "end": "2026-12-13",
+ "followers": 114,
+ "posts": [
+  {
+   "date": "2026-12-07",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "ca_inter",
+   "topic": "Fraud vs Misrepresentation (Contract Act)",
+   "media_id": "18202600900384576",
+   "permalink": "https://www.instagram.com/reel/DgpBPqSB-kn/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 2,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "key": "explainer2_ml_v1",
+   "kind": "mcq",
+   "course_id": "explainer2_ml_v1",
+   "topic": "",
+   "media_id": "17897945145434069",
+   "permalink": "https://www.instagram.com/reel/DgpCGJhBfpB/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '17897945145434069' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-07",
+   "key": "explainer2_ml",
+   "kind": "mcq",
+   "course_id": "explainer2_ml",
+   "topic": "",
+   "media_id": "18115212215184815",
+   "permalink": "https://www.instagram.com/reel/DgpE75qvXoD/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18115212215184815' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-07",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "CI vs SI difference",
+   "media_id": "18105691106393320",
+   "permalink": "https://www.instagram.com/reel/DgpYH69h_Tc/",
+   "m": {
+    "views": 129,
+    "reach": 0,
+    "saved": 1,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "key": "pyq_ml",
+   "kind": "mcq",
+   "course_id": "pyq_ml",
+   "topic": "",
+   "media_id": "18451465531176911",
+   "permalink": "https://www.instagram.com/reel/Dgpi2hxhmh7/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18451465531176911' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-07",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "cma_cat",
+   "topic": "Partnership Firm vs LLP",
+   "media_id": "18078267242781325",
+   "permalink": "https://www.instagram.com/reel/DgpmAtbB-74/",
+   "m": {
+    "views": 82,
+    "reach": 0,
+    "saved": 2,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "key": "explainer_ml",
+   "kind": "mcq",
+   "course_id": "explainer_ml",
+   "topic": "",
+   "media_id": "18127194062036603",
+   "permalink": "https://www.instagram.com/reel/DgpptbrBilI/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18127194062036603' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "cma_final",
+   "topic": "Authorised vs Paid-up Capital",
+   "media_id": "18109970654197964",
+   "permalink": "https://www.instagram.com/reel/DgrAfcfSOp6/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "key": "explainer2_ml",
+   "kind": "mcq",
+   "course_id": "explainer2_ml",
+   "topic": "",
+   "media_id": "18101429768129545",
+   "permalink": "https://www.instagram.com/reel/DgrlqyPuQr8/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18101429768129545' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_inter",
+   "topic": "LTCG on listed shares: 12.5% above ₹1.25 lakh",
+   "media_id": "18140894926657746",
+   "permalink": "https://www.instagram.com/reel/Dgr9BQISiw1/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 1,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "key": "pyq_ml",
+   "kind": "mcq",
+   "course_id": "pyq_ml",
+   "topic": "",
+   "media_id": "18119879510026189",
+   "permalink": "https://www.instagram.com/reel/DgsHll_A5_Z/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18119879510026189' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "ca_inter",
+   "topic": "Equity vs Preference Shares",
+   "media_id": "18033612926697019",
+   "permalink": "https://www.instagram.com/reel/DgsLRuMAX8W/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 1,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "key": "explainer_ml",
+   "kind": "mcq",
+   "course_id": "explainer_ml",
+   "topic": "",
+   "media_id": "17995350872862034",
+   "permalink": "https://www.instagram.com/reel/DgsOTY5M-a4/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '17995350872862034' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "ca_foundation",
+   "topic": "Coercion vs Undue Influence",
+   "media_id": "18083141315407395",
+   "permalink": "https://www.instagram.com/reel/Dgtq3Z5NNQE/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 2,
+    "shares": 0,
+    "likes": 3,
+    "comments": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "key": "explainer2_ml",
+   "kind": "mcq",
+   "course_id": "explainer2_ml",
+   "topic": "",
+   "media_id": "18100969550669709",
+   "permalink": "https://www.instagram.com/reel/DgtrJGFRO8l/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18100969550669709' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_inter",
+   "topic": "Production budget",
+   "media_id": "18117902378613587",
+   "permalink": "https://www.instagram.com/reel/DguhzRsO9FQ/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 2,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "cma_inter",
+   "topic": "Promissory Note vs Bill of Exchange",
+   "media_id": "18084466490383055",
+   "permalink": "https://www.instagram.com/reel/DguxSRURPp5/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 4,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "key": "explainer_ml",
+   "kind": "mcq",
+   "course_id": "explainer_ml",
+   "topic": "",
+   "media_id": "17958918477320968",
+   "permalink": "https://www.instagram.com/reel/Dgu043BBBI6/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '17958918477320968' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-10",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "cma_inter",
+   "topic": "Law vs Ethics",
+   "media_id": "18123943402944942",
+   "permalink": "https://www.instagram.com/reel/DgwPmfqCV1-/",
+   "m": {
+    "views": 127,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "key": "explainer2_ml",
+   "kind": "mcq",
+   "course_id": "explainer2_ml",
+   "topic": "",
+   "media_id": "18065281166577565",
+   "permalink": "https://www.instagram.com/reel/DgwP3zyhd9Y/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18065281166577565' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-10",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "Marginal revenue from a table",
+   "media_id": "18130279901318154",
+   "permalink": "https://www.instagram.com/reel/DgxGsRKMORB/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 1,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "key": "pyq_ml",
+   "kind": "mcq",
+   "course_id": "pyq_ml",
+   "topic": "",
+   "media_id": "18139817077737964",
+   "permalink": "https://www.instagram.com/reel/DgxQ9rSsWFQ/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18139817077737964' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-10",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "ca_final",
+   "topic": "Decode: Subsidiary, Associate or JV",
+   "media_id": "18136081510751307",
+   "permalink": "https://www.instagram.com/reel/DgxWK61AbV5/",
+   "m": {
+    "views": 0,
+    "reach": 110,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "key": "explainer_ml",
+   "kind": "mcq",
+   "course_id": "explainer_ml",
+   "topic": "",
+   "media_id": "17960431800303265",
+   "permalink": "https://www.instagram.com/reel/DgxX5pshUzL/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '17960431800303265' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "ca_final",
+   "topic": "Systematic vs Unsystematic Risk",
+   "media_id": "18040625924904826",
+   "permalink": "https://www.instagram.com/reel/Dgy0i19t1Uq/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "key": "explainer2_ml",
+   "kind": "mcq",
+   "course_id": "explainer2_ml",
+   "topic": "",
+   "media_id": "18139859362737554",
+   "permalink": "https://www.instagram.com/reel/Dgy0usxoJ5H/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18139859362737554' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "Coding and decoding",
+   "media_id": "18107355416529351",
+   "permalink": "https://www.instagram.com/reel/DgzralJz9oJ/",
+   "m": {
+    "views": 70,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "cma_final",
+   "topic": "Board Meeting vs General Meeting",
+   "media_id": "17876723355641750",
+   "permalink": "https://www.instagram.com/reel/Dgz5VyzvabR/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4867
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "key": "pyq_ml",
+   "kind": "mcq",
+   "course_id": "pyq_ml",
+   "topic": "",
+   "media_id": "18114241202261640",
+   "permalink": "https://www.instagram.com/reel/Dgz5l0Sx2EZ/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18114241202261640' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "explainer_ml",
+   "kind": "mcq",
+   "course_id": "explainer_ml",
+   "topic": "",
+   "media_id": "18114898961237009",
+   "permalink": "https://www.instagram.com/reel/Dg0AMQopMYE/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '18114898961237009' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_inter",
+   "topic": "Marginal relief just above ₹12 lakh",
+   "media_id": "17977903362159115",
+   "permalink": "https://www.instagram.com/reel/Dg2QKiLteJb/",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "key": "pyq_ml",
+   "kind": "mcq",
+   "course_id": "pyq_ml",
+   "topic": "",
+   "media_id": "17955078402057063",
+   "permalink": "https://www.instagram.com/reel/Dg2d4LlhkeY/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '17955078402057063' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "explainer",
+   "kind": "explainer",
+   "course_id": "ca_foundation",
+   "topic": "Void Agreement vs Illegal Agreement",
+   "media_id": "18070789577792796",
+   "permalink": "https://www.instagram.com/reel/Dg2fzANAXZq/",
+   "m": {
+    "views": 0,
+    "reach": 119,
+    "saved": 0,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "key": "explainer_ml",
+   "kind": "mcq",
+   "course_id": "explainer_ml",
+   "topic": "",
+   "media_id": "17919191253518728",
+   "permalink": "https://www.instagram.com/reel/Dg2hh6yui2x/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '17919191253518728' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "explainer2",
+   "kind": "explainer",
+   "course_id": "ca_inter",
+   "topic": "Cheque vs Bill of Exchange",
+   "media_id": "18654231298024819",
+   "permalink": "https://www.instagram.com/reel/Dg34kVlI3sy/",
+   "m": {
+    "views": 124,
+    "reach": 0,
+    "saved": 1,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "key": "explainer2_ml",
+   "kind": "mcq",
+   "course_id": "explainer2_ml",
+   "topic": "",
+   "media_id": "17944262874400601",
+   "permalink": "https://www.instagram.com/reel/Dg3-AlaBiQb/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '17944262874400601' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "pyq",
+   "kind": "pyq",
+   "course_id": "ca_foundation",
+   "topic": "Mean proportional",
+   "media_id": "18411965095203394",
+   "permalink": "https://www.instagram.com/reel/Dg40_K_xZhn/",
+   "m": {
+    "views": 0,
+    "reach": 60,
+    "saved": 1,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "key": "pyq_ml",
+   "kind": "mcq",
+   "course_id": "pyq_ml",
+   "topic": "",
+   "media_id": "17960286567290986",
+   "permalink": "https://www.instagram.com/reel/Dg4_kTkR2bq/",
+   "m": {},
+   "error": "Instagram API error 100/33: Unsupported get request. Object with ID '17960286567290986' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  }
+ ]
+}

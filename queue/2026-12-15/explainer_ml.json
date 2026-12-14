@@ -1,0 +1,155 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-15",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 5",
+ "paper_name": "Business Laws and Ethics",
+ "topic": "Sole Proprietorship vs Partnership Firm",
+ "concept_topic": "Sole Proprietorship vs Partnership Firm",
+ "approved": true,
+ "script": {
+  "title": "Sole Proprietorship vs Partnership Firm",
+  "caption_hook": "Opening a shop alone or with a friend? Here's the difference.",
+  "hook_label": "ONE BOSS OR MANY?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഞാൻ ഒരു photocopy shop തുടങ്ങാൻ പോവാ. ഒറ്റയ്ക്ക് വേണോ, അതോ friend-ന്റെ കൂടെ വേണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു കാര്യം ചോദിക്ക്: ഒരു boss മാത്രമാണോ, അതോ ഒരുപാട് bosses പരസ്പരം വേണ്ടി പ്രവർത്തിക്കുന്നതാണോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Sole vs Partnership",
+     "sub": "one boss or many bosses?"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഞാൻ ഒറ്റയ്ക്ക് തുടങ്ങിയാൽ അതിനെ എന്താ പറയുക?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Sole proprietorship. ഒരാൾ, ഒരു business. നിങ്ങളും shop-ഉം legally ഒന്നുതന്നെയാണ്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Sole Proprietor",
+     "lines": [
+      "One owner",
+      "No agreement needed",
+      "You = the business"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഞാൻ friend-നെ കൂടെ കൂട്ടിയാലോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ടുപേരും നടത്തുന്ന shop-ന്റെ profits share ചെയ്യാൻ സമ്മതിച്ചാൽ, അല്ലെങ്കിൽ ഒരാൾ രണ്ടുപേർക്കും വേണ്ടി നടത്തിയാൽ, അത് partnership ആണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Partnership",
+     "lines": [
+      "2 to 50 partners",
+      "Run by all, or one for all",
+      "Share profits by agreement"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഞങ്ങൾക്ക് written deed വേണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "വേണ്ട, oral ആയാലും written ആയാലും മതി. Registration optional ആണ്, പക്ഷേ unregistered firms-ന് suing-ൽ limits ഉണ്ട്.",
+    "shot": "board",
+    "pose": "thumbs"
+   },
+   {
+    "who": "boy",
+    "say": "Shop debt-ൽ ആയാൽ, shop ഞങ്ങളിൽ നിന്ന് separate ആണോ?",
+    "shot": "desk",
+    "pose": "worried",
+    "react": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല, രണ്ടും separate person അല്ല. Liability unlimited ആണ്: രണ്ടിലും creditors-ന് നിങ്ങളുടെ personal assets-ലേക്ക് എത്താം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Sole",
+      "lines": [
+       "Me, my risk",
+       "Unlimited"
+      ],
+      "icon": "people",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Partners",
+      "lines": [
+       "We, all answer",
+       "Unlimited"
+      ],
+      "icon": "people",
+      "color": "green"
+     }
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓ! Solo എന്നാൽ ഞാൻ, partnership എന്നാൽ ഞങ്ങൾ, രണ്ടും separate person അല്ല.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ test: എല്ലാവരും കൂടി നടത്തുന്ന, അല്ലെങ്കിൽ ഒരാൾ എല്ലാവർക്കും വേണ്ടി നടത്തുന്ന business-ന്റെ profits share ചെയ്യുന്നുണ്ടോ? ഉണ്ടെങ്കിൽ partnership. ഒറ്റയ്ക്ക് ആണെങ്കിൽ sole.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes = Partnership",
+      "Alone = Sole"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 75.16,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Sole Proprietorship vs Partnership Firm\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 5: Business Laws and Ethics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261215"
+}

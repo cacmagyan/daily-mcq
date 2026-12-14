@@ -1,0 +1,128 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-15",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 2",
+ "paper_name": "Business Laws",
+ "topic": "Lien vs Stoppage in Transit",
+ "concept_topic": "Lien vs Stoppage in Transit",
+ "approved": true,
+ "script": {
+  "title": "Lien vs Stoppage in Transit",
+  "caption_hook": "Unpaid seller: hold the goods or stop the lorry? One question decides.",
+  "hook_label": "WHERE ARE THE GOODS?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഒരു seller-ടെ ₹2,00,000 worth phones sell ചെയ്തു, പക്ഷേ payment കിട്ടിയില്ല. അവൻ എന്ത് ചെയ്യും?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! അവൻ unpaid seller ആണ്. അവന്റെ right തീരുമാനിക്കുന്നത് ഒറ്റ ചോദ്യമാണ്: phones ഇപ്പോ എവിടെയാണ്?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Unpaid Seller",
+     "sub": "Where are the phones now?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി Ma'am, phones ഇപ്പോഴും അവന്റെ shop-ില്‍ തന്നെ ആണെങ്കിലോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ അവന് lien ഉണ്ട്: buyer ₹2,00,000 pay ചെയ്യുന്നത് വരെ phones hold ചെയ്യാം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Lien = Lock",
+     "lines": [
+      "Phones in his godown",
+      "Seller can hold them"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "മനസ്സിലായി. അവൻ phones ഒരു transporter-ന്റെ കൈയില്‍ അയച്ചുകഴിഞ്ഞെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ lien തീരും, കാരണം phones അവന്റെ കൈയില്‍ ഇല്ലല്ലോ. stoppage മാത്രമേ ബാക്കിയുള്ളൂ: lorry stop ചെയ്ത് phones തിരിച്ചെടുക്കാം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "flow",
+     "from": "Lien",
+     "from_note": "In godown",
+     "to": "Stoppage",
+     "to_note": "On the lorry",
+     "label": "Goods leave",
+     "to_on": "stoppage"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Buyer payment-ന് delay ചെയ്യുമ്പോഴൊക്കെ അവന് lorry stop ചെയ്യാമോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇല്ല. Buyer insolvent ആണെങ്കില്‍ മാത്രം, അതായത് debts അടയ്ക്കാന്‍ പറ്റാത്ത അവസ്ഥ. വെറുതെ delay ആയാല്‍ പോരാ.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Stoppage needs",
+     "lines": [
+      "Goods with the carrier",
+      "Buyer is insolvent"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓഹോ! അപ്പോ lien എന്നാല്‍ hold, stoppage എന്നാല്‍ pull back!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ rule: phones എവിടെ? seller-ന്റെ കൈയില്‍ ആണെങ്കില്‍ lien. carrier-ന്റെ കൈയില്‍ ആണെങ്കില്‍ stoppage, buyer insolvent ആണെങ്കില്‍ മാത്രം.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Shop: LIEN",
+      "Lorry: STOP"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 64.1,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Lien vs Stoppage in Transit\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Business Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261215"
+}

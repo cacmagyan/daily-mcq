@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 18,
+  "paper_code": "Paper 3B",
+  "paper_name": "Goods and Services Tax",
+  "topic": "Input Tax Credit: Sec 16 and blocked credit Sec ",
+  "tip": "ITC needs invoice, receipt of goods, tax paid and return filed; claim by 30 Nov after year-end. Revise Sec 17(5) blocked",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

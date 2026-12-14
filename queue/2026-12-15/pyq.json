@@ -1,0 +1,292 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "tax",
+  "course_id": "ca_inter",
+  "paper_code": "Direct Tax",
+  "paper_name": "Income-tax Act, 2025",
+  "date": "2026-12-15",
+  "ref": "tax|stcg-shares",
+  "topic": "STCG on listed shares: 20%, not 15%",
+  "script": {
+    "theme": "tax",
+    "look": "tax",
+    "sting_style": "receipt",
+    "sting_sub": "ITA 2025 · TY 2026-27",
+    "badge": {
+      "tag": "DIRECT TAX",
+      "text": "ITA 2025 · CAPITAL GAINS"
+    },
+    "header": "Income-tax Act, 2025 · STCG on listed shares: 20%, not 15%",
+    "question": "",
+    "options": [],
+    "scene": {
+      "type": "desk",
+      "prop": null
+    },
+    "series": "TAX TRAP",
+    "lines": [
+      {
+        "say": "Still taxing short-term gains on shares at 15%? That rate is gone.",
+        "card": {
+          "kind": "hook",
+          "small": "Capital gains · ITA 2025",
+          "big": "15% or 20%?"
+        }
+      },
+      {
+        "say": "This is section 196 of the Income-tax Act, 2025, tax year 2026-27.",
+        "card": {
+          "kind": "attempt",
+          "tag": "AS PER",
+          "exam": "Income-tax Act, 2025",
+          "when": "Tax year 2026-27",
+          "sub": "Section 196 · Capital gains"
+        }
+      },
+      {
+        "say": "Listed shares held for eight months, securities transaction tax paid. Short-term gain, ₹1,50,000.",
+        "card": {
+          "kind": "step",
+          "title": "The facts",
+          "rows": [
+            "Listed shares, held 8 months",
+            "STT paid",
+            "Short-term gain: **₹1,50,000**"
+          ]
+        }
+      },
+      {
+        "say": "Most students still use 15%. That gives ₹22,500.",
+        "card": {
+          "kind": "stmt",
+          "title": "STCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Short-term capital gain",
+              "sec": "s.196",
+              "a": "1,50,000"
+            },
+            {
+              "l": "15% of ₹1,50,000",
+              "a": "22,500",
+              "trap": true
+            }
+          ],
+          "from": 0
+        }
+      },
+      {
+        "say": "Wrong. 15% was the old rate, for sales before 23 July 2024. Section 196 now charges a flat 20%. That's ₹30,000.",
+        "card": {
+          "kind": "stmt",
+          "title": "STCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Short-term capital gain",
+              "sec": "s.196",
+              "a": "1,50,000"
+            },
+            {
+              "l": "15% of ₹1,50,000",
+              "a": "22,500",
+              "trap": true,
+              "struck": true
+            },
+            {
+              "l": "20% of ₹1,50,000",
+              "sec": "s.196",
+              "a": "30,000",
+              "ok": true
+            }
+          ],
+          "from": 2
+        }
+      },
+      {
+        "say": "Plus cess. And there's no ₹1.25 lakh exemption here, that's only for long-term gains. Tax payable: ₹30,000.",
+        "card": {
+          "kind": "stmt",
+          "title": "STCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Short-term capital gain",
+              "sec": "s.196",
+              "a": "1,50,000"
+            },
+            {
+              "l": "15% of ₹1,50,000",
+              "a": "22,500",
+              "trap": true,
+              "struck": true
+            },
+            {
+              "l": "20% of ₹1,50,000",
+              "sec": "s.196",
+              "a": "30,000",
+              "ok": true
+            },
+            {
+              "l": "Tax payable (+ cess)",
+              "a": "30,000",
+              "tot": true,
+              "final": true
+            }
+          ],
+          "from": 3
+        }
+      },
+      {
+        "say": "Save this for your capital gains revision.",
+        "card": {
+          "kind": "cta",
+          "text": "Save this for your **capital gains revision**"
+        }
+      }
+    ],
+    "series_no": 6
+  },
+  "tax": {
+    "id": "stcg-shares",
+    "badge": "ITA 2025 · CAPITAL GAINS",
+    "prop": null,
+    "topic": "STCG on listed shares: 20%, not 15%",
+    "hook": "Still taxing short-term gains on shares at 15%? That rate is gone.",
+    "facts": "Listed shares held 8 months, STT paid, short-term capital gain ₹1,50,000. Income-tax Act, 2025, tax year 2026-27.",
+    "ask": "15% or 20%? Watch till the end 👀",
+    "law": "Section 196, Income-tax Act, 2025.",
+    "lines": [
+      {
+        "say": "Still taxing short-term gains on shares at 15%? That rate is gone.",
+        "card": {
+          "kind": "hook",
+          "small": "Capital gains · ITA 2025",
+          "big": "15% or 20%?"
+        }
+      },
+      {
+        "say": "This is section 196 of the Income-tax Act, 2025, tax year 2026-27.",
+        "card": {
+          "kind": "attempt",
+          "tag": "AS PER",
+          "exam": "Income-tax Act, 2025",
+          "when": "Tax year 2026-27",
+          "sub": "Section 196 · Capital gains"
+        }
+      },
+      {
+        "say": "Listed shares held for eight months, securities transaction tax paid. Short-term gain, ₹1,50,000.",
+        "card": {
+          "kind": "step",
+          "title": "The facts",
+          "rows": [
+            "Listed shares, held 8 months",
+            "STT paid",
+            "Short-term gain: **₹1,50,000**"
+          ]
+        }
+      },
+      {
+        "say": "Most students still use 15%. That gives ₹22,500.",
+        "card": {
+          "kind": "stmt",
+          "title": "STCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Short-term capital gain",
+              "sec": "s.196",
+              "a": "1,50,000"
+            },
+            {
+              "l": "15% of ₹1,50,000",
+              "a": "22,500",
+              "trap": true
+            }
+          ],
+          "from": 0
+        }
+      },
+      {
+        "say": "Wrong. 15% was the old rate, for sales before 23 July 2024. Section 196 now charges a flat 20%. That's ₹30,000.",
+        "card": {
+          "kind": "stmt",
+          "title": "STCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Short-term capital gain",
+              "sec": "s.196",
+              "a": "1,50,000"
+            },
+            {
+              "l": "15% of ₹1,50,000",
+              "a": "22,500",
+              "trap": true,
+              "struck": true
+            },
+            {
+              "l": "20% of ₹1,50,000",
+              "sec": "s.196",
+              "a": "30,000",
+              "ok": true
+            }
+          ],
+          "from": 2
+        }
+      },
+      {
+        "say": "Plus cess. And there's no ₹1.25 lakh exemption here, that's only for long-term gains. Tax payable: ₹30,000.",
+        "card": {
+          "kind": "stmt",
+          "title": "STCG on Listed Shares",
+          "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+          "rows": [
+            {
+              "l": "Short-term capital gain",
+              "sec": "s.196",
+              "a": "1,50,000"
+            },
+            {
+              "l": "15% of ₹1,50,000",
+              "a": "22,500",
+              "trap": true,
+              "struck": true
+            },
+            {
+              "l": "20% of ₹1,50,000",
+              "sec": "s.196",
+              "a": "30,000",
+              "ok": true
+            },
+            {
+              "l": "Tax payable (+ cess)",
+              "a": "30,000",
+              "tot": true,
+              "final": true
+            }
+          ],
+          "from": 3
+        }
+      },
+      {
+        "say": "Save this for your capital gains revision.",
+        "card": {
+          "kind": "cta",
+          "text": "Save this for your **capital gains revision**"
+        }
+      }
+    ]
+  },
+  "tried": [],
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 49.1,
+  "thumb_ms": 22201,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "Still taxing short-term gains on shares at 15%? That rate is gone. 🪤\n\nListed shares held 8 months, STT paid, short-term capital gain ₹1,50,000. Income-tax Act, 2025, tax year 2026-27.\n\n15% or 20%? Watch till the end 👀\nSection 196, Income-tax Act, 2025.\nSave 🔖 this for your tax revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for one tax computation every week.\n\n#IncomeTax #ITA2025 #CAInter #CMAInter #TaxComputation\n\nref pyq-261215",
+  "note": "pyq_note.pdf"
+}

@@ -1,0 +1,158 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-15",
+ "ref": "tax|stcg-shares",
+ "topic": "STCG on listed shares: 20%, not 15%",
+ "subject": "tax",
+ "asked_in": "",
+ "approved": true,
+ "caption_ml": "ഷെയറിലെ short-term gain ഇപ്പോഴും 15% ആണോ tax ചെയ്യുന്നത്? ആ rate പോയി. 🪤\n\nListed shares 8 മാസം hold ചെയ്തു, STT paid, short-term capital gain ₹1,50,000. Income-tax Act, 2025, tax year 2026-27.\n\n15% or 20%? അവസാനം വരെ കാണൂ 👀\nSection 196, Income-tax Act, 2025.\nനിങ്ങളുടെ tax revision-ന് ഇത് save 🔖 ചെയ്യൂ.\n💬 നിങ്ങളുടെ answer comment ചെയ്യൂ!",
+ "script": {
+  "theme": "tax",
+  "look": "tax",
+  "sting_style": "receipt",
+  "sting_sub": "ITA 2025 · TY 2026-27",
+  "badge": {
+   "tag": "DIRECT TAX",
+   "text": "ITA 2025 · CAPITAL GAINS"
+  },
+  "header": "Income-tax Act, 2025 · STCG on listed shares: 20%, not 15%",
+  "question": "",
+  "options": [],
+  "scene": {
+   "type": "desk",
+   "prop": null
+  },
+  "series": "TAX TRAP",
+  "lines": [
+   {
+    "say": "ഷെയറിലെ short-term gain ഇപ്പോഴും 15% ആണോ tax ചെയ്യുന്നത്? ആ rate പോയി.",
+    "card": {
+     "kind": "hook",
+     "small": "Capital gains · ITA 2025",
+     "big": "15% or 20%?"
+    }
+   },
+   {
+    "say": "ഇത് Income-tax Act, 2025-ലെ section 196 ആണ്, tax year 2026-27.",
+    "card": {
+     "kind": "attempt",
+     "tag": "AS PER",
+     "exam": "Income-tax Act, 2025",
+     "when": "Tax year 2026-27",
+     "sub": "Section 196 · Capital gains"
+    }
+   },
+   {
+    "say": "Listed shares 8 മാസം hold ചെയ്തു, securities transaction tax അടച്ചു. Short-term gain ₹1,50,000.",
+    "card": {
+     "kind": "step",
+     "title": "The facts",
+     "rows": [
+      "Listed shares, 8 മാസം hold ചെയ്തു",
+      "STT paid",
+      "Short-term gain: **₹1,50,000**"
+     ]
+    }
+   },
+   {
+    "say": "മിക്ക students-ഉം ഇപ്പോഴും 15% ആണ് എടുക്കുന്നത്. അപ്പോൾ ₹22,500 കിട്ടും.",
+    "card": {
+     "kind": "stmt",
+     "title": "STCG on Listed Shares",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Short-term capital gain",
+       "sec": "s.196",
+       "a": "1,50,000"
+      },
+      {
+       "l": "15% of ₹1,50,000",
+       "a": "22,500",
+       "trap": true
+      }
+     ],
+     "from": 0
+    }
+   },
+   {
+    "say": "Wrong! 15% പഴയ rate ആണ്, 23 July 2024-ന് മുമ്പുള്ള sales-ന്. ഇപ്പോൾ section 196 flat 20% ആണ് charge ചെയ്യുന്നത്. അതായത് ₹30,000.",
+    "card": {
+     "kind": "stmt",
+     "title": "STCG on Listed Shares",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Short-term capital gain",
+       "sec": "s.196",
+       "a": "1,50,000"
+      },
+      {
+       "l": "15% of ₹1,50,000",
+       "a": "22,500",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "l": "20% of ₹1,50,000",
+       "sec": "s.196",
+       "a": "30,000",
+       "ok": true
+      }
+     ],
+     "from": 2
+    }
+   },
+   {
+    "say": "പിന്നെ cess കൂടി plus. ₹1.25 lakh exemption ഇവിടെ ഇല്ല, അത് long-term gains-ന് മാത്രമാണ്. Tax payable: ₹30,000.",
+    "card": {
+     "kind": "stmt",
+     "title": "STCG on Listed Shares",
+     "sub": "Income-tax Act, 2025 · Tax year 2026-27",
+     "rows": [
+      {
+       "l": "Short-term capital gain",
+       "sec": "s.196",
+       "a": "1,50,000"
+      },
+      {
+       "l": "15% of ₹1,50,000",
+       "a": "22,500",
+       "trap": true,
+       "struck": true
+      },
+      {
+       "l": "20% of ₹1,50,000",
+       "sec": "s.196",
+       "a": "30,000",
+       "ok": true
+      },
+      {
+       "l": "Tax payable (+ cess)",
+       "a": "30,000",
+       "tot": true,
+       "final": true
+      }
+     ],
+     "from": 3
+    }
+   },
+   {
+    "say": "നിങ്ങളുടെ capital gains revision-ന് ഇത് save ചെയ്തോളൂ.",
+    "card": {
+     "kind": "cta",
+     "text": "Save this for your **capital gains revision**"
+    }
+   }
+  ],
+  "series_no": 16,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 51.8,
+ "thumb_ms": 22485,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "ഷെയറിലെ short-term gain ഇപ്പോഴും 15% ആണോ tax ചെയ്യുന്നത്? ആ rate പോയി. 🪤\n\nListed shares 8 മാസം hold ചെയ്തു, STT paid, short-term capital gain ₹1,50,000. Income-tax Act, 2025, tax year 2026-27.\n\n15% or 20%? അവസാനം വരെ കാണൂ 👀\nSection 196, Income-tax Act, 2025.\nനിങ്ങളുടെ tax revision-ന് ഇത് save 🔖 ചെയ്യൂ.\n💬 നിങ്ങളുടെ answer comment ചെയ്യൂ!\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#IncomeTax #ITA2025 #CAInter #Malayalam #DecodeCACMA\n\nref pyq_ml-261215"
+}

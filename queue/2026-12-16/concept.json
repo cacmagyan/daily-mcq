@@ -1,0 +1,155 @@
+{
+  "kind": "concept",
+  "course_id": "ca_final",
+  "paper_code": "Paper 2",
+  "paper_name": "Advanced Financial Management",
+  "author": "Rahul kp",
+  "topic": "Forward vs Futures Contract",
+  "title": "Forward vs",
+  "title_highlight": "Futures",
+  "hook": "same idea, different market!",
+  "simple_words": "Both fix today a price for a deal later. Forward is a private deal; futures is a standard exchange deal.",
+  "definitions": [
+    {
+      "term": "Forward contract",
+      "meaning": "A customised agreement between two parties to buy or sell an asset at a fixed price on a future date, made over the counter.",
+      "note": "Private and tailor-made"
+    },
+    {
+      "term": "Futures contract",
+      "meaning": "A standardised contract traded on an exchange to buy or sell an asset at a fixed price on a future date, with daily settlement of gains and losses.",
+      "note": "Exchange and clearing house"
+    }
+  ],
+  "key_points": [
+    "Forward is ==over the counter (OTC)==; futures trade on a recognised exchange.",
+    "Forward terms (quantity, date) are customised; futures have standard lot size and expiry.",
+    "!!Default risk!! is higher in forwards; the clearing house reduces it in futures.",
+    "Futures are ==marked to market== daily; forwards are usually settled only on the maturity date."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn the table, win the MCQ",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Forward",
+      "Futures"
+    ],
+    "rows": [
+      [
+        "Where traded",
+        "OTC, private deal",
+        "Recognised exchange"
+      ],
+      [
+        "Contract terms",
+        "Customised",
+        "Standardised lot and expiry"
+      ],
+      [
+        "Default risk",
+        "Counterparty risk is high",
+        "Clearing house cuts the risk"
+      ],
+      [
+        "Settlement",
+        "Usually on maturity date",
+        "Daily mark-to-market"
+      ],
+      [
+        "Margin",
+        "Usually not required",
+        "Initial and maintenance margin"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Forward = tailor, Futures = readymade!",
+    "text": "Forward fits your exact need but carries credit risk; futures are standard, liquid and guaranteed by the clearing house."
+  },
+  "trick_hook": "tailor or readymade?",
+  "memory_trick": {
+    "mnemonic": "Forward = Friend, Futures = Fair",
+    "explanation": "Forward is a private deal with a friend, so it is flexible but risky. Futures happen at an exchange fair with rules, margins and a guarantor."
+  },
+  "steps": [
+    "Check where it is traded",
+    "Check if terms are standard",
+    "Check who bears default risk",
+    "Check settlement: daily or at end",
+    "Check if margin is needed"
+  ],
+  "exam_tip": "In a comparison question, write at least 4 points from the table: market, terms, default risk, settlement, margin.",
+  "doubt": {
+    "question": "Which one is better for hedging?",
+    "answer": "Forward gives an exact match to your amount and date. Futures are cheaper to exit, more liquid and safer on default, but may not match exactly."
+  },
+  "mistakes_hook": "don't mix the two up",
+  "mistakes": [
+    {
+      "wrong": "Futures are customised to the needs of the parties",
+      "right": "Futures are standardised; forwards are the customised ones."
+    },
+    {
+      "wrong": "Forward contracts are traded on a stock exchange",
+      "right": "Forwards are OTC contracts; futures are exchange-traded."
+    },
+    {
+      "wrong": "Futures have no default risk at all",
+      "right": "Default risk is much lower because the clearing house guarantees, but margins are still needed."
+    },
+    {
+      "wrong": "Both are marked to market daily",
+      "right": "Daily mark-to-market is a feature of futures; forwards are usually settled on maturity."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Checker 1: Mistake 3 'right' version: the wording 'Default risk is much lower because the clearing house guarantees, but margins are still needed' is confusing. It does not say why the risk is not zero, and 'but' makes margins sound like a separate point. Suggested version: 'Futures still carry some default risk, but very little, because the clearing house guarantees every trade and collects initial and maintenance margins with daily mark-to-market. Forwards carry full counterparty risk.'",
+    "Checker 1: Doubt answer: it does not actually answer 'which is better'. Add a closing line: 'Choose a forward when you need an exact hedge of an odd amount or date. Choose futures when liquidity, easy exit and low default risk matter more. Futures may leave some basis risk or mismatch risk.'",
+    "Checker 2: Memory trick 'Forward = Friend, Futures = Fair' and its explanation are acceptable but the line 'forward is a private deal with a friend' is slightly misleading. The counterparty is usually a bank or a corporate, not a friend. This is wording polish only.",
+    "Checker 2: Mistake 3 right version says 'the clearing house guarantees' and 'margins are still needed'. It would be more precise to say default risk is not nil but is greatly reduced by the clearing house, which acts as counterparty to both sides, together with margins and daily MTM. This is wording polish only."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 2: Advanced Financial Management\nForward vs Futures Contract\n\nIn simple words: Both fix today a price for a deal later. Forward is a private deal; futures is a standard exchange deal.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept-261216",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

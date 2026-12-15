@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-16",
+  "day": 56,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-15T16:24:24+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 3",
+      "paper_name": "Quantitative Aptitude: Logical Reasoning",
+      "topic": "Sale of Goods Act: Unpaid Seller's Rights",
+      "question": "Asha sold 200 bags of cement to Bharat. Property passed to Bharat, but no price was paid. Asha handed the bags to a carrier for Bharat. Before delivery, Bharat became insolvent. Asha's right against the goods is:",
+      "options": [
+        "Right of stoppage in transit",
+        "Right of lien over the bags",
+        "No right, as property has passed to Bharat",
+        "Right to rescind only after delivery"
+      ],
+      "correct": "A",
+      "explanation": "The bags are with a carrier, not with the seller, so lien is not available. The buyer is insolvent and the seller is unpaid, so she can stop the goods in transit, even though property has passed.",
+      "working": [],
+      "why_not": {
+        "B": "Lien needs the seller's possession; it ends once goods go to a carrier for the buyer.",
+        "D": "Waiting for delivery would end the right against the goods; transit is when stoppage works.",
+        "C": "Unpaid seller's rights against the goods continue even after property passes to the buyer."
+      },
+      "exam_tip": "Lien = goods still with seller. Stoppage = goods with carrier and buyer insolvent.",
+      "calculation": "",
+      "applicability": "Sale of Goods Act, 1930: unpaid seller's rights",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "linked_concept": "Lien vs Stoppage in Transit",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 56\nPaper 3: Quantitative Aptitude: Logical Reasoning\nTopic: Sale of Goods Act: Unpaid Seller's Rights\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Sale of Goods Act, 1930: unpaid seller's rights.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261216",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6B",
+      "paper_name": "Strategic Management",
+      "topic": "Strategy Formulation: Porter's Five Forces",
+      "question": "In an industry, a few large firms supply the key raw material and no good substitute exists. Switching to another supplier is costly for manufacturers. Which of Porter's five forces is strongest here?",
+      "options": [
+        "High threat of new entrants",
+        "High threat of substitutes",
+        "High bargaining power of buyers",
+        "High bargaining power of suppliers"
+      ],
+      "correct": "D",
+      "explanation": "Few suppliers, no substitute input and high switching costs make manufacturers dependent on suppliers. This gives suppliers the power to raise prices or reduce quality, so supplier power is the strongest force.",
+      "working": [],
+      "why_not": {
+        "C": "Buyer power rises when buyers are few or can switch easily; here the manufacturers are the ones locked in.",
+        "A": "Entry threat relates to barriers for new rivals; the case describes input dependence, not entry.",
+        "B": "The case says no good substitute exists, so substitutes are weak."
+      },
+      "exam_tip": "Few sellers of a key input plus high switching cost means supplier power is high.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 56\nPaper 6B: Strategic Management\nTopic: Strategy Formulation: Porter's Five Forces\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261216",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 1",
+      "paper_name": "Financial Reporting",
+      "topic": "Ind AS 105 - Held for sale measurement",
+      "question": "Under Ind AS 105, on 1 December 2026 a machine (carrying amount ₹50,00,000 after depreciation up to that date) meets all held-for-sale criteria. Its fair value is ₹46,00,000 and costs to sell are ₹2,00,000. What loss is recognised on classification?",
+      "options": [
+        "₹4,00,000",
+        "₹2,00,000",
+        "₹6,00,000",
+        "Nil"
+      ],
+      "correct": "C",
+      "explanation": "Held-for-sale assets are measured at the lower of carrying amount and fair value less costs to sell. FV less costs to sell is ₹44,00,000, below ₹50,00,000, so the write-down of ₹6,00,000 is recognised in profit or loss.",
+      "working": [
+        {
+          "label": "Carrying amount",
+          "value": "5000000"
+        },
+        {
+          "label": "Fair value",
+          "value": "4600000"
+        },
+        {
+          "label": "Costs to sell",
+          "value": "200000"
+        },
+        {
+          "label": "FV less costs to sell",
+          "value": "4400000"
+        },
+        {
+          "label": "Loss recognised",
+          "value": "600000"
+        }
+      ],
+      "why_not": {
+        "A": "Compares carrying amount with fair value only and ignores costs to sell.",
+        "B": "Counts only the costs to sell as the loss and ignores the fall in fair value.",
+        "D": "Thinks held-for-sale assets stay at carrying amount until actually sold."
+      },
+      "exam_tip": "Held for sale = lower of carrying amount and FV less costs to sell; stop depreciation from classification.",
+      "calculation": "carrying = 5000000\nfv = 4600000\ncts = 200000\nnet = fv - cts\nanswer = carrying - net",
+      "applicability": "Ind AS 105 Non-current Assets Held for Sale",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 56\nPaper 1: Financial Reporting\nTopic: Ind AS 105 - Held for sale measurement\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Ind AS 105 Non-current Assets Held for Sale.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261216",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

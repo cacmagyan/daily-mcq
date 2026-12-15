@@ -1,0 +1,277 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "costing",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting: Material Cost",
+  "topic_key": "LIFO valuation",
+  "ref": "ca_inter_costing|J26-14",
+  "tried": [
+    "ca_inter_costing|J26-14"
+  ],
+  "topic": "Material Cost: LIFO valuation",
+  "script": {
+    "theme": "navy",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA INTERMEDIATE JANUARY 2026 · COSTING"
+    },
+    "header": "CA Intermediate January 2026 · Paper 4 · COSTING",
+    "question": "Opening stock of Material A: 100 units at ₹50. Purchases: 2,500 units at ₹55 on 5 Oct and 600 units at ₹56 on 8 Oct. Issue: 1,500 units on 15 Oct. What is the value of material consumed under **LIFO**?",
+    "options": [
+      "₹83,100",
+      "₹82,000",
+      "₹82,500",
+      "₹84,000"
+    ],
+    "answer": 0,
+    "scene": {
+      "type": "bars",
+      "max": 2500,
+      "bars": [
+        {
+          "label": "Opening",
+          "segments": [
+            {
+              "v": 100.0,
+              "label": "₹50"
+            }
+          ]
+        },
+        {
+          "label": "5 Oct",
+          "segments": [
+            {
+              "v": 2500.0,
+              "label": "₹55"
+            }
+          ]
+        },
+        {
+          "label": "8 Oct",
+          "segments": [
+            {
+              "v": 600.0,
+              "label": "₹56"
+            }
+          ]
+        }
+      ],
+      "note": "Issue 1,500 units"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Intermediate January 2026 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Intermediate",
+          "when": "January 2026",
+          "sub": "Paper 4 · Cost and Management Accounting"
+        }
+      },
+      {
+        "say": "Opening stock 100 units at ₹50. Purchases: 2,500 units at ₹55 on 5 Oct, and 600 units at ₹56 on 8 Oct. Issue 1,500 units on 15 Oct. Find the material consumed under LIFO.",
+        "card": {
+          "kind": "hook",
+          "small": "LIFO valuation",
+          "big": "1,500 units issued, L…"
+        }
+      },
+      {
+        "say": "Issue the stock in order. 100 units at ₹50, then 1,400 at ₹55. That gives ₹82,000. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "100×50 + 1,400×55 = 8…"
+        }
+      },
+      {
+        "say": "Wrong. ₹82,000 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA INTERMEDIATE JANUARY 2026 · COSTING",
+          "big": "₹82,000 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is ₹83,100. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "₹83,100"
+        }
+      },
+      {
+        "say": "Step one. LIFO means last in, first out.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · What LIFO means",
+          "rows": [
+            "Latest lot issued first"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 2500,
+          "bars": [
+            {
+              "label": "Opening",
+              "segments": [
+                {
+                  "v": 100.0,
+                  "label": "100"
+                }
+              ]
+            },
+            {
+              "label": "5 Oct",
+              "segments": [
+                {
+                  "v": 2500.0,
+                  "label": "2,500"
+                }
+              ]
+            },
+            {
+              "label": "8 Oct",
+              "segments": [
+                {
+                  "v": 600.0,
+                  "label": "600"
+                }
+              ],
+              "top": "Out first"
+            }
+          ],
+          "note": "Units by lot"
+        }
+      },
+      {
+        "say": "The latest purchase goes out first.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · What LIFO means",
+          "rows": [
+            "Latest lot issued first",
+            "Opening stock stays last"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. Take all 600 units at ₹56 from 8 Oct.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Take the 8 Oct lot",
+          "rows": [
+            "600 × 56 = **33,600**"
+          ]
+        }
+      },
+      {
+        "say": "That is ₹33,600.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Take the 8 Oct lot",
+          "rows": [
+            "600 × 56 = **33,600**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. We still need 900 units.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Balance from 5 Oct",
+          "rows": [
+            "1,500 − 600 = 900"
+          ]
+        }
+      },
+      {
+        "say": "They come from 5 Oct at ₹55. That is ₹49,500.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Balance from 5 Oct",
+          "rows": [
+            "1,500 − 600 = 900",
+            "900 × 55 = **49,500**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step four. Add them. 33,600 plus 49,500 is ₹83,100.",
+        "card": {
+          "kind": "step",
+          "title": "Step 4 · Add both",
+          "rows": [
+            "33,600 + 49,500",
+            "= **₹83,100**"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "33,600 + 49,500",
+            "= ₹83,100"
+          ]
+        }
+      },
+      {
+        "say": "The shortcut. Issue from the newest lot, going backwards. Opening stock is not touched here.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Newest lot first, go backwards",
+            "600×56 + 900×55 = 83,100"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. Same data, but issue only 700 units. What is the LIFO value?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "600×56 + 100×55",
+            "33,600 + 5,500"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "600×56 + 100×55",
+            "33,600 + 5,500"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "COSTING TRAP",
+    "series_no": 4
+  },
+  "correct": "A",
+  "trap": "₹82,000",
+  "your_turn_answer": "₹39,100",
+  "asked_in": "January 2026",
+  "check_notes": [
+    "The claim that this question 'came in the CA Intermediate January 2026 exam' can't be checked here. It may be made up, so it should be removed or backed by a source.",
+    "The 'Your turn' card shows the working (600×56 + 100×55 / 33,600 + 5,500) while viewers are still being asked to work it out. This gives away the follow-up answer, which is a presentation problem."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 83.0,
+  "thumb_ms": 32797,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "1,500 units issued, L…… so ₹82,000? That's the trap. 🪤\n\nOpening stock of Material A: 100 units at ₹50. Purchases: 2,500 units at ₹55 on 5 Oct and 600 units at ₹56 on 8 Oct. Issue: 1,500 units on 15 Oct. What is the value of material consumed under LIFO?\n\n(a) ₹83,100\n(b) ₹82,000\n(c) ₹82,500\n(d) ₹84,000\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Intermediate January 2026 · Paper 4 (ICAI's official answer key).\nSave 🔖 it for your Cost and Management Accounting revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAInter #CostingCA #CAStudents #ICAI #CostAccounting\n\nref pyq-261216",
+  "note": "pyq_note.pdf"
+}

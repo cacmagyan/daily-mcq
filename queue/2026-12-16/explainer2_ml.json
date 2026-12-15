@@ -1,0 +1,175 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-16",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 5",
+ "paper_name": "Business Laws and Ethics",
+ "topic": "Contract vs Quasi-Contract",
+ "concept_topic": "Contract vs Quasi-Contract",
+ "approved": true,
+ "script": {
+  "title": "Contract vs Quasi-Contract",
+  "caption_hook": "Money sent to you by mistake: keep it or return it?",
+  "hook_label": "ANY PROMISE MADE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ആരോ എന്റെ account-ലേക്ക് ₹5,000 അബദ്ധത്തിൽ അയച്ചു. എനിക്കത് വെക്കാമോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ആദ്യം ഒരു കാര്യം ചോദിക്ക്: നിങ്ങൾ രണ്ടുപേരും തമ്മിൽ എന്തെങ്കിലും promise ചെയ്തോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Contract or not?",
+     "sub": "Was there a promise?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഇല്ല Ma'am, ഞങ്ങൾക്ക് പരസ്പരം അറിയുകപോലുമില്ല. അപ്പോ contract ഇല്ലല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാണ്. Contract-ന് promise, offer, acceptance, consent വേണം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Contract needs",
+     "lines": [
+      "Offer and acceptance",
+      "Free consent",
+      "A promise made"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ എനിക്കത് വെക്കാമല്ലേ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "പറ്റില്ല. law ഇതിനെ contract പോലെ കാണും, quasi-contract. നീ repay ചെയ്യണം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "flow",
+     "from": "You",
+     "from_note": "₹5,000",
+     "to": "Sender",
+     "to_note": "₹5,000",
+     "label": "Law: repay",
+     "to_on": "repay"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പക്ഷേ ഞങ്ങൾ ഒന്നിനും സമ്മതിച്ചില്ലല്ലോ!",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "free ആയി കിട്ടേണ്ടതല്ലാത്ത ഒന്ന് നിനക്ക് കിട്ടി, അയച്ച ആൾക്ക് അത് പോയി. അതാണ് unjust enrichment.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Law's reason",
+     "lines": [
+      "You gained a benefit",
+      "Sender lost it",
+      "Unfair to keep it"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓ! അപ്പോ promise ഇല്ലെങ്കിലും law എന്നെക്കൊണ്ട് pay ചെയ്യിക്കും.",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Contract-ൽ promise ആണ് duty ഉണ്ടാക്കുന്നത്. Quasi-contract-ൽ law ആണ് അത് ഉണ്ടാക്കുന്നത്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Contract",
+      "lines": [
+       "Promise made"
+      ],
+      "icon": "doc",
+      "color": "navy"
+     },
+     "right": {
+      "title": "Quasi",
+      "lines": [
+       "Law's duty"
+      ],
+      "icon": "scale",
+      "color": "green"
+     },
+     "right_on": "law"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ അയച്ച ആൾക്ക് ആ money തിരിച്ചു കിട്ടുമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "കിട്ടും, നിനക്ക് കിട്ടിയ ₹5,000 അവർക്ക് recover ചെയ്യാം.",
+    "shot": "board",
+    "pose": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ test: നിങ്ങൾ രണ്ടുപേരും എന്തെങ്കിലും promise ചെയ്തോ? ചെയ്തെങ്കിൽ contract. ഇല്ല, പക്ഷേ free ആയി കിട്ടേണ്ടതല്ലാത്ത benefit കിട്ടി എങ്കിൽ quasi-contract.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: contract",
+      "No: quasi"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "മനസ്സിലായി! ഞാൻ ഇപ്പോ തന്നെ തിരിച്ചയക്കാം.",
+    "shot": "close",
+    "pose": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 70.17,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Contract vs Quasi-Contract\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 5: Business Laws and Ethics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261216"
+}

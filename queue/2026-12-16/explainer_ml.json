@@ -1,0 +1,158 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-16",
+ "course_id": "ca_final",
+ "paper_code": "Paper 2",
+ "paper_name": "Advanced Financial Management",
+ "topic": "Forward vs Futures Contract",
+ "concept_topic": "Forward vs Futures Contract",
+ "approved": true,
+ "script": {
+  "title": "Forward vs Futures: private deal or exchange deal",
+  "caption_hook": "Forward or futures? One question tells you which!",
+  "hook_label": "EXCHANGE OR PRIVATE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, Dad-ന് ഇന്നത്തെ dollar rate fix ചെയ്യാൻ പറ്റുമോ, fees പിന്നെ അടയ്ക്കാനുള്ളതിന്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "പറ്റും! അതാണ് forward അല്ലെങ്കിൽ futures contract. രണ്ടും ഇന്നത്തെ price fix ചെയ്യും, deal പിന്നീടാണ്. ചോദിക്കേണ്ടത്: private deal ആണോ, exchange deal ആണോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Forward vs Futures",
+     "sub": "Fix price today, deal later"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ എന്താ difference, Ma'am?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Dad ഒരു bank-ൽ പോയി $1,000-ന് ₹85 per dollar fix ചെയ്യുന്നു, മൂന്ന് മാസം കഴിഞ്ഞ് deal. അതാണ് forward: ഒരു private deal.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "Dad",
+     "from_note": "needs $1,000",
+     "to": "Bank",
+     "to_note": "rate ₹85",
+     "label": "Forward"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ Dad-ഉം bank-ഉം എല്ലാം അവർ തന്നെ തീരുമാനിക്കുമോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ, amount-ഉം date-ഉം നമ്മുടെ ഇഷ്ടത്തിന്. Futures exchange-ൽ trade ചെയ്യും, fixed pack size-ലും fixed end date-ലും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Forward",
+      "lines": [
+       "Private deal",
+       "Own amount, date"
+      ],
+      "icon": "people",
+      "color": "navy"
+     },
+     "right": {
+      "title": "Futures",
+      "lines": [
+       "Exchange deal",
+       "Fixed pack, date"
+      ],
+      "icon": "bank",
+      "color": "green"
+     }
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മറുവശത്തുള്ളവർ പൈസ തരാതെ മുങ്ങിയാലോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "Futures-ൽ exchange നടുവിൽ നിന്ന് deal-ന് guarantee തരും. Private forward-ൽ ആ risk കൂടുതലാണ്.",
+    "shot": "board",
+    "pose": "think",
+    "board": {
+     "kind": "list",
+     "title": "Other side backs out?",
+     "lines": [
+      "Forward: higher risk",
+      "Futures: exchange guarantees"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ Dad-ന് gain അല്ലെങ്കിൽ loss ശരിക്കും എപ്പോഴാ കിട്ടുന്നത്?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Futures-ൽ gain ദിവസവും settle ചെയ്യും. Rate ₹1 കൂടിയാൽ അന്ന് തന്നെ Dad-ന് ₹1,000 കിട്ടും. Forward-ൽ settlement അവസാനം മാത്രം.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "calc",
+     "top": "$1,000 × ₹1 rise",
+     "big": "₹1,000"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓ! അപ്പോ private-ഉം made-to-measure-ഉം forward, exchange-ഉം fixed-ഉം futures!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു simple test: exchange deal ആണോ? ആണെങ്കിൽ futures. അല്ലെങ്കിൽ forward.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: Futures",
+      "No: Forward"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 79.71,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · Forward vs Futures: private deal or exchange deal\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Advanced Financial Management\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261216"
+}

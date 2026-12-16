@@ -1,0 +1,243 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "eco",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 4",
+  "paper_name": "Business Economics: Theory of Demand and Supply",
+  "topic_key": "Elasticity and new quantity",
+  "ref": "ca_foundation_eco|J26-4",
+  "tried": [
+    "ca_foundation_eco|J26-4"
+  ],
+  "topic": "Elasticity and new quantity",
+  "script": {
+    "theme": "navy",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION JANUARY 2026 · ECO"
+    },
+    "header": "CA Foundation January 2026 · Paper 4 · ECO",
+    "question": "The price of a product is ₹100 per unit. If **price falls by 20%** the quantity increases by 120 units. The price elasticity of demand is −1. The **new quantity demanded** due to the fall in price is",
+    "options": [
+      "480 units",
+      "600 units",
+      "680 units",
+      "720 units"
+    ],
+    "answer": 3,
+    "scene": {
+      "type": "board",
+      "lines": [
+        "Price −20%",
+        "Ed = 1",
+        "Qty +120",
+        "New Qty = ?"
+      ]
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation January 2026 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "January 2026",
+          "sub": "Paper 4 · Business Economics"
+        }
+      },
+      {
+        "say": "Price is ₹100 per unit. Price falls 20%, and quantity rises by 120 units. Elasticity is minus 1. Find the new quantity demanded.",
+        "card": {
+          "kind": "hook",
+          "small": "Price elasticity",
+          "big": "Price falls 20%, +120"
+        }
+      },
+      {
+        "say": "The rise of 120 is 20% of quantity, so quantity is 600 units. Answer 600. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "120 = 20% of Q, Q = 6…"
+        }
+      },
+      {
+        "say": "Wrong. 600 units is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION JANUARY 2026 · ECO",
+          "big": "600 units ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 720 units. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "720 units"
+        }
+      },
+      {
+        "say": "Step one. Elasticity is 1. So a 20% fall in price means a 20% rise in quantity.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Read the elasticity",
+          "rows": [
+            "Ed = 1",
+            "Price ↓ 20% → Qty ↑ 20%"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "Ed = 1",
+            "Price −20%",
+            "Qty +20%"
+          ]
+        }
+      },
+      {
+        "say": "Step two. The rise of 120 units is 20% of the old quantity.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Find the old quantity",
+          "rows": [
+            "20% of Q = 120"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 800,
+          "bars": [
+            {
+              "label": "Old",
+              "segments": [
+                {
+                  "v": 600.0,
+                  "label": "600"
+                }
+              ]
+            },
+            {
+              "label": "Rise",
+              "segments": [
+                {
+                  "v": 120.0,
+                  "label": "120"
+                }
+              ]
+            }
+          ],
+          "note": "600 is the OLD qty"
+        }
+      },
+      {
+        "say": "So old quantity is 120 divided by 0.2, which is 600.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Find the old quantity",
+          "rows": [
+            "20% of Q = 120",
+            "Q = 120 ÷ 0.2 = **600**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. But 600 is the old quantity. The question asks the new one.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Add the increase",
+          "rows": [
+            "New = 600 + 120"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 800,
+          "bars": [
+            {
+              "label": "New",
+              "segments": [
+                {
+                  "v": 600.0,
+                  "label": "600"
+                },
+                {
+                  "v": 120.0,
+                  "label": "+120"
+                }
+              ],
+              "top": "720"
+            }
+          ],
+          "note": "New = 720"
+        }
+      },
+      {
+        "say": "600 plus 120 is 720.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Add the increase",
+          "rows": [
+            "New = 600 + 120",
+            "New = **720 units**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. Here 20% is one fifth, so the new quantity is 6 times the increase. 120 times 6 is 720.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Rise = 1/5 of old",
+            "New = 6 × rise = 720"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. Price falls 10%, elasticity is minus 2, and quantity rises by 100 units. What is the new quantity?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Qty ↑ 20%; 20% of Q = 100",
+            "Old 500, new 600"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Qty ↑ 20%; 20% of Q = 100",
+            "Old 500, new 600"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "ECO TRAP",
+    "series_no": 5
+  },
+  "correct": "D",
+  "trap": "600 units",
+  "your_turn_answer": "600 units",
+  "asked_in": "January 2026",
+  "check_notes": [
+    "The card on the 'Your turn' line (and the line after it) already shows the follow-up working and answer ('Old 500, new 600'), so the answer appears on screen while the question is still being asked.",
+    "The opening line says 'This question came in the CA Foundation January 2026 exam'. This can't be checked from the script, so the provenance claim is unsupported."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 77.2,
+  "thumb_ms": 25025,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "Price falls 20%, +120… so 600 units? That's the trap. 🪤\n\nThe price of a product is ₹100 per unit. If price falls by 20% the quantity increases by 120 units. The price elasticity of demand is −1. The new quantity demanded due to the fall in price is\n\n(a) 480 units\n(b) 600 units\n(c) 680 units\n(d) 720 units\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation January 2026 · Paper 4 (ICAI's official answer key).\nSave 🔖 it for your Business Economics revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #BusinessEconomics #CAStudents #ICAI #Economics\n\nref pyq-261217",
+  "note": "pyq_note.pdf"
+}

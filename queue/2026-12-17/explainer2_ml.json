@@ -1,0 +1,180 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-17",
+ "course_id": "ca_final",
+ "paper_code": "Paper 3",
+ "paper_name": "Advanced Auditing, Assurance and Professional Ethics",
+ "topic": "Qualified vs Adverse vs Disclaimer",
+ "concept_topic": "Qualified vs Adverse vs Disclaimer",
+ "approved": true,
+ "script": {
+  "title": "Qualified vs Adverse vs Disclaimer",
+  "caption_hook": "Auditor found a problem in the stock. Which opinion does he give?",
+  "hook_label": "CAUSE, THEN HOW WIDE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, shop-ന്റെ stock-ൽ auditor ഒരു problem കണ്ടു. അപ്പോ അയാൾ എന്ത് opinion ആണ് കൊടുക്കുക?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Opinion എന്ന് പറഞ്ഞാൽ accounts-നെ പറ്റി auditor-ന്റെ verdict ആണ്. രണ്ട് ചോദ്യം ആണ് അത് തീരുമാനിക്കുന്നത്: cause എന്താണ്, പിന്നെ എല്ലായിടത്തും ഉണ്ടോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Two questions",
+     "sub": "Cause? Everywhere?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Cause എന്താണ് Ma'am?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Cause എന്ന് പറഞ്ഞാൽ wrong numbers അല്ലെങ്കിൽ proof ഇല്ലാത്തത്: stock തെറ്റായി കാണിച്ചിരിക്കുന്നു, അല്ലെങ്കിൽ auditor-ക്ക് അത് check ചെയ്യാൻ പറ്റുന്നില്ല.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Two causes",
+     "lines": [
+      "Wrong numbers",
+      "Missing proof"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "പിന്നെ എല്ലായിടത്തും എന്ന് പറഞ്ഞാലോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Problem stock-ൽ മാത്രമല്ല, accounts മുഴുവൻ പടർന്നിരിക്കുന്നു എന്നാണ് അർത്ഥം. അതിനെയാണ് pervasive എന്ന് പറയുന്നത്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Limited",
+      "lines": [
+       "Only the stock"
+      ],
+      "icon": "door",
+      "color": "green"
+     },
+     "right": {
+      "title": "Pervasive",
+      "lines": [
+       "Whole accounts"
+      ],
+      "icon": "scale",
+      "color": "red"
+     },
+     "right_on": "pervasive"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ limited ആയ problem ആണെങ്കിലോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Limited ആണെങ്കിൽ, ഏത് cause ആയാലും: qualified. Stock ഒഴികെ accounts ബാക്കി എല്ലാം ശരിയാണ്.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "list",
+     "title": "Qualified",
+     "lines": [
+      "Limited problem",
+      "Says: except for stock"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "എല്ലായിടത്തും ആണെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "worried",
+    "react": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "എല്ലായിടത്തും wrong numbers ആണെങ്കിൽ: adverse. Accounts true and fair view തരുന്നില്ല, അതായത് ശരിക്കുള്ള picture അല്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Adverse",
+     "lines": [
+      "Wrong numbers everywhere",
+      "Not true and fair"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "എല്ലായിടത്തും proof ഇല്ലെങ്കിലോ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "അത് disclaimer ആണ്. അയാൾക്ക് judge ചെയ്യാൻ പറ്റില്ല, അതുകൊണ്ട് പറയും: we do not express an opinion.",
+    "shot": "board",
+    "pose": "think",
+    "board": {
+     "kind": "list",
+     "title": "Disclaimer",
+     "lines": [
+      "Missing proof everywhere",
+      "No opinion given"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർത്തോ: ആദ്യം cause, പിന്നെ എത്ര wide ആണെന്ന്. Proof ഇല്ലാത്തത് ഒരിക്കലും adverse opinion ആകില്ല.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Cause first,",
+      "then how wide"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "മനസ്സിലായി! ആദ്യം cause, പിന്നെ എത്ര wide!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 74.35,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · Qualified vs Adverse vs Disclaimer\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 3: Advanced Auditing, Assurance and Professional Ethics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261217"
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 17,
+  "paper_code": "Paper 1",
+  "paper_name": "Accounting",
+  "topic": "Bank Reconciliation Statement",
+  "tip": "Start with the right balance. Cheques issued but not presented are added to the bank book balance to get the passbook ba",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

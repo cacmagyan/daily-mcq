@@ -1,0 +1,148 @@
+{
+  "kind": "concept",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Sleeping vs Nominal Partner",
+  "title": "Sleeping vs",
+  "title_highlight": "Nominal Partner",
+  "hook": "one invests, one lends a name!",
+  "simple_words": "Sleeping partner is a real partner who stays quiet. Nominal partner only lends his name and has no real stake.",
+  "definitions": [
+    {
+      "term": "Sleeping Partner",
+      "meaning": "A real partner who contributes capital and shares profit, but does not take part in running the business.",
+      "note": "Quiet, but still a full partner"
+    },
+    {
+      "term": "Nominal Partner",
+      "meaning": "A person who only lends his name to the firm. He brings no capital and gets no share in profit.",
+      "note": "Name only, no stake"
+    }
+  ],
+  "key_points": [
+    "Both stay away from day-to-day management.",
+    "A ==sleeping partner== is a real partner: capital in, profit share out.",
+    "A ==nominal partner== has no capital and no profit share.",
+    "!!Both are liable to outsiders!! for the firm's debts."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "compare line by line",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Sleeping",
+      "Nominal"
+    ],
+    "rows": [
+      [
+        "Real partner in the firm?",
+        "Yes",
+        "No, only name lent"
+      ],
+      [
+        "Active role in business",
+        "No",
+        "No"
+      ],
+      [
+        "Capital contributed",
+        "Yes",
+        "No"
+      ],
+      [
+        "Share in profit",
+        "Yes",
+        "No"
+      ],
+      [
+        "Liability to outsiders",
+        "Yes",
+        "Yes"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Quiet is not the same as empty!",
+    "text": "Both are liable to third parties, but only the sleeping partner has real capital and profit rights inside the firm."
+  },
+  "trick_hook": "sleep in bed, nominal on paper",
+  "memory_trick": {
+    "mnemonic": "Sleeping = Bed, Nominal = Board",
+    "explanation": "Sleeper is in the firm's bed: money in, profit out. Nominal is only a name on the signboard: no money, no profit. Both still face creditors."
+  },
+  "steps": [
+    "Check: does he bring capital?",
+    "Check: does he share profit?",
+    "If both no: nominal partner",
+    "If yes but no active role: sleeping",
+    "Add: both liable to outsiders"
+  ],
+  "exam_tip": "In MCQs, a person with no capital and no profit share, yet liable to outsiders, is a nominal partner.",
+  "doubt": {
+    "question": "If a sleeping partner never works, can creditors still sue him?",
+    "answer": "Yes. He is a real partner, so his liability to third parties for the firm's acts is the same as that of an active partner."
+  },
+  "mistakes_hook": "don't mix the quiet two",
+  "mistakes": [
+    {
+      "wrong": "A sleeping partner is not liable for firm debts",
+      "right": "A sleeping partner is liable to outsiders like any other partner."
+    },
+    {
+      "wrong": "A nominal partner contributes capital and shares profit",
+      "right": "A nominal partner has no capital and no profit share; he only lends his name."
+    },
+    {
+      "wrong": "Both are the same because neither manages",
+      "right": "Not managing is common. Sleeping is a real partner; nominal is not."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Partnership Act, 1932",
+  "confidence": "medium",
+  "reviewer_note": "Nominal partner liability rests on holding out (estoppel) under the Act. Please confirm the wording suits the ICAI module. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Nominal partner liability rests on holding out (estoppel) under the Act. Please confirm the wording suits the ICAI module. No past-paper list was given."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.08,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 2: Business Laws\nSleeping vs Nominal Partner\n\nIn simple words: Sleeping partner is a real partner who stays quiet. Nominal partner only lends his name and has no real stake.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Partnership Act, 1932.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept-261218",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

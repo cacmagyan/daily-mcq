@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-18",
+  "day": 58,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-17T03:19:09+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 2",
+      "paper_name": "Business Laws",
+      "topic": "Indian Contract Act: Quasi-Contract",
+      "question": "Tara, a mason, repaired Uma's damaged boundary wall, without being asked, while Uma was abroad. Tara expected payment. On return, Uma knowingly kept using the wall and refused to pay. What is Tara's legal position?",
+      "options": [
+        "Tara can recover only if Uma promises in writing to pay",
+        "Tara can recover compensation for the work from Uma",
+        "Tara cannot recover, as Uma never requested the work",
+        "Tara cannot recover, as there was no contract with Uma"
+      ],
+      "correct": "B",
+      "explanation": "Under the quasi-contract rule on non-gratuitous acts, a person who lawfully does something for another, not intending it to be free, and the other enjoys the benefit, must pay compensation to the doer.",
+      "working": [],
+      "why_not": {
+        "D": "Quasi-contract is an obligation imposed by law without any contract.",
+        "C": "A request is not needed; lawful, non-gratuitous act plus benefit enjoyed is enough.",
+        "A": "No fresh promise is needed; the liability arises by law, not by promise."
+      },
+      "exam_tip": "Quasi-contract: law imposes the duty. Look for lawful act, not meant free, benefit enjoyed.",
+      "calculation": "",
+      "applicability": "Indian Contract Act, 1872 - quasi-contract (non-gratuitous act)",
+      "confidence": "high",
+      "reviewer_note": "Based on Section 70 of the Indian Contract Act; section number deliberately not stated in the question.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Based on Section 70 of the Indian Contract Act; section number deliberately not stated in the question.",
+        "Checker: The facts do not say Tara's act was 'lawfully' done. Repairing a wall on another person's land without consent could be trespass or officious interference, and the 'lawfully' condition in Section 70 is exactly what candidates are tested on. Stating that Tara's access was lawful, for example permitted by a caretaker, would remove the doubt.",
+        "Checker: Case law (State of West Bengal v. B.K. Mondal) says the defendant must have had a real option to accept or reject the benefit. With a fixed wall, 'knowingly kept using' is a weak sign of voluntary acceptance. Saying that Uma could have had the repair undone but chose to keep it would tighten the facts."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 58\nPaper 2: Business Laws\nTopic: Indian Contract Act: Quasi-Contract\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Indian Contract Act, 1872 - quasi-contract (non-gratuitous act).\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261218",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 4",
+      "paper_name": "Cost and Management Accounting",
+      "topic": "Material Costing: EOQ",
+      "question": "Annual demand is 14,400 units. Ordering cost is ₹250 per order. Purchase price is ₹50 per unit. Carrying cost is 10% of purchase price per annum. What is the EOQ (in units)?",
+      "options": [
+        "346 units",
+        "849 units",
+        "1,200 units",
+        "380 units"
+      ],
+      "correct": "C",
+      "explanation": "Carrying cost per unit per year = 10% × ₹50 = ₹5. EOQ = √(2 × 14,400 × 250 / 5) = √14,40,000 = 1,200 units.",
+      "working": [
+        {
+          "label": "Carrying cost per unit p.a. (₹)",
+          "value": "5"
+        },
+        {
+          "label": "2 × A × O (₹)",
+          "value": "72,00,000"
+        },
+        {
+          "label": "Divide by C (₹5)",
+          "value": "14,40,000"
+        },
+        {
+          "label": "EOQ = square root (units)",
+          "value": "1,200"
+        }
+      ],
+      "why_not": {
+        "B": "Left out the factor 2 in the formula: √(14,400 × 250 / 5).",
+        "D": "Used the full price ₹50 as carrying cost instead of 10% of it.",
+        "A": "Used monthly demand of 1,200 units instead of annual demand."
+      },
+      "exam_tip": "When carrying cost is given as a percentage, convert it to ₹ per unit per year first, then apply the EOQ formula.",
+      "calculation": "C = 0.10 * 50\nA = 14400\nO = 250\nanswer = sqrt(2 * A * O / C)",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 58\nPaper 4: Cost and Management Accounting\nTopic: Material Costing: EOQ\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261218",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 3",
+      "paper_name": "Advanced Auditing, Assurance and Professional Ethics",
+      "topic": "SA 705 - Modified Opinions",
+      "question": "Under SA 705 (Revised), the auditor of Kiran Ltd could not obtain evidence on inventory at several locations. The possible effects on the financial statements are material and pervasive. Management did not limit the scope. What is the opinion?",
+      "options": [
+        "Disclaimer of opinion",
+        "Qualified opinion",
+        "Unmodified opinion with an Emphasis of Matter paragraph",
+        "Adverse opinion"
+      ],
+      "correct": "A",
+      "explanation": "Inability to obtain sufficient appropriate evidence, with possible effects both material and pervasive, calls for a Disclaimer of opinion. Adverse is only for pervasive misstatements that the auditor has actually found.",
+      "working": [],
+      "why_not": {
+        "D": "Adverse is for pervasive misstatement, not for lack of evidence.",
+        "B": "Qualified applies only when possible effects are material but not pervasive.",
+        "C": "An Emphasis of Matter cannot replace a modified opinion for a scope limitation."
+      },
+      "exam_tip": "Misstatement and pervasive: Adverse. No evidence and pervasive: Disclaimer. Not pervasive: Qualified.",
+      "calculation": "",
+      "applicability": "SA 705 (Revised)",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor wording: the stem says 'could not obtain evidence' instead of the SA 705 term 'sufficient appropriate audit evidence'."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Qualified vs Adverse vs Disclaimer",
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 58\nPaper 3: Advanced Auditing, Assurance and Professional Ethics\nTopic: SA 705 - Modified Opinions\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on SA 705 (Revised).\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261218",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

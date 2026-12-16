@@ -3,5 +3,15 @@
     "media_id": "17916364338484795",
     "image_host": "github_raw",
     "posted_at": "2026-12-16T07:30:03+05:30"
+  },
+  "explainer2": {
+    "media_id": "18128643758294841",
+    "permalink": "https://www.instagram.com/reel/Dg_m3L4SpTg/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/f292b3cc4d72b963edd7ba755bc20e5016d3ee6a/queue/2026-12-16/explainer2.mp4",
+    "posted_at": "2026-12-16T08:41:59+05:30"
+  },
+  "explainer2:story": {
+    "media_id": "17961268890258440",
+    "posted_at": "2026-12-16T08:43:07+05:30"
   }
 }

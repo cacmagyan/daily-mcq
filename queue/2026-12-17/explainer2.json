@@ -1,0 +1,188 @@
+{
+  "kind": "explainer2",
+  "course_id": "ca_final",
+  "paper_code": "Paper 3",
+  "paper_name": "Advanced Auditing, Assurance and Professional Ethics",
+  "topic": "Qualified vs Adverse vs Disclaimer",
+  "concept_topic": "Qualified vs Adverse vs Disclaimer",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 58.03,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Qualified vs Adverse vs Disclaimer",
+    "caption_hook": "Auditor found a problem in the stock. Which opinion does he give?",
+    "hook_label": "CAUSE, THEN HOW WIDE?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, the auditor found a problem with the shop's stock. What opinion does he give?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Opinion means the auditor's verdict on the accounts. Two questions decide it: what's the cause, and is it everywhere?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Two questions",
+          "sub": "Cause? Everywhere?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "What's the cause, Ma'am?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Cause is wrong numbers or missing proof: the stock is shown wrongly, or the auditor can't check it.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Two causes",
+          "lines": [
+            "Wrong numbers",
+            "Missing proof"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And what's everywhere?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "It means the problem spreads across the whole accounts, not just the stock. That's called pervasive.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Limited",
+            "lines": [
+              "Only the stock"
+            ],
+            "icon": "door",
+            "color": "green"
+          },
+          "right": {
+            "title": "Pervasive",
+            "lines": [
+              "Whole accounts"
+            ],
+            "icon": "scale",
+            "color": "red"
+          },
+          "right_on": "pervasive"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So a limited problem?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Limited, either cause: qualified. The accounts are fine except for the stock.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "list",
+          "title": "Qualified",
+          "lines": [
+            "Limited problem",
+            "Says: except for stock"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "What if it's everywhere?",
+        "shot": "desk",
+        "pose": "worried",
+        "react": "worried"
+      },
+      {
+        "who": "teacher",
+        "say": "Wrong numbers everywhere: adverse. The accounts don't give a true and fair view, meaning not the real picture.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Adverse",
+          "lines": [
+            "Wrong numbers everywhere",
+            "Not true and fair"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And missing proof everywhere?",
+        "shot": "close",
+        "pose": "shocked"
+      },
+      {
+        "who": "teacher",
+        "say": "That's a disclaimer. He can't judge, so he says: we do not express an opinion.",
+        "shot": "board",
+        "pose": "think",
+        "board": {
+          "kind": "list",
+          "title": "Disclaimer",
+          "lines": [
+            "Missing proof everywhere",
+            "No opinion given"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Remember: cause first, then how wide. Missing proof never gives an adverse opinion.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Cause first,",
+            "then how wide"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Got it! Cause first, then how wide!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Single example: a shop's stock. Uses two questions (cause, then pervasive) as in the note. Recap is a rule, not a yes/no test, because there are three outcomes."
+  ],
+  "attempts": 2,
+  "reviewer_note": "Single example: a shop's stock. Uses two questions (cause, then pervasive) as in the note. Recap is a rule, not a yes/no test, because there are three outcomes.",
+  "caption": "🎬 🟪 CA Final · Qualified vs Adverse vs Disclaimer\n\nAuditor found a problem in the stock. Which opinion does he give?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 3: Advanced Auditing, Assurance and Professional Ethics\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAFinal #ICAI #CAStudents #IndAS\n\nref explainer2-261217",
+  "hold": false,
+  "hold_reason": ""
+}

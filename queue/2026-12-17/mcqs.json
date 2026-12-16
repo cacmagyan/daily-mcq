@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-17",
+  "day": 57,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-16T12:12:50+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 1A",
+      "paper_name": "Fundamentals of Financial Accounting",
+      "topic": "Fund Flow - Funds from Operations",
+      "question": "P&L A/c balance (Cr) rose from ₹3,00,000 to ₹5,10,000 in FY 2025-26 after charging depreciation ₹80,000, goodwill written off ₹20,000, loss on sale of machine ₹15,000, and crediting profit on sale of investments ₹25,000. Dividend paid ₹60,000 and transfer to general reserve ₹40,000 came out of this balance. No tax. Funds from operations is:",
+      "options": [
+        "₹4,00,000",
+        "₹3,80,000",
+        "₹3,00,000",
+        "₹4,50,000"
+      ],
+      "correct": "A",
+      "explanation": "Net profit before appropriations is the rise in P&L balance plus dividend and reserve transfer. Add back non-fund charges (depreciation, goodwill, loss on sale) and deduct non-operating profit on investments.",
+      "working": [
+        {
+          "label": "Increase in P&L balance",
+          "value": "₹2,10,000"
+        },
+        {
+          "label": "Net profit (add dividend, reserve)",
+          "value": "₹3,10,000"
+        },
+        {
+          "label": "Add dep., goodwill, loss on sale",
+          "value": "₹1,15,000"
+        },
+        {
+          "label": "Less profit on investments",
+          "value": "₹25,000"
+        },
+        {
+          "label": "Funds from operations",
+          "value": "₹4,00,000"
+        }
+      ],
+      "why_not": {
+        "C": "Started from the rise in P&L balance, forgetting to add back dividend and reserve transfer.",
+        "B": "Forgot to add back goodwill written off, a non-fund item.",
+        "D": "Added the profit on sale of investments instead of deducting it."
+      },
+      "exam_tip": "Funds from operations starts from profit before appropriations: rebuild it from the P&L balance, then adjust non-fund and non-operating items.",
+      "calculation": "np = 510000-300000+60000+40000\nffo = np+80000+20000+15000-25000\nanswer = ffo",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The question says dividend and reserve transfer 'came out of this balance'. This is slightly informal, but it is clear enough to read as appropriations.",
+        "Checker: The question doesn't say whether the dividend paid is a proposed dividend or an interim one. This doesn't change the answer here."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 57\nPaper 1A: Fundamentals of Financial Accounting\nTopic: Fund Flow - Funds from Operations\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261217",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 10",
+      "paper_name": "Corporate Accounting and Auditing (Corporate Accounting)",
+      "topic": "Quasi-Contract (Indian Contract Act)",
+      "question": "By mistake, a bank credits ₹2,00,000 to Kiran's account instead of another customer's. Kiran has made no promise to the bank. On what basis can the bank recover the amount from him?",
+      "options": [
+        "Voidable contract, as the bank's consent was caused by mistake",
+        "Implied contract, as Kiran accepted the credit by conduct",
+        "Contract of bailment, as the bank only held the money for him",
+        "Quasi-contract: law bars unjust enrichment, no agreement needed"
+      ],
+      "correct": "D",
+      "explanation": "Money paid by mistake must be repaid. The duty comes from law, to prevent unjust enrichment, not from offer, acceptance or intention. It is a quasi-contract (a relation resembling a contract), not a real contract.",
+      "working": [],
+      "why_not": {
+        "B": "Treats the duty as a real contract; there is no offer, acceptance or intention here.",
+        "C": "Bailment needs goods delivered under a contract for a purpose; none was agreed.",
+        "A": "A voidable contract needs an agreement first; here no agreement exists at all."
+      },
+      "exam_tip": "No offer, no acceptance, yet a duty to repay: think quasi-contract and unjust enrichment.",
+      "calculation": "",
+      "applicability": "Indian Contract Act 1872: quasi-contract (certain relations)",
+      "confidence": "high",
+      "reviewer_note": "Money paid by mistake falls under the quasi-contract provisions; no rate or threshold used.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Money paid by mistake falls under the quasi-contract provisions; no rate or threshold used.",
+        "Checker: The question is about the Indian Contract Act, which is business law, not Corporate Accounting. The topic may be out of scope for this part of the paper.",
+        "Checker: Option D is longer and more explanatory than the other options, and it contains the phrase 'no agreement needed'. That wording hints at the answer.",
+        "Checker: The question does not name Section 72. The key is still unambiguous."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Contract vs Quasi-Contract",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 57\nPaper 10: Corporate Accounting and Auditing (Corporate Accounting)\nTopic: Quasi-Contract (Indian Contract Act)\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Indian Contract Act 1872: quasi-contract (certain relations).\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261217",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 14",
+      "paper_name": "Strategic Financial Management",
+      "topic": "Portfolio Risk - Two-Asset Std Deviation",
+      "question": "A portfolio has 60% in Asset X (standard deviation 20% p.a.) and 40% in Asset Y (standard deviation 30% p.a.). The correlation between X and Y returns is -0.5. What is the portfolio standard deviation per annum?",
+      "options": [
+        "12.0%",
+        "24.0%",
+        "17.0%",
+        "14.7%"
+      ],
+      "correct": "A",
+      "explanation": "Variance = wX²σX² + wY²σY² + 2wXwYρσXσY = 144 + 144 - 144 = 144 (%²). The square root is 12%. Negative correlation brings risk below the weighted average of 24%.",
+      "working": [
+        {
+          "label": "wX²σX² = 0.36 × 400",
+          "value": "144"
+        },
+        {
+          "label": "wY²σY² = 0.16 × 900",
+          "value": "144"
+        },
+        {
+          "label": "2×0.6×0.4×(-0.5)×20×30",
+          "value": "-144"
+        },
+        {
+          "label": "Portfolio variance (%²)",
+          "value": "144"
+        },
+        {
+          "label": "Standard deviation (%)",
+          "value": "12"
+        }
+      ],
+      "why_not": {
+        "D": "Dropped the factor 2 in the covariance term: variance 216, SD 14.7%.",
+        "C": "Ignored correlation (treated as zero): variance 288, SD about 17.0%.",
+        "B": "Took the weighted average of standard deviations, which holds only if correlation is +1."
+      },
+      "exam_tip": "Portfolio SD equals the weighted average of SDs only when correlation is +1; lower correlation always cuts risk.",
+      "calculation": "var = 0.6**2*20**2 + 0.4**2*30**2 + 2*0.6*0.4*(-0.5)*20*30\nanswer = sqrt(var)",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 57\nPaper 14: Strategic Financial Management\nTopic: Portfolio Risk - Two-Asset Std Deviation\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261217",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

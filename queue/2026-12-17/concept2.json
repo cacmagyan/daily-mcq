@@ -1,0 +1,142 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_final",
+  "paper_code": "Paper 3",
+  "paper_name": "Advanced Auditing, Assurance and Professional Ethics",
+  "author": "Ranjith Shivahari",
+  "topic": "Qualified vs Adverse vs Disclaimer",
+  "title": "Qualified vs Adverse",
+  "title_highlight": "vs Disclaimer",
+  "hook": "three ways to modify an opinion",
+  "simple_words": "Matter is material but limited: qualified. Material and everywhere: adverse. Cannot get evidence and it is everywhere: disclaimer.",
+  "definitions": [
+    {
+      "term": "Modified opinion (SA 705)",
+      "meaning": "Opinion is modified when financial statements are materially misstated, or the auditor cannot get sufficient appropriate evidence.",
+      "note": "Three types only"
+    },
+    {
+      "term": "Pervasive",
+      "meaning": "Effects are not confined to specific items, or if confined, represent a substantial part of the statements, or relate to disclosures fundamental to understanding.",
+      "note": "Pervasive decides the type"
+    }
+  ],
+  "key_points": [
+    "Two causes: ==material misstatement== or ==inability to get evidence==",
+    "Material but !!not pervasive!! gives a Qualified opinion in both causes",
+    "Pervasive misstatement gives Adverse; pervasive evidence limit gives Disclaimer",
+    "Adverse is never used for a scope limitation"
+  ],
+  "formula_heading": "The 3-Way Comparison",
+  "formula_hook": "match matter with wording",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Opinion",
+      "When",
+      "Wording"
+    ],
+    "rows": [
+      [
+        "Qualified",
+        "Material, not pervasive (either cause)",
+        "\"Except for\" the matter"
+      ],
+      [
+        "Adverse",
+        "Misstatement material and pervasive",
+        "Not true and fair view"
+      ],
+      [
+        "Disclaimer",
+        "No evidence; effects material, pervasive",
+        "\"We do not express an opinion\""
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Cause first, then pervasiveness!",
+    "text": "Ask whether it is a misstatement or a lack of evidence, then ask whether it is pervasive."
+  },
+  "trick_hook": "Except, Against, Abstain",
+  "memory_trick": {
+    "mnemonic": "Except, Against, Abstain",
+    "explanation": "Qualified = accept except for one matter. Adverse = vote against the statements. Disclaimer = abstain, as no evidence to vote."
+  },
+  "steps": [
+    "Identify the matter",
+    "Misstatement or no evidence?",
+    "Judge material and pervasive",
+    "Pick the opinion type",
+    "Opinion section first, then Basis"
+  ],
+  "exam_tip": "Write the Opinion section first, then the Basis for Modified Opinion section straight after it, describing the matter and its effects.",
+  "doubt": {
+    "question": "Can I give an adverse opinion when evidence is missing?",
+    "answer": "No. Missing evidence gives Qualified if not pervasive, or Disclaimer if pervasive. Adverse is only for pervasive misstatements."
+  },
+  "mistakes_hook": "don't mix the three",
+  "mistakes": [
+    {
+      "wrong": "Giving an adverse opinion because evidence could not be obtained",
+      "right": "A pervasive evidence limit gives a Disclaimer; a non-pervasive one gives a Qualified opinion."
+    },
+    {
+      "wrong": "Qualified opinion for a material and pervasive misstatement",
+      "right": "Material and pervasive misstatement needs an Adverse opinion."
+    },
+    {
+      "wrong": "Writing the Basis paragraph before the opinion",
+      "right": "Opinion section comes first; the Basis for Modified Opinion section follows straight after it."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "SA 705 (Revised), SA 700 (Revised)",
+  "confidence": "high",
+  "reviewer_note": "Order corrected: Opinion section first, Basis section immediately after. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Order corrected: Opinion section first, Basis section immediately after. No past-paper list was given.",
+    "Checker 1: Table row 3 (Disclaimer, 'When'): 'No evidence; effects material, pervasive' is imprecise. SA 705 (Revised) says the auditor cannot obtain sufficient appropriate audit evidence, and the POSSIBLE effects of undetected misstatements could be both material and pervasive. Suggested wording: 'Unable to obtain sufficient appropriate evidence; possible effects could be material and pervasive'. You could also note the rare case of multiple uncertainties, where SA 705 requires a disclaimer even though evidence was obtained for each uncertainty.",
+    "Checker 1: Simple words / key point 1: 'Cannot get evidence' and 'inability to get evidence' should say 'unable to obtain sufficient appropriate audit evidence'. A disclaimer is about evidence not being sufficient and appropriate, not about having no evidence at all.",
+    "Checker 1: Table row 1 (Qualified): for a scope limitation, the test is that the POSSIBLE effects of undetected misstatements could be material but not pervasive. Add the word 'possible' so the two causes are not treated the same way.",
+    "Checker 2: Minor wording: SA 705 (Revised) doesn't use the heading \"Basis for Modified Opinion\". The headings are \"Basis for Qualified Opinion\", \"Basis for Adverse Opinion\" and \"Basis for Disclaimer of Opinion\". This appears in the exam tip, step 5 and mistake 3. The order (Opinion section first, then Basis) is correct."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.02,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 3: Advanced Auditing, Assurance and Professional Ethics\nQualified vs Adverse vs Disclaimer\n\nIn simple words: Matter is material but limited: qualified. Material and everywhere: adverse. Cannot get evidence and it is everywhere: disclaimer.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on SA 705 (Revised), SA 700 (Revised).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept2-261217",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

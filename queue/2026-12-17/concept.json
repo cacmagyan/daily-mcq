@@ -1,0 +1,148 @@
+{
+  "kind": "concept",
+  "course_id": "cma_final",
+  "paper_code": "Paper 13",
+  "paper_name": "Corporate and Economic Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Director vs Key Managerial Personnel (KMP)",
+  "title": "Director vs",
+  "title_highlight": "KMP",
+  "hook": "on the Board or in management?",
+  "simple_words": "A director sits on the Board. A KMP holds a named top management post. One person can be both.",
+  "definitions": [
+    {
+      "term": "Director (s.2(34))",
+      "meaning": "A director appointed to the Board of a company. He takes part in Board decisions and is accountable as a director.",
+      "note": "Test: is he on the Board?"
+    },
+    {
+      "term": "KMP (s.2(51))",
+      "meaning": "CEO/MD/manager; company secretary; whole-time director; CFO; Board-designated officer (one below directors, whole-time); any other prescribed officer.",
+      "note": "The list is open-ended"
+    }
+  ],
+  "key_points": [
+    "==Director== = member of the Board; ==KMP== = holder of a post named in s.2(51).",
+    "KMP = CEO/MD/manager, WTD, CS, CFO, plus officer designated by Board or prescribed under s.2(51).",
+    "A CS or CFO is !!not a director by the post!!; he is one only if validly appointed to the Board.",
+    "MD and WTD are always both director and KMP."
+  ],
+  "formula_heading": "The 4-Point Comparison",
+  "formula_hook": "same person, two hats",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Director",
+      "KMP"
+    ],
+    "rows": [
+      [
+        "Appointed by",
+        "Members in GM (Board: additional/casual)",
+        "Board (s.203); MD/WTD/mgr also need members"
+      ],
+      [
+        "Retire by rotation",
+        "May retire by rotation (s.152)",
+        "Office has none; if also director, may"
+      ],
+      [
+        "Who counts",
+        "Any person on the Board",
+        "CEO/MD/mgr, WTD, CS, CFO, +Board-designated"
+      ],
+      [
+        "Overlap",
+        "MD/WTD are also KMP",
+        "Others are directors only if on Board"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Two hats, one person sometimes!",
+    "text": "MD and WTD always wear both hats; a CEO, CFO, CS or manager wears the director hat only if also appointed to the Board."
+  },
+  "trick_hook": "learn the KMP seats",
+  "memory_trick": {
+    "mnemonic": "CEO-MD-Mgr, CS, WTD, CFO + 1",
+    "explanation": "Four groups plus one extra seat: the officer the Board designates, one level below directors. Prescribed officers are also covered by s.2(51)."
+  },
+  "steps": [
+    "Is the person on the Board?",
+    "If yes, he is a Director",
+    "Is his post named in s.2(51)?",
+    "Board-designated or prescribed?",
+    "If both, he is Director and KMP"
+  ],
+  "exam_tip": "In MCQs, !!MD and WTD are both!! director and KMP. For CS or CFO, check whether he is also appointed to the Board.",
+  "doubt": {
+    "question": "Can a CFO or CS be a director too?",
+    "answer": "Yes, but not by the post. He is a director only if validly appointed to the Board (by members, or by the Board for additional or casual vacancy)."
+  },
+  "mistakes_hook": "don't mix the two hats",
+  "mistakes": [
+    {
+      "wrong": "All KMP are directors",
+      "right": "MD and WTD are. CEO, CS, CFO and manager are directors only if also appointed to the Board."
+    },
+    {
+      "wrong": "KMP means only MD, CEO, CS and CFO",
+      "right": "Also manager, WTD, a Board-designated officer and any other prescribed officer under s.2(51)."
+    },
+    {
+      "wrong": "Every director is a KMP",
+      "right": "Only MD, WTD, or a director who also holds another KMP post. An ordinary director is not KMP."
+    },
+    {
+      "wrong": "KMP never retire by rotation",
+      "right": "The KMP office has no rotation, but a KMP who is a director may retire by rotation as a director."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Companies Act, 2013: ss.2(34), 2(51), 152, 196, 203",
+  "confidence": "medium",
+  "reviewer_note": "Verify s.2(51)(v)-(vi) wording, s.203 and s.196 appointment rules, and the s.152 rotation point against the current Act and Rules.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Verify s.2(51)(v)-(vi) wording, s.203 and s.196 appointment rules, and the s.152 rotation point against the current Act and Rules.",
+    "Checker 2: Steps 4 and 5: Step 4 asks 'Board-designated or prescribed?' and step 5 says 'If both, he is Director and KMP'. This is confusing. The 'both' should mean 'on the Board (step 2) AND post covered by s.2(51) (steps 3-4)'. It should not mean 'both designated and prescribed'. Suggested wording for step 5: 'If he is on the Board and his post is in s.2(51), he is both Director and KMP.' This is wording only."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 13: Corporate and Economic Laws\nDirector vs Key Managerial Personnel (KMP)\n\nIn simple words: A director sits on the Board. A KMP holds a named top management post. One person can be both.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Companies Act, 2013: ss.2(34), 2(51), 152, 196, 203.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept-261217",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -1,0 +1,221 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "qt",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Business Mathematics",
+  "topic_key": "Time value of money",
+  "ref": "ca_foundation_qt|M25-17",
+  "tried": [
+    "ca_foundation_qt|M25-17"
+  ],
+  "topic": "Annuity due",
+  "script": {
+    "theme": "green",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION MAY 2025 · QT"
+    },
+    "header": "CA Foundation May 2025 · Paper 3 · QT",
+    "question": "Shiv deposits ₹10,000 annually in a bank for 5 years, at 10 percent annual compounding interest rate. Calculate the approximate value of this series of deposits at the end of five years, if **each deposit occurs at the beginning of the year**.",
+    "options": [
+      "₹61,050",
+      "₹67,156",
+      "₹71,050",
+      "₹77,160"
+    ],
+    "answer": 1,
+    "scene": {
+      "type": "bars",
+      "max": 80000,
+      "bars": [
+        {
+          "label": "Year-end",
+          "segments": [
+            {
+              "v": 61051.0,
+              "label": "₹61,051"
+            }
+          ],
+          "top": "Trap"
+        },
+        {
+          "label": "Beginning",
+          "segments": [
+            {
+              "v": 61051.0,
+              "label": "₹61,051"
+            },
+            {
+              "v": 6105.0,
+              "label": "+10%"
+            }
+          ],
+          "top": "₹67,156"
+        }
+      ],
+      "note": "One extra year"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation May 2025 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "May 2025",
+          "sub": "Paper 3 · Quantitative Aptitude"
+        }
+      },
+      {
+        "say": "Shiv deposits ₹10,000 every year for 5 years at 10% compound interest. Each deposit is made at the beginning of the year. Find the value at the end of 5 years.",
+        "card": {
+          "kind": "hook",
+          "small": "Annuity due",
+          "big": "₹10,000 yearly, 5 yea…"
+        }
+      },
+      {
+        "say": "Use the annuity factor: 10,000 times 6.1051 is ₹61,051, about ₹61,050. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "10,000 × 6.1051 = 61,…"
+        }
+      },
+      {
+        "say": "Wrong. ₹61,050 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION MAY 2025 · QT",
+          "big": "₹61,050 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is ₹67,156. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "₹67,156"
+        }
+      },
+      {
+        "say": "Step one. Deposits at the beginning make it an annuity due.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Beginning means annuity due",
+          "rows": [
+            "Year-end case: ₹61,051"
+          ]
+        }
+      },
+      {
+        "say": "Each deposit earns one extra year of interest.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Beginning means annuity due",
+          "rows": [
+            "Year-end case: ₹61,051",
+            "Beginning: one more year"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. Factor is 1.1 to the power 5, minus 1, divided by 0.1.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Ordinary annuity value",
+          "rows": [
+            "1.1⁵ = 1.61051"
+          ]
+        }
+      },
+      {
+        "say": "1.1 to the power 5 is 1.61051, so the factor is 6.1051.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Ordinary annuity value",
+          "rows": [
+            "1.1⁵ = 1.61051",
+            "(1.61051 − 1) ÷ 0.1 = 6.1051"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. Ordinary value is ₹61,051.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Shift one year",
+          "rows": [
+            "61,051 × 1.1"
+          ]
+        }
+      },
+      {
+        "say": "Multiply by 1.1 for the extra year.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Shift one year",
+          "rows": [
+            "61,051 × 1.1",
+            "= **₹67,156**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. Deposits at the start? Find the ordinary annuity, then multiply by 1 plus the rate.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Annuity due = ordinary × (1 + i)",
+            "61,051 × 1.1 = **67,156**"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. ₹5,000 is deposited at the start of each year for 3 years at 10% compound interest. Find the value at the end of 3 years.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Factor = (1.331 − 1) ÷ 0.1 = 3.31",
+            "5,000 × 3.31 × 1.1"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Factor = (1.331 − 1) ÷ 0.1 = 3.31",
+            "5,000 × 3.31 × 1.1"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "QT TRAP",
+    "series_no": 15
+  },
+  "correct": "B",
+  "trap": "₹61,050",
+  "your_turn_answer": "₹18,205",
+  "asked_in": "May 2025",
+  "check_notes": [],
+  "notes": [
+    "examiner: The spoken trap line says '10,000 times 6.1051 gives ₹61,050', but 10,000 × 6.1051 = ₹61,051. The line states a wrong product as exact.; The script switches between 61,050 (trap line and the card '61,050 = year-end case') and 61,051 (Step t"
+  ],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 77.0,
+  "thumb_ms": 25088,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "₹10,000 yearly, 5 yea…… so ₹61,050? That's the trap. 🪤\n\nShiv deposits ₹10,000 annually in a bank for 5 years, at 10 percent annual compounding interest rate. Calculate the approximate value of this series of deposits at the end of five years, if each deposit occurs at the beginning of the year.\n\n(a) ₹61,050\n(b) ₹67,156\n(c) ₹71,050\n(d) ₹77,160\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation May 2025 · Paper 3 (ICAI's official answer key).\nSave 🔖 it for your Quantitative Aptitude revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #QuantitativeAptitude #CAStudents #ICAI #MathsTricks\n\nref pyq-261218",
+  "note": "pyq_note.pdf"
+}

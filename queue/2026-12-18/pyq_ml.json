@@ -1,0 +1,207 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-18",
+ "ref": "ca_foundation_qt|M25-17",
+ "topic": "Annuity due",
+ "subject": "qt",
+ "asked_in": "May 2025",
+ "approved": true,
+ "caption_ml": "₹10,000 yearly, 5 yea…… അപ്പോൾ ₹61,050 ആണോ? അതാണ് trap. 🪤\n\nShiv ₹10,000 ഓരോ year-ഉം 5 years ബാങ്കിൽ deposit ചെയ്യുന്നു, 10 percent annual compounding interest rate-ൽ. ഓരോ deposit-ഉം year-ന്റെ beginning-ൽ ആണെങ്കിൽ, five years-ന്റെ end-ൽ ഈ deposits-ന്റെ approximate value എത്രയാണ്?\n\n(a) ₹61,050\n(b) ₹67,156\n(c) ₹71,050\n(d) ₹77,160\n\nSource: CA Foundation May 2025 · Paper 3 (ICAI's official answer key).\nSave 🔖 ചെയ്തോളൂ, Quantitative Aptitude revision-ന് ഉപകരിക്കും.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളും trap-ൽ വീണോ? Answer comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "green",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION MAY 2025 · QT"
+  },
+  "header": "CA Foundation May 2025 · Paper 3 · QT",
+  "question": "Shiv deposits ₹10,000 annually in a bank for 5 years, at 10 percent annual compounding interest rate. Calculate the approximate value of this series of deposits at the end of five years, if **each deposit occurs at the beginning of the year**.",
+  "options": [
+   "₹61,050",
+   "₹67,156",
+   "₹71,050",
+   "₹77,160"
+  ],
+  "answer": 1,
+  "scene": {
+   "type": "bars",
+   "max": 80000,
+   "bars": [
+    {
+     "label": "Year-end",
+     "segments": [
+      {
+       "v": 61051.0,
+       "label": "₹61,051"
+      }
+     ],
+     "top": "Trap"
+    },
+    {
+     "label": "Beginning",
+     "segments": [
+      {
+       "v": 61051.0,
+       "label": "₹61,051"
+      },
+      {
+       "v": 6105.0,
+       "label": "+10%"
+      }
+     ],
+     "top": "₹67,156"
+    }
+   ],
+   "note": "One extra year"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation May 2025 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "May 2025",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "Shiv ഓരോ year-ഉം ₹10,000 deposit ചെയ്യുന്നു, 5 years, 10% compound interest-ൽ. ഓരോ deposit-ഉം year-ന്റെ start-ൽ ആണ്. 5 years കഴിയുമ്പോൾ value എത്ര?",
+    "card": {
+     "kind": "hook",
+     "small": "Annuity due",
+     "big": "₹10,000 yearly, 5 yea…"
+    }
+   },
+   {
+    "say": "Annuity factor എടുക്കാം: 10,000 times 6.1051 equals ₹61,051, ഏകദേശം ₹61,050. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോൾ...",
+     "big": "10,000 × 6.1051 = 61,…"
+    }
+   },
+   {
+    "say": "Wrong! ₹61,050 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION MAY 2025 · QT",
+     "big": "₹61,050 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer ₹67,156 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "ശരിയായ answer",
+     "big": "₹67,156"
+    }
+   },
+   {
+    "say": "Step one. Start-ൽ deposit ചെയ്യുന്നത് annuity due ആക്കും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Beginning എന്നാൽ annuity due",
+     "rows": [
+      "Year-end case: ₹61,051"
+     ]
+    }
+   },
+   {
+    "say": "ഓരോ deposit-നും ഒരു year കൂടുതൽ interest കിട്ടും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Beginning എന്നാൽ annuity due",
+     "rows": [
+      "Year-end case: ₹61,051",
+      "Beginning: ഒരു year കൂടുതൽ"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. Factor എന്നാൽ 1.1 to the power 5, minus 1, divided by 0.1.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Ordinary annuity value",
+     "rows": [
+      "1.1⁵ = 1.61051"
+     ]
+    }
+   },
+   {
+    "say": "1.1 to the power 5 equals 1.61051, അപ്പോൾ factor 6.1051.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Ordinary annuity value",
+     "rows": [
+      "1.1⁵ = 1.61051",
+      "(1.61051 − 1) ÷ 0.1 = 6.1051"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. Ordinary value ₹61,051 ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · ഒരു year shift ചെയ്യുക",
+     "rows": [
+      "61,051 × 1.1"
+     ]
+    }
+   },
+   {
+    "say": "ആ extra year-ന് 1.1 കൊണ്ട് multiply ചെയ്യൂ.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · ഒരു year shift ചെയ്യുക",
+     "rows": [
+      "61,051 × 1.1",
+      "= **₹67,156**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut ഇതാണ്. Start-ൽ deposit ആണോ? Ordinary annuity കണ്ടുപിടിക്കൂ, എന്നിട്ട് 1 plus rate കൊണ്ട് multiply ചെയ്യൂ.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "Annuity due = ordinary × (1 + i)",
+      "61,051 × 1.1 = **67,156**"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. ₹5,000 ഓരോ year-ന്റെയും start-ൽ 3 years deposit ചെയ്യുന്നു, 10% compound interest. 3 years കഴിയുമ്പോൾ value കണ്ടുപിടിക്കൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "Factor = (1.331 − 1) ÷ 0.1 = 3.31",
+      "5,000 × 3.31 × 1.1"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. ദിവസവും ഒരു പുതിയ trap-ന് follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "Factor = (1.331 − 1) ÷ 0.1 = 3.31",
+      "5,000 × 3.31 × 1.1"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 17,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 87.0,
+ "thumb_ms": 29442,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "₹10,000 yearly, 5 yea…… അപ്പോൾ ₹61,050 ആണോ? അതാണ് trap. 🪤\n\nShiv ₹10,000 ഓരോ year-ഉം 5 years ബാങ്കിൽ deposit ചെയ്യുന്നു, 10 percent annual compounding interest rate-ൽ. ഓരോ deposit-ഉം year-ന്റെ beginning-ൽ ആണെങ്കിൽ, five years-ന്റെ end-ൽ ഈ deposits-ന്റെ approximate value എത്രയാണ്?\n\n(a) ₹61,050\n(b) ₹67,156\n(c) ₹71,050\n(d) ₹77,160\n\nSource: CA Foundation May 2025 · Paper 3 (ICAI's official answer key).\nSave 🔖 ചെയ്തോളൂ, Quantitative Aptitude revision-ന് ഉപകരിക്കും.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളും trap-ൽ വീണോ? Answer comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261218"
+}

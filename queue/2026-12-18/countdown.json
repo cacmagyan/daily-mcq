@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 15,
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting",
+  "topic": "Process Costing: Abnormal Loss and Equivalent Un",
+  "tip": "Compute equivalent units first; abnormal loss takes full cost per unit, normal loss cost is absorbed by good units.",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

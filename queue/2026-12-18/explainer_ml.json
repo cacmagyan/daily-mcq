@@ -1,0 +1,145 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-18",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 2",
+ "paper_name": "Business Laws",
+ "topic": "Sleeping vs Nominal Partner",
+ "concept_topic": "Sleeping vs Nominal Partner",
+ "approved": true,
+ "script": {
+  "title": "Sleeping vs Nominal Partner",
+  "caption_hook": "Quiet partner or just a name? One question tells you.",
+  "hook_label": "REAL STAKE OR NOT?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, എന്റെ aunt ഒരു shop-ന് funds കൊടുക്കും, പക്ഷേ അവിടെ ജോലി ചെയ്യില്ല. She partner ആണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു family shop എടുക്കാം. ഡിസൈഡ് ചെയ്യുന്ന question ഇതാ: ഈ quiet ആയ ആൾക്ക് അതിൽ real stake ഉണ്ടോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Quiet Partners",
+     "sub": "Do they have a real stake?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "എന്റെ uncle shop-ന് പേര് മാത്രം ഉപയോഗിക്കാൻ അനുവദിക്കുന്നു. അതും same ആണോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "നിന്റെ aunt ₹2,00,000 ഇടുന്നു, profit share ചെയ്യുന്നു. daily work ചെയ്യില്ല. She's a sleeping partner.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Aunt: sleeping partner",
+     "lines": [
+      "Puts in ₹2,00,000",
+      "Gets a profit share",
+      "Does not run the shop"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ quiet ആണെങ്കിലും ശരിക്കും partner തന്നെയാണോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Money അകത്തേക്ക് പോകുന്നു, profit പുറത്തേക്ക് വരുന്നു.",
+    "shot": "board",
+    "pose": "happy"
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ എന്റെ uncle-ന്റെ കാര്യമോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നിന്റെ uncle പേര് മാത്രമേ കൊടുക്കുന്നുള്ളൂ. capital ഇല്ല, profit ഇല്ല. He's a nominal partner, പേര് മാത്രം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Uncle: nominal partner",
+     "lines": [
+      "Only lends his name",
+      "Brings no capital",
+      "Gets no profit share"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "രണ്ടുപേരും work ചെയ്യുന്നില്ലെങ്കിലും creditors-ന് അവരുടെ പിന്നാലെ വരാൻ പറ്റുമോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "പറ്റും. രണ്ടുപേരും liable ആണ്, അതായത് shop-ന്റെ debts creditors-ന് അവരിൽ നിന്ന് claim ചെയ്യാം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Both are liable",
+     "sub": "Creditors can claim from both"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ difference shop-ന് ഉള്ളിലെ stake ആണല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Simple test: ഈ quiet partner-ന് real stake ഉണ്ടോ? ഉണ്ടെങ്കിൽ sleeping partner. ഇല്ലെങ്കിൽ nominal partner.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Stake = Sleeping",
+      "No stake = Nominal"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "മനസ്സിലായി! Quiet ആയാൽ empty എന്നല്ല!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 71.0,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Sleeping vs Nominal Partner\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Business Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261218"
+}

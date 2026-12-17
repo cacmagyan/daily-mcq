@@ -1,0 +1,163 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-19",
+ "course_id": "cma_cat",
+ "paper_code": "Paper 2B",
+ "paper_name": "Statutory Compliance",
+ "topic": "Rights Issue vs Bonus Issue",
+ "concept_topic": "Rights Issue vs Bonus Issue",
+ "approved": true,
+ "script": {
+  "title": "Rights Issue vs Bonus Issue: do you pay?",
+  "caption_hook": "New shares for you: do you pay, or are they free?",
+  "hook_label": "DO YOU PAY?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഞാൻ shares ഉള്ള ഒരു company എനിക്ക് 10 new shares തരുന്നു. Pay ചെയ്യണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! ഒരൊറ്റ ചോദ്യം മതി: ആ shares-ന് നീ pay ചെയ്യണോ?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Rights vs Bonus",
+     "sub": "Do you pay for them?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഞാൻ pay ചെയ്യണമെങ്കിൽ, അതിനെ എന്താ പറയുക?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Rights issue. Company existing holders-ന് new shares offer ചെയ്യും, അവർ pay ചെയ്യും. Money വരും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "flow",
+     "from": "Holder",
+     "from_note": "pays cash",
+     "to": "Company",
+     "to_note": "gets cash",
+     "label": "Rights"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "എനിക്ക് വേണ്ടെന്ന് പറയാൻ പറ്റുമോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "പറ്റും. നിനക്ക് accept ചെയ്യാം, decline ചെയ്യാം, അല്ലെങ്കിൽ renounce ചെയ്യാം. അതായത് നിന്റെ offer വേറെ ആർക്കെങ്കിലും കൊടുക്കുക.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Rights: your choice",
+     "lines": [
+      "Accept and pay",
+      "Decline",
+      "Renounce: pass it on"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ free ആണെങ്കിലോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അത് bonus issue. Reserves-ൽ നിന്ന് ഉണ്ടാക്കുന്ന free, fully paid shares. Cash ഒന്നും വരില്ല.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "Reserves",
+     "from_note": "no cash in",
+     "to": "Share Cap",
+     "to_note": "new shares",
+     "label": "Bonus"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ company ഇപ്പോ കൂടുതൽ richer ആയോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇല്ല. Reserves കുറയും, share capital അതേ amount കൂടും. Net worth unchanged ആയിരിക്കും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Rights",
+      "lines": [
+       "Cash comes in",
+       "Net worth up"
+      ],
+      "icon": "money",
+      "color": "green"
+     },
+     "right": {
+      "title": "Bonus",
+      "lines": [
+       "No cash in",
+       "Net worth same"
+      ],
+      "icon": "doc",
+      "color": "blue"
+     },
+     "right_on": "unchanged"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Rights-ൽ Receive cash, Bonus-ൽ Boosts capital. മനസ്സിലായി!",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ഈസി test: shares-ന് pay ചെയ്യണോ? ചെയ്യണമെങ്കിൽ rights. വേണ്ടെങ്കിൽ bonus.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Pay = Rights",
+      "Free = Bonus"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 63.56,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟨 CMA CAT · Rights Issue vs Bonus Issue: do you pay?\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2B: Statutory Compliance\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261219"
+}

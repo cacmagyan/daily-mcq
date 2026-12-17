@@ -1,0 +1,271 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-19",
+ "ref": "ca_foundation_qt|S24-25",
+ "topic": "Permutations: no two together",
+ "subject": "qt",
+ "asked_in": "September 2024",
+ "approved": true,
+ "caption_ml": "രണ്ട് girls ഒരുമിച്ച് ഇരിക്കരുത്… അപ്പോൾ 60? അതാണ് trap. 🪤\n\nIn a class of 4 boys and 3 girls, they are required to sit in a row in such a way that no two girls can sit together. Compute, in how many different ways they can sit together.\n\n(a) 60\n(b) 480\n(c) 720\n(d) 1,440\n\nSource: CA Foundation September 2024 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തുവെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളും trap-ൽ വീണോ? Answer comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "navy",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION SEPTEMBER 2024 · QT"
+  },
+  "header": "CA Foundation September 2024 · Paper 3 · QT",
+  "question": "In a class of 4 boys and 3 girls, they are required to sit in a row in such a way that **no two girls** can sit together. Compute, in **how many different ways** they can sit together.",
+  "options": [
+   "60",
+   "480",
+   "720",
+   "1,440"
+  ],
+  "answer": 3,
+  "scene": {
+   "type": "row",
+   "item": "person",
+   "n": 7,
+   "lit": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note": "4 boys, 3 girls",
+   "counters": [
+    {
+     "label": "No 2 girls togeth…",
+     "value": 7
+    }
+   ]
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation September 2024 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "September 2024",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "4 boys-ഉം 3 girls-ഉം ഒരു row-ൽ ഇരിക്കുന്നു. രണ്ട് girls ഒരുമിച്ച് ഇരിക്കരുത്. എത്ര different ways-ൽ ഇരിക്കാം?",
+    "card": {
+     "kind": "hook",
+     "small": "Permutations",
+     "big": "രണ്ട് girls ഒരുമിച്ച് ഇല്ല"
+    }
+   },
+   {
+    "say": "Boys 5 gaps ഉണ്ടാക്കും. അതിൽ 3 girls-നെ വെക്കും. 5P3 is 60. Answer 60. Correct അല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോൾ...",
+     "big": "5P3 = 60 ways?"
+    }
+   },
+   {
+    "say": "Wrong! 60 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION SEPTEMBER 2024 · QT",
+     "big": "60 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "Correct answer 1,440 ആണ്. എന്താണെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "Correct answer",
+     "big": "1,440"
+    }
+   },
+   {
+    "say": "Step one. ആദ്യം 4 boys-നെ ഇരുത്തുക. അവർക്ക് 4! ways-ൽ ഇരിക്കാം, അത് 24.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · ആദ്യം boys-നെ ഇരുത്തുക",
+     "rows": [
+      "Boys: 4! = 24"
+     ]
+    },
+    "scene": {
+     "type": "row",
+     "item": "person",
+     "n": 4,
+     "lit": "all",
+     "note": "4 boys = 24 ways",
+     "counters": [
+      {
+       "label": "Boys 4!",
+       "value": 24
+      }
+     ]
+    }
+   },
+   {
+    "say": "Step two. 4 boys 5 gaps ഉണ്ടാക്കും, രണ്ട് അറ്റവും ഉൾപ്പെടെ.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Gaps ഉണ്ടാക്കുക",
+     "rows": [
+      "_ B _ B _ B _ B _"
+     ]
+    },
+    "scene": {
+     "type": "row",
+     "item": "person",
+     "n": 4,
+     "lit": "all",
+     "gaps": [
+      "gap",
+      "gap",
+      "gap"
+     ],
+     "note": "5 gaps in all"
+    }
+   },
+   {
+    "say": "ഓരോ gap-ലും പരമാവധി ഒരു girl മാത്രം. അപ്പോൾ രണ്ട് girls ഒരുമിച്ച് ഇരിക്കില്ല.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · Gaps ഉണ്ടാക്കുക",
+     "rows": [
+      "_ B _ B _ B _ B _",
+      "Gaps = 5"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. 5 gaps-ൽ നിന്ന് 3 gaps എടുത്ത് അവിടെ girls-നെ arrange ചെയ്യുക.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Gaps-ൽ girls",
+     "rows": [
+      "Girls: 5P3"
+     ]
+    },
+    "scene": {
+     "type": "row",
+     "item": "person",
+     "n": 4,
+     "lit": "all",
+     "note": "Girls: 5P3 = 60",
+     "counters": [
+      {
+       "label": "Boys 4!",
+       "value": 24
+      },
+      {
+       "label": "Girls 5P3",
+       "value": 60
+      }
+     ]
+    }
+   },
+   {
+    "say": "അത് 5P3, അതായത് 5 times 4 times 3 equals 60.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Gaps-ൽ girls",
+     "rows": [
+      "Girls: 5P3",
+      "= 5 × 4 × 3 = **60**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step four. Boys-ഉം girls-ഉം ഒരുമിച്ചാണ് arrange ചെയ്യുന്നത്. അതുകൊണ്ട് multiply ചെയ്യണം.",
+    "card": {
+     "kind": "step",
+     "title": "Step 4 · രണ്ടും multiply ചെയ്യുക",
+     "rows": [
+      "24 × 60"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 1500,
+     "bars": [
+      {
+       "label": "Trap",
+       "segments": [
+        {
+         "v": 60.0,
+         "label": "60"
+        }
+       ]
+      },
+      {
+       "label": "Answer",
+       "segments": [
+        {
+         "v": 1440.0,
+         "label": "1,440"
+        }
+       ]
+      }
+     ],
+     "note": "Do not forget boys"
+    }
+   },
+   {
+    "say": "24 times 60 equals 1,440 ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 4 · രണ്ടും multiply ചെയ്യുക",
+     "rows": [
+      "24 × 60",
+      "= **1,440**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut ഇതാണ്. Free ആയവരെ ആദ്യം ഇരുത്തുക. പിന്നെ gaps നിറയ്ക്കുക. ഇവിടെ 4! times 5P3.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "Boys! × (gaps)P(girls)",
+      "4! × 5P3 = 1,440"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. 5 boys-ഉം 3 girls-ഉം ഒരു row-ൽ ഇരിക്കുന്നു. രണ്ട് girls ഒരുമിച്ച് ഇരിക്കരുത്. എത്ര ways?",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "5! × 6P3",
+      "120 × 120"
+     ]
+    }
+   },
+   {
+    "say": "നിങ്ങളുടെ answer comment ചെയ്യൂ. എല്ലാ ദിവസവും പുതിയ trap-ന് follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "5! × 6P3",
+      "120 × 120"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 18,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 73.2,
+ "thumb_ms": 20959,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "രണ്ട് girls ഒരുമിച്ച് ഇരിക്കരുത്… അപ്പോൾ 60? അതാണ് trap. 🪤\n\nIn a class of 4 boys and 3 girls, they are required to sit in a row in such a way that no two girls can sit together. Compute, in how many different ways they can sit together.\n\n(a) 60\n(b) 480\n(c) 720\n(d) 1,440\n\nSource: CA Foundation September 2024 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തുവെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്യൂ, full worked solution (PDF) ഞങ്ങൾ DM ചെയ്യാം.\n\nനിങ്ങളും trap-ൽ വീണോ? Answer comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261219"
+}

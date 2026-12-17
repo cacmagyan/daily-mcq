@@ -1,0 +1,133 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-19",
+ "course_id": "ca_inter",
+ "paper_code": "Paper 6A",
+ "paper_name": "Financial Management",
+ "topic": "NPV vs IRR",
+ "concept_topic": "NPV vs IRR",
+ "approved": true,
+ "script": {
+  "title": "NPV vs IRR: rupees vs rate",
+  "caption_hook": "Machine worth buying? NPV gives rupees, IRR gives a rate.",
+  "hook_label": "RUPEES OR RATE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, uncle ₹1,00,000-ന്റെ ഒരു machine വാങ്ങുകയാ. അത് worth ആണോ, rupees-ലും percent-ലും?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "പറയാം, അത് ഒരു വർഷം കൊണ്ട് ₹1,21,000 തിരിച്ചു തരും, money-ക്ക് cost 10% ആണ്. ഒരു test: ആ machine 10%-ൽ കൂടുതൽ earn ചെയ്യുന്നുണ്ടോ?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "NPV vs IRR",
+     "sub": "Rupees vs rate"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി Ma'am, അപ്പോ NPV എങ്ങനെയാ കണ്ടുപിടിക്കുന്നേ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "inflow 10%-ൽ discount ചെയ്യ്, എന്നിട്ട് ₹1,00,000 minus ചെയ്യ്. അത് ഇന്ന് തന്നെ കൊടുക്കുന്നതാ, അതുകൊണ്ട് അത് discount ചെയ്യില്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "formula",
+     "title": "NPV",
+     "formula": "NPV = ΣC_t/(1+k)^t − C₀",
+     "sub": "k = cost of capital; C₀ = outflow today"
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "₹1,21,000 10%-ൽ discount ചെയ്താൽ ₹1,10,000. അതിൽ നിന്ന് ₹1,00,000 minus ചെയ്താൽ NPV ₹10,000. അതാണ് gain, rupees-ൽ.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "calc",
+     "top": "1,10,000−1,00,000",
+     "big": "₹10,000"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "NPV positive ആണ്, അപ്പോ accept. അപ്പോ IRR എന്താ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "NPV zero ആകുന്ന rate ആണ് IRR. ഇവിടെ ₹1,21,000 divided by ₹1,00,000, minus one, 21% കിട്ടും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "121000/100000 − 1",
+     "big": "21%"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ 10% cost-ന് against 21%. അത് നല്ലതല്ലേ Ma'am?",
+    "shot": "close",
+    "pose": "excited"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! IRR 10%-ൽ കൂടുതലാണ്, NPV zero-ന് മുകളിലും. രണ്ടും accept എന്ന് പറയുന്നു: same machine, same verdict.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "list",
+     "title": "Accept because",
+     "lines": [
+      "NPV is above zero",
+      "IRR is above 10%"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഒന്ന് rupees തരും, മറ്റേത് ഒരു rate തരും അല്ലേ!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർത്തോ: NPV എന്നാൽ add ആയ wealth, rupees-ൽ. IRR break-even rate ആണ്. NPV positive ആണെങ്കിൽ accept, അല്ലെങ്കിൽ IRR cost-നേക്കാൾ കൂടുതൽ ആണെങ്കിൽ.",
+    "shot": "board",
+    "pose": "wink",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "NPV = Rupees",
+      "IRR = Rate"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 91.86,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟦 CA Inter · NPV vs IRR: rupees vs rate\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 6A: Financial Management\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261219"
+}

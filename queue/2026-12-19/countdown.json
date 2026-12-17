@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 14,
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: The topic falls outside the syllabus. Under the current CA Intermediate scheme (from May 2024), Paper 2 covers the Companies Act, the LLP Act, the General Clauses Act, Interpretation of Statutes and F"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

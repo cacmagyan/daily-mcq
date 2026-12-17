@@ -1,9 +1,141 @@
 {
   "kind": "explainer2",
   "course_id": "ca_inter",
+  "paper_code": "Paper 6A",
+  "paper_name": "Financial Management",
   "topic": "NPV vs IRR",
   "concept_topic": "NPV vs IRR",
-  "error": "Claude's explainer scripts didn't fit the format: Format problems: the lines have 207 words; write 120-175",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 78.18,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "NPV vs IRR: rupees vs rate",
+    "caption_hook": "Machine worth buying? NPV gives rupees, IRR gives a rate.",
+    "hook_label": "RUPEES OR RATE?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, uncle's buying a ₹1,00,000 machine. Is it worth it, in rupees or percent?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Say it returns ₹1,21,000 in one year, and money costs 10%. One test: does it earn more than 10%?",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "NPV vs IRR",
+          "sub": "Rupees vs rate"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Okay, so how do I find NPV?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Discount the inflow at 10%, then subtract the ₹1,00,000. That's paid today, so it's never discounted.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "formula",
+          "title": "NPV",
+          "formula": "NPV = ΣC_t/(1+k)^t − C₀",
+          "sub": "k = cost of capital; C₀ = outflow today"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "₹1,21,000 discounted at 10% is ₹1,10,000. Minus ₹1,00,000, NPV is ₹10,000. That's the gain, in rupees.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "calc",
+          "top": "1,10,000−1,00,000",
+          "big": "₹10,000"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Positive NPV, so accept. Then what's IRR?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "IRR is the rate where NPV becomes zero. Here, ₹1,21,000 divided by ₹1,00,000, minus one, gives 21%.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "calc",
+          "top": "121000/100000 − 1",
+          "big": "21%"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So 21% against a 10% cost. That's good, right?",
+        "shot": "close",
+        "pose": "excited"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes! IRR beats 10% and NPV is above zero. Both say accept: same machine, same verdict.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "Accept because",
+          "lines": [
+            "NPV is above zero",
+            "IRR is above 10%"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So one gives rupees, the other gives a rate!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Remember: NPV is rupees of wealth added. IRR is the break-even rate. Accept if NPV is positive, or IRR beats the cost.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "NPV = Rupees",
+            "IRR = Rate"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Single example: ₹1,00,000 machine, ₹1,21,000 after one year, k = 10% a year. NPV = 1,21,000/1.10 − 1,00,000 = ₹10,000; IRR = 21%. Conflict ranking of mutually exclusive projects left out on purpose. Word count is around 150-160; trim if the checker counts higher."
+  ],
+  "attempts": 1,
+  "reviewer_note": "Single example: ₹1,00,000 machine, ₹1,21,000 after one year, k = 10% a year. NPV = 1,21,000/1.10 − 1,00,000 = ₹10,000; IRR = 21%. Conflict ranking of mutually exclusive projects left out on purpose. Word count is around 150-160; trim if the checker counts higher.",
+  "caption": "🎬 🟦 CA Inter · NPV vs IRR: rupees vs rate\n\nMachine worth buying? NPV gives rupees, IRR gives a rate.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 6A: Financial Management\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAInter #CAIntermediate #ICAI #CAStudents\n\nref explainer2-261219",
   "hold": false,
   "hold_reason": ""
 }

@@ -1,0 +1,140 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 6A",
+  "paper_name": "Financial Management",
+  "author": "Rahul kp",
+  "topic": "NPV vs IRR",
+  "title": "NPV vs IRR",
+  "title_highlight": "Which project wins?",
+  "hook": "rupees vs rate!",
+  "simple_words": "NPV tells the rupee gain from a project. IRR tells the rate of return at which the project just breaks even.",
+  "definitions": [
+    {
+      "term": "Net Present Value (NPV)",
+      "meaning": "Present value of all cash inflows at the cost of capital, minus the initial cash outflow.",
+      "note": "Answer is in rupees"
+    },
+    {
+      "term": "Internal Rate of Return (IRR)",
+      "meaning": "The discount rate at which the present value of inflows equals the initial outflow, so NPV = 0.",
+      "note": "Answer is a percentage"
+    }
+  ],
+  "key_points": [
+    "==NPV== rule: accept if NPV > 0; reject if NPV < 0; if NPV = 0, the firm is indifferent.",
+    "==IRR== rule: accept if IRR > k (cost of capital); reject if IRR < k; if IRR = k, indifferent.",
+    "NPV assumes inflows are reinvested at k; IRR assumes reinvestment at the IRR itself.",
+    "For mutually exclusive projects, !!if NPV and IRR conflict, prefer the higher NPV!!."
+  ],
+  "formula_heading": "The Two Formulas",
+  "formula_hook": "C₀ is never discounted!",
+  "formulas": [
+    {
+      "name": "Net Present Value",
+      "lhs": "NPV",
+      "rhs": "Σ [ C_t / (1 + k)^t ] − C₀",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "C_t = cash inflow in year t; k = cost of capital; t = year (1 to n); C₀ = initial outflow at t = 0."
+    },
+    {
+      "name": "Internal Rate of Return",
+      "lhs": "At IRR",
+      "rhs": "Σ [ C_t / (1 + r)^t ] = C₀",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "r = IRR, the rate that makes NPV = 0; C_t, t, C₀ as above."
+    }
+  ],
+  "table": {
+    "headers": [],
+    "rows": []
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "NPV = rupees, IRR = rate!",
+    "text": "Both use discounted cash flows, but NPV gives the absolute value added and IRR gives only the percentage return."
+  },
+  "trick_hook": "Remember the two letters",
+  "memory_trick": {
+    "mnemonic": "NPV = Rupees, IRR = Rate",
+    "explanation": "N-P-V answers in rupees of wealth added. I-R-R answers as a rate, the break-even rate where NPV becomes zero."
+  },
+  "steps": [
+    "Write the cash flows year by year",
+    "Discount inflows at k; subtract C₀",
+    "Accept if NPV > 0",
+    "For IRR try a positive-NPV rate and a negative-NPV rate",
+    "Interpolate to find the rate where NPV = 0"
+  ],
+  "exam_tip": "In ranking questions with conflicting results, choose the project with the higher NPV and state the reason in one line.",
+  "doubt": {
+    "question": "Why does NPV beat IRR when they conflict?",
+    "answer": "NPV measures the actual rupee wealth added and assumes reinvestment at k, which is more realistic than reinvestment at the IRR."
+  },
+  "mistakes_hook": "Watch the C₀ and the rule",
+  "mistakes": [
+    {
+      "wrong": "Subtracting C₀ in every year, or discounting C₀ as if it were a later inflow",
+      "right": "C₀ occurs at t = 0, so it is not discounted. Subtract it once: NPV = Σ[C_t/(1+k)^t] − C₀."
+    },
+    {
+      "wrong": "Accepting a project because its IRR is high, ignoring the cost of capital",
+      "right": "Accept only if IRR is greater than k."
+    },
+    {
+      "wrong": "Choosing the higher IRR when NPV ranks differently for mutually exclusive projects",
+      "right": "Choose the project with the higher NPV."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 3,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Checker 1: Definition 1 / Formula 1: NPV is described only as PV of inflows minus the 'initial cash outflow'. ICAI defines NPV as PV of cash inflows minus PV of cash outflows. If outflows occur in later years too, they must also be discounted. Suggested wording: 'PV of all cash inflows minus PV of all cash outflows, both discounted at the cost of capital (k). With a single outflow at t = 0, this becomes Σ C_t/(1+k)^t − C₀.'",
+    "Checker 1: Formula hook 'C₀ is never discounted!': C₀ is discounted, but its discount factor at t = 0 is 1, so its PV equals C₀. Suggested wording: 'C₀ at t = 0 has a discount factor of 1, so its PV = C₀.' Add the same qualifier to Mistake 1's 'right' wording."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.14,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 6A: Financial Management\nNPV vs IRR\n\nIn simple words: NPV tells the rupee gain from a project. IRR tells the rate of return at which the project just breaks even.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept2-261219",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

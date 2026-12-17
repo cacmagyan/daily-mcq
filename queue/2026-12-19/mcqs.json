@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-19",
+  "day": 59,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-18T00:05:33+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Project Accounting - Borrowing Cost",
+      "question": "A firm built a plant over exactly 12 months (a qualifying asset). It raised ₹10,00,000 by 10% debentures (interest p.a.) and ₹10,00,000 by equity shares, all spent on the plant. Dividend of 12% was proposed on equity. Amount capitalised as borrowing cost?",
+      "options": [
+        "₹1,00,000",
+        "Nil",
+        "₹1,20,000",
+        "₹2,20,000"
+      ],
+      "correct": "A",
+      "explanation": "Debenture holders are lenders, so interest is a borrowing cost and can be capitalised on a qualifying asset. Dividend goes to owners and is an appropriation of profit, not a borrowing cost.",
+      "working": [
+        {
+          "label": "Debenture amount",
+          "value": "₹10,00,000"
+        },
+        {
+          "label": "Interest rate p.a.",
+          "value": "10%"
+        },
+        {
+          "label": "Construction period (years)",
+          "value": "1"
+        },
+        {
+          "label": "Interest capitalised",
+          "value": "₹1,00,000"
+        }
+      ],
+      "why_not": {
+        "D": "Adds equity dividend to debenture interest; treats owners' return as a borrowing cost.",
+        "C": "Capitalises dividend on equity instead of debenture interest.",
+        "B": "Thinks interest is capitalised only when the firm has profit; interest is due regardless."
+      },
+      "exam_tip": "Debenture holders are creditors: interest is a cost. Shareholders are owners: dividend is an appropriation.",
+      "calculation": "debentures = 1000000\nrate = 0.10\nyears = 1\nanswer = debentures * rate * years",
+      "applicability": "AS 16 / Ind AS 23 Borrowing Costs",
+      "confidence": "medium",
+      "reviewer_note": "Company accounts (shares, debentures) are outside this paper's syllabus, so the note's concept is tested through borrowing cost in project/fixed asset accounting. Confirm this fits.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Company accounts (shares, debentures) are outside this paper's syllabus, so the note's concept is tested through borrowing cost in project/fixed asset accounting. Confirm this fits.",
+        "Checker: Borrowing costs and AS 16 capitalisation are arguably outside the listed Paper 2A syllabus, although project accounting under asset accounting may cover them.",
+        "Checker: The 12% dividend is a distractor, and it is clearly flagged as dividend.",
+        "Checker: The question doesn't say whether the debentures were issued at the start of the period. 'Exactly 12 months' and 'all spent on the plant' imply that, so this is only a minor point.",
+        "Checker: 'Proposed dividend' makes option C a fairly obvious trap."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Shares vs Debentures",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 59\nPaper 2A: Financial Accounting-2\nTopic: Project Accounting - Borrowing Cost\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on AS 16 / Ind AS 23 Borrowing Costs.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261219",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 10",
+      "paper_name": "Corporate Accounting and Auditing (Auditing)",
+      "topic": "SA 240: Auditor and Fraud",
+      "question": "As per SA 240 on the Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements, who bears the primary responsibility for the prevention and detection of fraud in an entity?",
+      "options": [
+        "The internal auditor alone",
+        "The statutory auditor",
+        "Those charged with governance and management",
+        "The regulator of the entity"
+      ],
+      "correct": "C",
+      "explanation": "SA 240 states that the primary responsibility for preventing and detecting fraud lies with those charged with governance and management. The auditor obtains reasonable assurance that the statements are free from material misstatement, whether from fraud or error.",
+      "working": [],
+      "why_not": {
+        "B": "Auditor gives reasonable assurance on misstatement; does not carry primary responsibility for fraud.",
+        "A": "Internal audit is a monitoring tool of management; it does not hold primary responsibility alone.",
+        "D": "Regulators supervise and enforce; they do not run the entity's fraud controls."
+      },
+      "exam_tip": "Management prevents and detects fraud; the auditor only obtains reasonable assurance on material misstatement.",
+      "calculation": "",
+      "applicability": "SA 240 (Standards on Auditing, ICAI)",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Option A uses the word 'alone', which makes it obviously wrong. This is a small cue but it does not give the answer away."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 59\nPaper 10: Corporate Accounting and Auditing (Auditing)\nTopic: SA 240: Auditor and Fraud\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on SA 240 (Standards on Auditing, ICAI).\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261219",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 18",
+      "paper_name": "Corporate Financial Reporting",
+      "topic": "Ind AS 2 - Inventories (NRV)",
+      "question": "Under Ind AS 2, a company holds 1,000 units of item Z at 31 March 2026. Cost is ₹450 per unit. Expected selling price is ₹500 per unit and selling costs are ₹60 per unit. At what amount is the inventory of item Z reported?",
+      "options": [
+        "₹3,80,000",
+        "₹4,40,000",
+        "₹5,00,000",
+        "₹4,50,000"
+      ],
+      "correct": "B",
+      "explanation": "Ind AS 2 values inventory at the lower of cost and net realisable value. NRV = 500 - 60 = ₹440 per unit, which is below cost of ₹450. So 1,000 units are reported at ₹4,40,000.",
+      "working": [
+        {
+          "label": "Cost per unit",
+          "value": "₹450"
+        },
+        {
+          "label": "Selling price per unit",
+          "value": "₹500"
+        },
+        {
+          "label": "NRV per unit (500 - 60)",
+          "value": "₹440"
+        },
+        {
+          "label": "Lower of cost and NRV per unit",
+          "value": "₹440"
+        },
+        {
+          "label": "Value for 1,000 units",
+          "value": "₹4,40,000"
+        }
+      ],
+      "why_not": {
+        "D": "Reports cost and ignores the write-down to NRV.",
+        "C": "Uses selling price, which is never used to value inventory.",
+        "A": "Deducts selling costs twice from NRV."
+      },
+      "exam_tip": "Inventory = lower of cost and NRV. NRV is selling price less costs to sell, never the plain selling price.",
+      "calculation": "nrv = 500 - 60\ncost = 450\nanswer = min(cost, nrv) * 1000",
+      "applicability": "Ind AS 2 Inventories",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 59\nPaper 18: Corporate Financial Reporting\nTopic: Ind AS 2 - Inventories (NRV)\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Ind AS 2 Inventories.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261219",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

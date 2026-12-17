@@ -1,0 +1,177 @@
+{
+  "kind": "concept",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 2B",
+  "paper_name": "Statutory Compliance",
+  "author": "Rahul kp",
+  "topic": "Rights Issue vs Bonus Issue",
+  "title": "Rights Issue",
+  "title_highlight": "vs Bonus Issue",
+  "hook": "pay for it, or get it free?",
+  "simple_words": "Rights: existing holders buy new shares and pay. Bonus: existing holders get new shares free from reserves.",
+  "definitions": [
+    {
+      "term": "Rights Issue",
+      "meaning": "Offer of new shares to existing shareholders, in proportion to their holding, at a stated price. They must pay for the shares.",
+      "note": "Money comes IN to the company"
+    },
+    {
+      "term": "Bonus Issue",
+      "meaning": "Free shares to existing holders by capitalising free reserves, securities premium account or capital redemption reserve account.",
+      "note": "No cash comes in"
+    }
+  ],
+  "key_points": [
+    "Rights shares are offered first to ==existing shareholders==, who may accept, decline or renounce the offer.",
+    "Bonus shares are ==fully paid== and issued in proportion to holdings.",
+    "Bonus is paid only out of free reserves, securities premium or capital redemption reserve.",
+    "!!Bonus never comes out of revaluation reserve!! and is not a cash receipt."
+  ],
+  "formula_heading": "Rights vs Bonus",
+  "formula_hook": "same holders, different effect",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Rights",
+      "Bonus"
+    ],
+    "rows": [
+      [
+        "Cash to company",
+        "Yes, holders pay",
+        "No, shares are free"
+      ],
+      [
+        "Reserves",
+        "No fall; Sec. Premium may rise",
+        "Reserves reduce"
+      ],
+      [
+        "Net worth",
+        "Increases",
+        "Unchanged"
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "label": "Rights money received",
+      "debit": [
+        "Bank A/c"
+      ],
+      "credit": [
+        "Equity Share Capital A/c",
+        "Securities Premium A/c"
+      ],
+      "narration": "Being rights shares allotted; premium credited only if charged"
+    },
+    {
+      "label": "Bonus declared (step 1)",
+      "debit": [
+        "Free Reserves A/c"
+      ],
+      "credit": [
+        "Bonus to Shareholders A/c"
+      ],
+      "narration": "Being bonus declared out of reserves"
+    },
+    {
+      "label": "Bonus shares issued (step 2)",
+      "debit": [
+        "Bonus to Shareholders A/c"
+      ],
+      "credit": [
+        "Equity Share Capital A/c"
+      ],
+      "narration": "Being bonus shares issued to shareholders"
+    }
+  ],
+  "insight": {
+    "punchline": "Rights bring cash, bonus brings none!",
+    "text": "Bonus only moves money from reserves to share capital, so net worth stays the same."
+  },
+  "trick_hook": "Rights = Receive cash",
+  "memory_trick": {
+    "mnemonic": "Rights Receive, Bonus Boosts",
+    "explanation": "Rights: company Receives cash. Bonus: only Boosts share capital by moving reserves; no cash comes in."
+  },
+  "steps": [
+    "Does the holder pay? Rights",
+    "Free shares from reserves? Bonus",
+    "Rights: Dr Bank, Cr SC and SP",
+    "Bonus: Dr Reserves, Cr Share Cap",
+    "Credit SP only if premium charged"
+  ],
+  "exam_tip": "If the question says shares issued to existing holders, check whether cash is received. No cash means bonus.",
+  "doubt": {
+    "question": "Does a bonus issue increase the company's wealth?",
+    "answer": "No. Reserves fall and share capital rises by the same amount, so total net worth is unchanged."
+  },
+  "mistakes_hook": "don't mix the two",
+  "mistakes": [
+    {
+      "wrong": "Rights issue brings no cash as shares go to existing holders",
+      "right": "Rights shares are paid for, so Bank is debited."
+    },
+    {
+      "wrong": "Bonus can be issued only from free reserves",
+      "right": "Bonus may also use securities premium or capital redemption reserve."
+    },
+    {
+      "wrong": "Rights issue never affects Securities Premium",
+      "right": "If issued above face value, the premium is credited to Securities Premium A/c."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Companies Act, 2013 (ss. 62, 63) as per ICMAI CAT material",
+  "confidence": "medium",
+  "reviewer_note": "Check that listing of reserves usable for bonus (free reserves, securities premium, CRR) matches ICMAI material; no past-paper list was given.",
+  "law_sensitive": true,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Check that listing of reserves usable for bonus (free reserves, securities premium, CRR) matches ICMAI material; no past-paper list was given.",
+    "Checker 2: Table row 3 (Net worth): Rights = Increases (correct), but Bonus = Unchanged is fine. No error here.",
+    "Checker 2: Table row 2 (Reserves), Rights column: 'No fall; Sec. Premium may rise' is acceptable, but Bonus 'Reserves reduce' is fine. No error.",
+    "Checker 2: Key point 3 / Definition 2 / Mistake 2: Section 63 of the Companies Act 2013 allows bonus from free reserves, securities premium account or capital redemption reserve account. The note's 'Mistake 2 wrong' statement 'Bonus can be issued only from free reserves' is correctly flagged. Key point 4 correctly says revaluation reserve can't be used. No error.",
+    "Checker 2: Journal entry 2 and 3 (two-step bonus entry): The usual textbook entry is Securities Premium/Free Reserves/CRR A/c Dr; To Bonus to Shareholders A/c, then Bonus to Shareholders A/c Dr; To Equity Share Capital A/c. This matches, so it is correct.",
+    "Checker 2: Step 1 and Step 2 wording: 'Does the holder pay? Rights' and 'Free shares from reserves? Bonus' is correct.",
+    "Checker 2: Key point 2: 'Bonus shares are fully paid' is correct. Key point 1: right to accept, decline or renounce is correct per Sec. 62(1)(a).",
+    "Checker 2: Memory trick/explanation: 'Rights Receive, Bonus Boosts' teaches correctly. The trick hook 'Rights = Receive cash' also agrees."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 0.94,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.2,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 2B: Statutory Compliance\nRights Issue vs Bonus Issue\n\nIn simple words: Rights: existing holders buy new shares and pay. Bonus: existing holders get new shares free from reserves.\n\nSwipe for the journal entries, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Companies Act, 2013 (ss. 62, 63) as per ICMAI CAT material.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept-261219",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

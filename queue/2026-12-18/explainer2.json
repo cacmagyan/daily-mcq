@@ -1,9 +1,145 @@
 {
   "kind": "explainer2",
   "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
   "topic": "Shares vs Debentures",
   "concept_topic": "Shares vs Debentures",
-  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 12: board lines needs 1-2 lines of at most 14 characters",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 54.31,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Shares vs Debentures: owner or lender?",
+    "caption_hook": "Put ₹1,00,000 in a shop: owner or lender?",
+    "hook_label": "OWNER OR LENDER?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, Uncle's shop needs ₹1,00,000 from me. Shares or debentures, what's the difference?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question! Ask one thing first: do you want to be an owner or a lender?",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Shares vs Debentures",
+          "sub": "Owner or lender?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Owner or lender? What changes?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Buy shares, and you become a member, a part-owner. Dividend comes only from profits. No profit, no dividend.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Owner: Shares",
+          "lines": [
+            "Member of company",
+            "Dividend only from profit",
+            "Voting right (equity)"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Okay, owner takes the risk. And if I lend instead?",
+        "shot": "desk",
+        "pose": "talk",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Then you hold debentures. You're a creditor, not a member. You get fixed interest, even if the shop makes a loss.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Lender: Debentures",
+          "lines": [
+            "Creditor, not member",
+            "Fixed interest, even in loss",
+            "No voting right"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Interest even in loss? Nice! What if the shop shuts down?",
+        "shot": "close",
+        "pose": "shocked"
+      },
+      {
+        "who": "teacher",
+        "say": "On winding up, lenders are repaid first. Owners are paid only after the creditors.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "list",
+          "title": "If the shop closes",
+          "lines": [
+            "1. Debenture holders first",
+            "2. Shareholders after"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So the lender gets priority, and the owner gets the say!",
+        "shot": "desk",
+        "pose": "aha",
+        "react": "happy"
+      },
+      {
+        "who": "girl",
+        "say": "Oh! Owner takes risk, lender takes priority!",
+        "shot": "close",
+        "pose": "excited"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: owner or lender? Owner means shares. Lender means debentures.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "OWNER: SHARES",
+            "LENDER: DEBENTURES"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Line 11 recap board now reads 'LENDER: DEBENTURES' as requested (18 characters, over the 14-character words limit; check it fits on the board). The script has 12 lines and about 120 words.",
+    "Checker: Lines 1, 7 and 8 and the board title 'If the shop closes': the example calls the business a 'shop'. Only a company can issue shares and debentures, and 'winding up' applies to a company, not a shop. Use 'Uncle's company' in place of 'shop' (for example, Line 1: 'Uncle's company needs ₹1,00,000 from me'; board: 'If the company closes')."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Line 11 recap board now reads 'LENDER: DEBENTURES' as requested (18 characters, over the 14-character words limit; check it fits on the board). The script has 12 lines and about 120 words.",
+  "caption": "🎬 🟨 CMA CAT · Shares vs Debentures: owner or lender?\n\nPut ₹1,00,000 in a shop: owner or lender?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 1B: Applied Business and Industrial Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref explainer2-261218",
   "hold": false,
   "hold_reason": ""
 }

@@ -1,0 +1,155 @@
+{
+  "kind": "concept",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 3A",
+  "paper_name": "Income-tax Law",
+  "author": "Rahul kp",
+  "topic": "Capital Receipt vs Revenue Receipt",
+  "title": "Capital Receipt",
+  "title_highlight": "vs Revenue Receipt",
+  "hook": "tree or fruit? decide first!",
+  "simple_words": "Revenue receipt is the fruit of the business. Capital receipt is the tree itself.",
+  "definitions": [
+    {
+      "term": "Revenue receipt",
+      "meaning": "Money earned from running the business or from a source, such as sales, rent or interest. It is ==taxable== unless the law exempts it.",
+      "note": "Fruit = income"
+    },
+    {
+      "term": "Capital receipt",
+      "meaning": "Money received for the asset, source or capital base itself, such as a loan or share capital. It is ==not income== unless the law taxes it.",
+      "note": "Tree = not income"
+    }
+  ],
+  "key_points": [
+    "Always decide the nature of the receipt first, then check for any exemption or specific charge.",
+    "Revenue receipt: taxable unless specifically exempt under the Act.",
+    "Capital receipt: !!not taxable unless a provision specifically taxes it!! (e.g. capital gains on transfer of a capital asset).",
+    "The name given in the books does not decide the nature. The real substance does."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn this table, score easy marks",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Basis",
+      "Capital",
+      "Revenue"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Affects the asset or source",
+        "Arises from the source"
+      ],
+      [
+        "Taxability",
+        "Exempt unless specifically taxed",
+        "Taxable unless exempt"
+      ],
+      [
+        "Frequency",
+        "Usually one-time",
+        "Usually recurring"
+      ],
+      [
+        "Example",
+        "Loan, share capital, owner's capital",
+        "Sale of stock, rent, interest"
+      ],
+      [
+        "Test",
+        "Is the source itself affected?",
+        "Is it the fruit of the source?"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Tree or fruit? Ask this first!",
+    "text": "Taxability follows nature: a capital receipt is outside tax unless a specific provision charges it."
+  },
+  "trick_hook": "tree and fruit picture",
+  "memory_trick": {
+    "mnemonic": "Tree = Capital, Fruit = Revenue",
+    "explanation": "Selling or losing the tree (the source) is capital. Plucking the fruit that the tree gives each season is revenue income."
+  },
+  "steps": [
+    "Identify what the money is for",
+    "Ask: source or fruit of the source?",
+    "Classify as capital or revenue",
+    "Check for a specific tax charge",
+    "Check for a specific exemption"
+  ],
+  "exam_tip": "In MCQs, first classify the receipt. Then check whether a specific provision taxes a capital receipt or exempts a revenue one.",
+  "doubt": {
+    "question": "Is every capital receipt tax-free?",
+    "answer": "No. A capital receipt is outside tax only if no provision charges it. For example, gain on transfer of a capital asset is taxed as capital gains."
+  },
+  "mistakes_hook": "don't trust the label!",
+  "mistakes": [
+    {
+      "wrong": "All capital receipts are exempt from tax",
+      "right": "A capital receipt is taxable if a specific provision charges it, such as capital gains."
+    },
+    {
+      "wrong": "Every revenue receipt is taxable",
+      "right": "A revenue receipt is taxable unless the Act specifically exempts it."
+    },
+    {
+      "wrong": "Decide the nature by the head in the books",
+      "right": "Decide by the real substance and purpose of the receipt, not by the entry or label."
+    },
+    {
+      "wrong": "A one-time receipt is always capital",
+      "right": "Frequency is only a guide. A one-time receipt can be revenue if it is the fruit of the source."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Income-tax Act, 1961 (A.Y. 2026-27); general principles",
+  "confidence": "medium",
+  "reviewer_note": "No past-paper list was given. The note is principle-based with no section numbers or rates. Please check the wording in the doubt buster and mistakes.",
+  "law_sensitive": true,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given. The note is principle-based with no section numbers or rates. Please check the wording in the doubt buster and mistakes.",
+    "Checker 1: Table row 2 (Taxability, Capital column): 'Exempt unless specifically taxed' uses the wrong word. A capital receipt is not 'exempt'. It falls outside the meaning of income altogether. 'Exempt' suggests income that is specifically exempted, as under section 10. Correct version: 'Not taxable (not income) unless a provision specifically taxes it, e.g., capital gains u/s 45'. This also matches the wording of key point 3 and definition 2.",
+    "Checker 1: Definition 2: 'Money received for the asset, source or capital base itself, such as a loan or share capital' is a little loose, because a loan is not received 'for' an asset. Suggested wording: 'Money received in respect of the source, asset or capital structure itself (e.g., sale proceeds of a fixed asset, compensation for loss of the source, loan or capital introduced). It is not income unless a provision specifically taxes it.'",
+    "Checker 2: Table row 2, Capital column: it says 'Exempt unless specifically taxed'. In tax law a capital receipt is not income, so it is outside the tax net. 'Exempt' normally means an item exempted under a section such as s.10. Better wording: 'Not taxable unless a specific provision charges it'. This is wording polish only."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.2,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 3A: Income-tax Law\nCapital Receipt vs Revenue Receipt\n\nIn simple words: Revenue receipt is the fruit of the business. Capital receipt is the tree itself.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Income-tax Act, 1961 (A.Y. 2026-27); general principles.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept-261220",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

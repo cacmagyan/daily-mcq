@@ -1,0 +1,153 @@
+{
+  "kind": "explainer",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 3A",
+  "paper_name": "Income-tax Law",
+  "topic": "Capital Receipt vs Revenue Receipt",
+  "concept_topic": "Capital Receipt vs Revenue Receipt",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 57.13,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Capital vs Revenue Receipt: tree or fruit",
+    "caption_hook": "Loan or sales: which one is income? Tree or fruit!",
+    "hook_label": "TREE OR FRUIT?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, uncle's shop got ₹2,00,000 loan and ₹20,000 sales today. Both income?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question! Ask first: tree or fruit? Does the money touch the shop itself, or is it the shop's fruit?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Tree or Fruit?",
+          "sub": "Decide the nature first"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So the tree is the shop, and the fruit is what it earns?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Tree is the source. Fruit is what it gives. ₹20,000 sales are fruit. The ₹2,00,000 loan is tree.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Tree",
+            "lines": [
+              "Loan",
+              "Capital"
+            ],
+            "icon": "bank",
+            "color": "blue"
+          },
+          "right": {
+            "title": "Fruit",
+            "lines": [
+              "Sales",
+              "Revenue"
+            ],
+            "icon": "money",
+            "color": "green"
+          },
+          "right_on": "fruit"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So sales are a revenue receipt, and the loan is capital?",
+        "shot": "desk",
+        "pose": "aha",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Right. Revenue receipt is the fruit, so the ₹20,000 sales are taxable, unless the Act specially exempts them.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "list",
+          "title": "Revenue receipt",
+          "lines": [
+            "₹20,000 sales",
+            "Fruit of the shop",
+            "Taxable unless exempt"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And the ₹2,00,000 loan? Tax-free then?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "A capital receipt is not income. So the loan stays outside tax, unless a specific provision charges it.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Capital receipt",
+          "lines": [
+            "₹2,00,000 loan",
+            "Tree, not income",
+            "Taxed if law says so"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Okay, so first classify it, then check the Act.",
+        "shot": "desk",
+        "pose": "aha",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: does the money affect the shop itself? Yes means capital. No means revenue.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Tree = Capital",
+            "Fruit = Revenue"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": false,
+  "serious": true,
+  "serious_reason": "The checker found errors that weren't fixed (Checker: Line 6 voice and board ('₹20,000 sales are taxable' / 'Taxable unless exempt'): this suggests the whole ₹20,000 of sales is taxed as income. Sales are )",
+  "check_notes": [
+    "Not confirmed after 3 attempts",
+    "Checker: Line 6 voice and board ('₹20,000 sales are taxable' / 'Taxable unless exempt'): this suggests the whole ₹20,000 of sales is taxed as income. Sales are a revenue receipt, but tax is charged on the business profit, after expenses, not on gross sales. Correct version: 'Revenue receipt is the fruit, so the ₹20,000 sales count in the shop's taxable profit, unless exempt.' Board: 'Counts in taxable profit'."
+  ],
+  "attempts": 3,
+  "caption": "🎬 🟦 CA Inter · Capital vs Revenue Receipt: tree or fruit\n\nLoan or sales: which one is income? Tree or fruit!\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 3A: Income-tax Law\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAInter #CAIntermediate #ICAI #CAStudents\n\nref explainer-261220",
+  "hold": true,
+  "hold_reason": "The checker found errors that weren't fixed (Checker: Line 6 voice and board ('₹20,000 sales are taxable' / 'Taxable unless exempt'): this suggests the whole ₹20,000 of sales is taxed as income. Sales are )"
+}

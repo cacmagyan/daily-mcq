@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-20",
+  "day": 60,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-19T00:54:07+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 4",
+      "paper_name": "Business Economics",
+      "topic": "National Income Accounting",
+      "question": "An economy has GDP at market price ₹5,000 crore, depreciation ₹400 crore, indirect taxes ₹450 crore, subsidies ₹150 crore and net factor income from abroad of −₹100 crore. What is National Income (NNP at factor cost) in ₹ crore?",
+      "options": [
+        "4,400",
+        "4,300",
+        "4,800",
+        "4,200"
+      ],
+      "correct": "D",
+      "explanation": "NNP at factor cost = GDP at market price − depreciation − net indirect taxes (indirect taxes − subsidies) + net factor income from abroad. Here NFIA is negative, so it reduces the figure.",
+      "working": [
+        {
+          "label": "GDP at market price",
+          "value": "5000"
+        },
+        {
+          "label": "Less: depreciation",
+          "value": "400"
+        },
+        {
+          "label": "Net indirect taxes (450 − 150)",
+          "value": "300"
+        },
+        {
+          "label": "Net factor income from abroad",
+          "value": "-100"
+        },
+        {
+          "label": "National Income (₹ crore)",
+          "value": "4200"
+        }
+      ],
+      "why_not": {
+        "B": "Ignored the negative net factor income from abroad (GNP step missed).",
+        "A": "Added net factor income from abroad as +100 instead of −100.",
+        "C": "Added net indirect taxes instead of deducting them, and also took NFIA as −100."
+      },
+      "exam_tip": "GDP(MP) → NNP(FC): subtract depreciation and net indirect taxes, add NFIA with its sign.",
+      "calculation": "gdp = 5000\ndep = 400\nnit = 450 - 150\nnfia = -100\nanswer = gdp - dep - nit + nfia",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 2,
+      "check_notes": [],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 60\nPaper 4: Business Economics\nTopic: National Income Accounting\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261220",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6A",
+      "paper_name": "Financial Management",
+      "topic": "Capital Budgeting: NPV vs IRR conflict",
+      "question": "Cost of capital is 10%. For two mutually exclusive projects: X has IRR 18% and NPV ₹2,00,000; Y has IRR 15% and NPV ₹3,50,000. Funds are not rationed. Which project should be chosen and why?",
+      "options": [
+        "X, because its higher IRR gives a higher return per rupee",
+        "Y, because its higher NPV adds more to shareholder wealth",
+        "X, because IRR assumes reinvestment at the cost of capital",
+        "Either, because both IRRs exceed the cost of capital"
+      ],
+      "correct": "B",
+      "explanation": "Both projects are acceptable, but only one can be taken. When NPV and IRR conflict for mutually exclusive projects, choose the higher NPV. It shows the larger absolute increase in wealth, and it assumes reinvestment at the cost of capital.",
+      "working": [],
+      "why_not": {
+        "A": "Ranks by IRR percentage and ignores the size of the wealth added.",
+        "C": "Wrong assumption: IRR assumes reinvestment at the IRR itself. NPV uses the cost of capital.",
+        "D": "Both are acceptable alone, but mutually exclusive projects need a ranking, not indifference."
+      },
+      "exam_tip": "Mutually exclusive and NPV and IRR disagree: pick the higher NPV. IRR reinvests at IRR; NPV reinvests at k.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Option B's wording ('adds more to shareholder wealth') echoes the standard textbook rationale, so the stem and key may be slightly easy to guess.",
+        "Checker: The stem doesn't say the projects have equal lives or comparable initial outlays. This is a minor gap and doesn't change the answer."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "NPV vs IRR",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 60\nPaper 6A: Financial Management\nTopic: Capital Budgeting: NPV vs IRR conflict\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261220",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 5",
+      "paper_name": "Indirect Tax Laws",
+      "topic": "GST - Supply between distinct persons",
+      "question": "Ajay Ltd, registered in Delhi, sends goods free of charge to its own branch in Jaipur, separately registered in Rajasthan under the same PAN, for further sale. No invoice price is charged. Under GST, this movement is:",
+      "options": [
+        "Not a supply, as there is no consideration",
+        "A supply under Schedule I; IGST is payable on the value per valuation rules",
+        "A supply only if the branch cannot claim ITC",
+        "A supply; CGST and SGST are payable as the PAN is the same"
+      ],
+      "correct": "B",
+      "explanation": "Schedule I treats supply of goods between distinct persons (registrations in different States, same PAN) made in the course of business as supply even without consideration. It is inter-State, so IGST applies on value determined under the valuation rules.",
+      "working": [],
+      "why_not": {
+        "A": "Ignores Schedule I, which deems supplies between related or distinct persons taxable without consideration.",
+        "C": "Taxability does not depend on the recipient's ITC eligibility.",
+        "D": "Same PAN does not make it intra-State; movement across States attracts IGST."
+      },
+      "exam_tip": "Different State registrations, same PAN = distinct persons. Stock transfer is a taxable inter-State supply.",
+      "calculation": "",
+      "applicability": "CGST Act 2017 and IGST Act 2017, as per ICAI applicability",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Second checker: Minor: the stem says 'free of charge', which hints at Schedule I; the stem doesn't say the transfer is in the course or furtherance of business, though 'for further sale' implies it."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 60\nPaper 5: Indirect Tax Laws\nTopic: GST - Supply between distinct persons\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on CGST Act 2017 and IGST Act 2017, as per ICAI applicability.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261220",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

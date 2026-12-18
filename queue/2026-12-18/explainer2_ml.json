@@ -1,0 +1,136 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-18",
+ "course_id": "cma_cat",
+ "paper_code": "Paper 1B",
+ "paper_name": "Applied Business and Industrial Laws",
+ "topic": "Shares vs Debentures",
+ "concept_topic": "Shares vs Debentures",
+ "approved": true,
+ "script": {
+  "title": "Shares vs Debentures: owner or lender?",
+  "caption_hook": "Put ₹1,00,000 in a shop: owner or lender?",
+  "hook_label": "OWNER OR LENDER?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, Uncle's shop-ന് എന്റെ കയ്യിൽ നിന്ന് ₹1,00,000 വേണം. shares ആണോ debentures ആണോ നല്ലത്, എന്താ difference?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! ആദ്യം ഒരു കാര്യം ചോദിക്ക്: നിനക്ക് owner ആകണോ, അതോ lender ആകണോ?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Shares vs Debentures",
+     "sub": "Owner or lender?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Owner ആയാലും lender ആയാലും എന്താ മാറുന്നത്?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "shares വാങ്ങിയാൽ നീ member ആകും, ഷോപ്പിന്റെ ഒരു part-owner. Dividend കിട്ടുന്നത് profit ഉണ്ടെങ്കിൽ മാത്രം. profit ഇല്ലെങ്കിൽ dividend ഇല്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Owner: Shares",
+     "lines": [
+      "Member of company",
+      "Dividend only from profit",
+      "Voting right (equity)"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓക്കേ, risk എടുക്കുന്നത് owner ആണ്. ഞാൻ lend ചെയ്താലോ?",
+    "shot": "desk",
+    "pose": "talk",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ നീ debentures hold ചെയ്യുന്നു. നീ creditor ആണ്, member അല്ല. ഷോപ്പിന് loss വന്നാലും fixed interest കിട്ടും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Lender: Debentures",
+     "lines": [
+      "Creditor, not member",
+      "Fixed interest, even in loss",
+      "No voting right"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Loss ആയാലും interest കിട്ടുമോ? കൊള്ളാം! ഷോപ്പ് പൂട്ടിപ്പോയാലോ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "winding up ആയാൽ lenders-നെ ആദ്യം തിരിച്ചു കൊടുക്കും. creditors-ന് കൊടുത്ത ശേഷമേ owners-ന് കിട്ടൂ.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "list",
+     "title": "If the shop closes",
+     "lines": [
+      "1. Debenture holders first",
+      "2. Shareholders after"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ lender-ന് priority കിട്ടും, owner-ന് say കിട്ടും!",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "girl",
+    "say": "ഓ! Owner risk എടുക്കുന്നു, lender priority എടുക്കുന്നു!",
+    "shot": "close",
+    "pose": "excited"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു simple test: owner ആണോ lender ആണോ? Owner ആണെങ്കിൽ shares. Lender ആണെങ്കിൽ debentures.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "OWNER: SHARES",
+      "LENDER: DEBENTURES"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 73.43,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟨 CMA CAT · Shares vs Debentures: owner or lender?\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1B: Applied Business and Industrial Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261218"
+}

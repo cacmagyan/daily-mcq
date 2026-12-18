@@ -1,0 +1,176 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-20",
+ "ref": "ca_foundation_qt|S25-49",
+ "topic": "Direction sense",
+ "subject": "qt",
+ "asked_in": "September 2025",
+ "approved": true,
+ "caption_ml": "ഇപ്പോ എത്ര ദൂരം ഉണ്ട്?… അപ്പോ 80? അതാണ് trap. 🪤\n\nTwo persons, P and Q, start walking from a meeting point towards North. After walking 100 metres, P turns left and Q turns right. P, after walking 50 metres, takes a left turn and walks 150 metres. But Q walks 30 metres, turns to his right and walks 90 metres. What is the shortest distance between P and Q now in metres?\n\n(a) 80\n(b) 90\n(c) 100\n(d) 110\n\nAsked in CA Foundation September 2025 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തുവെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളും trap-ിൽ വീണോ? Answer comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "navy",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION SEPTEMBER 2025 · QT"
+  },
+  "header": "CA Foundation September 2025 · Paper 3 · QT",
+  "question": "Two persons, P and Q, start walking from a meeting point towards **North**. After walking 100 metres, P turns **left** and Q turns **right**. P, after walking 50 metres, takes a left turn and walks 150 metres. But Q walks 30 metres, turns to his right and walks 90 metres. What is the **shortest distance** between P and Q now in metres?",
+  "options": [
+   "80",
+   "90",
+   "100",
+   "110"
+  ],
+  "answer": 2,
+  "scene": {
+   "type": "board",
+   "lines": [
+    "P: 50 W, 50 S",
+    "Q: 30 E, 10 N",
+    "Distance = ?"
+   ]
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation September 2025 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "September 2025",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "P-യും Q-വും 100 m North-ലേക്ക് നടക്കുന്നു. P left തിരിഞ്ഞ് 50 m നടക്കുന്നു, വീണ്ടും left തിരിഞ്ഞ് 150 m നടക്കുന്നു. Q right തിരിഞ്ഞ് 30 m നടക്കുന്നു, വീണ്ടും right തിരിഞ്ഞ് 90 m നടക്കുന്നു. ഇപ്പോ അവർ തമ്മിൽ എത്ര ദൂരം ഉണ്ട്?",
+    "card": {
+     "kind": "hook",
+     "small": "Direction sense",
+     "big": "ഇപ്പോ എത്ര ദൂരം ഉണ്ട്?"
+    }
+   },
+   {
+    "say": "East-west gap 50 plus 30, അതായത് 80 m. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോ...",
+     "big": "50 + 30 = 80 m?"
+    }
+   },
+   {
+    "say": "Wrong! 80 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION SEPTEMBER 2025 · QT",
+     "big": "80 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "ശരിയായ answer 100 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "ശരിയായ answer",
+     "big": "100"
+    }
+   },
+   {
+    "say": "Step one. P West-ലേക്ക് 50, പിന്നെ South-ലേക്ക് 150 പോകുന്നു.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · P-യും Q-വും എവിടെ പോകുന്നു",
+     "rows": [
+      "P: 100 N, 50 W, 150 S"
+     ]
+    },
+    "scene": {
+     "type": "board",
+     "lines": [
+      "P: 50 W, 50 S of start",
+      "Q: 30 E, 10 N of start"
+     ]
+    }
+   },
+   {
+    "say": "Q East-ലേക്ക് 30, പിന്നെ South-ലേക്ക് 90 പോകുന്നു.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · P-യും Q-വും എവിടെ പോകുന്നു",
+     "rows": [
+      "P: 100 N, 50 W, 150 S",
+      "Q: 100 N, 30 E, 90 S"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. East-west gap 80 ആണ്. North-south-ൽ P 50 m south-ലും Q 10 m north-ലും ആണ്, so gap 60.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · രണ്ട് gap-ഉം കണ്ടുപിടിക്കുക",
+     "rows": [
+      "E-W: 50 + 30 = 80",
+      "N-S: 50 + 10 = **60**"
+     ]
+    }
+   },
+   {
+    "say": "Step three. Pythagoras use ചെയ്യുക. ഇത് 3-4-5 triangle times 20 ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · Pythagoras use ചെയ്യുക",
+     "rows": [
+      "√(80² + 60²)",
+      "= √10000 = **100 m**"
+     ]
+    },
+    "scene": {
+     "type": "board",
+     "lines": [
+      "√(80² + 60²)",
+      "= 100 m"
+     ]
+    }
+   },
+   {
+    "say": "Shortcut ഇതാണ്. രണ്ട് gap-ഉം കണ്ടുപിടിക്കുക, എന്നിട്ട് Pythagoras use ചെയ്യുക.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "ഒരു gap-ൽ നിർത്തരുത്",
+      "60, 80, 100 = 3-4-5 × 20"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. രണ്ടുപേരും 100 m North-ലേക്ക് പോകുന്നു. P left തിരിഞ്ഞ് 40 m, Q right തിരിഞ്ഞ് 20 m. രണ്ടുപേരും South തിരിഞ്ഞ് 80 m നടക്കുന്നു. തമ്മിൽ എത്ര ദൂരം?",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "North-South level ഒന്നുതന്നെ",
+      "Gap = 40 + 20"
+     ]
+    }
+   },
+   {
+    "say": "നിങ്ങളുടെ answer comment ചെയ്യൂ. ദിവസവും ഒരു പുതിയ trap-ന് follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "North-South level ഒന്നുതന്നെ",
+      "Gap = 40 + 20"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 19,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 77.9,
+ "thumb_ms": 29718,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "ഇപ്പോ എത്ര ദൂരം ഉണ്ട്?… അപ്പോ 80? അതാണ് trap. 🪤\n\nTwo persons, P and Q, start walking from a meeting point towards North. After walking 100 metres, P turns left and Q turns right. P, after walking 50 metres, takes a left turn and walks 150 metres. But Q walks 30 metres, turns to his right and walks 90 metres. What is the shortest distance between P and Q now in metres?\n\n(a) 80\n(b) 90\n(c) 100\n(d) 110\n\nAsked in CA Foundation September 2025 · Paper 3 (ICAI's official answer key).\nQuantitative Aptitude revision-ന് Save 🔖 ചെയ്തുവെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളും trap-ിൽ വീണോ? Answer comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261220"
+}

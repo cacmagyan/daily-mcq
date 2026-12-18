@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 14,
+  "paper_code": "Paper 4",
+  "paper_name": "Business Economics",
+  "topic": "Law of Demand and Supply: Shifts vs Movements",
+  "tip": "Price change moves along the curve; change in income, tastes or related goods' prices shifts the whole curve.",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

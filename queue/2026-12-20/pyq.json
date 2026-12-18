@@ -1,0 +1,188 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "qt",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Logical Reasoning",
+  "topic_key": "Direction sense",
+  "ref": "ca_foundation_qt|S25-49",
+  "tried": [
+    "ca_foundation_qt|S25-49"
+  ],
+  "topic": "Direction sense",
+  "script": {
+    "theme": "navy",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA FOUNDATION SEPTEMBER 2025 · QT"
+    },
+    "header": "CA Foundation September 2025 · Paper 3 · QT",
+    "question": "Two persons, P and Q, start walking from a meeting point towards **North**. After walking 100 metres, P turns **left** and Q turns **right**. P, after walking 50 metres, takes a left turn and walks 150 metres. But Q walks 30 metres, turns to his right and walks 90 metres. What is the **shortest distance** between P and Q now in metres?",
+    "options": [
+      "80",
+      "90",
+      "100",
+      "110"
+    ],
+    "answer": 2,
+    "scene": {
+      "type": "board",
+      "lines": [
+        "P: 50 W, 50 S",
+        "Q: 30 E, 10 N",
+        "Distance = ?"
+      ]
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Foundation September 2025 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Foundation",
+          "when": "September 2025",
+          "sub": "Paper 3 · Quantitative Aptitude"
+        }
+      },
+      {
+        "say": "P and Q walk 100 m North. P turns left, walks 50 m, turns left, walks 150 m. Q turns right, walks 30 m, turns right, walks 90 m. How far apart?",
+        "card": {
+          "kind": "hook",
+          "small": "Direction sense",
+          "big": "How far apart now?"
+        }
+      },
+      {
+        "say": "East-west gap is 50 plus 30, so 80 m. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "50 + 30 = 80 m?"
+        }
+      },
+      {
+        "say": "Wrong. 80 is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA FOUNDATION SEPTEMBER 2025 · QT",
+          "big": "80 ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 100. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "100"
+        }
+      },
+      {
+        "say": "Step one. P goes West 50, then South 150.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Where P and Q go",
+          "rows": [
+            "P: 100 N, 50 W, 150 S"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "P: 50 W, 50 S of start",
+            "Q: 30 E, 10 N of start"
+          ]
+        }
+      },
+      {
+        "say": "Q goes East 30, then South 90.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Where P and Q go",
+          "rows": [
+            "P: 100 N, 50 W, 150 S",
+            "Q: 100 N, 30 E, 90 S"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step two. East-west gap is 80. North-south, P is 50 m south and Q is 10 m north, so the gap is 60.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Find both gaps",
+          "rows": [
+            "E-W: 50 + 30 = 80",
+            "N-S: 50 + 10 = **60**"
+          ]
+        }
+      },
+      {
+        "say": "Step three. Use Pythagoras. It is a 3-4-5 triangle times 20.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Use Pythagoras",
+          "rows": [
+            "√(80² + 60²)",
+            "= √10000 = **100 m**"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "√(80² + 60²)",
+            "= 100 m"
+          ]
+        }
+      },
+      {
+        "say": "The shortcut. Find both gaps, then use Pythagoras.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "Never stop at one gap",
+            "60, 80, 100 = 3-4-5 × 20"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. Both go 100 m North. P turns left 40 m, Q turns right 20 m. Both turn South, walk 80 m. How far apart?",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Same North-South level",
+            "Gap = 40 + 20"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "Same North-South level",
+            "Gap = 40 + 20"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "QT TRAP",
+    "series_no": 17
+  },
+  "correct": "C",
+  "trap": "80",
+  "your_turn_answer": "60 m",
+  "asked_in": "September 2025",
+  "check_notes": [],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 66.7,
+  "thumb_ms": 24237,
+  "voice": "en-IN-AaravNeural (Azure)",
+  "caption": "How far apart now?… so 80? That's the trap. 🪤\n\nTwo persons, P and Q, start walking from a meeting point towards North. After walking 100 metres, P turns left and Q turns right. P, after walking 50 metres, takes a left turn and walks 150 metres. But Q walks 30 metres, turns to his right and walks 90 metres. What is the shortest distance between P and Q now in metres?\n\n(a) 80\n(b) 90\n(c) 100\n(d) 110\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Foundation September 2025 · Paper 3 (ICAI's official answer key).\nSave 🔖 it for your Quantitative Aptitude revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAFoundation #QuantitativeAptitude #CAStudents #ICAI #MathsTricks\n\nref pyq-261220",
+  "note": "pyq_note.pdf"
+}

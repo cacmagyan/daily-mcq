@@ -1,0 +1,157 @@
+{
+  "kind": "concept",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 6",
+  "paper_name": "Financial Accounting",
+  "author": "Rahul kp",
+  "topic": "Capital vs Revenue Expenditure",
+  "title": "Capital vs",
+  "title_highlight": "Revenue Expenditure",
+  "hook": "asset or expense?",
+  "simple_words": "Spend that gives benefit for many years is capital. Spend that is used up this year is revenue.",
+  "definitions": [
+    {
+      "term": "Capital Expenditure",
+      "meaning": "Spend that acquires or improves a fixed asset, or increases earning capacity, with benefit beyond one year.",
+      "note": "Goes to the Balance Sheet"
+    },
+    {
+      "term": "Revenue Expenditure",
+      "meaning": "Spend to run the business or maintain existing earning capacity, with benefit used up in the current year.",
+      "note": "Goes to the P&L"
+    }
+  ],
+  "key_points": [
+    "Test: does it give benefit for ==more than one year== or only this year?",
+    "Capital spend is shown as an asset; revenue spend is charged to Profit and Loss",
+    "Cost to bring an asset to working condition (freight, installation) is ==capital==",
+    "!!Wrong classification changes profit and the Balance Sheet both!!"
+  ],
+  "formula_heading": "The 4-Point Comparison",
+  "formula_hook": "learn it as a table",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Basis",
+      "Capital",
+      "Revenue"
+    ],
+    "rows": [
+      [
+        "Benefit period",
+        "More than one year",
+        "Current year only"
+      ],
+      [
+        "Effect",
+        "Creates or improves asset",
+        "Maintains existing capacity"
+      ],
+      [
+        "Shown in",
+        "Balance Sheet (asset)",
+        "Profit and Loss Account"
+      ],
+      [
+        "Example",
+        "Extension of factory tracks",
+        "Routine repairs, wages, rent"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same spend, different purpose!",
+    "text": "Repair to maintain an asset is revenue; initial repair to make a second-hand asset usable is capital."
+  },
+  "trick_hook": "Ask one question",
+  "memory_trick": {
+    "mnemonic": "Capital = Cupboard bought",
+    "explanation": "A cupboard stays for years (capital). Its polish or small repair keeps it as it was (revenue). Buy and build is capital; run and maintain is revenue."
+  },
+  "steps": [
+    "Read what the spend is for",
+    "Does it create or improve an asset?",
+    "Benefit beyond one year? Capital",
+    "Only maintains or runs business? Revenue",
+    "Add freight and installation to asset"
+  ],
+  "exam_tip": "In 7-mark classification questions, write the item, the class and a one-line reason. Marks are given for the reason.",
+  "doubt": {
+    "question": "Is a big repair always capital?",
+    "answer": "No. Repair that only maintains the asset is revenue. It is capital only if it adds to the asset's life or capacity, or makes a newly bought asset usable."
+  },
+  "mistakes_hook": "Classify with care",
+  "mistakes": [
+    {
+      "wrong": "Freight and installation on new machinery treated as revenue",
+      "right": "They are needed to bring the machine to working condition, so they are added to its cost (capital)."
+    },
+    {
+      "wrong": "Initial repair of a second-hand asset charged to P&L",
+      "right": "Repair to make a newly bought second-hand asset usable is capital and added to its cost."
+    },
+    {
+      "wrong": "Writing only 'capital' or 'revenue' with no reason",
+      "right": "Give the class and the reason, such as benefit beyond one year or maintenance of capacity."
+    }
+  ],
+  "past_papers": [
+    {
+      "ref": "1-33",
+      "papers": "PY D25, MQP D25 S1 · 7 marks",
+      "point": "Classify a list of items as capital or revenue expenditure"
+    },
+    {
+      "ref": "1-36",
+      "papers": "PY D24 · 7 marks",
+      "point": "Classify items as capital or revenue with reasons"
+    },
+    {
+      "ref": "1-24",
+      "papers": "MQP D23 S2, PY J17 · MCQ",
+      "point": "Pick the transaction that is capital in nature"
+    }
+  ],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": false,
+  "check_notes": [],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.1,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.12,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 6: Financial Accounting\nCapital vs Revenue Expenditure\n\nIn simple words: Spend that gives benefit for many years is capital. Spend that is used up this year is revenue.\n\n📝 Asked in past papers: PY D24, PY D25, PY J17\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks and the past exam radar.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept-261221",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

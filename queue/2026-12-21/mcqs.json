@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-21",
+  "day": 61,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-20T00:27:55+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 1A",
+      "paper_name": "Fundamentals of Financial Accounting",
+      "topic": "Ratio Analysis - Stock Turnover Ratio",
+      "question": "For FY 2025-26, a firm's sales were ₹12,50,000 and gross profit was 20% of sales. Opening stock was ₹2,00,000 and closing stock was ₹3,00,000. What is the stock turnover ratio (on cost of goods sold)?",
+      "options": [
+        "4 times",
+        "5 times",
+        "3.33 times",
+        "4.17 times"
+      ],
+      "correct": "A",
+      "explanation": "Cost of goods sold = sales less gross profit = ₹10,00,000. Average stock = (2,00,000 + 3,00,000) ÷ 2 = ₹2,50,000. Stock turnover = 10,00,000 ÷ 2,50,000 = 4 times.",
+      "working": [
+        {
+          "label": "Sales",
+          "value": "₹12,50,000"
+        },
+        {
+          "label": "Gross profit (20%)",
+          "value": "₹2,50,000"
+        },
+        {
+          "label": "Cost of goods sold",
+          "value": "₹10,00,000"
+        },
+        {
+          "label": "Average stock",
+          "value": "₹2,50,000"
+        },
+        {
+          "label": "Stock turnover (times)",
+          "value": "4"
+        }
+      ],
+      "why_not": {
+        "B": "Used sales instead of cost of goods sold, giving 12,50,000 ÷ 2,50,000.",
+        "C": "Used closing stock only instead of average stock.",
+        "D": "Used sales over closing stock; both numerator and denominator are wrong."
+      },
+      "exam_tip": "Stock turnover = COGS ÷ average stock. Use cost, not sales, unless the question says otherwise.",
+      "calculation": "sales = 1250000\ncogs = sales * (1 - 0.2)\navg_stock = (200000 + 300000) / 2\nanswer = cogs / avg_stock",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 61\nPaper 1A: Fundamentals of Financial Accounting\nTopic: Ratio Analysis - Stock Turnover Ratio\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261221",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 8",
+      "paper_name": "Cost Accounting",
+      "topic": "Overheads: Under/Over Absorption",
+      "question": "Budgeted factory overhead for FY 2026-27 is ₹6,00,000 and budgeted machine hours are 1,20,000. Actual overhead is ₹5,80,000 and actual machine hours are 1,10,000. Overhead is absorbed on machine hours. What is the result?",
+      "options": [
+        "₹20,000 over-absorbed",
+        "₹30,000 under-absorbed",
+        "₹30,000 over-absorbed",
+        "₹50,000 under-absorbed"
+      ],
+      "correct": "B",
+      "explanation": "Absorption rate = budgeted overhead ÷ budgeted hours = ₹5 per hour. Absorbed = ₹5 × 1,10,000 = ₹5,50,000. Actual ₹5,80,000 is higher than absorbed, so ₹30,000 is under-absorbed.",
+      "working": [
+        {
+          "label": "Absorption rate per hour (₹)",
+          "value": "5"
+        },
+        {
+          "label": "Overhead absorbed (₹)",
+          "value": "5,50,000"
+        },
+        {
+          "label": "Actual overhead (₹)",
+          "value": "5,80,000"
+        },
+        {
+          "label": "Under-absorbed overhead (₹)",
+          "value": "30,000"
+        }
+      ],
+      "why_not": {
+        "C": "Reverses the direction: absorbed is less than actual, so it is under, not over.",
+        "D": "Compares budgeted overhead with absorbed overhead instead of actual overhead.",
+        "A": "Compares budgeted with actual overhead, ignoring the fall in hours worked."
+      },
+      "exam_tip": "Under/over absorption = actual overhead minus absorbed overhead (actual hours × budgeted rate). Actual higher means under.",
+      "calculation": "rate = 600000 / 120000\nabsorbed = rate * 110000\nanswer = 580000 - absorbed",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 61\nPaper 8: Cost Accounting\nTopic: Overheads: Under/Over Absorption\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261221",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 15",
+      "paper_name": "Direct Tax Laws and International Taxation",
+      "topic": "TDS vs TCS - Basic Mechanism",
+      "question": "A seller collects tax at source (TCS) from a buyer on a specified sale. A company deducts tax at source (TDS) from a contractor's bill. Ignoring GST, how does each affect the cash the other party handles?",
+      "options": [
+        "Buyer pays less than price; contractor receives less than bill",
+        "Buyer pays more than price; contractor receives less than bill",
+        "Buyer pays more than price; contractor receives more than bill",
+        "Buyer pays the price only; contractor receives less than bill"
+      ],
+      "correct": "B",
+      "explanation": "TCS is added to the amount the buyer pays, so the buyer pays more than the price. TDS is cut from the payment, so the payee receives less than the bill. In both cases, the other party claims credit for the tax.",
+      "working": [],
+      "why_not": {
+        "A": "Treats TCS like TDS; TCS is collected on top, not reduced from the price.",
+        "C": "Thinks TDS adds to the receipt; TDS is always cut from the payment.",
+        "D": "Assumes the buyer pays no extra under TCS; the collector adds tax to the buyer's payment."
+      },
+      "exam_tip": "TDS: payer deducts, payee gets less. TCS: seller collects, buyer pays more.",
+      "calculation": "",
+      "applicability": "Income-tax Act; Finance Act, 2025 (concept only)",
+      "confidence": "high",
+      "reviewer_note": "Conceptual only; no rates or section numbers used.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Conceptual only; no rates or section numbers used.",
+        "Checker: The stem says 'how does each affect the cash the other party handles?', which is awkward. 'The other party' is unclear; better wording would be 'how does each affect the amount paid by the buyer and the amount received by the contractor?'",
+        "Checker: 'Specified sale' is vague. Naming one (for example sale of scrap) would anchor the question, since TCS on sale of goods under s.206C(1H) was omitted from 1 April 2025.",
+        "Checker: The question is very basic for CMA Final level and tests a simple concept.",
+        "Second checker: The stem is loosely worded. 'The cash the other party handles' is vague, and 'specified sale' does not name a section.",
+        "Second checker: The question is very basic. The contrast between TCS and TDS is obvious, so it tests little at CMA Final level.",
+        "Second checker: The stem should say that the TCS is collected over and above the sale price, and that the buyer's total outflow is meant."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "TDS vs TCS",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 61\nPaper 15: Direct Tax Laws and International Taxation\nTopic: TDS vs TCS - Basic Mechanism\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Income-tax Act; Finance Act, 2025 (concept only).\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261221",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

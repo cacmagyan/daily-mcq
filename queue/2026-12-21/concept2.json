@@ -1,0 +1,149 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 1",
+  "paper_name": "Accounting",
+  "author": "Rahul kp",
+  "topic": "Cash Basis vs Accrual Basis",
+  "title": "Cash Basis vs",
+  "title_highlight": "Accrual Basis",
+  "hook": "wallet or work? pick one!",
+  "simple_words": "Cash basis records money moving. Accrual basis records the work done, even if money moves later.",
+  "definitions": [
+    {
+      "term": "Cash basis",
+      "meaning": "Income and expenses are recorded only when cash is actually received or paid.",
+      "note": "No cash, no entry"
+    },
+    {
+      "term": "Accrual basis",
+      "meaning": "Income and expenses are recorded when earned or incurred, whether or not cash has moved.",
+      "note": "Earned or incurred = entry"
+    }
+  ],
+  "key_points": [
+    "Cash basis follows ==cash movement==; accrual basis follows ==rights and obligations==.",
+    "Accrual basis gives outstanding and prepaid items, debtors and creditors.",
+    "!!Accrual is a fundamental accounting assumption!!, so final accounts of a business use it.",
+    "Cash basis is simple and suits small non-profit or personal records."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "same year, two profits",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Cash basis",
+      "Accrual basis"
+    ],
+    "rows": [
+      [
+        "Income recorded",
+        "When cash is received",
+        "When earned, cash or not"
+      ],
+      [
+        "Expense recorded",
+        "When cash is paid",
+        "When incurred, paid or not"
+      ],
+      [
+        "Matching concept",
+        "Not followed",
+        "Followed"
+      ],
+      [
+        "Outstanding / prepaid",
+        "Not recognised",
+        "Recognised"
+      ],
+      [
+        "Debtors, creditors",
+        "Do not arise",
+        "Arise in books"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Cash watches wallet only",
+    "text": "Accrual matches income with the expenses of the same period."
+  },
+  "trick_hook": "wallet or work",
+  "memory_trick": {
+    "mnemonic": "Cash = Wallet, Accrual = Work",
+    "explanation": "Cash basis watches the wallet (money in or out). Accrual basis watches the work (earned or incurred)."
+  },
+  "steps": [
+    "Read: is cash received or paid?",
+    "Ask: is it earned or incurred?",
+    "Cash basis: record only if cash moved",
+    "Accrual: record it, adjust due or advance"
+  ],
+  "exam_tip": "If the question says outstanding, prepaid or accrued, it is the accrual basis. Adjust the period's income and expense accordingly.",
+  "doubt": {
+    "question": "Can cash basis profit equal accrual basis profit?",
+    "answer": "Yes, if there are no outstanding or prepaid items and no credit transactions. Usually they differ."
+  },
+  "mistakes_hook": "don't follow the cash",
+  "mistakes": [
+    {
+      "wrong": "Rent paid is always the expense of the year",
+      "right": "Under accrual, expense is rent for the year: adjust for outstanding and prepaid rent."
+    },
+    {
+      "wrong": "Credit sale is income only when cash comes",
+      "right": "Under accrual, credit sale is income when goods are sold; under cash basis it waits for cash."
+    },
+    {
+      "wrong": "Accrual basis means accrued income only",
+      "right": "Accrual covers all income and expenses, earned or incurred, not just accrued income."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 3,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Checker 1: Doubt answer: the list of conditions is incomplete. Profit on the two bases can still differ because of things the answer doesn't mention: accrued income, income received in advance, depreciation and changes in stock. Suggested wording: 'Yes, if there are no outstanding, prepaid or accrued items, no income received in advance, no credit transactions, and no non-cash adjustments such as depreciation or stock changes. Usually the two profits differ.'",
+    "Checker 1: Key point 2: 'gives' is unclear. Suggested wording: 'Under the accrual basis, outstanding and prepaid expenses, accrued income, income received in advance, debtors and creditors are recognised in the books.'",
+    "Checker 1: Key point 4: ICAI usually gives professionals (doctors, lawyers, chartered accountants) and small non-profit bodies as typical cash-basis users. Suggested wording: 'Cash basis is simple and is used by some professionals and small non-profit organisations.'"
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 1: Accounting\nCash Basis vs Accrual Basis\n\nIn simple words: Cash basis records money moving. Accrual basis records the work done, even if money moves later.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept2-261221",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

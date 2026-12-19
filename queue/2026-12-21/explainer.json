@@ -1,0 +1,128 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 6",
+  "paper_name": "Financial Accounting",
+  "topic": "Capital vs Revenue Expenditure",
+  "concept_topic": "Capital vs Revenue Expenditure",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 53.02,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Capital vs Revenue Expenditure",
+    "caption_hook": "Oven for ₹50,000: asset or expense? One question decides it.",
+    "hook_label": "LASTS BEYOND A YEAR?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, uncle bought a bakery oven for ₹50,000. Expense or asset?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question! Ask one thing: does the benefit last beyond this year?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Benefit beyond 1 year?",
+          "sub": "One question decides it"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "But won't ₹50,000 reduce this year's profit?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Not all at once. The oven works for many years, so it's capital, shown as an asset in the Balance Sheet.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Oven ₹50,000",
+          "lines": [
+            "Works for many years",
+            "Capital: Balance Sheet"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Okay! But he also paid ₹3,000 for freight and fitting.",
+        "shot": "desk",
+        "pose": "talk",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Freight and installation bring the oven to working condition, so they're added to its cost.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "calc",
+          "top": "₹50,000 + ₹3,000",
+          "big": "₹53,000"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And ₹2,000 for yearly servicing?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Servicing just keeps the oven running. Its benefit is used up this year, so it's revenue, charged to Profit and Loss.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Servicing ₹2,000",
+          "lines": [
+            "Benefit used this year",
+            "Revenue: Profit and Loss"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Oh! Buying and building is capital, running and maintaining is revenue!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: does the benefit last beyond this year? Yes means capital. No means revenue.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Yes = Capital",
+            "No = Revenue"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "attempts": 2,
+  "caption": "🎬 🟧 CMA Inter · Capital vs Revenue Expenditure\n\nOven for ₹50,000: asset or expense? One question decides it.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 6: Financial Accounting\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref explainer-261221",
+  "hold": false,
+  "hold_reason": ""
+}

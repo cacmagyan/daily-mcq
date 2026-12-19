@@ -1,0 +1,155 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-21",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 1",
+ "paper_name": "Accounting",
+ "topic": "Cash Basis vs Accrual Basis",
+ "concept_topic": "Cash Basis vs Accrual Basis",
+ "approved": true,
+ "script": {
+  "title": "Cash Basis vs Accrual Basis",
+  "caption_hook": "Used the shop 12 months, paid for 10. What is your rent expense?",
+  "hook_label": "PAID OR USED?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഞാൻ ഒരു shop 12 months use ചെയ്തു, പക്ഷേ 10 months-ന്റെ rent മാത്രേ കൊടുത്തുള്ളൂ. Expense എത്രയാ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ട് methods, രണ്ട് answers. Cash basis, money move ചെയ്യുമ്പോ record ചെയ്യും. Accrual basis, നീ shop use ചെയ്യുമ്പോ record ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Cash vs Accrual",
+     "sub": "Shop rent ₹1,000 a month"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി Ma'am, പക്ഷേ അത് rent expense-നെ എങ്ങനെ മാറ്റും?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ആദ്യം cash basis നോക്കാം. നീ 10 months-ന് അല്ലേ കൊടുത്തത്, അപ്പോ expense ₹10,000.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "calc",
+     "top": "₹1,000 × 10 months",
+     "big": "₹10,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "പക്ഷേ ഞാൻ രണ്ട് months കൂടി shop use ചെയ്തല്ലോ!",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ, അതാണ് കാര്യം. Accrual basis 12 months use-ഉം count ചെയ്യും. അപ്പോ expense ₹12,000.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "₹1,000 × 12 months",
+     "big": "₹12,000"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പക്ഷേ അവൻ ആ last ₹2,000 ഇതുവരെ കൊടുത്തിട്ടില്ലല്ലോ.",
+    "shot": "desk",
+    "pose": "worried",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാ. ആ കൊടുക്കാത്ത ₹2,000 ആണ് outstanding rent: use ചെയ്ത months-ന് നീ തരാനുള്ള rent.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Outstanding rent",
+     "lines": [
+      "Used 12 months: ₹12,000",
+      "Paid 10 months: ₹10,000",
+      "Still owe: ₹2,000"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ഒരേ year-ന് രണ്ട് expense വരുമോ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. ബാക്കി എല്ലാം ഒരുപോലെ ആണെങ്കിൽ, accrual-ൽ expense കൂടുതൽ കാണിക്കും, അതുകൊണ്ട് profit ₹2,000 കുറയും.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Cash",
+      "lines": [
+       "Expense",
+       "₹10,000"
+      ],
+      "icon": "money",
+      "color": "green"
+     },
+     "right": {
+      "title": "Accrual",
+      "lines": [
+       "Expense",
+       "₹12,000"
+      ],
+      "icon": "calendar",
+      "color": "blue"
+     }
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർത്തിരിക്കേണ്ട rule: cash basis, money move ചെയ്യുമ്പോ record ചെയ്യും. Accrual basis, shop use ചെയ്യുമ്പോ record ചെയ്യും, payment പിന്നെയാണെങ്കിലും.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Cash = wallet",
+      "Accrual = use"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! Cash wallet നോക്കും, accrual use നോക്കും.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 76.39,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Cash Basis vs Accrual Basis\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1: Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261221"
+}

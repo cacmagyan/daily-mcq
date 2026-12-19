@@ -1,0 +1,124 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-21",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 6",
+ "paper_name": "Financial Accounting",
+ "topic": "Capital vs Revenue Expenditure",
+ "concept_topic": "Capital vs Revenue Expenditure",
+ "approved": true,
+ "script": {
+  "title": "Capital vs Revenue Expenditure",
+  "caption_hook": "Oven for ₹50,000: asset or expense? One question decides it.",
+  "hook_label": "LASTS BEYOND A YEAR?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, uncle ഒരു bakery oven വാങ്ങി, ₹50,000-ന്. ഇത് expense ആണോ asset ആണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! ഒന്ന് ചോദിക്കൂ: ഇതിന്റെ benefit ഈ വർഷം കഴിഞ്ഞും ഉണ്ടാകുമോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Benefit beyond 1 year?",
+     "sub": "One question decides it"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പക്ഷേ ₹50,000 ഈ വർഷത്തെ profit കുറയ്ക്കില്ലേ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒറ്റയടിക്ക് അല്ല. Oven കുറേ വർഷം work ചെയ്യും, അതുകൊണ്ട് ഇത് capital ആണ്, Balance Sheet-ൽ asset ആയി കാണിക്കും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Oven ₹50,000",
+     "lines": [
+      "Works for many years",
+      "Capital: Balance Sheet"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ശരി Ma'am! പക്ഷേ freight-നും fitting-നും കൂടി ₹3,000 കൊടുത്തു.",
+    "shot": "desk",
+    "pose": "talk",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Freight-ഉം installation-ഉം oven-നെ working condition-ൽ എത്തിക്കുന്നു, അതുകൊണ്ട് അത് cost-ലേക്ക് add ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "₹50,000 + ₹3,000",
+     "big": "₹53,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "പിന്നെ yearly servicing-ന് ₹2,000 കൊടുത്തതോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Servicing oven-നെ ഓടിച്ചുകൊണ്ടിരിക്കാൻ മാത്രം. അതിന്റെ benefit ഈ വർഷം തന്നെ തീരും, അതുകൊണ്ട് അത് revenue ആണ്, Profit and Loss-ലേക്ക് charge ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Servicing ₹2,000",
+     "lines": [
+      "Benefit used this year",
+      "Revenue: Profit and Loss"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓഹോ! വാങ്ങുന്നതും ഉണ്ടാക്കുന്നതും capital, ഓടിക്കുന്നതും maintain ചെയ്യുന്നതും revenue!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ഈസി test: benefit ഈ വർഷം കഴിഞ്ഞും ഉണ്ടോ? ഉണ്ടെങ്കിൽ capital. ഇല്ലെങ്കിൽ revenue.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes = Capital",
+      "No = Revenue"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 62.95,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Capital vs Revenue Expenditure\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 6: Financial Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261221"
+}

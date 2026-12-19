@@ -1,0 +1,282 @@
+{
+ "kind": "pyq_ml",
+ "date": "2026-12-21",
+ "ref": "ca_foundation_qt|J25-10",
+ "topic": "Ratio and proportion",
+ "subject": "qt",
+ "asked_in": "January 2025",
+ "approved": true,
+ "caption_ml": "3:4:5 becomes 5:6:7… so ₹2,000? അതാണ് trap. 🪤\n\nഒരു firm-ലെ മൂന്ന് employees A, B, C-ക്ക് variable incentive 3 : 4 : 5 ratio-യിൽ കിട്ടുന്നു. Management പിന്നെ ഓരോരുത്തർക്കും ₹4,000 fixed incentive കൊടുത്തു. ഇപ്പോൾ A, B, C-യുടെ total incentives 5 : 6 : 7 ratio-യിലാണ്. B-ക്ക് variable incentive ആയി എത്ര കിട്ടി?\n\n(a) ₹2,000\n(b) ₹4,000\n(c) ₹6,000\n(d) ₹8,000\n\nCA Foundation January 2025 · Paper 3-ൽ വന്ന question (ICAI's official answer key).\nനിങ്ങളും trap-ൽ വീണോ? Quantitative Aptitude revision-ന് Save 🔖 ചെയ്തു വെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളുടെ answer എന്താണ്? Comment ചെയ്യൂ 👇",
+ "script": {
+  "theme": "teal",
+  "badge": {
+   "tag": "ASKED IN",
+   "text": "CA FOUNDATION JANUARY 2025 · QT"
+  },
+  "header": "CA Foundation January 2025 · Paper 3 · QT",
+  "question": "Three employees A, B and C of a firm receive **variable incentive** in the ratio 3 : 4 : 5. The management then gave a **fixed incentive of ₹4,000** to each. Now the total incentives of A, B and C are in the ratio 5 : 6 : 7. How much did **B get as variable incentive**?",
+  "options": [
+   "₹2,000",
+   "₹4,000",
+   "₹6,000",
+   "₹8,000"
+  ],
+  "answer": 3,
+  "scene": {
+   "type": "bars",
+   "max": 5,
+   "bars": [
+    {
+     "label": "A",
+     "segments": [
+      {
+       "v": 3.0,
+       "label": "3x"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "segments": [
+      {
+       "v": 4.0,
+       "label": "4x"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "segments": [
+      {
+       "v": 5.0,
+       "label": "5x"
+      }
+     ]
+    }
+   ],
+   "note": "Then +₹4,000 each"
+  },
+  "lines": [
+   {
+    "say": "ഈ question CA Foundation January 2025 exam-ൽ വന്നതാണ്.",
+    "card": {
+     "kind": "attempt",
+     "exam": "CA Foundation",
+     "when": "January 2025",
+     "sub": "Paper 3 · Quantitative Aptitude"
+    }
+   },
+   {
+    "say": "A, B, C-ക്ക് variable incentive 3 : 4 : 5 ratio-യിൽ കിട്ടുന്നു. പിന്നെ ഓരോരുത്തർക്കും ₹4,000 extra കിട്ടി. New ratio 5 : 6 : 7. B-യുടെ variable incentive കണ്ടുപിടിക്കുക.",
+    "card": {
+     "kind": "hook",
+     "small": "Fixed amount add ചെയ്ത ശേഷമുള്ള ratio",
+     "big": "3:4:5 becomes 5:6:7"
+    }
+   },
+   {
+    "say": "x solve ചെയ്യും, ₹2,000 കിട്ടും, mark ചെയ്യും. ശരിയല്ലേ?",
+    "card": {
+     "kind": "hook",
+     "small": "അപ്പോൾ...",
+     "big": "x = ₹2,000"
+    }
+   },
+   {
+    "say": "Wrong! ₹2,000 ആണ് trap.",
+    "card": {
+     "kind": "trap",
+     "small": "CA FOUNDATION JANUARY 2025 · QT",
+     "big": "₹2,000 ×",
+     "sub": "അതാണ് trap"
+    }
+   },
+   {
+    "say": "Correct answer ₹8,000 ആണ്. എന്തുകൊണ്ടെന്ന് നോക്കാം.",
+    "card": {
+     "kind": "answer",
+     "small": "Correct answer",
+     "big": "₹8,000"
+    }
+   },
+   {
+    "say": "Step one. Variable amounts 3x, 4x, 5x ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Amounts set up ചെയ്യുക",
+     "rows": [
+      "Old: 3x, 4x, 5x",
+      "A new = 3x + 4,000"
+     ]
+    }
+   },
+   {
+    "say": "₹4,000 add ചെയ്താൽ A 3x + 4,000, B 4x + 4,000.",
+    "card": {
+     "kind": "step",
+     "title": "Step 1 · Amounts set up ചെയ്യുക",
+     "rows": [
+      "Old: 3x, 4x, 5x",
+      "A new = 3x + 4,000",
+      "B new = 4x + 4,000"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step two. A to B 5 : 6 ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · New ratio use ചെയ്യുക",
+     "rows": [
+      "6(3x+4000) = 5(4x+4000)"
+     ]
+    }
+   },
+   {
+    "say": "അപ്പോൾ 6(3x + 4,000) = 5(4x + 4,000).",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · New ratio use ചെയ്യുക",
+     "rows": [
+      "6(3x+4000) = 5(4x+4000)",
+      "18x + 24000 = 20x + 20000"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "അത് 18x + 24,000 = 20x + 20,000 ആകും.",
+    "card": {
+     "kind": "step",
+     "title": "Step 2 · New ratio use ചെയ്യുക",
+     "rows": [
+      "6(3x+4000) = 5(4x+4000)",
+      "18x + 24000 = 20x + 20000",
+      "2x = 4000"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Step three. അപ്പോൾ x = 2,000.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · x ഒരു unit മാത്രം",
+     "rows": [
+      "x = 2,000"
+     ]
+    },
+    "scene": {
+     "type": "bars",
+     "max": 14000,
+     "bars": [
+      {
+       "label": "A",
+       "segments": [
+        {
+         "v": 6000.0,
+         "label": "6,000"
+        },
+        {
+         "v": 4000.0,
+         "label": "4,000"
+        }
+       ]
+      },
+      {
+       "label": "B",
+       "segments": [
+        {
+         "v": 8000.0,
+         "label": "8,000"
+        },
+        {
+         "v": 4000.0,
+         "label": "4,000"
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "segments": [
+        {
+         "v": 10000.0,
+         "label": "10,000"
+        },
+        {
+         "v": 4000.0,
+         "label": "4,000"
+        }
+       ]
+      }
+     ],
+     "note": "Totals 10k : 12k : 14k"
+    }
+   },
+   {
+    "say": "പക്ഷേ B-ക്ക് x അല്ല, 4x ആണ്.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · x ഒരു unit മാത്രം",
+     "rows": [
+      "x = 2,000"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "B-ക്ക് കിട്ടിയത് ₹8,000.",
+    "card": {
+     "kind": "step",
+     "title": "Step 3 · x ഒരു unit മാത്രം",
+     "rows": [
+      "x = 2,000",
+      "B = 4x = **₹8,000**"
+     ],
+     "all": true
+    }
+   },
+   {
+    "say": "Shortcut. Fixed money add ചെയ്താൽ differences മാറില്ല. അതുകൊണ്ട് old unit equals new unit: 3x + 4,000 = 5x. അപ്പോൾ x = 2,000.",
+    "card": {
+     "kind": "shortcut",
+     "rows": [
+      "Old gap = new gap",
+      "3x + 4000 = 5x, x = 2000"
+     ]
+    }
+   },
+   {
+    "say": "ഇനി നിങ്ങളുടെ turn. രണ്ട് amounts 2 : 3 ratio-യിലാണ്. ഓരോന്നിനും ₹500 add ചെയ്താൽ ratio 3 : 4 ആകും. Original-ൽ വലിയ amount എത്രയായിരുന്നു?",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "2x + 500 = 3x, so x = 500",
+      "Larger = 3x = ₹1,500"
+     ]
+    }
+   },
+   {
+    "say": "Answer comment ചെയ്യൂ. ഓരോ ദിവസവും ഒരു പുതിയ trap-നായി follow ചെയ്യൂ.",
+    "card": {
+     "kind": "your_turn",
+     "rows": [
+      "2x + 500 = 3x, so x = 500",
+      "Larger = 3x = ₹1,500"
+     ],
+     "all": true
+    }
+   }
+  ],
+  "series": "QT TRAP",
+  "series_no": 20,
+  "gemini": true
+ },
+ "video": "pyq_ml.mp4",
+ "cover": "pyq_ml_cover.jpg",
+ "seconds": 79.1,
+ "thumb_ms": 27218,
+ "voice": "Charon (gemini-3.8-flash-tts)",
+ "caption": "3:4:5 becomes 5:6:7… so ₹2,000? അതാണ് trap. 🪤\n\nഒരു firm-ലെ മൂന്ന് employees A, B, C-ക്ക് variable incentive 3 : 4 : 5 ratio-യിൽ കിട്ടുന്നു. Management പിന്നെ ഓരോരുത്തർക്കും ₹4,000 fixed incentive കൊടുത്തു. ഇപ്പോൾ A, B, C-യുടെ total incentives 5 : 6 : 7 ratio-യിലാണ്. B-ക്ക് variable incentive ആയി എത്ര കിട്ടി?\n\n(a) ₹2,000\n(b) ₹4,000\n(c) ₹6,000\n(d) ₹8,000\n\nCA Foundation January 2025 · Paper 3-ൽ വന്ന question (ICAI's official answer key).\nനിങ്ങളും trap-ൽ വീണോ? Quantitative Aptitude revision-ന് Save 🔖 ചെയ്തു വെക്കൂ.\n💬 NOTES എന്ന് comment ചെയ്താൽ full worked solution (PDF) DM ആയി അയച്ചുതരാം.\n\nനിങ്ങളുടെ answer എന്താണ്? Comment ചെയ്യൂ 👇\n\nFollow @decodecacma — ദിവസവും ഒരു പുതിയ trap. Full classes: Decode with Rahul.\n\n#CAFoundation #Malayalam #CAKerala #CAStudents #DecodeCACMA\n\nref pyq_ml-261221"
+}

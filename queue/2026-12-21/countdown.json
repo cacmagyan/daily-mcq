@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 13,
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Statistics",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: The tip gives Mode = 3 Median - 2 Mean as if it were the formula for mode. It is only the empirical (approximate) relation and holds just for moderately skewed distributions. For grouped data, the sta"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

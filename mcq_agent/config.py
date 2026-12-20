@@ -191,7 +191,12 @@ class Config:
     # ── PYQ of the day and the exam countdown ──────────────
     def pyq_due(self, date: dt.date) -> bool:
         start = self.pyq.get("start_date")
-        return bool(self.pyq.get("enabled") and (not start or date >= dt.date.fromisoformat(str(start))))
+        on = bool(self.pyq.get("enabled") and (not start or date >= dt.date.fromisoformat(str(start))))
+        skip = [str(x).lower() for x in (self.pyq.get("skip_subjects") or [])]
+        if on and skip and self.qt_video_on(date):             # papers whose trap reels are stopped
+            from .qtpuzzle import subject_for
+            on = subject_for(self, date) not in skip
+        return on
 
     def qt_video_on(self, date: dt.date) -> bool:
         """The PYQ slot carries the QT trap reel (pyq.format: qt_video) from pyq.qt_from on."""

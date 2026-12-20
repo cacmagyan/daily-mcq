@@ -102,6 +102,9 @@ pyq:
   # A paper whose bank has run out falls back to QT. Each paper numbers its own series ("ECO TRAP #3").
   # "/regen pyq eco" makes that day's reel from a given paper.
   trap_days: { tue: tax, wed: costing, thu: eco, sat: tax }
+  # 20 Dec: CA Foundation trap reels stopped on both channels (weakest saves and shares): on a day whose
+  # trap would be one of these, no trap reel is made. Remove a paper from the list to bring it back.
+  skip_subjects: [qt, eco]
   hashtags_tax: ["#IncomeTax", "#ITA2025", "#CAInter", "#CMAInter", "#TaxComputation"]
   hashtags_costing: ["#CAInter", "#CostingCA", "#CAStudents", "#ICAI", "#CostAccounting"]
   hashtags_eco: ["#CAFoundation", "#BusinessEconomics", "#CAStudents", "#ICAI", "#Economics"]

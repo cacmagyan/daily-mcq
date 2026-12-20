@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-22",
+  "day": 62,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-21T00:29:29+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 1",
+      "paper_name": "Accounting",
+      "topic": "Accrual vs Cash Basis of Accounting",
+      "question": "In FY 2025-26 a trader received ₹8,00,000 from customers for that year's sales; ₹70,000 of sales is still due. He paid rent ₹1,20,000 (₹30,000 is for April 2026 to June 2026) and salary ₹2,00,000; ₹20,000 salary is unpaid. Profit on accrual basis?",
+      "options": [
+        "₹4,80,000",
+        "₹5,60,000",
+        "₹4,90,000",
+        "₹5,50,000"
+      ],
+      "correct": "B",
+      "explanation": "Accrual basis records income earned and expenses incurred, whether or not cash moves. Sales include the amount due; rent excludes the prepaid part; salary includes the unpaid part.",
+      "working": [
+        {
+          "label": "Sales earned (8,00,000 + 70,000)",
+          "value": "₹8,70,000"
+        },
+        {
+          "label": "Rent for the year (1,20,000 − 30,000)",
+          "value": "₹90,000"
+        },
+        {
+          "label": "Salary for the year (2,00,000 + 20,000)",
+          "value": "₹2,20,000"
+        },
+        {
+          "label": "Total expenses (90,000 + 2,20,000)",
+          "value": "₹3,10,000"
+        },
+        {
+          "label": "Accrual profit (8,70,000 − 3,10,000)",
+          "value": "₹5,60,000"
+        }
+      ],
+      "why_not": {
+        "A": "Cash basis profit: receipts less payments, ignoring dues and prepaid items.",
+        "D": "Adjusted sales but left rent and salary as paid in cash.",
+        "C": "Adjusted expenses but ignored the sales still due from customers."
+      },
+      "exam_tip": "Accrual profit = income earned minus expenses incurred; add dues, deduct prepaid, whatever the cash movement.",
+      "calculation": "sales = 800000 + 70000\nrent = 120000 - 30000\nsalary = 200000 + 20000\nanswer = sales - rent - salary",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor: 'salary ₹2,00,000 paid; ₹20,000 unpaid' is best read as the 20,000 being additional to the amount paid. Stating 'a further ₹20,000 is outstanding' would remove any doubt.",
+        "Checker: The question doesn't say whether there are other expenses, opening balances or purchases. It implicitly treats only the listed items as relevant."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Cash Basis vs Accrual Basis",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 62\nPaper 1: Accounting\nTopic: Accrual vs Cash Basis of Accounting\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261222",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 5",
+      "paper_name": "Auditing and Ethics",
+      "topic": "SA 300 Planning an Audit",
+      "question": "Under SA 300, an auditor of a company has prepared the overall audit strategy and the audit plan. During the audit, unexpected events require a change in the strategy. What should the auditor do?",
+      "options": [
+        "Continue with the original plan and report the deviations to the Board",
+        "Seek the written approval of those charged with governance before any change",
+        "Change the strategy but leave the audit plan unchanged",
+        "Update and change the strategy and plan as necessary, and document the reasons"
+      ],
+      "correct": "D",
+      "explanation": "SA 300 treats planning as a continuous, iterative process. The auditor must update and change the overall strategy and audit plan as necessary during the audit, and document the significant changes and the reasons for them.",
+      "working": [],
+      "why_not": {
+        "A": "Treats the plan as fixed; SA 300 requires it to be updated as needed.",
+        "C": "Strategy and plan are linked; changes in one usually need changes in the other.",
+        "B": "Plan is the auditor's own responsibility; no approval of TCWG is needed for changes."
+      },
+      "exam_tip": "Planning is not a one-time stage: it is continuous and iterative through the audit.",
+      "calculation": "",
+      "applicability": "SA 300, Planning an Audit of Financial Statements",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Mild giveaway: option D is the longest option and closely paraphrases the standard's wording, while the distractors are obviously weak. Making the distractors more plausible would improve it, for example 'document only if the change increases audit fees' or 'change only the plan, since the strategy is fixed once communicated'."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 62\nPaper 5: Auditing and Ethics\nTopic: SA 300 Planning an Audit\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on SA 300, Planning an Audit of Financial Statements.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261222",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 2",
+      "paper_name": "Advanced Financial Management",
+      "topic": "Security Valuation - Gordon growth model",
+      "question": "Sona Ltd expects EPS of ₹20 for next year (FY 2027-28). It retains 40% of earnings, earns a constant ROE of 15% on retained funds, and its cost of equity is 12% per annum. Using Gordon's model, the intrinsic value per share today is:",
+      "options": [
+        "₹200.00",
+        "₹333.33",
+        "₹133.33",
+        "₹100.00"
+      ],
+      "correct": "A",
+      "explanation": "g = b × r = 0.40 × 15% = 6%. Next year's dividend = 60% of ₹20 = ₹12. Value = D1/(ke − g) = 12/(0.12 − 0.06) = ₹200.",
+      "working": [
+        {
+          "label": "Growth g = b × ROE",
+          "value": "6%"
+        },
+        {
+          "label": "D1 = 60% × ₹20",
+          "value": "₹12"
+        },
+        {
+          "label": "ke − g",
+          "value": "6%"
+        },
+        {
+          "label": "P0 = 12 / 0.06",
+          "value": "₹200"
+        }
+      ],
+      "why_not": {
+        "D": "Ignored growth and capitalised D1 at ke alone (12/0.12).",
+        "C": "Used the retention ratio as payout, so D1 = ₹8 (8/0.06).",
+        "B": "Capitalised EPS instead of dividend (20/0.06), ignoring retention."
+      },
+      "exam_tip": "Gordon: g = retention × ROE; dividend = payout × EPS; P0 = D1/(ke − g).",
+      "calculation": "g = 0.40*0.15\nD1 = 0.60*20\nanswer = D1/(0.12-g)",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 62\nPaper 2: Advanced Financial Management\nTopic: Security Valuation - Gordon growth model\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261222",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

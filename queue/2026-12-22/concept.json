@@ -1,0 +1,152 @@
+{
+  "kind": "concept",
+  "course_id": "ca_final",
+  "paper_code": "Paper 3",
+  "paper_name": "Advanced Auditing, Assurance and Professional Ethics",
+  "author": "Ranjith Shivahari",
+  "topic": "Error vs Fraud (SA 240)",
+  "title": "Error vs Fraud",
+  "title_highlight": "in an audit",
+  "hook": "same wrong number, different intent!",
+  "simple_words": "Both give a wrong number in the books. Error is a mistake; fraud is done on purpose.",
+  "definitions": [
+    {
+      "term": "Error",
+      "meaning": "An ==unintentional== misstatement in financial statements, such as a calculation slip, oversight or misapplied policy.",
+      "note": "No intent, no fraud"
+    },
+    {
+      "term": "Fraud (SA 240)",
+      "meaning": "An ==intentional act== by one or more persons (management, TCWG, employees or third parties) using deception to gain an unjust or illegal advantage.",
+      "note": "Intent is the test"
+    }
+  ],
+  "key_points": [
+    "The only real difference is ==intent==, not the size of the amount.",
+    "Fraud covers fraudulent financial reporting and misappropriation of assets.",
+    "Auditor gives reasonable assurance for both, but !!risk of missing fraud is higher!! as it is concealed.",
+    "Auditor does not make a legal ruling on whether fraud has occurred."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "intent decides everything",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Error",
+      "Fraud"
+    ],
+    "rows": [
+      [
+        "Intent",
+        "Unintentional",
+        "Intentional"
+      ],
+      [
+        "Cause",
+        "Mistake or oversight",
+        "Deception for unjust gain"
+      ],
+      [
+        "Example",
+        "Wrong total, wrong cut-off by slip",
+        "Fictitious entries, stolen assets"
+      ],
+      [
+        "Concealment",
+        "Usually none",
+        "Often hidden, forged, or by collusion"
+      ],
+      [
+        "Auditor's response",
+        "Evaluate and ask for correction",
+        "Extra procedures, communicate, report as required"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same misstatement, different intent!",
+    "text": "Intent separates error from fraud, and fraud needs a stronger response because it is deliberately hidden."
+  },
+  "trick_hook": "think of a typo versus a forgery",
+  "memory_trick": {
+    "mnemonic": "Error = Oops, Fraud = Plan",
+    "explanation": "Error is an Oops moment with no motive. Fraud has a Plan: motive, deception and concealment. Ask 'was it planned?'"
+  },
+  "steps": [
+    "Spot the misstatement",
+    "Ask: was it intentional?",
+    "Classify: error or fraud",
+    "Respond: correct or extra procedures",
+    "Communicate with management/TCWG"
+  ],
+  "exam_tip": "In MCQs, look for words like deliberate, deception, concealment, collusion: they point to fraud. Mistake or oversight points to error.",
+  "doubt": {
+    "question": "Is the auditor responsible for preventing fraud?",
+    "answer": "No. Prevention and detection is primarily management's and TCWG's job. The auditor obtains reasonable assurance that statements are free of material misstatement."
+  },
+  "mistakes_hook": "don't call every mistake fraud",
+  "mistakes": [
+    {
+      "wrong": "A large misstatement must be fraud",
+      "right": "Size does not decide it. Intent does: a large unintentional misstatement is still an error."
+    },
+    {
+      "wrong": "Auditor declares in the report that fraud is proved legally",
+      "right": "Auditor considers whether a misstatement is intentional but makes no legal determination of fraud."
+    },
+    {
+      "wrong": "Auditor is responsible for preventing fraud",
+      "right": "Management and TCWG are responsible for prevention and detection; the auditor obtains reasonable assurance."
+    },
+    {
+      "wrong": "Fraud risk is the same as error risk",
+      "right": "Fraud risk of non-detection is higher because of concealment, forgery and collusion."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "SA 240 (Auditor's Responsibilities Relating to Fraud)",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given. Please check the table wording against the current SA 240 text.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given. Please check the table wording against the current SA 240 text."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.02,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 3: Advanced Auditing, Assurance and Professional Ethics\nError vs Fraud (SA 240)\n\nIn simple words: Both give a wrong number in the books. Error is a mistake; fraud is done on purpose.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on SA 240 (Auditor's Responsibilities Relating to Fraud).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept-261222",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

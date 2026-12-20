@@ -1,0 +1,150 @@
+{
+  "kind": "explainer2",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 11",
+  "paper_name": "Financial Management and Business Data Analytics",
+  "topic": "Current Ratio vs Quick Ratio",
+  "concept_topic": "Current Ratio vs Quick Ratio",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 74.58,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Current Ratio vs Quick Ratio",
+    "caption_hook": "Two liquidity ratios, one stricter. Does stock count when paying bills?",
+    "hook_label": "IS STOCK COUNTED?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, my uncle's shop has lots of stock. Can it pay its bills on time?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question. Current ratio and quick ratio both test liquidity, that means ability to pay dues within a year. One is stricter.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Liquidity Ratios",
+          "sub": "Can dues be paid in a year?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Stricter how? Both sound the same to me.",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Take uncle's shop. Cash ₹10,000, debtors ₹10,000, stock ₹20,000. Current liabilities, the dues, are ₹20,000.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Uncle's shop",
+          "lines": [
+            "Cash ₹10,000",
+            "Debtors ₹10,000",
+            "Stock ₹20,000",
+            "Dues (CL) ₹20,000"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Okay. So how do we test it?",
+        "shot": "desk",
+        "pose": "talk",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Current ratio counts all current assets, divided by current liabilities. Forty thousand by twenty thousand is 2 to 1.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "calc",
+          "top": "₹40,000 ÷ ₹20,000",
+          "big": "2 : 1"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "That looks safe! The usual norm is 2:1, right?",
+        "shot": "close",
+        "pose": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. But stock needs time to sell. So the quick ratio drops stock and prepaid expenses from current assets, then divides by the same dues.",
+        "shot": "board",
+        "pose": "think",
+        "board": {
+          "kind": "formula",
+          "title": "Quick Ratio",
+          "formula": "(CA − I − P) / CL",
+          "sub": "I = Inventory, P = Prepaid expenses"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So for uncle, the ₹20,000 stock goes out?",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Right. Forty thousand minus twenty thousand stock leaves ₹20,000. Divide by ₹20,000 dues. Quick ratio is 1 to 1, the usual norm.",
+        "shot": "board",
+        "pose": "excited",
+        "board": {
+          "kind": "calc",
+          "top": "₹20,000 ÷ ₹20,000",
+          "big": "1 : 1"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Oh! So the quick ratio is the stricter test.",
+        "shot": "desk",
+        "pose": "aha",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: is stock counted? Yes means current ratio. No means quick ratio.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Stock counted?",
+            "Yes=CR No=QR"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Example has no prepaid expenses (stated only in the formula line), so quick assets are cash plus debtors = ₹20,000. Check the \"Yes=CR No=QR\" words board reads clearly."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Example has no prepaid expenses (stated only in the formula line), so quick assets are cash plus debtors = ₹20,000. Check the \"Yes=CR No=QR\" words board reads clearly.",
+  "caption": "🎬 🟧 CMA Inter · Current Ratio vs Quick Ratio\n\nTwo liquidity ratios, one stricter. Does stock count when paying bills?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 11: Financial Management and Business Data Analytics\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref explainer2-261222",
+  "hold": false,
+  "hold_reason": ""
+}

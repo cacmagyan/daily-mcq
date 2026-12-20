@@ -228,6 +228,8 @@ def publish(cfg: Config, date: dt.date, at: dt.time, dry_run: bool = False) -> i
     posted = load_posted(date)
     if not item or item.get("error") or not item.get("video") or KIND in posted:
         return 0
+    if (item.get("subject") or "qt") not in (settings(cfg).get("subjects") or ["qt", "eco"]):
+        return 0                                       # that paper's reels were stopped after it was made
     if at < dt.time.fromisoformat(post_time(cfg)):
         return 0
     if not item.get("approved"):

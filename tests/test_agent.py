@@ -2683,6 +2683,7 @@ class QTTrapTests(TempQueue):
 
     def test_the_reel_posts_at_the_pyq_time(self):
         from mcq_agent import pyqday as Q
+        self.cfg.pyq["skip_subjects"] = []                       # the live config has stopped QT reels
         date = dt.date(2026, 11, 21)
         PublishTests._batch(self, date)
         Q.save(date, {"kind": "pyq", "format": "qt_video", "course_id": "ca_foundation", "video": "pyq.mp4",
@@ -2795,6 +2796,7 @@ class MalayalamReelTests(unittest.TestCase):
     def test_only_ca_foundation_trap_reels_get_a_malayalam_copy(self):
         from mcq_agent import malayalam as M
         cfg = C.Config()
+        cfg.raw.setdefault("malayalam", {})["subjects"] = ["qt", "eco", "tax"]   # the live config has stopped qt, eco
         self.assertTrue(M.due(cfg, {"format": "qt_video", "subject": "qt"}))
         self.assertTrue(M.due(cfg, {"format": "qt_video", "subject": "eco"}))
         self.assertTrue(M.due(cfg, {"format": "qt_video", "subject": "tax"}))

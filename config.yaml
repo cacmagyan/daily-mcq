@@ -398,7 +398,7 @@ malayalam:
   enabled: true
   handle: "@decodecacma"
   ig_user_id: "17841442550947614"
-  subjects: [qt, eco, tax]     # tax added 29 Nov
+  subjects: [tax]             # 20 Dec: CA Foundation traps (qt, eco) stopped on Decode (lowest saves and shares); tax kept
   post_time: "19:00"            # IST; publish.yml has a 19:02 line
   approve_first: false          # 29 Nov: posts by itself (set true to check each reel first)
   logo: assets/brand/decode/DecodeCACMA_ProfilePicture_800.png

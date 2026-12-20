@@ -1,0 +1,160 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-22",
+ "course_id": "ca_final",
+ "paper_code": "Paper 3",
+ "paper_name": "Advanced Auditing, Assurance and Professional Ethics",
+ "topic": "Error vs Fraud (SA 240)",
+ "concept_topic": "Error vs Fraud (SA 240)",
+ "approved": true,
+ "script": {
+  "title": "Error vs Fraud: was it intentional?",
+  "caption_hook": "Same ₹10,000 gap in the cash. Error or fraud? One question decides.",
+  "hook_label": "WAS IT INTENTIONAL?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ആ shop-ന്റെ books-ൽ drawer-ലുള്ളതിനേക്കാൾ ₹10,000 cash കൂടുതലാ കാണിക്കുന്നത്. ഇത് fraud ആണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! ഒരേ gap error-ും ആകാം, fraud-ും ആകാം. ഒരു കാര്യം ചോദിക്ക്: അത് intentional ആയിരുന്നോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Error vs Fraud",
+     "sub": "Was it intentional?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പക്ഷേ രണ്ടായാലും gap ഒന്നുതന്നെയല്ലേ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Books-ൽ ₹50,000. Drawer-ൽ ₹40,000. Cash in hand books-നേക്കാൾ ₹10,000 കുറവാ.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "calc",
+     "top": "₹50,000 - ₹40,000",
+     "big": "₹10,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ഏതാണെന്ന് എങ്ങനെ തിരിച്ചറിയും?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "slip കാരണം total തെറ്റിയാൽ അത് error: motive ഇല്ല. Cash എടുത്തിട്ട് അത് മറച്ചുവെച്ചാൽ അത് fraud: മനഃപൂർവം ചതിക്കുന്നതാ.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Error",
+      "lines": [
+       "Slip",
+       "No motive"
+      ],
+      "icon": "doc",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Fraud",
+      "lines": [
+       "Deliberate",
+       "Hidden"
+      ],
+      "icon": "cross",
+      "color": "red"
+     },
+     "right_on": "fraud"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Amount വലുതാണെങ്കിലോ? അപ്പോ fraud ആണോ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല. Size അല്ല തീരുമാനിക്കുന്നത്. വലിയ slip ആണെങ്കിലും അത് error തന്നെ. Intent ആണ് തീരുമാനിക്കുന്നത്.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "list",
+     "title": "Intent decides",
+     "lines": [
+      "Big slip = still error",
+      "Small theft = still fraud"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ auditor എന്താ ചെയ്യുക?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Error ആണെങ്കിൽ correction ചോദിക്കും. Fraud ആണെങ്കിൽ extra procedures-ും communication-ും വേണം, കാരണം അത് മിക്കവാറും മറച്ചുവെച്ചിരിക്കും. Legal verdict പറയില്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Auditor's response",
+     "lines": [
+      "Error: ask correction",
+      "Fraud: extra procedures",
+      "Communicate, report"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ test intent ആണ്, amount അല്ല!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ test: intentional ആയിരുന്നോ? ആണെങ്കിൽ fraud. അല്ലെങ്കിൽ error.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Intentional",
+      "= Fraud"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 69.88,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · Error vs Fraud: was it intentional?\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 3: Advanced Auditing, Assurance and Professional Ethics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261222"
+}

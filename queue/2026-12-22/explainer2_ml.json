@@ -1,0 +1,142 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-22",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 11",
+ "paper_name": "Financial Management and Business Data Analytics",
+ "topic": "Current Ratio vs Quick Ratio",
+ "concept_topic": "Current Ratio vs Quick Ratio",
+ "approved": true,
+ "script": {
+  "title": "Current Ratio vs Quick Ratio",
+  "caption_hook": "Two liquidity ratios, one stricter. Does stock count when paying bills?",
+  "hook_label": "IS STOCK COUNTED?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, എന്റെ uncle-ന്റെ shop-ൽ ഒരുപാട് stock ഉണ്ട്. പക്ഷേ bills on time ആയി pay ചെയ്യാൻ പറ്റുമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം. Current ratio-യും quick ratio-യും liquidity test ചെയ്യുന്നു. അതായത് ഒരു year-ിനുള്ളിൽ dues pay ചെയ്യാനുള്ള ability. ഒന്ന് കുറച്ചുകൂടി strict ആണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Liquidity Ratios",
+     "sub": "Can dues be paid in a year?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Strict ആകുന്നത് എങ്ങനെ? എനിക്ക് രണ്ടും ഒരുപോലെ തോന്നുന്നു.",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Uncle-ന്റെ shop എടുക്കാം. Cash ₹10,000, debtors ₹10,000, stock ₹20,000. Current liabilities, അതായത് dues, ₹20,000.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Uncle's shop",
+     "lines": [
+      "Cash ₹10,000",
+      "Debtors ₹10,000",
+      "Stock ₹20,000",
+      "Dues (CL) ₹20,000"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ശരി. അപ്പോ എങ്ങനെയാ test ചെയ്യുന്നത്?",
+    "shot": "desk",
+    "pose": "talk",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Current ratio-യിൽ എല്ലാ current assets-ഉം എടുക്കും, divided by current liabilities. 40,000 divided by 20,000, അതായത് 2 to 1.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "₹40,000 ÷ ₹20,000",
+     "big": "2 : 1"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അത് safe ആണല്ലോ! Usual norm 2:1 ആണ്, അല്ലേ?",
+    "shot": "close",
+    "pose": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. പക്ഷേ stock വിറ്റു തീരാൻ time വേണം. അതുകൊണ്ട് quick ratio-യിൽ current assets-ൽ നിന്ന് stock-ും prepaid expenses-ും മാറ്റും, എന്നിട്ട് അതേ dues കൊണ്ട് divide ചെയ്യും.",
+    "shot": "board",
+    "pose": "think",
+    "board": {
+     "kind": "formula",
+     "title": "Quick Ratio",
+     "formula": "(CA − I − P) / CL",
+     "sub": "I = Inventory, P = Prepaid expenses"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ uncle-ന്റെ ₹20,000 stock മാറ്റണം, അല്ലേ?",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാണ്. 40,000 minus 20,000 stock, ₹20,000 ബാക്കി. ₹20,000 dues കൊണ്ട് divide ചെയ്യും. Quick ratio 1 to 1, usual norm തന്നെ.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "calc",
+     "top": "₹20,000 ÷ ₹20,000",
+     "big": "1 : 1"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓ! അപ്പോ quick ratio ആണ് strict ആയ test.",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "എളുപ്പത്തിൽ test ചെയ്യാം: stock count ചെയ്യുന്നുണ്ടോ? ഉണ്ടെങ്കിൽ current ratio. ഇല്ലെങ്കിൽ quick ratio.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Stock counted?",
+      "Yes=CR No=QR"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 84.84,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Current Ratio vs Quick Ratio\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 11: Financial Management and Business Data Analytics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261222"
+}

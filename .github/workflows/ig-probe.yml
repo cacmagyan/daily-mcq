@@ -30,7 +30,7 @@ jobs:
           tok = os.environ["T2" if os.environ["A"] == "decode" else "T1"].strip()
           ig = Instagram(host="graph.instagram.com", version="v26.0", token=tok, user_id="me")
           try:
-              print(json.dumps(ig._call("GET", os.environ["P"], fields=os.environ["F"]), indent=1)[:3000])
+              print(json.dumps(ig._call("GET", os.environ["P"], fields=os.environ["F"]), ensure_ascii=False)[:200000])
           except Exception as e:
               print("ERROR:", e)
           PY

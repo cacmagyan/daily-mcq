@@ -1,0 +1,9 @@
+{
+  "kind": "explainer2",
+  "course_id": "ca_final",
+  "topic": "Resident (ROR) vs RNOR vs Non-Resident",
+  "concept_topic": "Resident (ROR) vs RNOR vs Non-Resident",
+  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 10: board title is 28 characters; at most 20",
+  "hold": false,
+  "hold_reason": ""
+}

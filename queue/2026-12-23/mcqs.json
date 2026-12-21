@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-23",
+  "day": 63,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-22T03:15:54+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Consignment - Abnormal Loss",
+      "question": "Hari consigned 1,000 units to Mohan at cost ₹200 per unit. Hari paid freight ₹10,000 for all units. In transit, 100 units were lost by an accident (abnormal loss). No insurance claim. What amount is charged to Abnormal Loss A/c?",
+      "options": [
+        "₹21,000",
+        "₹30,000",
+        "₹18,900",
+        "₹20,000"
+      ],
+      "correct": "A",
+      "explanation": "Abnormal loss is valued at cost including proportionate direct expenses up to the point of loss. Freight per unit is ₹10, so cost is ₹210 per unit; 100 units give ₹21,000.",
+      "working": [
+        {
+          "label": "Freight per unit (₹10,000 ÷ 1,000)",
+          "value": "10"
+        },
+        {
+          "label": "Cost per unit incl. freight (₹)",
+          "value": "210"
+        },
+        {
+          "label": "Units lost",
+          "value": "100"
+        },
+        {
+          "label": "Abnormal loss (₹)",
+          "value": "21,000"
+        }
+      ],
+      "why_not": {
+        "D": "Takes invoice cost only; ignores proportionate freight up to the point of loss.",
+        "B": "Adds the whole ₹10,000 freight to the lost units instead of the proportionate share.",
+        "C": "Values only 90 units; confuses lost units with units remaining or normal loss."
+      },
+      "exam_tip": "Abnormal loss = invoice price plus proportionate expenses up to the point of loss; credit Consignment A/c.",
+      "calculation": "freight_per_unit = 10000/1000\ncost_per_unit = 200 + freight_per_unit\nanswer = 100 * cost_per_unit",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor: the stem could say the ₹200 is the cost price, with no invoice price loading. As written, the key still follows from the data given."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 63\nPaper 2A: Financial Accounting-2\nTopic: Consignment - Abnormal Loss\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261223",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 11",
+      "paper_name": "Financial Management and Business Data Analytics",
+      "topic": "Liquidity Ratios: Quick Ratio",
+      "question": "A firm has cash ₹1,00,000, marketable securities ₹1,00,000, trade receivables ₹3,00,000 and inventory ₹4,00,000. Current liabilities are ₹4,00,000 (no overdraft; no prepaid items). What is the quick ratio?",
+      "options": [
+        "1.25 times",
+        "2.25 times",
+        "0.50 times",
+        "1.00 times"
+      ],
+      "correct": "A",
+      "explanation": "Quick assets exclude inventory. Quick assets = cash + securities + receivables = ₹5,00,000. Dividing by current liabilities of ₹4,00,000 gives 1.25 times.",
+      "working": [
+        {
+          "label": "Cash",
+          "value": "₹1,00,000"
+        },
+        {
+          "label": "Marketable securities",
+          "value": "₹1,00,000"
+        },
+        {
+          "label": "Trade receivables",
+          "value": "₹3,00,000"
+        },
+        {
+          "label": "Quick assets",
+          "value": "₹5,00,000"
+        },
+        {
+          "label": "Current liabilities",
+          "value": "₹4,00,000"
+        },
+        {
+          "label": "Quick ratio (times)",
+          "value": "1.25"
+        }
+      ],
+      "why_not": {
+        "B": "This is the current ratio: inventory was wrongly kept in the numerator.",
+        "D": "Marketable securities were left out, though they convert to cash quickly.",
+        "C": "Only cash and securities counted; receivables were wrongly excluded."
+      },
+      "exam_tip": "Quick assets = current assets less inventory (and prepaids). Quick ratio is below current ratio when stock exists.",
+      "calculation": "quick_assets = 100000 + 100000 + 300000\ncurrent_liabilities = 400000\nanswer = quick_assets / current_liabilities",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "linked_concept": "Current Ratio vs Quick Ratio",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 63\nPaper 11: Financial Management and Business Data Analytics\nTopic: Liquidity Ratios: Quick Ratio\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261223",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 19",
+      "paper_name": "Indirect Tax Laws and Practice",
+      "topic": "GST - ITC Utilisation Order",
+      "question": "A registered person's monthly GST output liability is IGST ₹2,00,000, CGST ₹1,00,000 and SGST ₹3,00,000. Its ITC balance is IGST ₹1,00,000, CGST ₹4,00,000 and SGST nil. Applying the set-off rules, what total cash must it pay?",
+      "options": [
+        "₹2,00,000",
+        "Nil",
+        "₹3,00,000",
+        "₹1,00,000"
+      ],
+      "correct": "C",
+      "explanation": "IGST credit is used first against IGST. The balance IGST of ₹1,00,000 is met from CGST credit. CGST credit then pays CGST of ₹1,00,000. CGST credit cannot pay SGST, so SGST ₹3,00,000 is paid in cash.",
+      "working": [
+        {
+          "label": "IGST payable after IGST credit",
+          "value": "₹1,00,000"
+        },
+        {
+          "label": "CGST credit left after paying IGST",
+          "value": "₹3,00,000"
+        },
+        {
+          "label": "CGST payable, paid from CGST credit",
+          "value": "₹1,00,000"
+        },
+        {
+          "label": "CGST credit unused (cannot pay SGST)",
+          "value": "₹2,00,000"
+        },
+        {
+          "label": "SGST payable in cash",
+          "value": "₹3,00,000"
+        },
+        {
+          "label": "Total cash payable",
+          "value": "₹3,00,000"
+        }
+      ],
+      "why_not": {
+        "D": "Pooled all credit (₹5,00,000) against total liability ₹6,00,000, ignoring the CGST-SGST bar.",
+        "A": "Used IGST credit against SGST first, breaking the rule that IGST credit goes to IGST first.",
+        "B": "Assumed leftover CGST credit can pay SGST, so no cash is needed."
+      },
+      "exam_tip": "CGST credit never pays SGST, and SGST credit never pays CGST. Only IGST credit crosses over.",
+      "calculation": "igst_left = 200000 - 100000\ncgst_credit_left = 400000 - igst_left\ncgst_cash = max(0, 100000 - cgst_credit_left)\nsgst_cash = 300000\nanswer = cgst_cash + sgst_cash",
+      "applicability": "CGST Act, 2017 ITC utilisation rules; GST up to 30 Nov 2025",
+      "confidence": "high",
+      "reviewer_note": "Rule: IGST credit against IGST, then CGST/SGST in any order; CGST credit against CGST then IGST; not against SGST. SGST credit is nil, so there is no ordering ambiguity.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Rule: IGST credit against IGST, then CGST/SGST in any order; CGST credit against CGST then IGST; not against SGST. SGST credit is nil, so there is no ordering ambiguity.",
+        "Second checker: Wording could be polished: 'ITC balance' and 'output liability' should be stated as available balances at the time of set-off.",
+        "Second checker: The sequence for using CGST credit (CGST first, then IGST) is implied but not stated."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 76%; consider shortening"
+      ],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 63\nPaper 19: Indirect Tax Laws and Practice\nTopic: GST - ITC Utilisation Order\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on CGST Act, 2017 ITC utilisation rules; GST up to 30 Nov 2025.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261223",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

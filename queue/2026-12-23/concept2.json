@@ -1,0 +1,151 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_final",
+  "paper_code": "Paper 4",
+  "paper_name": "Direct Tax Laws and International Taxation",
+  "author": "Rahul kp",
+  "topic": "Resident (ROR) vs RNOR vs Non-Resident",
+  "title": "ROR vs RNOR",
+  "title_highlight": "vs Non-Resident",
+  "hook": "status decides what India taxes!",
+  "simple_words": "Your residential status decides which of your income India can tax: world income or only Indian income.",
+  "definitions": [
+    {
+      "term": "Resident and Ordinarily Resident",
+      "meaning": "A resident who also meets the additional conditions of 'ordinarily' resident. Total world income is taxable in India.",
+      "note": "ROR = global income"
+    },
+    {
+      "term": "RNOR / Non-Resident",
+      "meaning": "RNOR is a resident failing the 'ordinarily' tests. A non-resident is not resident in India for the year. Both face limited scope of tax.",
+      "note": "Status is fixed year by year"
+    }
+  ],
+  "key_points": [
+    "Residential status is decided for each previous year separately.",
+    "==ROR== is taxed on income from anywhere in the world.",
+    "==RNOR== and ==NR== are taxed on income received in India or accruing in India.",
+    "!!Foreign income of RNOR is taxable only if from a business controlled in India or a profession set up in India!!"
+  ],
+  "formula_heading": "Scope of Taxable Income",
+  "formula_hook": "Who pays tax on what?",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Income",
+      "ROR",
+      "RNOR / NR"
+    ],
+    "rows": [
+      [
+        "Received in India",
+        "Taxable",
+        "Taxable (both)"
+      ],
+      [
+        "Accrues in India",
+        "Taxable",
+        "Taxable (both)"
+      ],
+      [
+        "Accrues and received abroad",
+        "Taxable",
+        "Not taxable (both)"
+      ],
+      [
+        "Abroad, from business controlled in India",
+        "Taxable",
+        "RNOR taxable; NR not"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "ROR pays on the world, others on India!",
+    "text": "Only ROR is taxed on foreign income in general; RNOR is the middle case with one exception."
+  },
+  "trick_hook": "Remember the three people",
+  "memory_trick": {
+    "mnemonic": "ROR = Roars worldwide",
+    "explanation": "ROR roars across the whole world (global income). RNOR and NR stay quiet abroad, but RNOR speaks if the business is controlled from India."
+  },
+  "steps": [
+    "Find the status first",
+    "Split income: India or abroad",
+    "Check where it was received",
+    "If abroad, check control from India",
+    "Add only taxable heads"
+  ],
+  "exam_tip": "Always write the status before computing. Marks are lost when foreign income is added for an NR or an RNOR without checking the exception.",
+  "doubt": {
+    "question": "Is income received abroad but brought to India later taxable?",
+    "answer": "Income is taxed in the year it is received or accrues in India. Foreign income already earned and received abroad is not taxed again when it is later brought in."
+  },
+  "mistakes_hook": "Status mix-ups cost marks",
+  "mistakes": [
+    {
+      "wrong": "Taxing an NR on foreign income earned abroad and received abroad",
+      "right": "NR is taxed only on income received or accruing in India, including deemed ones."
+    },
+    {
+      "wrong": "Treating RNOR like NR in all cases",
+      "right": "RNOR is also taxed on foreign income from a business controlled in India or a profession set up in India."
+    },
+    {
+      "wrong": "Fixing status once and using it for all years",
+      "right": "Status is tested afresh for every previous year."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Income-tax Act, 1961, A.Y. 2026-27 (scope of total income)",
+  "confidence": "high",
+  "reviewer_note": "Section numbers and day-count tests are left out on purpose. Please confirm that the table matches section 5 for A.Y. 2026-27.",
+  "law_sensitive": true,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Switched to a new concept because the first one couldn't be verified",
+    "Writer: Section numbers and day-count tests are left out on purpose. Please confirm that the table matches section 5 for A.Y. 2026-27.",
+    "Checker 1: Definition 2 (RNOR meaning): 'a resident failing the ordinarily tests' is incomplete. Section 6(6) also makes these people RNOR: (b) an Indian citizen or person of Indian origin whose Indian income (excluding foreign sources) is over ₹15 lakh, who stays in India for 120 to 181 days and has 365 days or more in the 4 preceding years; and (c) an Indian citizen who is deemed resident under section 6(1A). Suggested wording: 'RNOR is a resident who fails the ordinarily resident tests, or falls in the deemed-RNOR cases under section 6(6)(b) or (c).'",
+    "Checker 1: Key point 3: add 'deemed': 'RNOR and NR are taxed on income received or deemed to be received in India, and on income that accrues or arises, or is deemed to accrue or arise, in India.'",
+    "Checker 1: Table rows 1 and 2: the labels should include deemed receipt and deemed accrual, for example 'Received / deemed received in India' and 'Accrues / deemed to accrue in India'. That keeps them in line with mistake 1's correct way.",
+    "Checker 1: Table row 4 and the memory trick explanation mention only a business controlled in India. Add 'or a profession set up in India' so they match key point 4, for example: 'Abroad, from business controlled in / profession set up in India | Taxable | RNOR taxable; NR not'.",
+    "Checker 1: Exam tip: the exception applies only to an RNOR. Reword to: '…when foreign income is added for an NR, or for an RNOR without checking the business-controlled or profession-set-up-in-India exception.'",
+    "Checker 2: Table row 3 (RNOR / NR column): 'Not taxable (both)' is stated without a qualifier, but row 4 and key point 4 say RNOR is taxable on some foreign income. Better wording: 'Not taxable, except RNOR income from a business controlled in India or a profession set up in India (row 4)'. This is wording only.",
+    "Checker 2: Exam tip: it says foreign income is wrongly added for 'an NR or an RNOR without checking the exception'. The control and set-up exception applies only to RNOR. An NR has no such exception. Better wording: 'foreign income is added for an NR, or for an RNOR without checking the exception'."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 4: Direct Tax Laws and International Taxation\nResident (ROR) vs RNOR vs Non-Resident\n\nIn simple words: Your residential status decides which of your income India can tax: world income or only Indian income.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Income-tax Act, 1961, A.Y. 2026-27 (scope of total income).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept2-261223",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

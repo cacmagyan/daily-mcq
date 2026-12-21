@@ -1,0 +1,141 @@
+{
+  "kind": "concept",
+  "course_id": "cma_final",
+  "paper_code": "Paper 20A",
+  "paper_name": "Strategic Performance Management and Business Valuation",
+  "author": "Rahul kp",
+  "topic": "ROI vs Residual Income (RI)",
+  "title": "ROI vs",
+  "title_highlight": "Residual Income",
+  "hook": "percent or rupees?",
+  "simple_words": "ROI shows profit as a % of capital used. RI shows the rupees left after charging for that capital.",
+  "definitions": [
+    {
+      "term": "ROI",
+      "meaning": "Return on Investment: divisional profit as a percentage of the capital employed in that division.",
+      "note": "A ratio, shown in %"
+    },
+    {
+      "term": "Residual Income (RI)",
+      "meaning": "Divisional profit minus a capital charge, which is capital employed multiplied by the required rate of return.",
+      "note": "An amount, shown in ₹"
+    }
+  ],
+  "key_points": [
+    "ROI is a ==percentage==; RI is an ==absolute amount== in rupees.",
+    "Same profit P and capital employed CE are used in both; r is the required rate of return.",
+    "Positive RI means the division earns more than the required return on its capital.",
+    "!!ROI can make a manager reject a project that is good for the company!!, because it lowers the division's average ROI."
+  ],
+  "formula_heading": "The Two Formulas",
+  "formula_hook": "one ratio, one amount",
+  "formulas": [
+    {
+      "name": "Return on Investment",
+      "lhs": "ROI",
+      "rhs": "",
+      "numerator": "P",
+      "denominator": "CE",
+      "square_root": false,
+      "suffix": "× 100",
+      "legend": "P = divisional profit (before interest, as defined in the question); CE = capital employed in the division."
+    },
+    {
+      "name": "Residual Income",
+      "lhs": "RI",
+      "rhs": "P − (CE × r)",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "P = divisional profit; CE = capital employed; r = required rate of return (as a decimal); CE × r = capital charge."
+    }
+  ],
+  "table": {
+    "headers": [],
+    "rows": []
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "ROI is a ratio, RI is rupees!",
+    "text": "ROI can reject a project that beats r; RI accepts it, so RI fits the company's goal better."
+  },
+  "trick_hook": "remember the rent idea",
+  "memory_trick": {
+    "mnemonic": "RI = Rupees after Interest rent",
+    "explanation": "ROI = Return on Investment, a Ratio (%). RI = Residual Income, the Rupees left after paying the capital rent (CE × r). Positive RI means rent is paid and profit remains."
+  },
+  "steps": [
+    "Find divisional profit P",
+    "Find capital employed CE",
+    "ROI = P ÷ CE × 100",
+    "Capital charge = CE × r; RI = P − charge",
+    "New project: accept if ROI > r (RI > 0)"
+  ],
+  "exam_tip": "Work out RI in ₹ as P − (CE × r). Never subtract r (%) from a ₹ profit, and never subtract a ₹ charge from ROI (%).",
+  "doubt": {
+    "question": "Can ROI and RI give opposite advice on a project?",
+    "answer": "Yes. A project with ROI above r but below the division's current ROI is rejected by ROI but accepted by RI, as its RI is positive."
+  },
+  "mistakes_hook": "percent and rupees don't mix",
+  "mistakes": [
+    {
+      "wrong": "Writing RI as a percentage",
+      "right": "RI is an amount in ₹: P − (CE × r)."
+    },
+    {
+      "wrong": "Deducting r (%) directly from profit",
+      "right": "First compute the capital charge CE × r in ₹, then deduct it from P."
+    },
+    {
+      "wrong": "For a new project, comparing its ROI with the division's current ROI",
+      "right": "Compare the project's ROI with the required rate r, which is the same as checking RI > 0."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "medium",
+  "reviewer_note": "Profit and capital employed definitions vary by question; the note tells students to use the question's definition. No past-paper list was given, so past_papers is empty.",
+  "law_sensitive": false,
+  "attempts": 3,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Profit and capital employed definitions vary by question; the note tells students to use the question's definition. No past-paper list was given, so past_papers is empty.",
+    "Checker 1: Memory trick ('RI = Rupees after Interest rent'): 'Interest rent' is awkward wording. It could make students think the charge is the actual interest paid. Suggested wording: 'RI = Rupees left after paying the capital rent (imputed interest = CE × r)'.",
+    "Checker 1: Step 5 / Mistake 3 (wording polish): say this is the company (goal-congruent) view, for example: 'From the company's view, accept if project ROI > r, i.e. project RI > 0. A manager judged on ROI may wrongly compare it with the division's current ROI.'"
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 20A: Strategic Performance Management and Business Valuation\nROI vs Residual Income (RI)\n\nIn simple words: ROI shows profit as a % of capital used. RI shows the rupees left after charging for that capital.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept-261223",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

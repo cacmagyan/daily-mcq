@@ -1,0 +1,154 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_final",
+  "paper_code": "Paper 20A",
+  "paper_name": "Strategic Performance Management and Business Valuation",
+  "topic": "ROI vs Residual Income (RI)",
+  "concept_topic": "ROI vs Residual Income (RI)",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 61.51,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "ROI vs Residual Income with one shop",
+    "caption_hook": "Is 20% return enough? ROI vs Residual Income, explained with one shop",
+    "hook_label": "PERCENT OR RUPEES?",
+    "lines": [
+      {
+        "who": "girl",
+        "say": "Ma'am, uncle's shop earns ₹2,00,000 a year on ₹10,00,000 capital. Is that good?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Ask one thing: after paying rent on the capital, is anything left?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Is anything left?",
+          "sub": "after rent on capital"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Rent on capital? What's that?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Say uncle expects 15% a year on his money. That's the required return.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Uncle's shop",
+          "lines": [
+            "Profit ₹2,00,000",
+            "Capital ₹10,00,000",
+            "Required return 15%"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So how do we measure the shop?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "ROI is profit over capital, times 100. Two lakh over ten lakh is 20%.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "calc",
+          "top": "₹2L ÷ ₹10L × 100",
+          "big": "20%"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Twenty is above fifteen. So it's good?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes, but that's a percentage. Residual income gives rupees left after the rent.",
+        "shot": "board",
+        "pose": "happy"
+      },
+      {
+        "who": "girl",
+        "say": "So what's the rent in rupees?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Capital times required return: ₹10,00,000 times 15% is ₹1,50,000.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "calc",
+          "top": "₹10L × 15%",
+          "big": "₹1,50,000"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Profit ₹2,00,000 minus rent ₹1,50,000 leaves ₹50,000. That's residual income.",
+        "shot": "board",
+        "pose": "excited",
+        "board": {
+          "kind": "calc",
+          "top": "₹2L − ₹1.5L",
+          "big": "₹50,000"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Oh! ROI is percent, RI is rupees!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple rule: ROI is a percentage. RI is rupees left after capital rent.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "ROI = %",
+            "RI = ₹ left"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Example: P ₹2,00,000, CE ₹10,00,000, r 15% p.a. ROI 20%; charge ₹1,50,000; RI ₹50,000. Recap uses a plain rule, not yes/no test. About 139 words."
+  ],
+  "attempts": 2,
+  "reviewer_note": "Example: P ₹2,00,000, CE ₹10,00,000, r 15% p.a. ROI 20%; charge ₹1,50,000; RI ₹50,000. Recap uses a plain rule, not yes/no test. About 139 words.",
+  "caption": "🎬 🟥 CMA Final · ROI vs Residual Income with one shop\n\nIs 20% return enough? ROI vs Residual Income, explained with one shop\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 20A: Strategic Performance Management and Business Valuation\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref explainer-261223",
+  "hold": false,
+  "hold_reason": ""
+}

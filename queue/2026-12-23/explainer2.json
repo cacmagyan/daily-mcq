@@ -1,9 +1,177 @@
 {
   "kind": "explainer2",
   "course_id": "ca_final",
+  "paper_code": "Paper 4",
+  "paper_name": "Direct Tax Laws and International Taxation",
   "topic": "Resident (ROR) vs RNOR vs Non-Resident",
   "concept_topic": "Resident (ROR) vs RNOR vs Non-Resident",
-  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 10: board title is 28 characters; at most 20",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 67.07,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "ROR vs RNOR vs Non-Resident",
+    "caption_hook": "Does India tax your uncle's Dubai shop profit? It depends on his status.",
+    "hook_label": "WHAT IS HIS STATUS?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, my uncle's Dubai shop profit stays in Dubai. Does India tax it?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "It depends on his residential status. That decides what India can tax: his income from anywhere in the world, or only his Indian income.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Residential status",
+          "sub": "Decides what India taxes"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Status? How does someone get one?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Stay in India 182 days or more in a year, and you're resident.",
+        "shot": "board",
+        "pose": "explain"
+      },
+      {
+        "who": "teacher",
+        "say": "ROR is the fully resident one. RNOR is a resident who fails either of two extra tests. Not resident is NR.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Three statuses",
+          "lines": [
+            "ROR: fully resident",
+            "RNOR: fails extra test",
+            "NR: not resident"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Okay. So what does India tax for each?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Indian bank interest is taxed for all three, because it's earned in India.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Income from India",
+          "lines": [
+            "Bank interest in India",
+            "Taxed: ROR, RNOR, NR"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And the Dubai shop profit?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Earned and received in Dubai: ROR is taxed on it. NR is not.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "ROR",
+            "lines": [
+              "Dubai profit",
+              "Taxed"
+            ],
+            "icon": "check",
+            "color": "green"
+          },
+          "right": {
+            "title": "NR",
+            "lines": [
+              "Dubai profit",
+              "Not taxed"
+            ],
+            "icon": "cross",
+            "color": "red"
+          }
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And RNOR?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "RNOR is taxed only if the shop is controlled from India, meaning key decisions are made here.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "RNOR and the shop",
+          "lines": [
+            "Decisions made in India",
+            "Yes: profit is taxed",
+            "No: profit is not taxed"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So Dubai profit is taxed for ROR, or RNOR if India controls it!",
+        "shot": "desk",
+        "pose": "aha",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Exactly. Remember: ROR roars worldwide. RNOR and NR stay Indian, but RNOR speaks if India controls the business.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "ROR = world",
+            "Others = India"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Only the 182-day test is mentioned as one way to be resident (a sufficient condition); the other test and the ordinarily-resident tests are deliberately not detailed. Assumes the Dubai profit is earned and received abroad. Control-from-India exception for RNOR also covers a profession set up in India, left out for simplicity."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Only the 182-day test is mentioned as one way to be resident (a sufficient condition); the other test and the ordinarily-resident tests are deliberately not detailed. Assumes the Dubai profit is earned and received abroad. Control-from-India exception for RNOR also covers a profession set up in India, left out for simplicity.",
+  "caption": "🎬 🟪 CA Final · ROR vs RNOR vs Non-Resident\n\nDoes India tax your uncle's Dubai shop profit? It depends on his status.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 4: Direct Tax Laws and International Taxation\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAFinal #ICAI #CAStudents #IndAS\n\nref explainer2-261223",
   "hold": false,
   "hold_reason": ""
 }

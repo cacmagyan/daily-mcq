@@ -1,0 +1,141 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-24",
+ "course_id": "cma_cat",
+ "paper_code": "Paper 1A",
+ "paper_name": "Fundamentals of Financial Accounting",
+ "topic": "Bad Debts vs Provision for Doubtful Debts",
+ "concept_topic": "Bad Debts vs Provision for Doubtful Debts",
+ "approved": true,
+ "script": {
+  "title": "Bad Debts vs Provision for Doubtful Debts",
+  "caption_hook": "One customer ran away, one pays late. Same loss? Not at all.",
+  "hook_label": "IS THE LOSS CERTAIN?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, uncle's shop-ൽ ഒരു customer ഓടിപ്പോയി, വേറൊരാൾ late ആയിട്ടാ pay ചെയ്യുന്നത്. രണ്ടും same loss ആണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! ഒരു കാര്യം ചോദിക്ക്: loss certain ആണോ, അതോ expected മാത്രമാണോ? Uncle-ന്റെ customers ₹52,000 തരാനുണ്ട്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Bad Debt or Provision?",
+     "sub": "Is the loss certain?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓടിപ്പോയത് certain ആണല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. അത് bad debt, പണം ഇപ്പോഴേ പോയി. ഒരു ₹2,000 എന്ന് വെക്കാം. നമ്മൾ അത് Debtors-ൽ നിന്ന് write off ചെയ്യും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Bad debt ₹2,000",
+     "lines": [
+      "Bad Debts A/c Dr",
+      "To Debtors A/c"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "പതുക്കെ pay ചെയ്യുന്നവരോ? അവർ ഇനിയും pay ചെയ്യാൻ സാധ്യതയുണ്ടല്ലോ.",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാ. ആദ്യം ബാക്കി എത്രയുണ്ടെന്ന് നോക്ക്: ₹52,000 minus ₹2,000. ആദ്യം write off, പിന്നെ provide.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "₹52,000 - ₹2,000",
+     "big": "₹50,000"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ provision ₹50,000-ന്റെ മേലെയാണോ കണക്കാക്കുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. 5% bad ആകും എന്ന് expect ചെയ്യുന്നു എന്ന് വെക്കാം. അത് ₹2,500, ഒരു expected loss. അതിനെ provision എന്ന് പറയും.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "calc",
+     "top": "5% of ₹50,000",
+     "big": "₹2,500"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ അതും Debtors account-ൽ നിന്ന് കുറച്ചാൽ പോരേ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "കാരണം അവർ ഇനിയും pay ചെയ്തേക്കാം. Claim books-ൽ തന്നെ നിൽക്കും, expected loss വേറെ ഇരിക്കും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Provision ₹2,500",
+     "lines": [
+      "Profit and Loss A/c Dr",
+      "To Provision for D/D A/c"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ മരിച്ച debtor-നെ write off ചെയ്യും, സുഖമില്ലാത്തവന് മരുന്നിന്റെ പണം കൊടുക്കും!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു simple test: loss certain ആണോ? Yes ആണെങ്കിൽ bad debt, write off ചെയ്യും. No ആണെങ്കിൽ provision.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: bad debt",
+      "No: provision"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 77.35,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟨 CMA CAT · Bad Debts vs Provision for Doubtful Debts\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1A: Fundamentals of Financial Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261224"
+}

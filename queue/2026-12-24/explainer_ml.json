@@ -1,0 +1,158 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-24",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 2",
+ "paper_name": "Business Laws",
+ "topic": "Anticipatory vs Actual Breach",
+ "concept_topic": "Anticipatory vs Actual Breach",
+ "approved": true,
+ "script": {
+  "title": "Anticipatory vs Actual Breach",
+  "caption_hook": "Supplier says he won't deliver. Is it breach already?",
+  "hook_label": "BEFORE THE DATE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, supplier ഇന്ന് പറഞ്ഞു, 1 March-ന് delivery ചെയ്യില്ലെന്ന്. ഇപ്പോ തന്നെ breach ആയോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ടും breach of contract ആണ്. ഒറ്റ question ആണ് decide ചെയ്യുന്നത്: due date-ന് മുൻപ് അയാൾ promise തെറ്റിച്ചോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Breach of Contract",
+     "sub": "Before or after the date?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പക്ഷേ 1 March ആയിട്ടില്ലല്ലോ. അതിന് മുൻപ് എങ്ങനെ break ആകും?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അയാൾ നേരത്തെ തന്നെ വ്യക്തമായി refuse ചെയ്താൽ, അത് anticipatory breach ആണ്: സമയത്തിന് മുൻപേ break ആയത്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "10 Feb",
+     "from_note": "He refuses",
+     "to": "1 March",
+     "to_note": "Due date",
+     "label": "Anticipatory"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ 1 March വരെ നമുക്ക് ഒന്നും ചെയ്യാൻ പറ്റില്ലേ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "നിങ്ങളുടെ choice ആണ്. ഇപ്പോ തന്നെ contract end ചെയ്ത് damages-ന് sue ചെയ്യാം, അല്ലെങ്കിൽ 1 March വരെ wait ചെയ്യാം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Your choice",
+     "lines": [
+      "End it, sue at once",
+      "Or wait till due date"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "wait ചെയ്താൽ അയാൾക്ക് പിന്നെയും delivery ചെയ്യാൻ പറ്റുമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "പറ്റും. Wait ചെയ്താൽ contract രണ്ട് ഭാഗത്തും alive ആയി നിൽക്കും.",
+    "shot": "board",
+    "pose": "thumbs"
+   },
+   {
+    "who": "boy",
+    "say": "1 March-ന് അയാൾ delivery ചെയ്തില്ലെങ്കിലോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ due date-ന് breach ആകും. അതാണ് actual breach; damages-ന് ഉടനെ sue ചെയ്യാം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Before",
+      "lines": [
+       "10 Feb refusal"
+      ],
+      "icon": "calendar",
+      "color": "yellow"
+     },
+     "right": {
+      "title": "On/after",
+      "lines": [
+       "1 March fails"
+      ],
+      "icon": "clock",
+      "color": "blue"
+     }
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഇത് timing-ന്റെ കാര്യം മാത്രമാണ് അല്ലേ!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "Simple test: due date-ന് മുൻപ് അയാൾ promise തെറ്റിച്ചോ? Yes ആണെങ്കിൽ anticipatory. No ആണെങ്കിൽ actual.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: Anticipatory",
+      "No: Actual"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Anticipate എന്നാൽ date-ന് മുൻപേ. എളുപ്പം!",
+    "shot": "desk",
+    "pose": "happy",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 68.95,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Anticipatory vs Actual Breach\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 2: Business Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261224"
+}

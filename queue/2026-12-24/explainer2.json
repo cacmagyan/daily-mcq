@@ -1,0 +1,149 @@
+{
+  "kind": "explainer2",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1A",
+  "paper_name": "Fundamentals of Financial Accounting",
+  "topic": "Bad Debts vs Provision for Doubtful Debts",
+  "concept_topic": "Bad Debts vs Provision for Doubtful Debts",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 62.78,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Bad Debts vs Provision for Doubtful Debts",
+    "caption_hook": "One customer ran away, one pays late. Same loss? Not at all.",
+    "hook_label": "IS THE LOSS CERTAIN?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, uncle's shop: one customer ran away, another's paying late. Same loss?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question! Ask one thing: is the loss certain, or only expected? Uncle's customers owe ₹52,000.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Bad Debt or Provision?",
+          "sub": "Is the loss certain?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "The one who ran away is certain, right?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. That's a bad debt, money already lost. Say ₹2,000. We write it off from Debtors.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Bad debt ₹2,000",
+          "lines": [
+            "Bad Debts A/c Dr",
+            "To Debtors A/c"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And the slow payers? They might still pay.",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Right. First see what's left: ₹52,000 minus ₹2,000. Write off first, provide next.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "calc",
+          "top": "₹52,000 - ₹2,000",
+          "big": "₹50,000"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So the provision is worked out on ₹50,000?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Suppose we expect 5% to go bad. That's ₹2,500, an expected loss. We call it provision.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "calc",
+          "top": "5% of ₹50,000",
+          "big": "₹2,500"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Then why not cut it from the Debtors account too?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Because they may still pay. The claim stays in the books, and the expected loss sits separately.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Provision ₹2,500",
+          "lines": [
+            "Profit and Loss A/c Dr",
+            "To Provision for D/D A/c"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So a dead debtor is written off, a sick one gets medicine money!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: is the loss certain? Yes means bad debt, write it off. No means provision.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Yes: bad debt",
+            "No: provision"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Single example: uncle's shop, debtors ₹52,000, bad debt ₹2,000, remaining ₹50,000, 5% provision = ₹2,500 (first year, no old provision, so full amount charged). Old provision/difference rule left out deliberately. Word count about 150."
+  ],
+  "attempts": 1,
+  "reviewer_note": "Single example: uncle's shop, debtors ₹52,000, bad debt ₹2,000, remaining ₹50,000, 5% provision = ₹2,500 (first year, no old provision, so full amount charged). Old provision/difference rule left out deliberately. Word count about 150.",
+  "caption": "🎬 🟨 CMA CAT · Bad Debts vs Provision for Doubtful Debts\n\nOne customer ran away, one pays late. Same loss? Not at all.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 1A: Fundamentals of Financial Accounting\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref explainer2-261224",
+  "hold": false,
+  "hold_reason": ""
+}

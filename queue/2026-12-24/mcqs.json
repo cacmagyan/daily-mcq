@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-24",
+  "day": 64,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-23T01:34:55+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 1",
+      "paper_name": "Accounting",
+      "topic": "Bank Reconciliation Statement",
+      "question": "On 31 March 2026 the Cash Book shows a debit bank balance of ₹48,000. Cheques issued ₹12,000 not yet presented; cheques deposited ₹9,000 not yet collected; bank charges ₹300, interest credited ₹1,200, direct deposit by a customer ₹5,000 and a dishonoured customer cheque ₹2,000 are all not in the Cash Book. Pass Book balance (credit) is:",
+      "options": [
+        "₹54,900",
+        "₹56,900",
+        "₹41,100",
+        "₹51,000"
+      ],
+      "correct": "A",
+      "explanation": "Correct the Cash Book for bank-only items first: −300 +1,200 +5,000 −2,000 gives ₹51,900. Then add cheques issued but not presented (₹12,000) and deduct cheques deposited but not collected (₹9,000) to get the Pass Book balance.",
+      "working": [
+        {
+          "label": "Cash Book balance",
+          "value": "₹48,000"
+        },
+        {
+          "label": "Bank charges and dishonour (−300, −2,000)",
+          "value": "−₹2,300"
+        },
+        {
+          "label": "Interest and direct deposit (+1,200, +5,000)",
+          "value": "+₹6,200"
+        },
+        {
+          "label": "Add cheques issued, not presented",
+          "value": "+₹12,000"
+        },
+        {
+          "label": "Less cheques deposited, not collected",
+          "value": "−₹9,000"
+        },
+        {
+          "label": "Pass Book balance",
+          "value": "₹54,900"
+        }
+      ],
+      "why_not": {
+        "B": "Added the dishonoured cheque of ₹2,000 instead of deducting it from the Cash Book balance.",
+        "C": "Reversed every adjustment, as if starting from the Pass Book balance.",
+        "D": "Adjusted only the timing items and ignored the bank-only items."
+      },
+      "exam_tip": "From the Cash Book: bank-only items follow their effect on the bank; cheques issued but not presented are added back.",
+      "calculation": "cb = 48000\nbankonly = -300 + 1200 + 5000 - 2000\ntiming = 12000 - 9000\nanswer = cb + bankonly + timing",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Wording 'Pass Book balance (credit)' is slightly awkward, but the meaning is clear (a favourable balance)."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 76%; consider shortening"
+      ],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 64\nPaper 1: Accounting\nTopic: Bank Reconciliation Statement\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261224",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6B",
+      "paper_name": "Strategic Management",
+      "topic": "Strategic Control: Types",
+      "question": "A tyre maker's 5-year strategy is on course. Suddenly the government bans a key imported input. At once, a top-level team meets for an urgent, unplanned review of the strategy. This is an example of:",
+      "options": [
+        "Special alert control",
+        "Premise control",
+        "Implementation control",
+        "Strategic surveillance"
+      ],
+      "correct": "A",
+      "explanation": "Special alert control is a rapid, often top-level reassessment of strategy triggered by a sudden, unforeseen event, such as a ban, disaster or competitor's surprise move. It is unplanned and event-driven.",
+      "working": [],
+      "why_not": {
+        "B": "Premise control routinely checks planning assumptions; here the review is triggered by a sudden shock",
+        "D": "Surveillance is loose, general monitoring of many sources, not an urgent response to one event",
+        "C": "Implementation control tracks milestones and key projects of a running plan, not a shock review"
+      },
+      "exam_tip": "Sudden unforeseen event plus urgent top-level review means special alert control.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 64\nPaper 6B: Strategic Management\nTopic: Strategic Control: Types\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261224",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 4",
+      "paper_name": "Direct Tax Laws and International Taxation",
+      "topic": "Residential status - RNOR scope of income",
+      "question": "Kabir, an Indian citizen, is RNOR for FY 2025-26. His income: London business controlled from Mumbai ₹8,00,000 (received in London); Dubai profession set up in Dubai ₹5,00,000; Paris house rent ₹3,00,000 (received in Paris); Indian FD interest ₹2,00,000; salary for services rendered in India ₹6,00,000 (received in Dubai). Total income taxable in India?",
+      "options": [
+        "₹10,00,000",
+        "₹16,00,000",
+        "₹24,00,000",
+        "₹21,00,000"
+      ],
+      "correct": "B",
+      "explanation": "An RNOR is taxed on income received or accruing in India, plus foreign income from a business controlled in India or a profession set up in India. Salary for services rendered in India accrues in India, wherever received.",
+      "working": [
+        {
+          "label": "London business (controlled in India)",
+          "value": "800000"
+        },
+        {
+          "label": "Dubai profession (set up abroad)",
+          "value": "0"
+        },
+        {
+          "label": "Paris rent (foreign income)",
+          "value": "0"
+        },
+        {
+          "label": "Indian FD interest",
+          "value": "200000"
+        },
+        {
+          "label": "Salary for India services",
+          "value": "600000"
+        },
+        {
+          "label": "Total taxable income",
+          "value": "1600000"
+        }
+      ],
+      "why_not": {
+        "C": "Taxes all world income as if he were ROR.",
+        "D": "Adds the Dubai profession, which was set up abroad, so it is not taxable for RNOR.",
+        "A": "Leaves out the salary, forgetting that India-service salary accrues in India even if received abroad."
+      },
+      "exam_tip": "For RNOR, foreign business needs control in India; foreign profession needs setup in India. Salary for India services always accrues in India.",
+      "calculation": "london = 800000\nfd = 200000\nsalary = 600000\nanswer = london + fd + salary",
+      "applicability": "Income-tax Act, 1961 (A.Y. 2026-27) - s.5 scope of income",
+      "confidence": "high",
+      "reviewer_note": "Assumes Kabir is RNOR as stated; salary for services rendered in India is deemed to accrue in India under s.9.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes Kabir is RNOR as stated; salary for services rendered in India is deemed to accrue in India under s.9."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Resident (ROR) vs RNOR vs Non-Resident",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 74%; consider shortening"
+      ],
+      "caption": "🟪 CA Final · MCQ of the day · Day 64\nPaper 4: Direct Tax Laws and International Taxation\nTopic: Residential status - RNOR scope of income\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Income-tax Act, 1961 (A.Y. 2026-27) - s.5 scope of income.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261224",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

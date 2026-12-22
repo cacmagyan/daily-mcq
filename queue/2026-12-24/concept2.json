@@ -1,0 +1,169 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1A",
+  "paper_name": "Fundamentals of Financial Accounting",
+  "author": "Rahul kp",
+  "topic": "Bad Debts vs Provision for Doubtful Debts",
+  "title": "Bad Debts vs",
+  "title_highlight": "Provision for D/D",
+  "hook": "sure loss vs likely loss!",
+  "simple_words": "Bad debt is money already lost. Provision is money we expect to lose from the debtors still left.",
+  "definitions": [
+    {
+      "term": "Bad Debts",
+      "meaning": "Amount of a debtor's balance that cannot be recovered and is written off as a loss of the year.",
+      "note": "Loss is certain"
+    },
+    {
+      "term": "Provision for Doubtful Debts",
+      "meaning": "Estimated amount set aside from profit for debtors who may not pay in future, as per prudence.",
+      "note": "Loss is only expected"
+    }
+  ],
+  "key_points": [
+    "Bad debts reduce the debtors account directly; provision does not touch debtors.",
+    "==Provision== is a charge on P&L and shown as a deduction from debtors in the Balance Sheet.",
+    "Provision is made on debtors left after writing off !!further bad debts!!.",
+    "Only the change in provision goes to P&L, not the full closing provision."
+  ],
+  "formula_heading": "Entries and Comparison",
+  "formula_hook": "three entries, learn them!",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Bad Debts",
+      "Provision"
+    ],
+    "rows": [
+      [
+        "Nature of loss",
+        "Actual, certain",
+        "Estimated, expected"
+      ],
+      [
+        "Debtors A/c",
+        "Credited, balance falls",
+        "Not affected"
+      ],
+      [
+        "Balance Sheet",
+        "Debtors shown net of it",
+        "Deducted from debtors"
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "label": "Debt becomes irrecoverable",
+      "debit": [
+        "Bad Debts A/c"
+      ],
+      "credit": [
+        "Debtors A/c"
+      ],
+      "narration": "Being amount written off as irrecoverable"
+    },
+    {
+      "label": "Bad debts to P&L",
+      "debit": [
+        "Profit and Loss A/c"
+      ],
+      "credit": [
+        "Bad Debts A/c"
+      ],
+      "narration": "Being bad debts transferred to Profit and Loss A/c"
+    },
+    {
+      "label": "Creating or increasing provision",
+      "debit": [
+        "Profit and Loss A/c"
+      ],
+      "credit": [
+        "Provision for Doubtful Debts A/c"
+      ],
+      "narration": "Being provision created for expected bad debts"
+    }
+  ],
+  "insight": {
+    "text": "Bad debts are written off first; the provision is then worked out on the debtors that remain.",
+    "punchline": "Write off first, provide next!"
+  },
+  "trick_hook": "Dead vs Sick debtor",
+  "memory_trick": {
+    "mnemonic": "Dead = Write off, Sick = Provide",
+    "explanation": "A dead debtor is removed from the books (bad debt). A sick debtor stays on the books, and we only keep medicine money aside (provision)."
+  },
+  "steps": [
+    "Write off the bad debts given",
+    "Find debtors left after write-off",
+    "Apply provision % on that figure",
+    "Compare with old provision balance",
+    "Charge only the difference to P&L"
+  ],
+  "exam_tip": "If old provision is more than the new one required, the excess is credited to P&L as income. Do not treat it as an expense.",
+  "doubt": {
+    "question": "Why does provision not reduce the Debtors account?",
+    "answer": "The debtor may still pay. So the claim stays in the books, and the expected loss is shown as a separate provision."
+  },
+  "mistakes_hook": "Marks leak here!",
+  "mistakes": [
+    {
+      "wrong": "Calculating provision on debtors before deducting further bad debts",
+      "right": "Deduct further bad debts first, then apply the provision percentage to the remaining debtors."
+    },
+    {
+      "wrong": "Charging the full closing provision to P&L every year",
+      "right": "Charge only the increase over the old provision; a decrease is credited to P&L."
+    },
+    {
+      "wrong": "Crediting Debtors A/c when a written-off debt is recovered later",
+      "right": "Credit Bad Debts Recovered A/c, which is an income of the year of recovery."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Checker 1: Table row 3 (Balance Sheet): the Bad Debts cell 'Debtors shown net of it' and the Provision cell 'Deducted from debtors' read almost the same, so the contrast is lost. Suggested wording: Bad Debts – 'Already removed from the debtors balance (further bad debts are deducted from debtors)'; Provision – 'Shown as a separate deduction from debtors, which stay at full value'. Wording only; the content is not wrong."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 1A: Fundamentals of Financial Accounting\nBad Debts vs Provision for Doubtful Debts\n\nIn simple words: Bad debt is money already lost. Provision is money we expect to lose from the debtors still left.\n\nSwipe for the journal entries, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept2-261224",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

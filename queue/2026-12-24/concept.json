@@ -1,0 +1,144 @@
+{
+  "kind": "concept",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Anticipatory vs Actual Breach",
+  "title": "Anticipatory",
+  "title_highlight": "vs Actual Breach",
+  "hook": "breach before or after the date?",
+  "simple_words": "Anticipatory breach comes before the due date. Actual breach comes on or after it.",
+  "definitions": [
+    {
+      "term": "Anticipatory Breach",
+      "meaning": "Promisor refuses to perform, or makes performance impossible by his own act, before the date fixed for performance.",
+      "note": "Promise is broken in advance"
+    },
+    {
+      "term": "Actual Breach",
+      "meaning": "Promisor fails to perform on the due date, or refuses during performance itself.",
+      "note": "Breach happens at the time of performance"
+    }
+  ],
+  "key_points": [
+    "Both are ==breach of contract==; the difference is only the time of breach.",
+    "In anticipatory breach, the promisee may treat the contract as ended and sue for damages at once.",
+    "The promisee may instead wait till the due date, keeping the contract alive for both sides.",
+    "!!Refusal must be clear and absolute!!; a mere doubt or delay is not anticipatory breach."
+  ],
+  "formula_heading": "The Breach Comparison",
+  "formula_hook": "spot the time of breach",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Anticipatory",
+      "Actual"
+    ],
+    "rows": [
+      [
+        "Time",
+        "Before due date",
+        "On or after due date"
+      ],
+      [
+        "How",
+        "Refusal or self-made impossibility",
+        "Failure to perform when due"
+      ],
+      [
+        "Promisee's choice",
+        "Sue at once or wait till due date",
+        "Sue for damages at once"
+      ],
+      [
+        "Waiting",
+        "Contract stays alive for both sides",
+        "No waiting; breach has occurred"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same breach, different timing!",
+    "text": "The only test is whether the promisor breaks the promise before or at the time performance is due."
+  },
+  "trick_hook": "Anticipate = ahead of time",
+  "memory_trick": {
+    "mnemonic": "Anticipate = Ahead of date",
+    "explanation": "Anticipatory starts with A for Ahead: breach comes ahead of the due date. Actual also means at the date, the real moment."
+  },
+  "steps": [
+    "Find the date fixed for performance",
+    "Check when the promisor refused",
+    "Before that date: anticipatory",
+    "On or after it: actual",
+    "State the promisee's remedy"
+  ],
+  "exam_tip": "In MCQs, look for words like 'in advance', 'before delivery date' or 'told the buyer he will not supply' to spot anticipatory breach.",
+  "doubt": {
+    "question": "If the promisee waits, can the promisor still perform?",
+    "answer": "Yes. Waiting keeps the contract alive, so the promisor may perform on the due date. The promisee also loses the chance to claim for the earlier refusal."
+  },
+  "mistakes_hook": "don't mix the timing",
+  "mistakes": [
+    {
+      "wrong": "Anticipatory breach ends the contract automatically",
+      "right": "The promisee chooses: treat it as ended and sue, or wait for the due date."
+    },
+    {
+      "wrong": "Any delay before the due date is anticipatory breach",
+      "right": "Only a clear refusal or an act making performance impossible counts."
+    },
+    {
+      "wrong": "Actual breach can happen before the due date",
+      "right": "Actual breach occurs on or after the due date, at the time of performance."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Contract Act, 1872 (breach and discharge)",
+  "confidence": "medium",
+  "reviewer_note": "Section numbers deliberately omitted. Please confirm the 'Waiting' row wording and the doubt answer against the ICAI study material.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Section numbers deliberately omitted. Please confirm the 'Waiting' row wording and the doubt answer against the ICAI study material.",
+    "Checker 1: Table row 1 and Mistake 3 'right' (and Step 4): 'Actual breach occurs on or after the due date' is a bit too absolute. Under ICAI material, actual breach can happen either on the due date or during performance (for example, refusing partway through an instalment contract, which may be before the final due date). Suggested wording: 'Actual breach occurs on the due date of performance or during the course of performance; anticipatory breach occurs before performance is due (Section 39 covers refusal to perform in its entirety).'"
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.02,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 2: Business Laws\nAnticipatory vs Actual Breach\n\nIn simple words: Anticipatory breach comes before the due date. Actual breach comes on or after it.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Contract Act, 1872 (breach and discharge).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept-261224",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

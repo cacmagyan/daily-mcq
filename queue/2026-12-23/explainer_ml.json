@@ -1,0 +1,146 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-23",
+ "course_id": "cma_final",
+ "paper_code": "Paper 20A",
+ "paper_name": "Strategic Performance Management and Business Valuation",
+ "topic": "ROI vs Residual Income (RI)",
+ "concept_topic": "ROI vs Residual Income (RI)",
+ "approved": true,
+ "script": {
+  "title": "ROI vs Residual Income with one shop",
+  "caption_hook": "Is 20% return enough? ROI vs Residual Income, explained with one shop",
+  "hook_label": "PERCENT OR RUPEES?",
+  "lines": [
+   {
+    "who": "girl",
+    "say": "Ma'am, uncle-ന്റെ shop ₹10,00,000 capital-ൽ ഒരു വർഷം ₹2,00,000 earn ചെയ്യുന്നു. ഇത് good ആണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു കാര്യം ചോദിക്ക്: capital-ന്റെ rent കൊടുത്ത ശേഷം എന്തെങ്കിലും ബാക്കി ഉണ്ടോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Is anything left?",
+     "sub": "after rent on capital"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Capital-ന്റെ rent? അതെന്താ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Uncle-ന് തന്റെ money-ക്ക് ഒരു വർഷം 15% വേണം എന്ന് വിചാരിക്ക്. അതാണ് required return.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Uncle's shop",
+     "lines": [
+      "Profit ₹2,00,000",
+      "Capital ₹10,00,000",
+      "Required return 15%"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ shop-നെ എങ്ങനെ measure ചെയ്യും?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ROI എന്നാൽ profit divided by capital, times 100. രണ്ട് ലക്ഷം divided by പത്ത് ലക്ഷം 20%.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "₹2L ÷ ₹10L × 100",
+     "big": "20%"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "20 പതിനഞ്ചിനെക്കാൾ കൂടുതലാണല്ലോ. അപ്പോ good ആണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ, പക്ഷേ അത് ഒരു percentage ആണ്. Residual income rent കഴിഞ്ഞ് ബാക്കി വരുന്ന rupees കാണിക്കും.",
+    "shot": "board",
+    "pose": "happy"
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ rent എത്ര rupees ആണ്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Capital times required return: ₹10,00,000 times 15% എന്നാൽ ₹1,50,000.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "calc",
+     "top": "₹10L × 15%",
+     "big": "₹1,50,000"
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "Profit ₹2,00,000 minus rent ₹1,50,000 ബാക്കി ₹50,000. അതാണ് residual income.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "calc",
+     "top": "₹2L − ₹1.5L",
+     "big": "₹50,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓഹ്! ROI percent ആണ്, RI rupees ആണ്!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ rule: ROI ഒരു percentage. RI capital rent കഴിഞ്ഞ് ബാക്കി വരുന്ന rupees.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "ROI = %",
+      "RI = ₹ left"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 79.34,
+ "thumb_ms": 1300,
+ "voice": "girl: Leda, teacher: Sulafat, boy: Puck (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · ROI vs Residual Income with one shop\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 20A: Strategic Performance Management and Business Valuation\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261223"
+}

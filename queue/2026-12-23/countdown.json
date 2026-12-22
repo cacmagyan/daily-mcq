@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 10,
+  "paper_code": "Paper 3B",
+  "paper_name": "Goods and Services Tax",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: The tip repeats the Section 12(2) rule (earlier of invoice date / last date to issue invoice u/s 31, or date of receipt of payment) but leaves out Notification 66/2017-CT. Under that notification, reg"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

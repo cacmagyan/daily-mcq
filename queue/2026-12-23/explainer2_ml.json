@@ -1,0 +1,169 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-23",
+ "course_id": "ca_final",
+ "paper_code": "Paper 4",
+ "paper_name": "Direct Tax Laws and International Taxation",
+ "topic": "Resident (ROR) vs RNOR vs Non-Resident",
+ "concept_topic": "Resident (ROR) vs RNOR vs Non-Resident",
+ "approved": true,
+ "script": {
+  "title": "ROR vs RNOR vs Non-Resident",
+  "caption_hook": "Does India tax your uncle's Dubai shop profit? It depends on his status.",
+  "hook_label": "WHAT IS HIS STATUS?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, എന്റെ uncle-ന്റെ Dubai shop-ലെ profit Dubai-യിൽ തന്നെയാ നിൽക്കുന്നത്. India അതിന് tax ഇടുമോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അത് അങ്ങേരുടെ residential status പോലിരിക്കും. India-ക്ക് എന്ത് tax ചെയ്യാം എന്ന് അതാ തീരുമാനിക്കുന്നത്: ലോകത്ത് എവിടെ നിന്നുള്ള income ആയാലും, അല്ലെങ്കിൽ Indian income മാത്രം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Residential status",
+     "sub": "Decides what India taxes"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Status ഓ? അത് എങ്ങനെയാ കിട്ടുന്നത്?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു വർഷം India-യിൽ 182 days or more താമസിച്ചാൽ, നീ resident ആണ്.",
+    "shot": "board",
+    "pose": "explain"
+   },
+   {
+    "who": "teacher",
+    "say": "ROR ആണ് full resident. RNOR എന്നാൽ രണ്ട് extra tests-ൽ ഏതെങ്കിലും ഒന്നിൽ fail ആകുന്ന resident. Resident അല്ലാത്തത് NR.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Three statuses",
+     "lines": [
+      "ROR: fully resident",
+      "RNOR: fails extra test",
+      "NR: not resident"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ശരി. അപ്പോ ഓരോന്നിനും India എന്തിനാ tax ഇടുന്നത്?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Indian bank interest-ന് മൂന്നിനും tax ഉണ്ട്, കാരണം അത് India-യിൽ earn ചെയ്തതാ.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Income from India",
+     "lines": [
+      "Bank interest in India",
+      "Taxed: ROR, RNOR, NR"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ Dubai shop profit-ന്റെ കാര്യം?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Dubai-യിൽ earn ചെയ്ത് receive ചെയ്തതാ: ROR-ന് അതിന് tax ഉണ്ട്. NR-ന് ഇല്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "ROR",
+      "lines": [
+       "Dubai profit",
+       "Taxed"
+      ],
+      "icon": "check",
+      "color": "green"
+     },
+     "right": {
+      "title": "NR",
+      "lines": [
+       "Dubai profit",
+       "Not taxed"
+      ],
+      "icon": "cross",
+      "color": "red"
+     }
+    }
+   },
+   {
+    "who": "boy",
+    "say": "RNOR-ന് ആണെങ്കിലോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Shop India-യിൽ നിന്നാണ് control ചെയ്യുന്നതെങ്കിൽ മാത്രമേ RNOR-ന് tax ഉള്ളൂ. അതായത് key decisions ഇവിടെ എടുക്കുന്നു എന്നർത്ഥം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "RNOR and the shop",
+     "lines": [
+      "Decisions made in India",
+      "Yes: profit is taxed",
+      "No: profit is not taxed"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ Dubai profit-ന് tax ROR-ന്, പിന്നെ India control ചെയ്യുന്നുണ്ടെങ്കിൽ RNOR-നും!",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാ. ഓർത്തോ: ROR worldwide roar ചെയ്യും. RNOR-ഉം NR-ഉം Indian മാത്രം, പക്ഷേ India business control ചെയ്താൽ RNOR സംസാരിക്കും.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "ROR = world",
+      "Others = India"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 80.14,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · ROR vs RNOR vs Non-Resident\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 4: Direct Tax Laws and International Taxation\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261223"
+}

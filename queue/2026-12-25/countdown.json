@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 9,
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: The tip is cut off at 'mistake of fact can', so the 'void' half of the void-vs-voidable contrast is missing.; It should say that a bilateral mistake of fact about something essential to the agreement "
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

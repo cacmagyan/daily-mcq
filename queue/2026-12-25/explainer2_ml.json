@@ -1,0 +1,156 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-25",
+ "course_id": "ca_inter",
+ "paper_code": "Paper 4",
+ "paper_name": "Cost and Management Accounting",
+ "topic": "Fixed Cost vs Variable Cost",
+ "concept_topic": "Fixed Cost vs Variable Cost",
+ "approved": true,
+ "script": {
+  "title": "Fixed Cost vs Variable Cost",
+  "caption_hook": "Rent stays, rice grows: total vs per plate flips the rule!",
+  "hook_label": "TOTAL OR PER PLATE?",
+  "lines": [
+   {
+    "who": "girl",
+    "say": "Ma'am, എന്റെ tiffin shop-ന് ₹10,000 rent ഉണ്ട്. ഞാൻ കൂടുതൽ plates വിറ്റാൽ rent മാറുമോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! ആദ്യം ഒന്ന് ചോദിക്ക്: നമ്മൾ total cost ആണോ, cost per plate ആണോ പറയുന്നത്? ഉത്തരം മാറിമറിയും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Fixed vs Variable",
+     "sub": "Total or per plate?"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Per plate ആണോ? Rent എന്നാൽ rent തന്നെ അല്ലേ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Rent മാസം ₹10,000 ആണ്. 100 plates വിറ്റാലും 200 വിറ്റാലും total rent ₹10,000 തന്നെ. അതാണ് fixed cost.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Rent: fixed in total",
+     "lines": [
+      "100 plates: ₹10,000",
+      "200 plates: ₹10,000"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പക്ഷേ അപ്പോ per plate മാറണം, അല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! 100 plates ആണെങ്കിൽ rent ഒരു plate-ന് ₹100. 200 plates ആണെങ്കിൽ ₹50. Total-ൽ fixed, per plate കുറയും.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "calc",
+     "top": "₹10,000 ÷ 200",
+     "big": "₹50"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "പിന്നെ Rice-ോ? അത് ഞാൻ വെക്കുന്ന plates-ന് അനുസരിച്ച് കൂടും.",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Rice-ന് ഒരു plate-ന് ₹40 cost. അപ്പോ 100 plates-ന് ₹4,000, 200 plates-ന് ₹8,000. Total കൂടും, per plate ₹40 തന്നെ. അതാണ് variable cost.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Rent",
+      "lines": [
+       "Total same",
+       "Per plate falls"
+      ],
+      "icon": "door",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Rice",
+      "lines": [
+       "Total rises",
+       "Per plate ₹40"
+      ],
+      "icon": "chart_up",
+      "color": "green"
+     }
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ എന്റെ total cost എന്നാൽ rent plus rice ആണോ?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "കറക്ട്. Total cost equals fixed cost plus variable cost per plate times plates. 200 plates-ന്: 10,000 plus 40 times 200.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "formula",
+     "title": "Total cost",
+     "formula": "Total = F + (V × Q)",
+     "sub": "F fixed, V per plate, Q plates"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അത് 200 plates-ന് ₹18,000 ആയി. മനസ്സിലായി!",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർക്കാനുള്ള rule: rent fixed, rice varies. Rent total-ൽ മാറില്ല, പക്ഷേ per plate കുറയും. Rice total-ൽ കൂടും, പക്ഷേ per plate മാറില്ല.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Rent is fixed,",
+      "Rice varies"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 94.4,
+ "thumb_ms": 1300,
+ "voice": "girl: Leda, teacher: Sulafat, boy: Puck (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟦 CA Inter · Fixed Cost vs Variable Cost\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 4: Cost and Management Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261225"
+}

@@ -1,0 +1,184 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
+  "topic": "Agent vs Servant (Contract Act)",
+  "concept_topic": "Agent vs Servant (Contract Act)",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 55.55,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Agent vs Servant: who can bind the owner?",
+    "caption_hook": "Shop helper ordered stock. Must the owner pay? Agent vs servant, simply.",
+    "hook_label": "MUST THE OWNER PAY?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, our shopkeeper's helper ordered stock. Must the owner pay for it?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "One question decides: can that helper make a deal the owner must keep?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Agent vs Servant",
+          "sub": "Can he bind the owner?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Must keep? What do you mean?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Bound means the owner must honour the deal, as if he made it. That owner is the principal.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Bound means",
+          "lines": [
+            "Owner must keep the deal",
+            "Owner = the principal"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So who can make such deals?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "An agent, someone the owner authorises to deal with outsiders for him. His deals bind the owner.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "flow",
+          "from": "Agent",
+          "from_note": "makes deal",
+          "to": "Owner",
+          "to_note": "must keep it",
+          "label": "binds",
+          "to_on": "bind"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And a servant?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "A servant does the work under the owner's control. The owner directs how. He makes no deals.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Servant",
+          "lines": [
+            "Does the work",
+            "Owner directs how",
+            "Makes no deals"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So a helper who only packs boxes is a servant?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Salary doesn't decide it. Only the power to make deals does.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "Not the test",
+          "lines": [
+            "Salary or commission",
+            "Job title"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "But a salaried manager signs deals too. Is he both?",
+        "shot": "close",
+        "pose": "shocked"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. For daily work he's a servant. For deals he's authorised to make, he's an agent.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Servant",
+            "lines": [
+              "Daily work"
+            ],
+            "icon": "doc",
+            "color": "navy"
+          },
+          "right": {
+            "title": "Agent",
+            "lines": [
+              "Signs deals"
+            ],
+            "icon": "check",
+            "color": "green"
+          },
+          "right_on": "agent"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: can he make a deal the owner must keep? Yes means agent. No means servant.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Yes = Agent",
+            "No = Servant"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Single example: shop helper/manager. 'Bound' and 'principal' are defined in plain words before use. The both-roles point is framed as servant for daily work, agent only for authorised deals, so the final yes/no test applies per deal. Word count is about 160 including the follow line, so it may need a small trim."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Single example: shop helper/manager. 'Bound' and 'principal' are defined in plain words before use. The both-roles point is framed as servant for daily work, agent only for authorised deals, so the final yes/no test applies per deal. Word count is about 160 including the follow line, so it may need a small trim.",
+  "caption": "🎬 🟨 CMA CAT · Agent vs Servant: who can bind the owner?\n\nShop helper ordered stock. Must the owner pay? Agent vs servant, simply.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 1B: Applied Business and Industrial Laws\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref explainer-261225",
+  "hold": false,
+  "hold_reason": ""
+}

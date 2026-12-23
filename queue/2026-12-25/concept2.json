@@ -1,0 +1,147 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting",
+  "author": "Rahul kp",
+  "topic": "Fixed Cost vs Variable Cost",
+  "title": "Fixed Cost vs",
+  "title_highlight": "Variable Cost",
+  "hook": "total vs per unit twist!",
+  "simple_words": "Fixed cost stays same in total when output changes. Variable cost moves with output.",
+  "definitions": [
+    {
+      "term": "Fixed cost",
+      "meaning": "Cost that stays constant in total within the relevant range and period, whatever the output level.",
+      "note": "Per unit it keeps changing!"
+    },
+    {
+      "term": "Variable cost",
+      "meaning": "Cost that changes in total in direct proportion to output. Cost per unit stays constant.",
+      "note": "Zero output means zero variable cost"
+    }
+  ],
+  "key_points": [
+    "==Fixed== cost: constant in total, but per unit it falls as output rises",
+    "==Variable== cost: rises in total with output, but per unit it is constant",
+    "Semi-variable cost has a fixed part and a variable part (e.g. telephone bill)",
+    "!!Fixed is fixed only within the relevant range and time period!!"
+  ],
+  "formula_heading": "The Side-by-Side Table",
+  "formula_hook": "learn the two behaviours",
+  "formulas": [
+    {
+      "name": "Total cost",
+      "lhs": "Total Cost",
+      "rhs": "F + (V × Q)",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "F = total fixed cost, V = variable cost per unit, Q = units produced"
+    }
+  ],
+  "table": {
+    "headers": [
+      "Point",
+      "Fixed",
+      "Variable"
+    ],
+    "rows": [
+      [
+        "Total cost as output rises",
+        "Constant",
+        "Rises"
+      ],
+      [
+        "Cost per unit as output rises",
+        "Falls",
+        "Constant"
+      ],
+      [
+        "Examples",
+        "Factory rent, supervisor salary",
+        "Direct material, piece-rate wages"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Total and per unit behave opposite!",
+    "text": "Fixed is constant in total but changes per unit; variable changes in total but is constant per unit."
+  },
+  "trick_hook": "swap the word, swap the rule",
+  "memory_trick": {
+    "mnemonic": "Rent is fixed, Rice varies",
+    "explanation": "Rent is paid whether you eat or not (fixed total). Rice you cook grows with guests (variable total). Per plate, rent shrinks as guests come."
+  },
+  "steps": [
+    "Read: total or per unit asked?",
+    "Check if cost moves with output",
+    "Name the cost: fixed or variable",
+    "Split semi-variable into F and V",
+    "Apply Total Cost = F + V × Q"
+  ],
+  "exam_tip": "In MCQs, first see whether the question says total or per unit. The same cost has opposite behaviour in each.",
+  "doubt": {
+    "question": "Is a fixed cost fixed forever?",
+    "answer": "No. It is fixed only within the relevant range and period. Beyond capacity, a new factory or supervisor makes it step up."
+  },
+  "mistakes_hook": "don't mix total and per unit",
+  "mistakes": [
+    {
+      "wrong": "Fixed cost per unit remains constant as output rises",
+      "right": "Total fixed cost is constant; fixed cost per unit falls as output rises."
+    },
+    {
+      "wrong": "Variable cost per unit rises when output rises",
+      "right": "Variable cost per unit is constant; total variable cost rises with output."
+    },
+    {
+      "wrong": "Treating a semi-variable cost as wholly fixed or wholly variable",
+      "right": "Separate it into its fixed part and variable part before use."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": false,
+  "check_notes": [],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 4: Cost and Management Accounting\nFixed Cost vs Variable Cost\n\nIn simple words: Fixed cost stays same in total when output changes. Variable cost moves with output.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept2-261225",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

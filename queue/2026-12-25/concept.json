@@ -1,0 +1,149 @@
+{
+  "kind": "concept",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 1B",
+  "paper_name": "Applied Business and Industrial Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Agent vs Servant (Contract Act)",
+  "title": "Agent vs Servant",
+  "title_highlight": "who binds the boss?",
+  "hook": "same office, different power!",
+  "simple_words": "An agent can make deals that bind the principal. A servant just does work under the master's orders.",
+  "definitions": [
+    {
+      "term": "Agent",
+      "meaning": "A person employed to do an act for another, or to represent another in dealings with third persons.",
+      "note": "The one who brings the principal into contracts"
+    },
+    {
+      "term": "Servant (employee)",
+      "meaning": "A person who works under the control and direction of the master, for wages or salary, in a contract of service.",
+      "note": "Does the work; need not make contracts"
+    }
+  ],
+  "key_points": [
+    "An ==agent== has authority to create legal relations between the principal and a third party.",
+    "A ==servant== works under the master's control and direction.",
+    "One person can be both: a salaried sales manager who signs contracts for the firm.",
+    "!!Test is authority to bind the principal, not the job title or the pay!!"
+  ],
+  "formula_heading": "The 4-Point Comparison",
+  "formula_hook": "compare, then decide",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Agent",
+      "Servant"
+    ],
+    "rows": [
+      [
+        "Main role",
+        "Represents principal to third parties",
+        "Performs work for the master"
+      ],
+      [
+        "Control",
+        "Acts for principal; has some discretion",
+        "Under master's control and direction"
+      ],
+      [
+        "Contract with third party",
+        "Can bind the principal",
+        "Cannot, unless also made an agent"
+      ],
+      [
+        "Usual payment",
+        "Commission or fee",
+        "Wages or salary"
+      ],
+      [
+        "Liability of the boss",
+        "Principal liable for acts within authority",
+        "Master liable for acts in course of employment"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Agent binds, servant works!",
+    "text": "Ask one question: can this person create a contract between the boss and an outsider? If yes, he is an agent."
+  },
+  "trick_hook": "picture the two of them",
+  "memory_trick": {
+    "mnemonic": "Agent = Ambassador",
+    "explanation": "An ambassador speaks for the country and can sign deals for it. A servant is like a clerk in the embassy: works on orders, signs nothing for the country."
+  },
+  "steps": [
+    "Read who the person deals with",
+    "Check authority to bind the boss",
+    "Check control over how work is done",
+    "Check if act was within authority/employment",
+    "Fix the liability of principal or master"
+  ],
+  "exam_tip": "In MCQs, look for the words 'enter into contracts on behalf of'. That points to an agent, even if he is salaried.",
+  "doubt": {
+    "question": "Can a salaried employee also be an agent?",
+    "answer": "Yes. If he is authorised to make contracts for the employer, he is a servant for his work and an agent for those contracts."
+  },
+  "mistakes_hook": "don't judge by the salary",
+  "mistakes": [
+    {
+      "wrong": "Anyone paid a commission is an agent",
+      "right": "An agent is one with authority to represent the principal to third parties; payment mode is not the test."
+    },
+    {
+      "wrong": "A servant can always bind the master by contract",
+      "right": "A servant binds the master only if authorised to act as his agent for that contract."
+    },
+    {
+      "wrong": "Principal is never liable for the agent's acts",
+      "right": "Principal is liable for acts done by the agent within his authority."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Indian Contract Act, 1872 (law of agency)",
+  "confidence": "medium",
+  "reviewer_note": "No past-paper list was given. Please check that the table matches ICMAI study material wording. No section numbers are quoted.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given. Please check that the table matches ICMAI study material wording. No section numbers are quoted.",
+    "Checker 1: formula_heading says 'The 4-Point Comparison', but the table has 5 rows (Main role, Control, Contract with third party, Usual payment, Liability of the boss). Change the heading to 'The 5-Point Comparison', or drop a row so the two match."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.02,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.26,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.1,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 1B: Applied Business and Industrial Laws\nAgent vs Servant (Contract Act)\n\nIn simple words: An agent can make deals that bind the principal. A servant just does work under the master's orders.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Indian Contract Act, 1872 (law of agency).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept-261225",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

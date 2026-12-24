@@ -16,5 +16,15 @@
     "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/d3e5304eced8697300a337774131469f872ba32d/queue/2026-12-24/explainer2_ml.mp4",
     "posted_at": "2026-12-24T09:31:00+05:30",
     "account": "@decodecacma"
+  },
+  "explainer": {
+    "media_id": "18203816950415711",
+    "permalink": "https://www.instagram.com/reel/DhVXqP2CNvW/",
+    "video_url": "https://raw.githubusercontent.com/cacmagyan/daily-mcq/00f5041f5ac500925f8fdc211c3b9ff697bb973a/queue/2026-12-24/explainer.mp4",
+    "posted_at": "2026-12-24T19:32:13+05:30"
+  },
+  "explainer:story": {
+    "media_id": "18661613683017909",
+    "posted_at": "2026-12-24T19:33:10+05:30"
   }
 }

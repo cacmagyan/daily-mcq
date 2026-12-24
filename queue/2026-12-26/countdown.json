@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 7,
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: The blanket rule 'Favourable if actual is less than standard' is wrong for two of the variances the tip lists. Yield variance is favourable when actual output (yield) is more than standard. Idle time "
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

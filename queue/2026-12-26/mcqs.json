@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-26",
+  "day": 66,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-25T01:03:23+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 3",
+      "paper_name": "Quantitative Aptitude: Business Mathematics",
+      "topic": "Time Value of Money: Perpetuity",
+      "question": "A trust will receive ₹6,000 at the end of every year forever, starting one year from today. If the rate of interest is 8% per annum, compounded yearly, what is the present value of this perpetuity?",
+      "options": [
+        "₹75,000",
+        "₹48,000",
+        "₹6,480",
+        "₹7,50,000"
+      ],
+      "correct": "A",
+      "explanation": "For an ordinary perpetuity, present value = annual payment ÷ rate of interest per rupee = 6,000 ÷ 0.08 = ₹75,000.",
+      "working": [
+        {
+          "label": "Annual payment (C)",
+          "value": "6,000"
+        },
+        {
+          "label": "Rate per annum (i) as decimal",
+          "value": "0.08"
+        },
+        {
+          "label": "PV = C ÷ i",
+          "value": "75,000"
+        }
+      ],
+      "why_not": {
+        "B": "Multiplied payment by rate (6,000 × 0.08) instead of dividing.",
+        "D": "Divided by 0.008, a decimal slip when converting 8% to 0.08.",
+        "C": "Added one year's interest to the payment (6,000 × 1.08), not a PV at all."
+      },
+      "exam_tip": "Perpetuity: PV = C/i. A growing-in-time stream still divides by the rate, never multiplies.",
+      "calculation": "C = 6000\ni = 0.08\nanswer = C / i",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 66\nPaper 3: Quantitative Aptitude: Business Mathematics\nTopic: Time Value of Money: Perpetuity\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261226",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 4",
+      "paper_name": "Cost and Management Accounting",
+      "topic": "Cost Behaviour: Fixed vs Variable Cost",
+      "question": "An office's telephone bill has a fixed rental of ₹1,500 per month plus ₹2 per call. In March 2026, the office made 1,000 calls. In April 2026, it made 1,500 calls. What is the average cost per call in April 2026?",
+      "options": [
+        "₹2.00",
+        "₹3.00",
+        "₹3.50",
+        "₹4.50"
+      ],
+      "correct": "B",
+      "explanation": "The bill is semi-variable. April total = fixed ₹1,500 + variable (1,500 × ₹2) = ₹4,500. Dividing by 1,500 calls gives ₹3.00 per call. Fixed cost per call falls as calls rise.",
+      "working": [
+        {
+          "label": "Fixed rental (April)",
+          "value": "₹1,500"
+        },
+        {
+          "label": "Variable cost (1,500 × ₹2)",
+          "value": "₹3,000"
+        },
+        {
+          "label": "Total bill (April)",
+          "value": "₹4,500"
+        },
+        {
+          "label": "Calls in April",
+          "value": "1,500"
+        },
+        {
+          "label": "Average cost per call",
+          "value": "₹3.00"
+        }
+      ],
+      "why_not": {
+        "A": "Treated the whole bill as variable and ignored the fixed rental.",
+        "C": "Used March's average (₹3,500 ÷ 1,000); fixed cost per call falls in April.",
+        "D": "Divided April's total bill by March's 1,000 calls, mixing two levels."
+      },
+      "exam_tip": "Semi-variable cost: split it first. Fixed per unit falls with volume; variable per unit stays constant.",
+      "calculation": "fixed = 1500\nvariable = 2 * 1500\ntotal = fixed + variable\nanswer = total / 1500",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The March 2026 data is irrelevant and works as a distractor. This is not an error.",
+        "Checker: Option D (₹4.50) is not a clear trap, though it could come from adding ₹1,500/1,000 = ₹1.50 for March to ₹3. This is minor."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Fixed Cost vs Variable Cost",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 66\nPaper 4: Cost and Management Accounting\nTopic: Cost Behaviour: Fixed vs Variable Cost\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261226",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 1",
+      "paper_name": "Financial Reporting",
+      "topic": "Ind AS 2 - Inventories (NRV)",
+      "question": "Under Ind AS 2, at 31 March 2026 Kiran Ltd holds 1,000 units of finished goods, cost ₹500 per unit. Expected selling price is ₹540 per unit and costs necessary to make the sale are ₹60 per unit. At what amount is the stock reported?",
+      "options": [
+        "₹4,80,000",
+        "₹5,00,000",
+        "₹4,20,000",
+        "₹5,40,000"
+      ],
+      "correct": "A",
+      "explanation": "Ind AS 2 values inventory at the lower of cost and net realisable value. NRV = 540 - 60 = ₹480 per unit, which is below cost of ₹500. So 1,000 units are carried at ₹4,80,000.",
+      "working": [
+        {
+          "label": "Cost per unit",
+          "value": "₹500"
+        },
+        {
+          "label": "Selling price per unit",
+          "value": "₹540"
+        },
+        {
+          "label": "Less: selling costs per unit",
+          "value": "₹60"
+        },
+        {
+          "label": "NRV per unit",
+          "value": "₹480"
+        },
+        {
+          "label": "Lower of cost and NRV per unit",
+          "value": "₹480"
+        },
+        {
+          "label": "Value of 1,000 units",
+          "value": "₹4,80,000"
+        }
+      ],
+      "why_not": {
+        "B": "Ignores NRV and reports cost; a write-down is required when NRV is lower than cost.",
+        "D": "Uses selling price, which is never the measure; selling costs must be deducted and cost caps value.",
+        "C": "Deducts selling costs twice from NRV (480 - 60), which is a double count."
+      },
+      "exam_tip": "Inventory = lower of cost and NRV; NRV is selling price less cost to complete and sell. Never write up above cost.",
+      "calculation": "nrv = 540 - 60\ncost = 500\nunits = 1000\nanswer = units * min(cost, nrv)",
+      "applicability": "Ind AS 2 Inventories",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The question says 'stock' rather than 'inventories', the Ind AS 2 term. This is wording polish only.",
+        "Checker: It doesn't say the goods are not held under a firm sales contract, but the data supports a plain NRV test."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 76%; consider shortening"
+      ],
+      "caption": "🟪 CA Final · MCQ of the day · Day 66\nPaper 1: Financial Reporting\nTopic: Ind AS 2 - Inventories (NRV)\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Ind AS 2 Inventories.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261226",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

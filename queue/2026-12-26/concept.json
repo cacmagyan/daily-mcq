@@ -1,0 +1,154 @@
+{
+  "kind": "concept",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Company vs Partnership Firm",
+  "title": "Company vs",
+  "title_highlight": "Partnership Firm",
+  "hook": "own identity or not?",
+  "simple_words": "A company is a person in the eyes of law. A partnership firm is just its partners taken together.",
+  "definitions": [
+    {
+      "term": "Company",
+      "meaning": "An association registered under the Companies Act, 2013, with a ==separate legal entity== and perpetual succession.",
+      "note": "Salomon v. Salomon"
+    },
+    {
+      "term": "Partnership",
+      "meaning": "A relation between persons who agree to share profits of a business carried on by all or any of them acting for all (Indian Partnership Act, 1932).",
+      "note": "Firm is not a separate person"
+    }
+  ],
+  "key_points": [
+    "A company can own property, sue and be sued in its own name.",
+    "Partners of a firm own the assets jointly; the firm has no legal identity apart from them.",
+    "In a company, members' liability is usually limited; partners' liability is !!unlimited and joint and several!!.",
+    "Death or insolvency of a member does not end a company; a firm may dissolve unless the deed says otherwise."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn these five rows",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Company",
+      "Partnership Firm"
+    ],
+    "rows": [
+      [
+        "Legal status",
+        "Separate legal entity",
+        "Not separate from partners"
+      ],
+      [
+        "Liability",
+        "Usually limited to unpaid share money",
+        "Unlimited, joint and several"
+      ],
+      [
+        "Existence",
+        "Perpetual succession",
+        "Subject to partners' death etc., unless agreed"
+      ],
+      [
+        "Transfer of interest",
+        "As per articles; shares transferable",
+        "Stranger needs other partners' consent"
+      ],
+      [
+        "Registration",
+        "Compulsory to be a company",
+        "Optional for a firm"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Company = person, Firm = people!",
+    "text": "Almost every difference flows from the separate legal entity of a company."
+  },
+  "trick_hook": "C is for Cloak, F is for Family",
+  "memory_trick": {
+    "mnemonic": "Company wears a Cloak",
+    "explanation": "A company's cloak (separate entity) shields members from its debts. A firm has no cloak, so partners' own assets are exposed."
+  },
+  "steps": [
+    "Ask: is there a separate entity?",
+    "Check who owns the assets",
+    "Check liability of members",
+    "Check succession on death",
+    "Check registration and transfer"
+  ],
+  "exam_tip": "In MCQs, if the option says a firm can sue in its own name as a separate person, reject it unless a statute specifically allows.",
+  "doubt": {
+    "question": "Is liability of company members always limited?",
+    "answer": "No. An unlimited company exists, and a guarantee company limits liability to the amount guaranteed. Limited by shares is the common case."
+  },
+  "mistakes_hook": "don't lose easy marks",
+  "mistakes": [
+    {
+      "wrong": "A firm is a separate legal person like a company",
+      "right": "A firm is not a legal person apart from its partners; a company is."
+    },
+    {
+      "wrong": "Members of a company are always personally liable for debts",
+      "right": "Liability is normally limited to unpaid share amount or guaranteed amount; the company itself owes the debt."
+    },
+    {
+      "wrong": "A partner can freely transfer his share to anyone",
+      "right": "A stranger cannot be brought in without consent of the other partners, unless the deed allows."
+    },
+    {
+      "wrong": "Registration of a firm is compulsory like a company",
+      "right": "Registration of a company is compulsory; registration of a firm is optional, though non-registration limits suing rights."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Companies Act, 2013; Indian Partnership Act, 1932",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given. Confirm the registration row against the topic's current ICAI study material.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given. Confirm the registration row against the topic's current ICAI study material.",
+    "Checker 1: Definition 1 (Company): 'registered under the Companies Act, 2013' is narrower than Section 2(20). Better: 'a company incorporated under the Companies Act, 2013 or under any previous company law; it is a separate legal entity with perpetual succession.'",
+    "Checker 1: Mistake 3 / table row 4: under Section 29 of the Indian Partnership Act, a partner may transfer his interest in the firm. The transferee gets a right to the transferring partner's share of profits but does not become a partner without the consent of all the other partners. Reword the right side: 'A partner may transfer his interest (s.29), but the transferee cannot become a partner without the consent of all the other partners (s.31), unless the deed allows.'"
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 2: Corporate and Other Laws\nCompany vs Partnership Firm\n\nIn simple words: A company is a person in the eyes of law. A partnership firm is just its partners taken together.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Companies Act, 2013; Indian Partnership Act, 1932.\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept-261226",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

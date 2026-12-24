@@ -1,0 +1,148 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_final",
+  "paper_code": "Paper 18",
+  "paper_name": "Corporate Financial Reporting",
+  "author": "Rahul kp",
+  "topic": "Basic EPS vs Diluted EPS (Ind AS 33)",
+  "title": "Basic EPS vs",
+  "title_highlight": "Diluted EPS",
+  "hook": "today's shares vs tomorrow's shares!",
+  "simple_words": "Basic EPS uses shares that exist now. Diluted EPS also counts shares that may come later.",
+  "definitions": [
+    {
+      "term": "Basic EPS",
+      "meaning": "Profit for equity shareholders divided by the weighted average number of equity shares outstanding in the period.",
+      "note": "Only existing equity shares"
+    },
+    {
+      "term": "Diluted EPS",
+      "meaning": "Basic EPS adjusted for potential equity shares (convertibles, options, warrants) that would reduce EPS if converted.",
+      "note": "Worst-case EPS"
+    }
+  ],
+  "key_points": [
+    "Basic EPS: ==weighted average== equity shares, not year-end shares",
+    "Diluted EPS adds ==potential equity shares== to the denominator",
+    "Numerator changes too: add back post-tax interest or dividend saved on conversion",
+    "!!Only dilutive!! potential shares are included; anti-dilutive ones are ignored"
+  ],
+  "formula_heading": "The Two EPS Formulas",
+  "formula_hook": "fix the top and the bottom",
+  "formulas": [
+    {
+      "name": "Basic EPS",
+      "lhs": "Basic EPS",
+      "rhs": "",
+      "numerator": "P − D",
+      "denominator": "W",
+      "square_root": false,
+      "suffix": "",
+      "legend": "P = profit after tax for equity holders, D = preference dividend (and its tax), W = weighted average equity shares"
+    },
+    {
+      "name": "Diluted EPS",
+      "lhs": "Diluted EPS",
+      "rhs": "",
+      "numerator": "(P − D) + I(1 − t)",
+      "denominator": "W + N",
+      "square_root": false,
+      "suffix": "",
+      "legend": "I = interest saved on convertibles, t = tax rate, N = weighted potential equity shares from conversion (dilutive ones only)"
+    }
+  ],
+  "table": {
+    "headers": [],
+    "rows": []
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Diluted EPS is never above Basic!",
+    "text": "Dilutive items only lower EPS (or raise loss per share), so diluted EPS shows the worst case for shareholders."
+  },
+  "trick_hook": "remember with a cake",
+  "memory_trick": {
+    "mnemonic": "Cake slices: now vs later",
+    "explanation": "Profit is the cake. Basic EPS divides it among people present now. Diluted EPS also seats guests who may arrive: the slice shrinks."
+  },
+  "steps": [
+    "Find profit for equity holders",
+    "Deduct preference dividend",
+    "Get weighted average shares",
+    "List convertibles and options",
+    "Add back, add shares, keep if dilutive"
+  ],
+  "exam_tip": "Show the numerator and denominator adjustments separately for each convertible. Test each for dilution before adding it.",
+  "doubt": {
+    "question": "Why add back interest on convertible debentures?",
+    "answer": "If debentures convert, the company pays no interest. Profit rises by the interest saved, net of tax, so add it back."
+  },
+  "mistakes_hook": "where marks fly away",
+  "mistakes": [
+    {
+      "wrong": "Using year-end shares in Basic EPS",
+      "right": "Use the weighted average number of equity shares, time-weighted from the date of issue."
+    },
+    {
+      "wrong": "Adding interest back without deducting tax",
+      "right": "Add back interest net of tax: I × (1 − t)."
+    },
+    {
+      "wrong": "Including every potential share in diluted EPS",
+      "right": "Include only dilutive ones. Anti-dilutive potential shares are ignored."
+    },
+    {
+      "wrong": "Not deducting preference dividend for Basic EPS",
+      "right": "Deduct preference dividend from profit; for convertible preference shares, add it back in diluted EPS."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Ind AS 33 Earnings per Share",
+  "confidence": "high",
+  "reviewer_note": "Check that the paper's syllabus uses Ind AS 33. Cumulative non-convertible preference dividend is deducted whether or not declared. Dilution tested on profit from continuing operations. No past-paper list was given.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Check that the paper's syllabus uses Ind AS 33. Cumulative non-convertible preference dividend is deducted whether or not declared. Dilution tested on profit from continuing operations. No past-paper list was given.",
+    "Checker 1: Formula 2 numerator/legend: (P − D) + I(1 − t) only adds back post-tax interest on convertible debt. Under Ind AS 33 (paras 33–35) the numerator should also add back the preference dividend (and related tax) saved on convertible preference shares, plus any other consequential change in income or expense from conversion. Mistake 4 already says this, so the formula should match. Suggested numerator: (P − D) + I(1 − t) + Dc + other consequential changes, with legend 'Dc = dividend (and related tax) on dilutive convertible preference shares'.",
+    "Checker 1: Exam tip / Step 5: 'Test each for dilution before adding it' and 'keep if dilutive' leave out the Ind AS 33 (para 44) method. Rank potential shares by incremental EPS (most dilutive first) and add them one at a time, checking that diluted EPS keeps falling, measured on profit from continuing operations (the control number). A security that is dilutive on its own can turn anti-dilutive in this sequence. Suggested wording: 'Work out the incremental EPS for each potential share, rank them from most to least dilutive, and include them one by one while diluted EPS keeps falling (based on profit from continuing operations).'",
+    "Checker 1: Formula 2 legend for N: 'weighted potential equity shares from conversion' fits convertibles. For options and warrants, only the shares treated as issued for no consideration go into the denominator: shares under option − (exercise proceeds ÷ average market price), with no numerator adjustment. The legend should say this.",
+    "Checker 2: Formula 1 legend: 'D = preference dividend (and its tax)' is dated and unclear. Dividend distribution tax was abolished from FY 2020-21. Say: D = post-tax preference dividend for the period. This is the cumulative dividend whether or not declared, or the non-cumulative dividend if declared. Also say P is profit after tax attributable to the parent's equity holders.",
+    "Checker 2: Formula 2 legend covers only interest on convertibles. Add that for convertible preference shares the dividend is added back, as mistake 4 says. Also add that potential shares are ranked from most dilutive to least dilutive. This is wording polish only."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 18: Corporate Financial Reporting\nBasic EPS vs Diluted EPS (Ind AS 33)\n\nIn simple words: Basic EPS uses shares that exist now. Diluted EPS also counts shares that may come later.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Ind AS 33 Earnings per Share.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept2-261226",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

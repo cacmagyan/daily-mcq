@@ -1,0 +1,36 @@
+name: "14. Post a നാട്ടിലെ കണക്ക് episode"
+# Makes the designed cover and posts stories/kanakku/out/<episode>.mp4 on Decode CA CMA with
+# stories/kanakku/<episode>.caption.txt. Never twice.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode file name (e.g. shawarma)", required: true}
+permissions:
+  contents: write
+concurrency:
+  group: kanakku-post
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12", cache: pip}
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          mkdir -p ~/.fonts && curl -sfL -o ~/.fonts/NotoSansMalayalam.ttf "https://github.com/google/fonts/raw/main/ofl/notosansmalayalam/NotoSansMalayalam%5Bwdth,wght%5D.ttf" && fc-cache -f >/dev/null
+      - name: Post
+        env:
+          IG_ACCESS_TOKEN_DECODE: ${{ secrets.IG_ACCESS_TOKEN_DECODE }}
+          CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
+          EP: ${{ inputs.episode }}
+        run: python -m mcq_agent.kanakku post "$EP"
+      - name: Save
+        if: ${{ always() }}
+        run: |
+          git config user.name "mcq-agent"; git config user.email "mcq-agent@users.noreply.github.com"
+          git add stories/kanakku/posted.json stories/kanakku/out/*_thumb.jpg 2>/dev/null
+          git commit -q -m "നാട്ടിലെ കണക്ക് posted [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done

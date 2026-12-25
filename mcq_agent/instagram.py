@@ -197,7 +197,8 @@ class Instagram:
         return {"media_id": media_id, "permalink": self.permalink(media_id)}
 
     def reel_container(self, video_url: str, caption: str, share_to_feed: bool = True,
-                       trial: str | None = None, audio_name: str = "", thumb_offset: int | None = None) -> str:
+                       trial: str | None = None, audio_name: str = "", thumb_offset: int | None = None,
+                       cover_url: str = "") -> str:
         """A REELS container. `trial` (MANUAL or SS_PERFORMANCE) makes it a Trial Reel, shown first
         only to people who don't follow you. Optional extras are dropped if Instagram rejects them."""
         params = {"media_type": "REELS", "video_url": video_url, "caption": caption}
@@ -210,6 +211,8 @@ class Instagram:
             extras["audio_name"] = audio_name[:100]
         if thumb_offset:
             extras["thumb_offset"] = str(int(thumb_offset))    # cover frame, in milliseconds
+        if cover_url:
+            extras["cover_url"] = cover_url                     # a designed cover image (JPEG)
         try:
             return self._call("POST", f"{self.user_id}/media", **params, **extras)["id"]
         except InstagramError as exc:

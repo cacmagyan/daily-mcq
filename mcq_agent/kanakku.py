@@ -13,6 +13,7 @@ Output stories/kanakku/out/<episode>.mp4 (+ _cover.jpg). Nothing is posted from 
 from __future__ import annotations
 
 import json
+from pathlib import Path
 import math
 import subprocess
 
@@ -429,6 +430,85 @@ def render(episode: str) -> dict:
     return {"video": str(mp4.relative_to(ROOT)), "seconds": round(total, 1)}
 
 
-if __name__ == "__main__":  # python -m mcq_agent.kanakku auto_rickshaw
+def cover(episode: str) -> Path:
+    """The reel's thumbnail: 1080x1920, everything that matters inside the middle 1080x1350 (the profile grid)."""
+    from PIL import ImageDraw
+    base = ROOT / "stories" / "kanakku"
+    story = json.loads((base / f"{episode}.json").read_text())
+    cv = story["cover"]
+    img = _paper().convert("RGBA")
+    d = ImageDraw.Draw(img, "RGBA")
+    _pill(d, W / 2, 360, story.get("series", "നാട്ടിലെ കണക്ക്"), 40, bg=INK)
+    _txt(d, (W / 2, 520), cv["line1"], 84, INK, anchor="ms", maxw=W - 120)
+    _txt(d, (W / 2, 640), cv["line2"], 104, RED, anchor="ms", maxw=W - 100)
+    cache: dict = {}
+    has_cmp = "from" in cv and "to" in cv
+    hero = _asset(cache, base, cv["hero"], 560 if has_cmp else 760, W - 160)
+    _paste(img, hero, W / 2, 700 + hero.height / 2 + 20, 1.0)
+    if has_cmp:
+        y0 = 1310
+        _card(d, [100, y0, W - 100, y0 + 300], fill=CARD)
+        w = _txt(d, (300, y0 + 200), str(cv["from"]), 140, (150, 156, 170), anchor="ms")
+        d.line([(300 - w / 2 - 12, y0 + 152), (300 + w / 2 + 12, y0 + 152)], fill=RED, width=12)
+        _txt(d, (W / 2, y0 + 190), ">", 90, INK, anchor="ms")
+        _txt(d, (W - 300, y0 + 210), str(cv["to"]), 180, RED, anchor="ms")
+        _txt(d, (W / 2, y0 + 275), cv.get("unit", ""), 42, INK, anchor="ms")
+    elif cv.get("tag"):
+        _pill(d, W / 2, 1500, cv["tag"], 64, bg=GOLD, fg=INK)
+    out = base / "out" / f"{episode}_thumb.jpg"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    img.convert("RGB").save(out, quality=92)
+    return out
+
+
+def post(episode: str) -> int:
+    """Posts stories/kanakku/out/<episode>.mp4 on Decode with the designed cover and <episode>.caption.txt.
+    Never twice: posted.json, and the caption's last line 'ref ...' is looked for among recent posts."""
+    import os
+    import re
+    from .config import Config
+    from .hosting import HostingError, public_url, video_urls
+    from .instagram import Instagram
+    cfg = Config()
+    base = ROOT / "stories" / "kanakku"
+    caption = (base / f"{episode}.caption.txt").read_text().strip()
+    rec = base / "posted.json"
+    posted = json.loads(rec.read_text()) if rec.exists() else {}
+    if episode in posted:
+        print(f"already posted: {posted[episode].get('permalink')}")
+        return 0
+    ml = cfg.raw.get("malayalam") or {}
+    token = "".join(os.environ.get("IG_ACCESS_TOKEN_DECODE", "").split())
+    if not token:
+        print("IG_ACCESS_TOKEN_DECODE is missing")
+        return 1
+    ig = Instagram(host=cfg.instagram.get("graph_host", "graph.instagram.com"),
+                   version=cfg.instagram.get("api_version", "v26.0"), token=token, user_id=str(ml.get("ig_user_id", "")))
+    ref = re.search(r"ref (\S+)\s*$", caption).group(1)
+    already = ig.find_by_ref(ref)
+    if already:
+        result = {"media_id": already["id"], "permalink": already.get("permalink", ""), "note": "found existing post"}
+    else:
+        cover_url = ""
+        try:
+            cover_url = public_url("cloudinary", cover(episode), cfg.instagram)
+        except (HostingError, KeyError, OSError) as exc:
+            print(f"no designed cover ({exc}); using a frame")
+        result = ig.post_reel(video_urls(base / "out" / f"{episode}.mp4", cfg.instagram), caption, share_to_feed=True,
+                              trial=None, audio_name="നാട്ടിലെ കണക്ക് · Decode CA CMA", thumb_offset=2500,
+                              cover_url=cover_url)
+    result["posted_at"] = cfg.now().isoformat(timespec="seconds")
+    posted[episode] = result
+    rec.write_text(json.dumps(posted, indent=1, ensure_ascii=False))
+    print(f"posted: {result.get('permalink')}")
+    return 0
+
+
+if __name__ == "__main__":  # python -m mcq_agent.kanakku auto_rickshaw | cover <ep> | post <ep>
     import sys
-    print(render(sys.argv[1]))
+    if sys.argv[1] == "cover":
+        print(cover(sys.argv[2]))
+    elif sys.argv[1] == "post":
+        sys.exit(post(sys.argv[2]))
+    else:
+        print(render(sys.argv[1]))

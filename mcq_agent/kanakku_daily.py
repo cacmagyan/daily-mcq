@@ -163,7 +163,9 @@ def _validate(ep: dict) -> list[str]:
             if f not in s:
                 errs.append(f"scene {i} ({k}): missing {f}")
         if k == "dots" and (s.get("count", 0) > 96 or s.get("cols", 4) > 12):
-            errs.append(f"scene {i}: too many dots")
+            errs.append(f"scene {i} (dots): count is {s.get('count')} and cols {s.get('cols')}; count must be at most 96 "
+                        "and cols at most 12 — if the real number is bigger, let each dot stand for 10 or 100 and say so "
+                        "in the label")
     if not 10 <= nlines <= 16:
         errs.append(f"{nlines} narration lines; need 12-15")
     if not 600 <= chars <= 1150:
@@ -204,7 +206,11 @@ def make(date: dt.date) -> int:
     if day and day.get("status") in ("rendered", "posted"):
         print(f"{date}: already {day['status']} ({day['episode']})")
         return 0
-    used = {d["topic"] for d in st["days"].values()} | {"auto_rickshaw", "shawarma"}
+    if day and day.get("status") == "held" and day.get("runs", 1) >= 3:
+        print(f"{date}: held after {day['runs']} runs: {day.get('why', '')[:300]}")
+        return 0
+    runs = (day or {}).get("runs", 0) + 1
+    used = {d["topic"] for k, d in st["days"].items() if k != date.isoformat()} | {"auto_rickshaw", "shawarma"}
     topics = [t for t in json.loads((BASE / "topics.json").read_text()) if t["id"] not in used]
     if not topics:
         print("topic bank used up: add topics to stories/kanakku/topics.json")
@@ -212,7 +218,7 @@ def make(date: dt.date) -> int:
     topic = topics[0]
     print(f"{date}: {topic['id']}")
     feedback, ok = "", False
-    for attempt in range(2):
+    for attempt in range(3):
         out = _write(cfg, topic, feedback)
         ep = out["episode"]
         if isinstance(ep, str):
@@ -232,7 +238,7 @@ def make(date: dt.date) -> int:
             break
         feedback = "\n".join(probs)
     if not ok:
-        st["days"][date.isoformat()] = {"topic": topic["id"], "status": "held", "why": feedback[:1500]}
+        st["days"][date.isoformat()] = {"topic": topic["id"], "status": "held", "why": feedback[:1500], "runs": runs}
         _save(st)
         print("held: problems remain, nothing will be posted today")
         return 0

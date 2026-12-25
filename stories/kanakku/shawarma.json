@@ -1,0 +1,336 @@
+{
+ "title": "Shawarma കട: ദിവസം എത്ര roll?",
+ "series": "നാട്ടിലെ കണക്ക് · Decode CA CMA",
+ "cast": {
+  "narrator": {
+   "label": "",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "voice": "Charon",
+   "style": "A friendly Malayalam commerce teacher explaining a real-life money calculation to students, clear and warm, a little playful, natural Kerala Malayalam, English terms said naturally. Lively pace, short pauses between steps, a little suspense before the twist."
+  }
+ },
+ "scenes": [
+  {
+   "kind": "hook",
+   "title1": "ഒരു shawarma കട",
+   "title2": "ദിവസം എത്ര roll വിൽക്കണം?",
+   "hero": "rasheed_shop.png",
+   "tag_small": "ഒരു roll-ന്",
+   "tag": "₹120",
+   "tag_at": 1,
+   "gap": 0.2,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "നാട്ടിലെ ഓരോ മുക്കിലും shawarma കടയുണ്ട്. പക്ഷേ ദിവസം എത്ര roll വിറ്റാലാണ് ലാഭം തുടങ്ങുന്നത്?"
+    },
+    {
+     "who": "narrator",
+     "say": "റഷീദ്ക്ക പുതിയൊരു shawarma കട തുടങ്ങി. ഒരു roll-ന് നൂറ്റിയിരുപത് രൂപ."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "ഒരു roll-ൽ നിന്ന്",
+   "gap": 0.2,
+   "items": [
+    {
+     "at": 0,
+     "image": "roll.png",
+     "h": 260
+    },
+    {
+     "at": 0,
+     "left": "Price",
+     "right": "₹120"
+    },
+    {
+     "at": 0,
+     "left": "Chicken, kuboos, mayo, packing",
+     "right": "− ₹70",
+     "style": "bad",
+     "size": 40
+    },
+    {
+     "at": 1,
+     "left": "Contribution / roll",
+     "right": "₹50",
+     "style": "good",
+     "size": 48
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Chicken, kuboos, mayonnaise, packing. എല്ലാം കൂടി ഒരു roll-ന് എഴുപത് രൂപ."
+    },
+    {
+     "who": "narrator",
+     "say": "അപ്പോ ഒരു roll-ൽ നിന്ന് contribution അമ്പത് രൂപ."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "കച്ചവടം നടന്നാലും ഇല്ലെങ്കിലും",
+   "gap": 0.2,
+   "items": [
+    {
+     "at": 0,
+     "image": "shop.png",
+     "h": 230
+    },
+    {
+     "at": 0,
+     "left": "Rent",
+     "right": "₹30,000"
+    },
+    {
+     "at": 0,
+     "left": "2 staff",
+     "right": "₹36,000"
+    },
+    {
+     "at": 0,
+     "left": "Current + gas",
+     "right": "₹9,000"
+    },
+    {
+     "at": 1,
+     "left": "Fixed cost / മാസം",
+     "right": "₹75,000",
+     "style": "total",
+     "size": 48
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "എല്ലാ മാസവും കൊടുക്കേണ്ടത്: rent മുപ്പതിനായിരം, രണ്ട് staff-ന് മുപ്പത്താറായിരം, current-ഉം gas-ഉം ഒമ്പതിനായിരം."
+    },
+    {
+     "who": "narrator",
+     "say": "ആകെ എഴുപത്തയ്യായിരം രൂപ fixed cost."
+    }
+   ]
+  },
+  {
+   "kind": "formula",
+   "header": "Break-even point",
+   "gap": 0.2,
+   "items": [
+    {
+     "at": 0,
+     "y": 720,
+     "text": "₹75,000 ÷ ₹50",
+     "size": 80
+    },
+    {
+     "at": 0,
+     "y": 920,
+     "text": "= 1,500 roll / മാസം",
+     "size": 70
+    },
+    {
+     "at": 1,
+     "y": 1150,
+     "text": "ദിവസം 50 roll",
+     "size": 92,
+     "color": [
+      36,
+      140,
+      84
+     ],
+     "box": true
+    },
+    {
+     "at": 2,
+     "y": 1380,
+     "text": "പക്ഷേ ഒരു മാസം കഴിഞ്ഞപ്പോൾ…",
+     "size": 52,
+     "color": [
+      200,
+      60,
+      50
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "എഴുപത്തയ്യായിരത്തെ അമ്പത് കൊണ്ട് ഹരിച്ചാൽ, മാസം ആയിരത്തി അഞ്ഞൂറ് roll."
+    },
+    {
+     "who": "narrator",
+     "say": "ദിവസം അമ്പത് roll. ഇതാണ് break-even."
+    },
+    {
+     "who": "narrator",
+     "say": "പക്ഷേ ഒരു മാസം കഴിഞ്ഞപ്പോൾ ഒരു പ്രശ്നം വന്നു."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "എതിരെ പുതിയ കട: roll ₹100!",
+   "header_bg": [
+    200,
+    60,
+    50
+   ],
+   "gap": 0.2,
+   "items": [
+    {
+     "at": 0,
+     "image": "price_tag.png",
+     "h": 240
+    },
+    {
+     "at": 0,
+     "left": "പുതിയ price",
+     "right": "₹100"
+    },
+    {
+     "at": 1,
+     "left": "Cost (മാറിയില്ല)",
+     "right": "− ₹70",
+     "style": "bad"
+    },
+    {
+     "at": 1,
+     "left": "Contribution / roll",
+     "right": "₹30",
+     "style": "bad",
+     "size": 48
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "തൊട്ടെതിരെ പുതിയൊരു കട, roll നൂറ് രൂപയ്ക്ക്. റഷീദ്ക്കയും വില നൂറാക്കി."
+    },
+    {
+     "who": "narrator",
+     "say": "പക്ഷേ cost എഴുപത് തന്നെ. Contribution വെറും മുപ്പത്. ഇനി break-even എന്താകും?"
+    }
+   ]
+  },
+  {
+   "kind": "bar",
+   "header": "₹75,000 ÷ ₹30 = 2,500 roll",
+   "caption": "ദിവസം വിൽക്കേണ്ട roll",
+   "total": 84,
+   "split": 50,
+   "a_label": "മുമ്പ്: 50",
+   "b_label": "+34 roll കൂടി",
+   "a_at": 0,
+   "b_at": 1,
+   "gap": 0.2,
+   "items": [
+    {
+     "at": 2,
+     "y": 1100,
+     "text": "വില 17% കുറച്ചു",
+     "size": 60
+    },
+    {
+     "at": 2,
+     "y": 1270,
+     "text": "വിൽപ്പന 67% കൂട്ടണം!",
+     "size": 72,
+     "color": [
+      200,
+      60,
+      50
+     ],
+     "box": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "എഴുപത്തയ്യായിരത്തെ മുപ്പത് കൊണ്ട്. മാസം രണ്ടായിരത്തി അഞ്ഞൂറ് roll, ദിവസം എൺപത്തിനാല്."
+    },
+    {
+     "who": "narrator",
+     "say": "വില ഇരുപത് രൂപ കുറച്ചപ്പോൾ, ദിവസം മുപ്പത്തിനാല് roll കൂടുതൽ വിൽക്കണം."
+    },
+    {
+     "who": "narrator",
+     "say": "Price war-ൽ ചെറിയ കടകൾ പൂട്ടുന്നത് ഇതുകൊണ്ടാണ്."
+    }
+   ],
+   "b_color": [
+    200,
+    60,
+    50
+   ]
+  },
+  {
+   "kind": "exam",
+   "title": "Marginal Costing · Exam card",
+   "rows": [
+    {
+     "at": 0,
+     "text": "Contribution = Price − Variable cost"
+    },
+    {
+     "at": 0,
+     "text": "BEP (units) = Fixed cost ÷ Contribution p.u."
+    },
+    {
+     "at": 0,
+     "text": "P/V ratio = Contribution ÷ Price"
+    },
+    {
+     "at": 0,
+     "text": "BEP (₹) = Fixed cost ÷ P/V ratio"
+    },
+    {
+     "at": 0,
+     "text": "Price കുറഞ്ഞാൽ, BEP കൂടും",
+     "color": [
+      200,
+      60,
+      50
+     ]
+    },
+    {
+     "at": 0,
+     "text": "₹120: BEP 1,500 | ₹100: BEP 2,500",
+     "color": [
+      36,
+      140,
+      84
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Exam-ൽ ഇത് effect of price change on break-even ആയി വരും. ഈ card save ചെയ്യൂ."
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "lines_shown": [
+    "വില കുറയ്ക്കും മുമ്പ്",
+    "ഈ കണക്ക് നോക്കൂ",
+    "Share ചെയ്യൂ"
+   ],
+   "hero": "rasheed_shop.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "കട നടത്തുന്ന ഒരു friend-ന് ഇത് share ചെയ്യൂ."
+    }
+   ]
+  }
+ ]
+}

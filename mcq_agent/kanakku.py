@@ -235,8 +235,9 @@ def draw_scene(img, sc, lt, ats, base, cache):
             d.rounded_rectangle([x0 + 8, y0 + 8, x0 + 8 + (xs - x0 - 8) * k1, y1 - 8], 20, fill=(170, 176, 190))
             _txt(d, ((x0 + xs) / 2, y1 + 80), sc["a_label"], 42, INK + (int(255 * k1),), anchor="ms")
         if k2 > 0:
-            d.rounded_rectangle([xs, y0 + 8, xs + (x1 - 8 - xs) * k2, y1 - 8], 20, fill=GREEN)
-            _txt(d, ((xs + x1) / 2, y1 + 80), sc["b_label"], 42, GREEN + (int(255 * k2),), anchor="ms")
+            bc = tuple(sc.get("b_color", GREEN))
+            d.rounded_rectangle([xs, y0 + 8, xs + (x1 - 8 - xs) * k2, y1 - 8], 20, fill=bc)
+            _txt(d, ((xs + x1) / 2, y1 + 80), sc["b_label"], 42, bc + (int(255 * k2),), anchor="ms", maxw=x1 - xs)
         _txt(d, (W / 2, y0 - 50), sc["caption"], 48, INK, anchor="ms")
         for it in sc.get("items", []):
             k = k_at(it)

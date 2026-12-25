@@ -1,0 +1,163 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-27",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 9",
+ "paper_name": "Operations Management and Strategic Management (Operations Management)",
+ "topic": "Method Study vs Work Measurement",
+ "concept_topic": "Method Study vs Work Measurement",
+ "approved": true,
+ "script": {
+  "title": "Method Study vs Work Measurement",
+  "caption_hook": "Improving the way vs timing the job: do you know which is which?",
+  "hook_label": "HOW OR HOW LONG?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, എന്റെ cousin parcel pack ചെയ്യുന്ന ജോലിയാ. അവന്റെ way improve ചെയ്യുന്നതും അവനെ time ചെയ്യുന്നതും ഒന്നാണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! ജോലി ഒന്നുതന്നെ, പക്ഷേ ചോദ്യം രണ്ട്: എങ്ങനെ pack ചെയ്യണം, pack ചെയ്യാൻ എത്ര time എടുക്കണം?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Same job, two questions",
+     "sub": "Packing parcels"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഏത് ചോദ്യമാ ആദ്യം ചോദിക്കേണ്ടത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "എങ്ങനെ എന്നതാ ആദ്യം. Method study ആണ് pack ചെയ്യാനുള്ള best way കണ്ടുപിടിക്കുന്നത്, movements കുറച്ച്, layout നല്ലതാക്കി.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Method study: HOW?",
+     "lines": [
+      "Best way to pack",
+      "Fewer movements",
+      "Better layout"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "എന്നിട്ടാണോ stopwatch വരുന്നത്?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Work measurement ചോദിക്കുന്നത് എത്ര നേരം എന്നാ, improve ചെയ്ത pack ചെയ്യുന്ന രീതിക്ക് standard time കിട്ടും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "Best way",
+     "from_note": "method study",
+     "to": "Std time",
+     "to_note": "work measure",
+     "label": "then time it",
+     "to_on": "time"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "എന്നാൽ നേരിട്ട് അവനെ time ചെയ്താൽ പോരേ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ അവന്റെ വേണ്ടാത്ത movements-ഉം time ചെയ്യേണ്ടി വരും. Standard time-ൽ ആ waste-ഉം കൂടിയിരിക്കും.",
+    "shot": "board",
+    "pose": "think",
+    "board": {
+     "kind": "list",
+     "title": "Time before method",
+     "lines": [
+      "Wasted moves get timed",
+      "Standard time too long"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓഹ്! അപ്പോ ഇത് എങ്ങനെ ഓർത്തുവെക്കും?",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "Method ആണ് map, measurement ആണ് meter. ആദ്യം road map ചെയ്യുക, എന്നിട്ട് drive-ന്റെ time നോക്കുക.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Method",
+      "lines": [
+       "Map the road",
+       "Flow chart"
+      ],
+      "icon": "door",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Measure",
+      "lines": [
+       "Time the drive",
+       "Time study"
+      ],
+      "icon": "clock",
+      "color": "green"
+     }
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ജോലി എങ്ങനെ ചെയ്യണം എന്നാണോ ചോദ്യം? Method study. എത്ര സമയം എടുക്കും എന്നാണോ? Work measurement.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "HOW LONG?",
+      "MEASUREMENT"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! ആദ്യം way fix ചെയ്യുക, എന്നിട്ട് time ചെയ്യുക.",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 68.71,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Method Study vs Work Measurement\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 9: Operations Management and Strategic Management (Operations Management)\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261227"
+}

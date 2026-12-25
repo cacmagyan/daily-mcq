@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 6,
+  "paper_code": "Paper 2",
+  "paper_name": "Corporate and Other Laws",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: Outside the syllabus: under the current (new-scheme) ICAI syllabus, CA Inter Paper 2 covers the Companies Act, the LLP Act, the General Clauses Act, Interpretation of Statutes and FEMA. The Indian Con"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

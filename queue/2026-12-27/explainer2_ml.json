@@ -1,0 +1,173 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-27",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 3",
+ "paper_name": "Quantitative Aptitude: Statistics",
+ "topic": "Correlation vs Regression",
+ "concept_topic": "Correlation vs Regression",
+ "approved": true,
+ "script": {
+  "title": "Correlation vs Regression: link or predict?",
+  "caption_hook": "Link or prediction? Correlation vs Regression in one minute",
+  "hook_label": "LINK OR PREDICT?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, study hours കൂടുതൽ ആയാൽ marks കൂടും. ഇത് correlation ആണോ regression ആണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ആദ്യം ഒരു കാര്യം പറ: നിനക്ക് link വേണോ, അതോ prediction വേണോ?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Link or predict?",
+     "sub": "Hours and marks"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അതിന്റെ difference എന്താ, Ma'am?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Correlation ആണ് link. Hours-ും marks-ും എത്ര strong ആയിട്ട് ഒരുമിച്ച് മാറുന്നു എന്ന് r കാണിക്കും, minus 1 മുതൽ plus 1 വരെ.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Correlation (r)",
+     "lines": [
+      "Strength and direction",
+      "Value from -1 to +1"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ഇത് രണ്ട് വഴിക്കും work ആകുമോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ആകും. Hours with marks എടുത്താലും marks with hours എടുത്താലും r ഒന്നുതന്നെ.",
+    "shot": "board",
+    "pose": "thumbs"
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ regression എന്താ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Regression ആ link വെച്ച് predict ചെയ്യും. Hours കൊടുത്താൽ fitted line marks estimate ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "flow",
+     "from": "Hours",
+     "from_note": "known",
+     "to": "Marks",
+     "to_note": "predicted",
+     "label": "Regression",
+     "to_on": "marks"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ marks വെച്ച് hours predict ചെയ്യാൻ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അതിന് വേറൊരു line വേണം. അപ്പോ regression-ൽ two lines ഉണ്ട്, പക്ഷേ correlation-ൽ ഒരു r മാത്രം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Correlation",
+      "lines": [
+       "One r",
+       "Both ways"
+      ],
+      "icon": "scale",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Regression",
+      "lines": [
+       "Two lines",
+       "Direction matters"
+      ],
+      "icon": "chart_up",
+      "color": "green"
+     },
+     "right_on": "two"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ r-ും slopes-ും എങ്ങനെയാ connected?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "r ആണ് bridge. Slope b y x equals r times sigma y divided by sigma x.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "formula",
+     "title": "Link r and b",
+     "formula": "b_yx = r × σy / σx",
+     "sub": "b_yx × b_xy = r²; b has the sign of r"
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "Simple test: ഒന്നിൽ നിന്ന് മറ്റൊന്ന് predict ചെയ്യണോ? Yes ആണെങ്കിൽ regression. No ആണെങ്കിൽ correlation.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Predict? Yes",
+      "= Regression"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! Link ആണ് r, prediction ആണ് regression.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 78.83,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Correlation vs Regression: link or predict?\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 3: Quantitative Aptitude: Statistics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261227"
+}

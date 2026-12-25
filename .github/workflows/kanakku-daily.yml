@@ -1,0 +1,21 @@
+name: "15. Daily നാട്ടിലെ കണക്ക് episode"
+on:
+  workflow_dispatch:
+    inputs:
+      probe: {description: "Only test picture generation", type: boolean, default: false}
+permissions:
+  contents: write
+jobs:
+  daily:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - name: Probe pictures
+        if: ${{ inputs.probe }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m mcq_agent.gemini_image "a Kerala tea shop owner pouring tea from height" /tmp/t.png

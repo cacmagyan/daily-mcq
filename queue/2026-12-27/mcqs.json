@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-27",
+  "day": 67,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-26T00:51:52+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Store Accounting - Returns to Stores",
+      "question": "Stores use perpetual weighted average. Opening 100 units @ ₹40. Purchased 300 @ ₹44. Issued 200 to production. Then 20 units returned from production to stores. Issued 100. Purchased 80 @ ₹50. Closing stock value is:",
+      "options": [
+        "₹8,300",
+        "₹9,300",
+        "₹10,020",
+        "₹9,160"
+      ],
+      "correct": "D",
+      "explanation": "Returned materials re-enter stores at the price at which they were issued (₹43), so the average stays ₹43. After the next issue, 120 units at ₹43 remain; add 80 units at ₹50.",
+      "working": [
+        {
+          "label": "Average after purchase (17,200/400)",
+          "value": "₹43"
+        },
+        {
+          "label": "Stock after issue of 200 and return of 20",
+          "value": "220 units"
+        },
+        {
+          "label": "Stock after issue of 100: 120 × 43",
+          "value": "₹5,160"
+        },
+        {
+          "label": "Add purchase 80 × 50",
+          "value": "₹4,000"
+        },
+        {
+          "label": "Closing stock (200 units)",
+          "value": "₹9,160"
+        }
+      ],
+      "why_not": {
+        "A": "Ignored the return of 20 units, so 100 units stayed instead of 120.",
+        "B": "Used simple average of ₹43 and ₹50 instead of the weighted cost of each lot.",
+        "C": "Added the returned 20 units twice, once at ₹43 again."
+      },
+      "exam_tip": "Returns to stores go back at the original issue price, so the weighted average does not change.",
+      "calculation": "avg = (100*40 + 300*44) / 400\nunits_after_issue = 400 - 200 + 20 - 100\nanswer = units_after_issue * avg + 80 * 50",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "Assumes returned material is priced at the ₹43 average at which it was issued. Option D's explanation is approximate.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes returned material is priced at the ₹43 average at which it was issued. Option D's explanation is approximate.",
+        "Checker: The question doesn't say the returned units are priced at the original issue price (₹43). This is the standard rule, and it also equals the current average, so the answer is the same either way.",
+        "Checker: It doesn't say whether the average is recalculated after the return. Under either reading the average stays at ₹43."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 67\nPaper 2A: Financial Accounting-2\nTopic: Store Accounting - Returns to Stores\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261227",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 10",
+      "paper_name": "Corporate Accounting and Auditing (Corporate Accounting)",
+      "topic": "Profit Prior to Incorporation",
+      "question": "A company incorporated on 1 August 2025 took over a business from 1 April 2025. For the year to 31 March 2026: sales ₹80 lakh (₹20 lakh up to 31 July 2025), gross profit ₹12,00,000, salaries ₹2,40,000, commission on sales ₹1,60,000, directors' fees ₹60,000. Profit prior to incorporation is:",
+      "options": [
+        "₹2,00,000",
+        "₹1,80,000",
+        "₹1,60,000",
+        "₹2,80,000"
+      ],
+      "correct": "B",
+      "explanation": "Gross profit is split on sales ratio (1:3). Salaries are split on time ratio (4:8). Commission follows sales. Directors' fees relate wholly to the post-incorporation period.",
+      "working": [
+        {
+          "label": "Pre-inc. gross profit (1/4 of 12,00,000)",
+          "value": "300000"
+        },
+        {
+          "label": "Pre-inc. salaries (4/12 of 2,40,000)",
+          "value": "80000"
+        },
+        {
+          "label": "Pre-inc. commission (1/4 of 1,60,000)",
+          "value": "40000"
+        },
+        {
+          "label": "Directors' fees charged to pre-inc.",
+          "value": "0"
+        },
+        {
+          "label": "Profit prior to incorporation",
+          "value": "180000"
+        }
+      ],
+      "why_not": {
+        "D": "Split gross profit on time ratio (4/12) instead of sales ratio.",
+        "A": "Split salaries on sales ratio instead of time ratio.",
+        "C": "Charged one-third of directors' fees to the pre-incorporation period."
+      },
+      "exam_tip": "Gross profit and selling costs follow sales ratio; fixed office costs follow time; directors' fees are post-incorporation only.",
+      "calculation": "gp = 1200000*20/80\nsal = 240000*4/12\ncom = 160000*20/80\nanswer = gp - sal - com",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The question does not say how to apportion gross profit, salaries or commission. It relies on the standard convention: GP and commission on the sales ratio, salaries on time.",
+        "Checker: It also doesn't say that directors' fees are wholly post-incorporation. This is standard, but it could be stated.",
+        "Checker: The answer does not depend on the Ind AS/AS choice, so this is not an issue."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 67\nPaper 10: Corporate Accounting and Auditing (Corporate Accounting)\nTopic: Profit Prior to Incorporation\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261227",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 18",
+      "paper_name": "Corporate Financial Reporting",
+      "topic": "Ind AS 33 - Diluted EPS",
+      "question": "FY 2025-26 (Ind AS 33): Profit attributable to equity holders ₹90,00,000; weighted average equity shares 10,00,000. Debentures of ₹50,00,000 at 10% p.a., outstanding all year, convert into 2,50,000 shares. Tax rate 25%. Diluted EPS?",
+      "options": [
+        "₹9.00",
+        "₹7.20",
+        "₹7.50",
+        "₹7.60"
+      ],
+      "correct": "C",
+      "explanation": "On conversion, interest saved is added back net of tax. Numerator ₹93,75,000; denominator 12,50,000 shares. Incremental EPS ₹1.50 is below basic ₹9, so the debentures are dilutive.",
+      "working": [
+        {
+          "label": "Interest on debentures",
+          "value": "₹5,00,000"
+        },
+        {
+          "label": "Post-tax interest (25% tax)",
+          "value": "₹3,75,000"
+        },
+        {
+          "label": "Adjusted earnings",
+          "value": "₹93,75,000"
+        },
+        {
+          "label": "Diluted shares",
+          "value": "12,50,000"
+        },
+        {
+          "label": "Diluted EPS",
+          "value": "₹7.50"
+        }
+      ],
+      "why_not": {
+        "B": "Adds the new shares but forgets to add back the interest saved on conversion.",
+        "D": "Adds back interest before tax instead of net of tax.",
+        "A": "This is basic EPS; potential shares are ignored."
+      },
+      "exam_tip": "Convertible debt: add back interest net of tax to profit, add conversion shares to the denominator, then test for dilution.",
+      "calculation": "interest = 5000000 * 10 / 100 / 5 * 5 / 5\ninterest = 5000000 * 0.10\npost_tax = interest * (1 - 0.25)\nearnings = 9000000 + post_tax\nshares = 1000000 + 250000\nanswer = earnings / shares",
+      "applicability": "Ind AS 33 Earnings per Share",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The question doesn't say that the ₹90,00,000 profit is after debenture interest. This is the standard assumption, but stating it would be cleaner.",
+        "Checker: The question doesn't say whether the interest is expensed or capitalised. A one-line note would remove that doubt.",
+        "Checker: Under Ind AS 32 the debentures may be compound instruments. This is a minor point, since the question treats them as a simple conversion."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Basic EPS vs Diluted EPS (Ind AS 33)",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 67\nPaper 18: Corporate Financial Reporting\nTopic: Ind AS 33 - Diluted EPS\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Ind AS 33 Earnings per Share.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261227",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

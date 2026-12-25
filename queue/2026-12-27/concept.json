@@ -1,0 +1,150 @@
+{
+  "kind": "concept",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 9",
+  "paper_name": "Operations Management and Strategic Management (Operations Management)",
+  "author": "Rahul kp",
+  "topic": "Method Study vs Work Measurement",
+  "title": "Method Study vs",
+  "title_highlight": "Work Measurement",
+  "hook": "how to do it vs how long!",
+  "simple_words": "Method study finds the best way to do a job. Work measurement finds the time that job should take.",
+  "definitions": [
+    {
+      "term": "Method Study",
+      "meaning": "Systematic recording and critical examination of existing ways of doing work, to develop an easier and more effective method.",
+      "note": "Think: HOW?"
+    },
+    {
+      "term": "Work Measurement",
+      "meaning": "Application of techniques to find the time a qualified worker takes to do a defined job at a defined level of performance.",
+      "note": "Think: HOW LONG?"
+    }
+  ],
+  "key_points": [
+    "==Method study== comes first: fix the best method, then time it",
+    "==Work measurement== gives the standard time, used for planning, costing and incentives",
+    "Both aim at higher productivity and lower cost",
+    "!!Timing a job before improving its method!! only measures waste"
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "same job, two questions",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Method Study",
+      "Work Measurement"
+    ],
+    "rows": [
+      [
+        "Aim",
+        "Find the best way",
+        "Find the time needed"
+      ],
+      [
+        "Key question",
+        "How should it be done?",
+        "How long should it take?"
+      ],
+      [
+        "Output",
+        "Improved method",
+        "Standard time"
+      ],
+      [
+        "Sequence",
+        "Done first",
+        "Done after method is fixed"
+      ],
+      [
+        "Tools",
+        "Flow process chart, SIMO chart",
+        "Time study, work sampling"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Method first, stopwatch later!",
+    "text": "Method study decides what the job is; work measurement then puts a time on that improved job."
+  },
+  "trick_hook": "Method = Map, Measurement = Meter",
+  "memory_trick": {
+    "mnemonic": "Map the road, then time the drive",
+    "explanation": "Method study maps the best route (way of working). Work measurement then times the drive on that route (standard time)."
+  },
+  "steps": [
+    "Read what the question asks",
+    "Way or method? Method study",
+    "Time or standard time? Work measurement",
+    "Check the sequence: method first",
+    "Name the tool that fits"
+  ],
+  "exam_tip": "In MCQs, words like motion, flow, layout and charts point to method study. Words like stopwatch, rating and standard time point to work measurement.",
+  "doubt": {
+    "question": "Can we do work measurement without method study?",
+    "answer": "You can, but the time will include the waste of a poor method. So method study is done first, then the improved method is timed."
+  },
+  "mistakes_hook": "don't mix the stopwatch and the map",
+  "mistakes": [
+    {
+      "wrong": "Work measurement finds the best method of doing a job",
+      "right": "Work measurement finds the time for a job; method study finds the best method."
+    },
+    {
+      "wrong": "Time study is a tool of method study",
+      "right": "Time study is a technique of work measurement. Flow process charts belong to method study."
+    },
+    {
+      "wrong": "Work measurement is done before method study",
+      "right": "Method study is done first; the improved method is then timed to set the standard time."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given, so past_papers is empty. Check the tool names against the ICMAI study material.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given, so past_papers is empty. Check the tool names against the ICMAI study material.",
+    "Checker 1: Definition 1 (Method Study): the standard ILO/ICMAI wording says 'existing and proposed ways of doing work', and its aim includes reducing costs. Suggested version: 'Systematic recording and critical examination of existing and proposed ways of doing work, as a means of developing and applying easier and more effective methods and reducing costs.'",
+    "Checker 1: Key point 4: 'only measures waste' overstates the point, because timing an unimproved job still measures the useful work too. Suggested version: 'Timing a job before improving its method builds the waste of a poor method into the standard time.'"
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.06,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 9: Operations Management and Strategic Management (Operations Management)\nMethod Study vs Work Measurement\n\nIn simple words: Method study finds the best way to do a job. Work measurement finds the time that job should take.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept-261227",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -1,0 +1,165 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Statistics",
+  "author": "Rahul kp",
+  "topic": "Correlation vs Regression",
+  "title": "Correlation",
+  "title_highlight": "vs Regression",
+  "hook": "link or predict?",
+  "simple_words": "Correlation tells how strongly two things move together. Regression uses that link to predict one from the other.",
+  "definitions": [
+    {
+      "term": "Correlation (r)",
+      "meaning": "A measure of the ==strength and direction== of the linear relationship between two variables. Its value lies from −1 to +1.",
+      "note": "r = 0 means no linear relation"
+    },
+    {
+      "term": "Regression",
+      "meaning": "A method to ==estimate the value of one variable== (dependent) from the known value of another (independent) using a fitted line.",
+      "note": "Two lines: Y on X and X on Y"
+    }
+  ],
+  "key_points": [
+    "Correlation has no dependent or independent variable; ==r_xy = r_yx==.",
+    "Regression has a dependent and an independent variable, so there are two lines.",
+    "r has no unit and lies between −1 and +1; !!r never exceeds 1 in size!!.",
+    "Regression coefficients b_yx and b_xy always carry the ==same sign as r==."
+  ],
+  "formula_heading": "Link Between r and b",
+  "formula_hook": "r is the bridge!",
+  "formulas": [
+    {
+      "name": "Regression coefficient of Y on X",
+      "lhs": "b_yx",
+      "rhs": "",
+      "numerator": "r × σy",
+      "denominator": "σx",
+      "square_root": false,
+      "suffix": "",
+      "legend": "b_yx = slope of Y on X; r = correlation coefficient; σx, σy = standard deviations of X and Y."
+    },
+    {
+      "name": "r from regression coefficients",
+      "lhs": "r",
+      "rhs": "± √(b_yx × b_xy)",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "b_xy = slope of X on Y. Take the sign of the b values (both have the same sign)."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Point",
+      "Correlation",
+      "Regression"
+    ],
+    "rows": [
+      [
+        "Purpose",
+        "Strength and direction",
+        "Estimate one from other"
+      ],
+      [
+        "Symmetry",
+        "r_xy = r_yx",
+        "b_yx and b_xy usually differ"
+      ],
+      [
+        "Change of scale",
+        "r is unaffected",
+        "b is affected"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same r, two different slopes!",
+    "text": "b_yx × b_xy = r², so the two regression coefficients are tied to r but are not equal."
+  },
+  "trick_hook": "Remember it like this",
+  "memory_trick": {
+    "mnemonic": "Correlation = Chat, Regression = Forecast",
+    "explanation": "Two friends chatting (r) just show closeness both ways. A weather forecast (regression) predicts one thing from another, so direction matters."
+  },
+  "steps": [
+    "Spot what is asked: link or prediction",
+    "Find r, σx, σy from the data",
+    "Use b_yx = r σy/σx or b_xy = r σx/σy",
+    "Check both b have the same sign as r",
+    "Check r² = b_yx × b_xy, then answer"
+  ],
+  "exam_tip": "If both b values are given, find r by the root of their product and take the sign of b. Also check the product is not above 1.",
+  "doubt": {
+    "question": "Why are there two regression lines but one r?",
+    "answer": "Regression depends on which variable is predicted: Y on X minimises errors in Y, X on Y minimises errors in X. r is symmetric."
+  },
+  "mistakes_hook": "Don't lose easy marks",
+  "mistakes": [
+    {
+      "wrong": "Saying high correlation proves X causes Y",
+      "right": "Correlation shows only association, not cause and effect."
+    },
+    {
+      "wrong": "Taking r = +√(b_yx × b_xy) always",
+      "right": "Give r the common sign of b_yx and b_xy; it is negative if both are negative."
+    },
+    {
+      "wrong": "Using b_yx and b_xy as equal because r is symmetric",
+      "right": "b_yx = r σy/σx and b_xy = r σx/σy; they are equal only if σx = σy."
+    },
+    {
+      "wrong": "Accepting b_yx = 1.2 and b_xy = 1.5",
+      "right": "Their product must be at most 1 since it equals r²; such values are impossible."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given. Check that the scale and origin point matches the ICAI study material.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list was given. Check that the scale and origin point matches the ICAI study material.",
+    "Checker 1: Mistake 3 'right' column: 'they are equal only if σx = σy' leaves out the case r = 0, where b_yx = b_xy = 0. Correct version: 'they are equal only if σx = σy (or r = 0, when both are zero).'",
+    "Checker 1: Table row 3 (Change of scale): 'r is unaffected' should be more precise. Correct version: 'r is unaffected by change of origin and scale in magnitude (its sign reverses if the two scale factors have opposite signs); b is affected by change of scale but not by change of origin.'"
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.08,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 3: Quantitative Aptitude: Statistics\nCorrelation vs Regression\n\nIn simple words: Correlation tells how strongly two things move together. Regression uses that link to predict one from the other.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept2-261227",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -42,13 +42,14 @@ CHECK_TOOL = {
     "input_schema": {
         "type": "object",
         "properties": {
-            "working": {"type": "string", "description": "Your own re-calculation of every number, step by step"},
+            "calculations": {"type": "array", "items": {"type": "string"},
+                             "description": "Each calculation in the episode as 'expression = result', e.g. '75,000 ÷ 50 = 1,500'"},
             "problems": {"type": "array", "items": {"type": "string"},
                          "description": "Every wrong number, wrong or outdated concept/law, mismatch between the "
                                         "narration and the screen, or Malayalam that reads badly. Empty if none."},
             "verdict": {"type": "string", "enum": ["ok", "fix"]},
         },
-        "required": ["working", "problems", "verdict"],
+        "required": ["calculations", "problems", "verdict"],
     },
 }
 
@@ -178,10 +179,11 @@ def _validate(ep: dict) -> list[str]:
 
 def _review(cfg, ep: dict, topic: dict) -> dict:
     from .generator import call_checker
-    system = ("You are a strict CA/CMA faculty reviewer and a native Malayalam speaker. Re-do every calculation "
-              "yourself. Check the concept, formulas and any law against the current ICAI/ICMAI syllabus and current "
-              "Indian law. Check that each narration line matches what is on screen, and that numbers said in "
-              "Malayalam words equal the digits on screen. Minor style points are not problems.")
+    system = ("You review a short educational reel script for CA/CMA students before it is published. "
+              "Recompute each calculation in it and list them. Check the concept, formulas and any law against the "
+              "current ICAI/ICMAI syllabus and current Indian law. Check that each narration line matches what is on "
+              "screen, and that numbers said in Malayalam words equal the digits on screen. Minor style points are "
+              "not problems.")
     user = f"Topic: {topic['topic']}\nConcept: {topic['concept']}\n\nEpisode JSON:\n{json.dumps(ep, ensure_ascii=False, indent=1)}"
     return call_checker(cfg, system, user, CHECK_TOOL, max_tokens=3000)
 

@@ -1,0 +1,323 @@
+{
+ "title": "Turf: ദിവസം എത്ര മണിക്കൂർ വേണം?",
+ "series": "നാട്ടിലെ കണക്ക് · Decode CA CMA",
+ "cast": {
+  "narrator": {
+   "label": "",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "voice": "Charon",
+   "style": "A friendly Malayalam commerce teacher explaining a real-life money calculation, clear and warm, energetic and a little dramatic at the start, natural Kerala Malayalam, English terms said naturally. Brisk pace, short pauses."
+  }
+ },
+ "scenes": [
+  {
+   "kind": "coldopen",
+   "title1": "Peak time full booking…",
+   "title2": "എന്നിട്ടും നഷ്ടം?",
+   "image": "emoji:⚽",
+   "h": 330,
+   "from": 5,
+   "to": 15,
+   "unit": "ദിവസം വേണ്ട മണിക്കൂർ",
+   "compare_at": 0,
+   "hold": 0.3,
+   "gap": 0.2,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ദിവസവും peak time full booking. എന്നിട്ടും ബിജുവിന് നഷ്ടം! Break-even-ന് പതിനഞ്ച് മണിക്കൂർ വേണം."
+    },
+    {
+     "who": "narrator",
+     "say": "എങ്ങനെ? ബിജുവിന്റെ five-a-side turf-ന്റെ കണക്ക് നോക്കാം."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "title1": "ബിജുവിന്റെ 5-a-side turf",
+   "title2": "Peak vs Off-peak",
+   "hero": [
+    "emoji:🧔🏽",
+    "emoji:⚽"
+   ],
+   "tag_small": "ദിവസം എത്ര മണിക്കൂർ ബുക്കിങ് വേണം?",
+   "tag": "?",
+   "tag_at": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ബിജുവിന് ഒരു turf. വൈകുന്നേരം peak, ബാക്കി സമയം off-peak."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "ഒരു മണിക്കൂറിൽ നിന്ന്",
+   "gap": 0.2,
+   "hold": 0.4,
+   "items": [
+    {
+     "at": 0,
+     "left": "Peak rate",
+     "right": "₹1,200"
+    },
+    {
+     "at": 0,
+     "left": "Off-peak rate",
+     "right": "₹600"
+    },
+    {
+     "at": 0,
+     "left": "Variable cost / മണിക്കൂർ",
+     "right": "− ₹200",
+     "style": "bad",
+     "size": 40
+    },
+    {
+     "at": 1,
+     "left": "Contribution Peak",
+     "right": "₹1,000",
+     "style": "good",
+     "size": 46
+    },
+    {
+     "at": 1,
+     "left": "Contribution Off-peak",
+     "right": "₹400",
+     "style": "good",
+     "size": 46
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Peak-ൽ മണിക്കൂറിന് ആയിരത്തിയിരുന്നൂറ്, off-peak-ൽ അറുനൂറ്. Variable cost ഇരുനൂറ്."
+    },
+    {
+     "who": "narrator",
+     "say": "Contribution ആയിരവും നാനൂറും."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "ബുക്കിങ് ഇല്ലെങ്കിലും",
+   "gap": 0.2,
+   "hold": 0.4,
+   "items": [
+    {
+     "at": 0,
+     "image": "emoji:🏟️",
+     "h": 230
+    },
+    {
+     "at": 0,
+     "left": "Fixed cost / മാസം",
+     "right": "₹{n}",
+     "count_to": 270000,
+     "style": "total",
+     "size": 46
+    },
+    {
+     "at": 0,
+     "left": "ദിവസം (÷ 30)",
+     "right": "₹9,000",
+     "style": "bad",
+     "size": 48
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Fixed cost മാസം രണ്ട് ലക്ഷത്തി എഴുപതിനായിരം, ദിവസം ഒമ്പതിനായിരം."
+    }
+   ]
+  },
+  {
+   "kind": "formula",
+   "header": "Weighted average contribution",
+   "gap": 0.2,
+   "hold": 0.3,
+   "items": [
+    {
+     "at": 0,
+     "y": 700,
+     "text": "Mix: Peak 1 : Off-peak 2",
+     "size": 58
+    },
+    {
+     "at": 0,
+     "y": 880,
+     "text": "(1,000 × 1 + 400 × 2) ÷ 3",
+     "size": 58
+    },
+    {
+     "at": 0,
+     "y": 1060,
+     "text": "= ₹{n} / മണിക്കൂർ",
+     "count_to": 600,
+     "size": 72,
+     "color": [
+      36,
+      140,
+      84
+     ],
+     "box": true
+    },
+    {
+     "at": 1,
+     "y": 1260,
+     "text": "₹9,000 ÷ ₹600 = 15 മണിക്കൂർ",
+     "size": 58
+    },
+    {
+     "at": 1,
+     "y": 1420,
+     "text": "പക്ഷേ ഒരു twist…",
+     "size": 54,
+     "color": [
+      200,
+      60,
+      50
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Mix ഒന്ന് : രണ്ട്. Weighted average contribution അറുനൂറ്."
+    },
+    {
+     "who": "narrator",
+     "say": "ഒമ്പതിനായിരത്തെ അറുനൂറ് കൊണ്ട് ഹരിച്ചാൽ പതിനഞ്ച് മണിക്കൂർ. പക്ഷേ ഇനി ആണ് twist."
+    }
+   ]
+  },
+  {
+   "kind": "dots",
+   "header": "15 മണിക്കൂർ = 5 peak + 10 off-peak",
+   "icon": "emoji:⚽",
+   "count": 15,
+   "base": 5,
+   "cols": 5,
+   "size": 120,
+   "col_gap": 16,
+   "row_gap": 24,
+   "top": 560,
+   "at": 0,
+   "extra_at": 0,
+   "label": "Off-peak 10 മണിക്കൂർ നിറയണം!",
+   "label_bg": [
+    200,
+    60,
+    50
+   ],
+   "label_at": 1,
+   "label_y": 1150,
+   "gap": 0.2,
+   "hold": 0.5,
+   "items": [
+    {
+     "at": 1,
+     "y": 1320,
+     "text": "5 × 1,000 + 10 × 400 = ₹9,000",
+     "size": 52,
+     "color": [
+      36,
+      140,
+      84
+     ],
+     "box": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Peak അഞ്ച് മണിക്കൂറേ ഉള്ളൂ. ബാക്കി പത്ത് മണിക്കൂർ off-peak-ൽ നിറയണം."
+    },
+    {
+     "who": "narrator",
+     "say": "Peak മാത്രം നോക്കിയാൽ ഒമ്പത് മണിക്കൂർ മതി എന്ന് തോന്നും. അതാണ് തെറ്റ്."
+    }
+   ],
+   "extra_delay": 1.3
+  },
+  {
+   "kind": "exam",
+   "title": "Costing · Exam card",
+   "rows": [
+    {
+     "at": 0,
+     "text": "Contribution p.h. = Rate − Variable cost"
+    },
+    {
+     "at": 0,
+     "text": "Weighted avg contribution = Σ(C × mix) ÷ Σ mix"
+    },
+    {
+     "at": 0,
+     "text": "BEP (hours) = Fixed cost ÷ Weighted avg C"
+    },
+    {
+     "at": 0,
+     "text": "Sales mix മാറിയാൽ, BEP മാറും",
+     "color": [
+      200,
+      60,
+      50
+     ]
+    },
+    {
+     "at": 0,
+     "text": "Avg C ₹600 | BEP 15 hrs (5 + 10)",
+     "color": [
+      36,
+      140,
+      84
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Exam-ൽ ഇത് weighted average contribution, BEP. Card save ചെയ്യൂ."
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "lines_shown": [
+    "Peak full ആയാലും",
+    "Mix നോക്കൂ",
+    "Share ചെയ്യൂ"
+   ],
+   "hero": [
+    "emoji:🧔🏽",
+    "emoji:⚽"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Turf തുടങ്ങാൻ നോക്കുന്ന friend-ന് share ചെയ്യൂ."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "line1": "Peak time full booking…",
+  "line2": "എന്നിട്ടും നഷ്ടം?",
+  "hero": [
+   "emoji:🧔🏽",
+   "emoji:⚽"
+  ],
+  "from": 5,
+  "to": 15,
+  "unit": "ദിവസം വേണ്ട മണിക്കൂർ"
+ }
+}

@@ -68,6 +68,9 @@ def _card(d, box, fill=CARD, outline=INK, r=28, shadow=True):
 
 def _pill(d, cx, cy, text, size, bg=BLUE, fg=(255, 255, 255), pad=26):
     from PIL import ImageDraw  # noqa: F401
+    text = text.replace("→", "›")
+    while size > 22 and _tw(d, text, size) + pad * 2 > W - 120:
+        size -= 2
     tw = _txt(d, (-10000, -10000), text, size, fg)
     w = tw + pad * 2
     h = int(size * 1.7)
@@ -84,6 +87,7 @@ def _tw(d, text, size):
 
 def _txt(d, xy, text, size, fill, anchor="ls", maxw=None):
     """K._text_runs plus right anchors and shrink-to-fit (maxw; centred text defaults to the safe width)."""
+    text = text.replace("→", "›").replace("⇒", "›").replace("←", "‹").replace("↑", "").replace("↓", "")
     if maxw is None and anchor.startswith("m"):
         maxw = W - 180
     while maxw and size > 20 and _tw(d, text, size) > maxw:
@@ -311,7 +315,14 @@ def draw_scene(img, sc, lt, ats, base, cache):
     elif kind == "dots":
         n, cols = sc["count"], sc.get("cols", 4)
         cg, rg = sc.get("col_gap", 40), sc.get("row_gap", 60)
-        pic = _asset(cache, base, sc["icon"], sc.get("size", 170), (W - 160) / cols - cg)
+        rows = (n + cols - 1) // cols
+        top = sc.get("top", 560)
+        size = sc.get("size", 170)
+        pic = _asset(cache, base, sc["icon"], size, (W - 160) / cols - cg)
+        while top + rows * (pic.height + rg) > 1120 and size > 30:     # keep the grid above the label + subtitles
+            size -= 4
+            rg = min(rg, 16)
+            pic = _asset(cache, base, sc["icon"], size, (W - 160) / cols - cg)
         nb = sc.get("base", n)
         k0 = k_at({"at": sc.get("at", 0)}, dur=1.0)
         k1 = k_at({"at": sc.get("extra_at", 0)}, dur=1.0) - sc.get("extra_delay", 0)
@@ -319,17 +330,20 @@ def draw_scene(img, sc, lt, ats, base, cache):
         for i in range(n):
             r, c = divmod(i, cols)
             cx = W / 2 + (c - (cols - 1) / 2) * (pic.width + cg)
-            cy = sc.get("top", 640) + r * (pic.height + rg)
+            cy = top + pic.height / 2 + r * (pic.height + rg)
             if i < nb:
                 _paste(img, pic, cx, cy, (k0 * nb - i) * 1.5 if k0 > 0 else 0)
             else:
                 j = i - nb
                 _paste(img, hot, cx, cy, (k1 * (n - nb) - j) * 1.5 if k1 > 0 else 0)
+        y = top + rows * (pic.height + rg) + 50
         if sc.get("label"):
             kk = k_at({"at": sc.get("label_at", 0)})
             if kk > 0:
-                _pill(d, W / 2, sc.get("label_y", 1400), sc["label"], 54, bg=tuple(sc.get("label_bg", GREEN)))
-        _items(img, d, sc, k_at)
+                _pill(d, W / 2, y, sc["label"], 50, bg=tuple(sc.get("label_bg", GREEN)))
+            y += 150
+        auto = [dict(it, y=max(it.get("y", 0), y + 60 + 150 * j)) for j, it in enumerate(sc.get("items", []))]
+        _items(img, d, dict(sc, items=[it for it in auto if it["y"] <= 1290]), k_at)
 
     elif kind == "bar":
         total, split = sc["total"], sc["split"]
@@ -476,7 +490,10 @@ def render(episode: str) -> dict:
     ff.stdin.close()
     ff.wait()
     raw.unlink(missing_ok=True)
-    cover.convert("RGB").save(out / f"{episode}_cover.jpg", quality=90)
+    cover_img = cover
+    cover_img.convert("RGB").save(out / f"{episode}_cover.jpg", quality=90)
+    if story.get("cover"):
+        globals()["cover"](episode)
     return {"video": str(mp4.relative_to(ROOT)), "seconds": round(total, 1)}
 
 

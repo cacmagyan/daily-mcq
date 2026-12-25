@@ -81,12 +81,12 @@ STRUCTURE (8-block retention script):
 7. "exam": 4-6 rows: the formulas + the episode's numbers in one green row. Exam language, correct as per the
    current ICAI / ICMAI syllabus and the current law.
 8. "end": one call to action (share / save / comment).
-Total 12-15 narration lines, about 800-950 Malayalam characters of narration in all (~60 s). 1-3 lines per scene.
+Total 11-14 narration lines, about 700-850 Malayalam characters of narration in all (~60 s; going longer loses viewers). 1-3 lines per scene, each line under 120 characters. Short on-screen headers (under 30 characters).
 
 LANGUAGE: natural spoken Kerala Malayalam, friendly teacher. Keep CA/CMA terms in English (contribution,
 break-even, fixed cost, depreciation, residential status…). In "say" write numbers as Malayalam words (so the
 voice reads them well); on screen ("text", "right", "header", titles) use digits with ₹ and Indian commas.
-No emoji in any on-screen text. The person gets a Kerala name (vary it: e.g. Shaji, Rasheed, Biju, Sreeja,
+No emoji and no arrow symbols (→ ↑ ↓) in any on-screen text; write 'vs' or words instead. The person gets a Kerala name (vary it: e.g. Shaji, Rasheed, Biju, Sreeja,
 Fathima, Thomas, Anil, Lakshmi); never use the name Rahul.
 
 FORMAT: exactly the JSON format of the example below (same keys). Scene kinds and their fields:
@@ -147,6 +147,9 @@ def _validate(ep: dict) -> list[str]:
             if ln.get("who") != "narrator" or not ln.get("say"):
                 errs.append(f"scene {i}: bad line {ln}")
             chars += len(ln.get("say", ""))
+            if len(ln.get("say", "")) > 125:
+                errs.append(f"scene {i}: a narration line has {len(ln['say'])} characters; keep each line under 120 "
+                            "(split it into two lines)")
         nlines += len(lines)
         for key in ("image", "hero", "icon"):
             if key in s and not pic_ok(s[key]):
@@ -167,9 +170,9 @@ def _validate(ep: dict) -> list[str]:
                         "and cols at most 12 — if the real number is bigger, let each dot stand for 10 or 100 and say so "
                         "in the label")
     if not 10 <= nlines <= 16:
-        errs.append(f"{nlines} narration lines; need 12-15")
-    if not 600 <= chars <= 1150:
-        errs.append(f"{chars} narration characters; need 800-950")
+        errs.append(f"{nlines} narration lines; need 11-14")
+    if not 550 <= chars <= 980:
+        errs.append(f"{chars} narration characters; need 700-850 (about 60 seconds)")
     cv = ep.get("cover") or {}
     for f in ("line1", "line2", "hero"):
         if f not in cv:

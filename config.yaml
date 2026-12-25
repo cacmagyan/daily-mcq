@@ -226,6 +226,7 @@ stories:
   within_hours: 6               # a Story more than 6 hours late is skipped
 
 instagram:
+  paused: true      # 25 Dec: stop all posting on @cacmagyan. Decode CA CMA (Malayalam) keeps posting. false = resume.
   graph_host: "graph.instagram.com"   # use "graph.facebook.com" if you connect through a Facebook Page
   api_version: "v26.0"
   # Where Instagram downloads the images from, tried in order.

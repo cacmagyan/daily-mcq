@@ -372,7 +372,10 @@ def main(argv: list[str] | None = None) -> int:
         from .pipeline import publish_due
         at = dt.time.fromisoformat(args.at) if args.at else None
         day = cfg.resolve_date(args.date)
-        code = 0 if args.only == "ml" else publish_due(cfg, day, at, args.dry_run, args.strict, args.limit)
+        paused = bool(cfg.instagram.get("paused"))           # @cacmagyan posting stopped; Decode carries on
+        if paused and args.only != "ml":
+            print("@cacmagyan posting is paused (instagram.paused in config.yaml): only Decode CA CMA posts")
+        code = 0 if (args.only == "ml" or paused) else publish_due(cfg, day, at, args.dry_run, args.strict, args.limit)
         from . import malayalam as M
         try:
             ml = M.publish(cfg, day, at or cfg.now().time(), args.dry_run)

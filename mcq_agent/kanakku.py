@@ -94,6 +94,43 @@ def _txt(d, xy, text, size, fill, anchor="ls", maxw=None):
     return K._text_runs(d, (x, y), text, size, fill, anchor=anchor)
 
 
+def _counted(it, k, key="text"):
+    """'{n}' in the text counts up from count_from to count_to over ~0.9 s."""
+    t = it[key]
+    if "count_to" in it and "{n}" in t:
+        a, b = it.get("count_from", 0), it["count_to"]
+        t = t.replace("{n}", _fmt(a + (b - a) * _ease(max(0.0, min(1.0, k / 2)))))
+    return t
+
+
+def _tint(cache, pic, col, amt=0.55):
+    from PIL import Image
+    key = ("tint", id(pic), col)
+    if key not in cache:
+        solid = Image.new("RGBA", pic.size, col + (255,))
+        t = Image.blend(pic, solid, amt)
+        t.putalpha(pic.getchannel("A"))
+        cache[key] = t
+    return cache[key]
+
+
+def _shake(lt, t0, amp=12, dur=1.4):
+    x = lt - t0
+    return amp * math.sin(x * 26) * max(0.0, 1 - x / dur) if x > 0 else 0.0
+
+
+def _items(img, d, sc, k_at):
+    for it in sc.get("items", []):
+        k = k_at(it)
+        if k <= 0:
+            continue
+        e = _ease(k)
+        y = it["y"]
+        if it.get("box"):
+            _card(d, [120, y - 110, W - 120, y + 60], fill=tuple(it.get("box_fill", (255, 246, 214))), outline=INK)
+        _txt(d, (W / 2, y + 20 * (1 - e)), _counted(it, k), it.get("size", 64), tuple(it.get("color", INK)) + (int(255 * e),), anchor="ms", maxw=W - 300 if it.get("box") else None)
+
+
 def _asset(cache, base, name, h, maxw=None):
     from PIL import Image
     key = (name, h, maxw)
@@ -163,6 +200,23 @@ def draw_scene(img, sc, lt, ats, base, cache):
                 _txt(d, (W / 2, 1350), sc["tag_small"], 36, INK, anchor="ms")
                 _txt(d, (W / 2, 1422), sc["tag"], 64, INK, anchor="ms")
 
+    elif kind == "coldopen":
+        k = _ease(lt / 0.5)
+        _txt(d, (W / 2, 330 - 30 * (1 - k)), sc["title1"], 70, INK + (int(255 * k),), anchor="ms")
+        _txt(d, (W / 2, 450 - 30 * (1 - k)), sc["title2"], 100, RED + (int(255 * k),), anchor="ms")
+        pic = _asset(cache, base, sc["image"], sc.get("h", 320))
+        _paste(img, pic, W / 2 + _shake(lt, 0.3, 16, 2.0), 760, lt / 0.5)
+        kk = k_at({"at": sc.get("compare_at", 0)})
+        if kk > 0:
+            e = _ease(kk)
+            a, b = sc["from"], sc["to"]
+            v = a + (b - a) * _ease(max(0.0, min(1.0, (kk - 0.6) / 2)))
+            _card(d, [110, 1000, W - 110, 1290], fill=CARD)
+            w = _txt(d, (300, 1200), str(a), 120, (150, 156, 170, int(255 * e)), anchor="ms")
+            d.line([(300 - w / 2 - 10, 1160), (300 + w / 2 + 10, 1160)], fill=RED + (int(255 * e),), width=10)
+            _txt(d, (W - 330, 1200), str(int(round(v))), 150, RED + (int(255 * e),), anchor="ms")
+            _txt(d, (W / 2, 1265), sc.get("unit", ""), 40, INK + (int(255 * e),), anchor="ms")
+
     elif kind == "card":
         x0, x1 = 90, W - 90
         y = sc.get("top", 470)
@@ -173,7 +227,8 @@ def draw_scene(img, sc, lt, ats, base, cache):
             e = _ease(k)
             if it.get("image"):
                 pic = _asset(cache, base, it["image"], it.get("h", 300))
-                _paste(img, pic, it.get("x", W / 2), y + it.get("h", 300) / 2, k)
+                dx = _shake(lt, ats[it.get("at", 0)] if ats else 0) if it.get("shake") else 0
+                _paste(img, pic, it.get("x", W / 2) + dx, y + it.get("h", 300) / 2, k)
                 y += it.get("h", 300) + 30
                 continue
             hh = it.get("height", 120)
@@ -185,7 +240,7 @@ def draw_scene(img, sc, lt, ats, base, cache):
             rw = 0
             if it.get("right"):
                 col = {"good": GREEN, "bad": RED, "total": BLUE}.get(hl, INK)
-                rw = _txt(d, (x1 - 40, cy), it["right"], it.get("size", 44) + 6, col + (int(255 * e),), anchor="rs")
+                rw = _txt(d, (x1 - 40, cy), _counted(it, k, "right"), it.get("size", 44) + 6, col + (int(255 * e),), anchor="rs")
             _txt(d, (x0 + 40, cy), it["left"], it.get("size", 44), INK + (int(255 * e),), maxw=x1 - x0 - 110 - rw)
             y += hh + 34
 
@@ -200,29 +255,30 @@ def draw_scene(img, sc, lt, ats, base, cache):
         _txt(d, (W / 2, 1450), "?", int(260 * pulse), GOLD, anchor="ms")
 
     elif kind == "formula":
-        for it in sc["items"]:
-            k = k_at(it)
-            if k <= 0:
-                continue
-            e = _ease(k)
-            y = it["y"]
-            if it.get("box"):
-                _card(d, [120, y - 110, W - 120, y + 60], fill=(255, 246, 214), outline=INK)
-            _txt(d, (W / 2, y + 20 * (1 - e)), it["text"], it.get("size", 64), tuple(it.get("color", INK)) + (int(255 * e),), anchor="ms")
+        _items(img, d, sc, k_at)
 
     elif kind == "dots":
         n, cols = sc["count"], sc.get("cols", 4)
-        pic = _asset(cache, base, sc["icon"], sc.get("size", 170), (W - 160) / cols - 40)
+        cg, rg = sc.get("col_gap", 40), sc.get("row_gap", 60)
+        pic = _asset(cache, base, sc["icon"], sc.get("size", 170), (W - 160) / cols - cg)
+        nb = sc.get("base", n)
         k0 = k_at({"at": sc.get("at", 0)}, dur=1.0)
+        k1 = k_at({"at": sc.get("extra_at", 0)}, dur=1.0) - sc.get("extra_delay", 0)
+        hot = _tint(cache, pic, tuple(sc.get("extra_color", RED))) if nb < n else pic
         for i in range(n):
             r, c = divmod(i, cols)
-            cx = W / 2 + (c - (cols - 1) / 2) * (pic.width + 40)
-            cy = sc.get("top", 640) + r * (pic.height + 60)
-            _paste(img, pic, cx, cy, (k0 * n - i) * 1.5 if k0 > 0 else 0)
+            cx = W / 2 + (c - (cols - 1) / 2) * (pic.width + cg)
+            cy = sc.get("top", 640) + r * (pic.height + rg)
+            if i < nb:
+                _paste(img, pic, cx, cy, (k0 * nb - i) * 1.5 if k0 > 0 else 0)
+            else:
+                j = i - nb
+                _paste(img, hot, cx, cy, (k1 * (n - nb) - j) * 1.5 if k1 > 0 else 0)
         if sc.get("label"):
             kk = k_at({"at": sc.get("label_at", 0)})
             if kk > 0:
-                _pill(d, W / 2, sc.get("label_y", 1400), sc["label"], 54, bg=GREEN)
+                _pill(d, W / 2, sc.get("label_y", 1400), sc["label"], 54, bg=tuple(sc.get("label_bg", GREEN)))
+        _items(img, d, sc, k_at)
 
     elif kind == "bar":
         total, split = sc["total"], sc["split"]

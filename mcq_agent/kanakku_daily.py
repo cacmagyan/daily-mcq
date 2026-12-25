@@ -1,0 +1,271 @@
+"""Daily നാട്ടിലെ കണക്ക് episode for Decode CA CMA.
+
+  make  — picks the next topic from stories/kanakku/topics.json, Claude writes the episode (scenes, cover,
+          caption), a second Claude pass re-does every calculation and checks the concept; one rewrite if it
+          finds problems, otherwise the day is skipped. Then renders the video (Gemini voice) and the cover.
+  post  — posts today's rendered episode at the scheduled time, with the designed cover. Never twice.
+
+State: stories/kanakku/daily.json  {"days": {date: {"episode", "topic", "status"}}}
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import re
+import sys
+
+from .config import ROOT, Config
+
+BASE = ROOT / "stories" / "kanakku"
+STATE = BASE / "daily.json"
+KINDS = {"coldopen", "hook", "card", "question", "formula", "dots", "bar", "exam", "end"}
+
+WRITE_TOOL = {
+    "name": "submit_episode",
+    "description": "Submit the finished episode.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "slug": {"type": "string", "description": "short ascii id, e.g. tea_shop"},
+            "episode": {"type": "object", "description": "The episode JSON exactly in the format of the example"},
+            "caption": {"type": "string", "description": "Instagram caption in Malayalam (English terms allowed), "
+                                                         "with 5-9 hashtags at the end. No 'ref' line."},
+        },
+        "required": ["slug", "episode", "caption"],
+    },
+}
+
+CHECK_TOOL = {
+    "name": "submit_review",
+    "description": "Submit your review of the episode.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "working": {"type": "string", "description": "Your own re-calculation of every number, step by step"},
+            "problems": {"type": "array", "items": {"type": "string"},
+                         "description": "Every wrong number, wrong or outdated concept/law, mismatch between the "
+                                        "narration and the screen, or Malayalam that reads badly. Empty if none."},
+            "verdict": {"type": "string", "enum": ["ok", "fix"]},
+        },
+        "required": ["working", "problems", "verdict"],
+    },
+}
+
+
+def _state() -> dict:
+    return json.loads(STATE.read_text()) if STATE.exists() else {"days": {}}
+
+
+def _save(st: dict) -> None:
+    STATE.write_text(json.dumps(st, indent=1, ensure_ascii=False))
+
+
+def _assets() -> list[str]:
+    return sorted(p.name for p in (BASE / "assets").glob("*.png"))
+
+
+def _system() -> str:
+    example = (BASE / "shawarma.json").read_text()
+    return f"""You write one episode of "നാട്ടിലെ കണക്ക്", a daily ~60 second Instagram reel on the Malayalam channel
+Decode CA CMA (@decodecacma). Audience: CA / CMA students in Kerala. Each episode takes a real-life Kerala money
+situation and answers it with ONE CA/CMA concept, ending on an Exam card students save.
+
+STRUCTURE (8-block retention script):
+1. "coldopen": the most surprising result FIRST (the twist or the answer), as a question that hooks. from/to are
+   two numbers that show the surprise (e.g. 50 -> 84).
+2. "hook": introduce the person and the situation in one line.
+3-6. 3 or 4 teaching scenes ("card", "formula", "dots", "bar", "question"), building to the result.
+   Put one open loop ("പക്ഷേ…" / "ഇനി ആണ് twist") before the strongest scene.
+7. "exam": 4-6 rows: the formulas + the episode's numbers in one green row. Exam language, correct as per the
+   current ICAI / ICMAI syllabus and the current law.
+8. "end": one call to action (share / save / comment).
+Total 12-15 narration lines, about 800-950 Malayalam characters of narration in all (~60 s). 1-3 lines per scene.
+
+LANGUAGE: natural spoken Kerala Malayalam, friendly teacher. Keep CA/CMA terms in English (contribution,
+break-even, fixed cost, depreciation, residential status…). In "say" write numbers as Malayalam words (so the
+voice reads them well); on screen ("text", "right", "header", titles) use digits with ₹ and Indian commas.
+No emoji in any on-screen text. The person gets a Kerala name (vary it: e.g. Shaji, Rasheed, Biju, Sreeja,
+Fathima, Thomas, Anil, Lakshmi); never use the name Rahul.
+
+FORMAT: exactly the JSON format of the example below (same keys). Scene kinds and their fields:
+- coldopen: title1, title2, image, h, from, to, unit, compare_at
+- hook: title1, title2, hero, tag_small, tag, tag_at
+- card: header, items[] each either {{at, image, h, shake?}} or {{at, left, right, style?: good|bad|total, size?,
+  count_to? (with "{{n}}" in right)}}; at most 5 items
+- formula: header, items[] {{at, y, text, size?, color?, box?, count_to?}}; y between 650 and 1400, 150+ apart
+- dots: header, icon, count (<= 96), base?, cols (<= 12), size, col_gap, row_gap, top, at, extra_at, extra_delay,
+  label, label_bg, label_at, label_y, items[] (as formula)
+- bar: header, caption, total, split, a_label, b_label, a_at, b_at, b_color?, items[] (y about 1220-1380)
+- question: text
+- exam: title, rows[] {{at, text, color?}}
+- end: lines_shown (3 short lines), hero
+Every scene has "lines": [{{"who": "narrator", "say": "..."}}]. "at" = index of the line in that scene when the
+item appears (0, 1, 2). Colours: green [36,140,84], red [200,60,50], blue [34,86,170].
+Also include "cover": {{"line1", "line2", "hero", "from", "to", "unit"}} (thumbnail; line2 is the hook question).
+
+PICTURES (image / hero / icon): either a file from this list: {", ".join(_assets())}
+or a Noto emoji written as "emoji:☕". A hero may be a list of two, e.g. ["emoji:🧔🏽", "emoji:☕"] (a person
+with skin tone 🏽 + their business). Use pictures that fit the story; emoji are the default.
+
+Keep the narrator "cast" exactly as in the example. Write "series": "നാട്ടിലെ കണക്ക് · Decode CA CMA".
+
+EXAMPLE EPISODE:
+{example}
+"""
+
+
+def _validate(ep: dict) -> list[str]:
+    errs = []
+    scenes = ep.get("scenes") or []
+    if not 7 <= len(scenes) <= 10:
+        errs.append(f"{len(scenes)} scenes; need 7-10")
+    if scenes and scenes[0].get("kind") != "coldopen":
+        errs.append("first scene must be coldopen")
+    if scenes and scenes[-1].get("kind") != "end":
+        errs.append("last scene must be end")
+    if not any(s.get("kind") == "exam" for s in scenes):
+        errs.append("no exam scene")
+    assets = set(_assets())
+
+    def pic_ok(p):
+        if isinstance(p, list):
+            return all(pic_ok(x) for x in p)
+        return isinstance(p, str) and (p.startswith("emoji:") and len(p) > 6 or p in assets)
+
+    nlines, chars = 0, 0
+    for i, s in enumerate(scenes):
+        k = s.get("kind")
+        if k not in KINDS:
+            errs.append(f"scene {i}: unknown kind {k}")
+            continue
+        lines = s.get("lines") or []
+        if not 1 <= len(lines) <= 3:
+            errs.append(f"scene {i}: {len(lines)} lines")
+        for ln in lines:
+            if ln.get("who") != "narrator" or not ln.get("say"):
+                errs.append(f"scene {i}: bad line {ln}")
+            chars += len(ln.get("say", ""))
+        nlines += len(lines)
+        for key in ("image", "hero", "icon"):
+            if key in s and not pic_ok(s[key]):
+                errs.append(f"scene {i}: picture {s[key]!r} not available")
+        for it in s.get("items", []) + s.get("rows", []):
+            if it.get("at", 0) >= max(1, len(lines)):
+                errs.append(f"scene {i}: item 'at' {it.get('at')} but only {len(lines)} lines")
+            if "image" in it and not pic_ok(it["image"]):
+                errs.append(f"scene {i}: picture {it['image']!r} not available")
+        need = {"coldopen": ["title1", "title2", "image", "from", "to"], "hook": ["title1", "title2", "hero"],
+                "card": ["items"], "formula": ["items"], "dots": ["icon", "count"], "bar": ["total", "split"],
+                "question": ["text"], "exam": ["title", "rows"], "end": ["lines_shown"]}[k]
+        for f in need:
+            if f not in s:
+                errs.append(f"scene {i} ({k}): missing {f}")
+        if k == "dots" and (s.get("count", 0) > 96 or s.get("cols", 4) > 12):
+            errs.append(f"scene {i}: too many dots")
+    if not 10 <= nlines <= 16:
+        errs.append(f"{nlines} narration lines; need 12-15")
+    if not 600 <= chars <= 1150:
+        errs.append(f"{chars} narration characters; need 800-950")
+    cv = ep.get("cover") or {}
+    for f in ("line1", "line2", "hero"):
+        if f not in cv:
+            errs.append(f"cover: missing {f}")
+    if "hero" in cv and not pic_ok(cv["hero"]):
+        errs.append("cover hero not available")
+    return errs
+
+
+def _review(cfg, ep: dict, topic: dict) -> dict:
+    from .generator import call_checker
+    system = ("You are a strict CA/CMA faculty reviewer and a native Malayalam speaker. Re-do every calculation "
+              "yourself. Check the concept, formulas and any law against the current ICAI/ICMAI syllabus and current "
+              "Indian law. Check that each narration line matches what is on screen, and that numbers said in "
+              "Malayalam words equal the digits on screen. Minor style points are not problems.")
+    user = f"Topic: {topic['topic']}\nConcept: {topic['concept']}\n\nEpisode JSON:\n{json.dumps(ep, ensure_ascii=False, indent=1)}"
+    return call_checker(cfg, system, user, CHECK_TOOL, max_tokens=3000)
+
+
+def _write(cfg, topic: dict, feedback: str = "") -> dict:
+    from .generator import _call_claude
+    user = (f"Today's topic: {topic['topic']}\nConcept to teach: {topic['concept']} ({topic['paper']}).\n"
+            "Use realistic Kerala numbers that divide cleanly. Make the cold open genuinely surprising.")
+    if feedback:
+        user += f"\n\nA reviewer found these problems in your last draft; fix all of them:\n{feedback}"
+    return _call_claude(cfg.models.get("writer", "claude-sonnet-5-5"), _system(), user, WRITE_TOOL, max_tokens=8000)
+
+
+def make(date: dt.date) -> int:
+    cfg = Config()
+    st = _state()
+    day = st["days"].get(date.isoformat())
+    if day and day.get("status") in ("rendered", "posted"):
+        print(f"{date}: already {day['status']} ({day['episode']})")
+        return 0
+    used = {d["topic"] for d in st["days"].values()} | {"auto_rickshaw", "shawarma"}
+    topics = [t for t in json.loads((BASE / "topics.json").read_text()) if t["id"] not in used]
+    if not topics:
+        print("topic bank used up: add topics to stories/kanakku/topics.json")
+        return 1
+    topic = topics[0]
+    print(f"{date}: {topic['id']}")
+    feedback, ok = "", False
+    for attempt in range(2):
+        out = _write(cfg, topic, feedback)
+        ep = out["episode"]
+        if isinstance(ep, str):
+            ep = json.loads(ep)
+        ep.setdefault("series", "നാട്ടിലെ കണക്ക് · Decode CA CMA")
+        ep["cast"] = json.loads((BASE / "shawarma.json").read_text())["cast"]
+        errs = _validate(ep)
+        if errs:
+            print("  format problems:", errs)
+            feedback = "\n".join(errs)
+            continue
+        rv = _review(cfg, ep, topic)
+        probs = rv.get("problems") or []
+        print(f"  review: {rv.get('verdict')} {probs}")
+        if rv.get("verdict") == "ok" or not probs:
+            ok = True
+            break
+        feedback = "\n".join(probs)
+    if not ok:
+        st["days"][date.isoformat()] = {"topic": topic["id"], "status": "held", "why": feedback[:1500]}
+        _save(st)
+        print("held: problems remain, nothing will be posted today")
+        return 0
+    slug = re.sub(r"[^a-z0-9_]", "", str(out.get("slug") or topic["id"]).lower()) or topic["id"]
+    name = f"d{date:%Y%m%d}_{slug}"
+    (BASE / f"{name}.json").write_text(json.dumps(ep, ensure_ascii=False, indent=1))
+    ref = f"kanakku-{date:%Y%m%d}-{slug}"
+    (BASE / f"{name}.caption.txt").write_text(out["caption"].strip() + f"\n\nref {ref}\n")
+    from . import kanakku
+    res = kanakku.render(name)
+    kanakku.cover(name)
+    st["days"][date.isoformat()] = {"episode": name, "topic": topic["id"], "status": "rendered",
+                                    "seconds": res.get("seconds")}
+    _save(st)
+    print(f"rendered {name}: {res}")
+    return 0
+
+
+def post(date: dt.date) -> int:
+    st = _state()
+    day = st["days"].get(date.isoformat())
+    if not day or day.get("status") != "rendered":
+        print(f"{date}: nothing to post ({day and day.get('status')})")
+        return 0
+    from . import kanakku
+    code = kanakku.post(day["episode"])
+    rec = json.loads((BASE / "posted.json").read_text()) if (BASE / "posted.json").exists() else {}
+    if day["episode"] in rec:
+        day["status"] = "posted"
+        day["permalink"] = rec[day["episode"]].get("permalink")
+        _save(st)
+    return code
+
+
+if __name__ == "__main__":   # python -m mcq_agent.kanakku_daily make|post [YYYY-MM-DD]
+    cfg = Config()
+    d = dt.date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] else cfg.now().date()
+    sys.exit(make(d) if sys.argv[1] == "make" else post(d))

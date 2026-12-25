@@ -416,3 +416,8 @@ malayalam:
     post_time: "20:00"           # the evening explainer (English one at 19:30)
     second_post_time: "09:00"    # the morning explainer (English one at 08:30)
     hashtags: ["#CAMalayalam", "#CMAMalayalam", "#Malayalam", "#CAKerala", "#DecodeCACMA"]
+
+# നാട്ടിലെ കണക്ക് (Decode CA CMA): one real-life CA/CMA reel a day, written by Claude, numbers re-checked by a
+# second pass, rendered ~14:15 IST and posted 18:00 IST (workflow 15). Topics: stories/kanakku/topics.json.
+kanakku:
+  enabled: true

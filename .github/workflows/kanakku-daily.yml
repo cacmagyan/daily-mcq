@@ -1,10 +1,23 @@
 name: "15. Daily നാട്ടിലെ കണക്ക് episode"
+# Decode CA CMA's daily real-life CA/CMA reel (stories/kanakku). Afternoon: Claude writes today's episode, a second
+# pass re-checks every number, then it is rendered (Gemini voice; its free quota resets ~13:30 IST). 18:00 IST: posted
+# with its designed cover. Turn off with kanakku.enabled: false in config.yaml.
 on:
+  schedule:
+    - cron: "47 8 * * *"      # 14:17 IST make
+    - cron: "47 9 * * *"      # 15:17 IST make (back-up)
+    - cron: "47 10 * * *"     # 16:17 IST make (back-up)
+    - cron: "32 12 * * *"     # 18:02 IST post
+    - cron: "52 12 * * *"     # 18:22 IST post (retry)
   workflow_dispatch:
     inputs:
-      probe: {description: "Only test picture generation", type: boolean, default: false}
+      step: {description: "make or post", required: true, default: "make"}
+      date: {description: "YYYY-MM-DD (blank = today)", required: false, default: ""}
 permissions:
   contents: write
+concurrency:
+  group: kanakku
+  cancel-in-progress: false
 jobs:
   daily:
     runs-on: ubuntu-24.04
@@ -13,9 +26,39 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: {python-version: "3.12", cache: pip}
-      - run: pip install -r requirements.txt
-      - name: Probe pictures
-        if: ${{ inputs.probe }}
+      - name: Which step
+        id: s
+        run: |
+          S="${{ inputs.step }}"
+          if [ -z "$S" ]; then case "${{ github.event.schedule }}" in "32 12 * * *"|"52 12 * * *") S=post;; *) S=make;; esac; fi
+          echo "step=$S" >> "$GITHUB_OUTPUT"
+          python - <<'PY'
+          import yaml, sys
+          c = yaml.safe_load(open("config.yaml")).get("kanakku") or {}
+          sys.exit(0 if c.get("enabled", True) else 78)
+          PY
+      - name: Install
         env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+          mkdir -p ~/.fonts && curl -sfL -o ~/.fonts/NotoSansMalayalam.ttf "https://github.com/google/fonts/raw/main/ofl/notosansmalayalam/NotoSansMalayalam%5Bwdth,wght%5D.ttf" && fc-cache -f >/dev/null
+          if [ "${{ steps.s.outputs.step }}" = "make" ] && [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then npm install -g @anthropic-ai/claude-code >/dev/null; fi
+      - name: Run
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m mcq_agent.gemini_image "a Kerala tea shop owner pouring tea from height" /tmp/t.png
+          IG_ACCESS_TOKEN_DECODE: ${{ secrets.IG_ACCESS_TOKEN_DECODE }}
+          CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
+          TTS_CACHE: stories/kanakku/voices
+          PYTHONUNBUFFERED: "1"
+        run: python -m mcq_agent.kanakku_daily "${{ steps.s.outputs.step }}" "${{ inputs.date }}"
+      - name: Save
+        if: ${{ always() }}
+        run: |
+          git config user.name "mcq-agent"; git config user.email "mcq-agent@users.noreply.github.com"
+          git add stories/kanakku
+          git commit -q -m "നാട്ടിലെ കണക്ക്: ${{ steps.s.outputs.step }} [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done

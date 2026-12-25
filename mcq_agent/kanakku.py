@@ -132,11 +132,61 @@ def _items(img, d, sc, k_at):
         _txt(d, (W / 2, y + 20 * (1 - e)), _counted(it, k), it.get("size", 64), tuple(it.get("color", INK)) + (int(255 * e),), anchor="ms", maxw=W - 300 if it.get("box") else None)
 
 
+def _emoji_img(e: str):
+    """A Noto emoji as RGBA: the sharp 512 px PNG from Google's noto-emoji repo (kept in stories/kanakku/emoji),
+    else drawn from the colour emoji font at 109 px."""
+    from PIL import Image, ImageDraw, ImageFont
+    code = "_".join(f"{ord(ch):x}" for ch in e if ord(ch) != 0xFE0F)
+    d = ROOT / "stories" / "kanakku" / "emoji"
+    f = d / f"{code}.png"
+    if not f.exists():
+        try:
+            import requests
+            r = requests.get(f"https://raw.githubusercontent.com/googlefonts/noto-emoji/main/png/512/emoji_u{code}.png", timeout=30)
+            if r.ok and r.content[:4] == b"\x89PNG":
+                d.mkdir(parents=True, exist_ok=True)
+                f.write_bytes(r.content)
+        except Exception:  # noqa: BLE001  (offline: fall back to the font)
+            pass
+    if f.exists():
+        return Image.open(f).convert("RGBA")
+    for fp in ("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", str(Path.home() / ".fonts/NotoColorEmoji.ttf")):
+        if Path(fp).exists():
+            font = ImageFont.truetype(fp, 109)
+            im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+            ImageDraw.Draw(im).text((10, 10), e, font=font, embedded_color=True)
+            bb = im.getbbox()
+            if bb:
+                return im.crop(bb)
+    return Image.new("RGBA", (8, 8), (0, 0, 0, 0))
+
+
+def _load(base, name):
+    from PIL import Image
+    if isinstance(name, list):          # a group, e.g. ["emoji:🧔🏽", "emoji:☕"]: first one full height, the rest 70%
+        ims = [_load(base, n) for n in name]
+        hh = max(im.height for im in ims)
+        scaled = []
+        for i, im in enumerate(ims):
+            t = hh if i == 0 else int(hh * 0.7)
+            scaled.append(im.resize((max(1, round(im.width * t / im.height)), t), Image.LANCZOS))
+        gap = int(hh * 0.06)
+        out = Image.new("RGBA", (sum(x.width for x in scaled) + gap * (len(scaled) - 1), hh), (0, 0, 0, 0))
+        x = 0
+        for im in scaled:
+            out.alpha_composite(im, (x, hh - im.height))
+            x += im.width + gap
+        return out
+    if str(name).startswith("emoji:"):
+        return _emoji_img(str(name)[6:])
+    return Image.open(base / "assets" / name).convert("RGBA")
+
+
 def _asset(cache, base, name, h, maxw=None):
     from PIL import Image
-    key = (name, h, maxw)
+    key = (json.dumps(name, ensure_ascii=False), h, maxw)
     if key not in cache:
-        im = Image.open(base / "assets" / name).convert("RGBA")
+        im = _load(base, name)
         s = h / im.height
         if maxw and im.width * s > maxw:
             s = maxw / im.width
@@ -467,7 +517,7 @@ def post(episode: str) -> int:
     import os
     import re
     from .config import Config
-    from .hosting import HostingError, public_url, video_urls
+    from .hosting import HostingError, public_url, urls_for, video_urls
     from .instagram import Instagram
     cfg = Config()
     base = ROOT / "stories" / "kanakku"
@@ -490,10 +540,15 @@ def post(episode: str) -> int:
         result = {"media_id": already["id"], "permalink": already.get("permalink", ""), "note": "found existing post"}
     else:
         cover_url = ""
+        thumb = base / "out" / f"{episode}_thumb.jpg"
         try:
-            cover_url = public_url("cloudinary", cover(episode), cfg.instagram)
+            if thumb.exists():                       # committed with the video: served from the public repo
+                cover_url = urls_for([thumb], cfg.instagram)[0][0]
+            else:
+                cover_url = public_url("cloudinary", cover(episode), cfg.instagram)
         except (HostingError, KeyError, OSError) as exc:
             print(f"no designed cover ({exc}); using a frame")
+        print(f"cover: {cover_url or 'frame at 2.5 s'}")
         result = ig.post_reel(video_urls(base / "out" / f"{episode}.mp4", cfg.instagram), caption, share_to_feed=True,
                               trial=None, audio_name="നാട്ടിലെ കണക്ക് · Decode CA CMA", thumb_offset=2500,
                               cover_url=cover_url)

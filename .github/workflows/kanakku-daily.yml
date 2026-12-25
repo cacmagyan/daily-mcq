@@ -32,11 +32,6 @@ jobs:
           S="${{ inputs.step }}"
           if [ -z "$S" ]; then case "${{ github.event.schedule }}" in "32 12 * * *"|"52 12 * * *") S=post;; *) S=make;; esac; fi
           echo "step=$S" >> "$GITHUB_OUTPUT"
-          python - <<'PY'
-          import yaml, sys
-          c = yaml.safe_load(open("config.yaml")).get("kanakku") or {}
-          sys.exit(0 if c.get("enabled", True) else 78)
-          PY
       - name: Install
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}

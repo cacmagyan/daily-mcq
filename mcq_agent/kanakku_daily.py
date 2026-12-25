@@ -267,5 +267,8 @@ def post(date: dt.date) -> int:
 
 if __name__ == "__main__":   # python -m mcq_agent.kanakku_daily make|post [YYYY-MM-DD]
     cfg = Config()
+    if not (cfg.raw.get("kanakku") or {}).get("enabled", True):
+        print("kanakku.enabled is false in config.yaml")
+        sys.exit(0)
     d = dt.date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] else cfg.now().date()
     sys.exit(make(d) if sys.argv[1] == "make" else post(d))

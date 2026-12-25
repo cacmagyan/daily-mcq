@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       name: {description: "Story folder under stories/", required: true, default: "result_night"}
-      part: {description: "For an animated series: the part file (e.g. part1). Empty = picture story.", required: false, default: ""}
+      part: {description: "For an animated series: the part file (e.g. part1). For name=kanakku: the episode (e.g. auto_rickshaw). Empty = picture story.", required: false, default: ""}
       sfx: {description: "Sound effects for this render: JSON {name: download link}. Fetched for this run only, never saved.", required: false, default: ""}
 permissions:
   contents: write
@@ -45,7 +45,8 @@ jobs:
           PYTHONUNBUFFERED: "1"
           TTS_CACHE: stories/${{ inputs.name }}/voices
         run: |
-          if [ -n "$PART" ]; then python -m mcq_agent.kadha_anim "$NAME" "$PART"; else python -m mcq_agent.kadha "$NAME"; fi
+          if [ "$NAME" = "kanakku" ]; then python -m mcq_agent.kanakku "$PART"
+          elif [ -n "$PART" ]; then python -m mcq_agent.kadha_anim "$NAME" "$PART"; else python -m mcq_agent.kadha "$NAME"; fi
       - name: Save
         if: ${{ always() }}
         env:

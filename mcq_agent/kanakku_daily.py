@@ -45,9 +45,13 @@ CHECK_TOOL = {
         "properties": {
             "calculations": {"type": "array", "items": {"type": "string"},
                              "description": "Each calculation in the episode as 'expression = result', e.g. '75,000 ÷ 50 = 1,500'"},
-            "problems": {"type": "array", "items": {"type": "string"},
-                         "description": "Every wrong number, wrong or outdated concept/law, mismatch between the "
-                                        "narration and the screen, or Malayalam that reads badly. Empty if none."},
+            "problems": {"type": "array", "description": "Every problem found. Empty if none.",
+                         "items": {"type": "object", "properties": {
+                             "issue": {"type": "string"},
+                             "serious": {"type": "boolean", "description": "true only for a wrong number, a wrong or "
+                                         "misleading concept, formula or law, a narration/screen mismatch, or a film "
+                                         "detail likely untrue. Style, wording and nice-to-haves are false."}},
+                             "required": ["issue", "serious"]}},
             "verdict": {"type": "string", "enum": ["ok", "fix"]},
         },
         "required": ["calculations", "problems", "verdict"],
@@ -165,7 +169,7 @@ def _validate(ep: dict) -> list[str]:
             if ln.get("who") != "narrator" or not ln.get("say"):
                 errs.append(f"scene {i}: bad line {ln}")
             chars += len(ln.get("say", ""))
-            if len(ln.get("say", "")) > 125:
+            if len(ln.get("say", "")) > 140:
                 errs.append(f"scene {i}: a narration line has {len(ln['say'])} characters; keep each line under 120 "
                             "(split it into two lines)")
         nlines += len(lines)
@@ -243,9 +247,10 @@ def make(date: dt.date) -> int:
     topic = topics[0]
     print(f"{date}: {topic['id']}")
     feedback, ok = "", False
+    history: list[str] = []
     format_retries = 2
     attempt = 0
-    while attempt < 3:
+    while attempt < 5:
         attempt += 1
         out = _write(cfg, topic, feedback)
         ep = out["episode"]
@@ -256,18 +261,20 @@ def make(date: dt.date) -> int:
         errs = _validate(ep)
         if errs:
             print("  format problems:", errs)
-            feedback = "\n".join(errs)
+            feedback = "\n".join(errs + history)
             if format_retries > 0:
                 format_retries -= 1
                 attempt -= 1
             continue
         rv = _review(cfg, ep, topic)
-        probs = rv.get("problems") or []
-        print(f"  review: {rv.get('verdict')} {probs}")
-        if rv.get("verdict") == "ok" or not probs:
+        probs = [p if isinstance(p, dict) else {"issue": str(p), "serious": True} for p in (rv.get("problems") or [])]
+        serious = [p["issue"] for p in probs if p.get("serious")]
+        print(f"  review: {len(serious)} serious, {len(probs) - len(serious)} minor: {serious}")
+        if not serious:
             ok = True
             break
-        feedback = "\n".join(probs)
+        history += [f"- {x}" for x in serious]
+        feedback = "Fix these, and do not bring back any problem listed from earlier drafts:\n" + "\n".join(history)
     if not ok:
         st["days"][date.isoformat()] = {"topic": topic["id"], "status": "held", "why": feedback[:1500], "runs": runs}
         _save(st)

@@ -14,6 +14,12 @@
    "seconds": 53.8,
    "permalink": "https://www.instagram.com/reel/DhajdQhhnMm/",
    "note": "posted 26 Dec 19:51 after the 26th episode went out at 00:32"
+  },
+  "2026-12-27": {
+   "topic": "murali_nri_tax",
+   "status": "held",
+   "why": "Fix these, and do not bring back any problem listed from earlier drafts:\n- Wrong number in the return year. Murali spends 181 days in India and 184 in the Gulf, so he gets only about 6 months of Gulf salary that year (about ₹12 lakh at ₹2 lakh a month). The Non-resident card and the narration still say ₹24 lakh is the non-taxable salary 'that year', and so do the exam card ('ഗൾഫ് ₹24 ലക്ഷം tax ₹0'), the cold open and the cover. Either use about ₹12 lakh for the return year, or say clearly that ₹24 lakh is a full Gulf year's salary.\n- The exception for Indian citizens working abroad is part of the stated concept, but the narration never explains it. It appears only as an exam-card row ('ജോലിക്കായി വിദേശത്ത് പോകുന്ന citizen: 182 days മാത്രം') that a beginner can't follow. The row is also incomplete. Explanation 1 to Sec 6(1) covers (a) a citizen leaving India for employment and (b) a citizen or person of Indian origin visiting India. For (b), the 60 days becomes 182, or 120 if Indian income other than foreign-source income is over ₹15 lakh. The script should say why this doesn't change Murali's result: he fails 365 days in 4 years anyway, and someone returning for good is generally not treated as 'on a visit'.\n- The wrap-up card says tax depends on days in India 'more than the place of work' (ജോലി ചെയ്ത സ്ഥലത്തേക്കാൾ). This is misleading. Days in India decide residential status. Whether income is taxable also depends on where it accrues or is received, and salary for work done ",
+   "runs": 1
   }
  }
 }

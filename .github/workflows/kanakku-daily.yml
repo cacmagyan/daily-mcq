@@ -58,4 +58,4 @@ jobs:
           git config user.name "mcq-agent"; git config user.email "mcq-agent@users.noreply.github.com"
           git add stories/kanakku
           git commit -q -m "നാട്ടിലെ കണക്ക്: ${{ steps.s.outputs.step }} [skip ci]" || exit 0
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep 5; done

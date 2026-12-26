@@ -1,0 +1,144 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-28",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 10",
+ "paper_name": "Corporate Accounting and Auditing (Auditing)",
+ "topic": "Permanent File vs Current Audit File",
+ "concept_topic": "Permanent File vs Current Audit File",
+ "approved": true,
+ "script": {
+  "title": "Permanent File vs Current Audit File",
+  "caption_hook": "Two audit drawers, one question: carried forward or this year's work?",
+  "hook_label": "WHICH DRAWER?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, client-ന്റെ MOA-യും ഈ വർഷത്തെ audit programme-ഉം same file ആണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു client-ന് രണ്ട് drawer ഉണ്ടെന്ന് വിചാരിക്ക്. ഒരു ചോദ്യമേ ഉള്ളൂ: carried forward ആണോ, അതോ ഈ വർഷത്തെ work ആണോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Two Drawers",
+     "sub": "Forward or this year?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ carried forward സാധനങ്ങൾക്ക് ഏത് drawer ആണ് Ma'am?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അത് Permanent File ആണ്. ഓരോ വർഷവും ഉപയോഗിക്കുന്ന background ഇതിലാണ്: MOA പോലുള്ള legal structure, key agreements, internal control record.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Permanent File",
+     "lines": [
+      "Legal structure, MOA",
+      "Key agreements",
+      "Internal control record"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "പഴയ വർഷങ്ങളിലെ സാധനങ്ങളോ? കഴിഞ്ഞ വർഷത്തെ accounts പോലെ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതും അവിടെ തന്നെ: മുൻ വർഷങ്ങളിലെ audited accounts, significant observations, ratio and trend analysis. Permanent equals past plus pillars.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Also Permanent",
+     "lines": [
+      "Earlier audited accounts",
+      "Past observations",
+      "Ratio and trend analysis"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "പക്ഷേ ratios ഓരോ വർഷവും മാറില്ലേ? അത് ഈ വർഷത്തെ work അല്ലേ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല doubt! Significant ratios-ഉം trends-ഉം background ആയി സൂക്ഷിക്കും, അതുകൊണ്ട് Permanent. ഈ വർഷത്തെ balances-ന്റെ സ്വന്തം analysis Current-ലേക്ക് പോകും.",
+    "shot": "board",
+    "pose": "happy"
+   },
+   {
+    "who": "boy",
+    "say": "ശരി, അപ്പോ Current File-ൽ ശരിക്കും എന്താ ഉള്ളത്?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Current File ഈ വർഷത്തെ work ആണ്: audit programme, ഈ വർഷത്തെ balances-ന്റെ analysis, representation letters, confirmations.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Current File",
+     "lines": [
+      "Audit programme",
+      "This year's analysis",
+      "Representation letters",
+      "Confirmations"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! MOA Permanent-ലേക്ക്, audit programme Current-ലേക്ക്!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "കറക്റ്റ്! ഒരു simple test: ഇത് future audits-ലേക്ക് carried forward ചെയ്യുമോ? Yes ആണെങ്കിൽ Permanent File. No ആണെങ്കിൽ Current File.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: Permanent",
+      "No: Current"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 86.54,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · Permanent File vs Current Audit File\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 10: Corporate Accounting and Auditing (Auditing)\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261228"
+}

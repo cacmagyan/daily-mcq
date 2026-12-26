@@ -1,0 +1,133 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-28",
+ "course_id": "ca_final",
+ "paper_code": "Paper 4",
+ "paper_name": "Direct Tax Laws and International Taxation",
+ "topic": "Previous Year vs Assessment Year",
+ "concept_topic": "Previous Year vs Assessment Year",
+ "approved": true,
+ "script": {
+  "title": "Previous Year vs Assessment Year",
+  "caption_hook": "Earned in June 2025. Which year's return? Previous year vs assessment year.",
+  "hook_label": "WHEN WAS IT EARNED?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഞാൻ 2025 June-ൽ freelancing ചെയ്ത് ₹20,000 earn ചെയ്തു. ഇത് ഏത് year-ലെ tax return-ൽ വരും?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരൊറ്റ ചോദ്യമാണ് ഇത് decide ചെയ്യുന്നത്: എപ്പോഴാ earn ചെയ്തത്? June 2025 financial year 2025-26-ൽ ആണ്. അതാണ് നിന്റെ previous year.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Previous Year (PY)",
+     "sub": "Year the income is earned"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ previous year എന്നാൽ ഞാൻ earn ചെയ്യുന്ന year അല്ലേ. Tax-ഉം ആ year-ലേക്ക് തന്നെയാണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "Tax assess ചെയ്യുന്നത് അടുത്ത year-ലാണ്, അതാണ് assessment year. രണ്ട് year-ലും ഒന്ന് വീതം plus ചെയ്യൂ: 2025-26 ആകും 2026-27.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "2025-26",
+     "from_note": "Income earned",
+     "to": "2026-27",
+     "to_note": "Tax assessed",
+     "label": "Add one",
+     "to_on": "assessment"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓ! അപ്പോ എന്റെ ₹20,000 2026-27-ലെ return-ൽ ആണോ പോകുന്നത്?",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Step one, date note ചെയ്യുക. Step two, അതിന്റെ financial year കണ്ടുപിടിക്കുക. Step three, രണ്ട് year-ലും ഒന്ന് വീതം plus ചെയ്യുക.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "list",
+     "title": "Your ₹20,000",
+     "lines": [
+      "Earned: June 2025",
+      "PY: 2025-26",
+      "AY: 2026-27"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ഏത് year-ലെ tax rates ആണ് apply ആകുക, 2025-26 ആണോ 2026-27 ആണോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Assessment year-ലെ Finance Act rates ആണ് apply ആകുന്നത്. അതുകൊണ്ട് നിന്റെ ₹20,000-ന് 2026-27 rates ആണ്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Rates of the AY",
+     "sub": "Finance Act of that AY"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ income year-ഉം rate year-ഉം different ആണ്. രസമുണ്ട്!",
+    "shot": "desk",
+    "pose": "happy",
+    "react": "happy"
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ easy trick ആണല്ലോ. രണ്ട് year-ലും ഒന്ന് വീതം plus ചെയ്താൽ മതി!",
+    "shot": "close",
+    "pose": "excited"
+   },
+   {
+    "who": "teacher",
+    "say": "ഓർത്തോ: previous year-ൽ earn ചെയ്യും, assessment year-ൽ assess ചെയ്യും. Past produces, after assesses.",
+    "shot": "board",
+    "pose": "wink",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Earn in PY,",
+      "assess in AY"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 82.27,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · Previous Year vs Assessment Year\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 4: Direct Tax Laws and International Taxation\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261228"
+}

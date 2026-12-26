@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 6,
+  "paper_code": "Paper 3",
+  "paper_name": "Quantitative Aptitude: Statistics",
+  "topic": "Measures of Central Tendency: Mean, Median, Mode",
+  "tip": "Revise combined mean, median by cumulative frequency, and mode formula: L + (f1-f0)/(2f1-f0-f2) x h.",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

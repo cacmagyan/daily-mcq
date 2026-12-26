@@ -420,4 +420,4 @@ malayalam:
 # നാട്ടിലെ കണക്ക് (Decode CA CMA): one real-life CA/CMA reel a day, written by Claude, numbers re-checked by a
 # second pass, rendered ~14:15 IST and posted 18:00 IST (workflow 15). Topics: stories/kanakku/topics.json.
 kanakku:
-  enabled: true
+  enabled: false    # 26 Dec: paused while the format is reworked (hook, quality gate). true = resume.

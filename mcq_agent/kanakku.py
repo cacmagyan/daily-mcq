@@ -303,13 +303,22 @@ def draw_scene(img, sc, lt, ats, base, cache):
 
     elif kind == "question":
         k = _ease(lt / 0.5)
-        _card(d, [110, 620, W - 110, 1180], fill=CARD)
         q = sc["text"]
-        lines = K._wrap(d, q, 66, W - 320)
+        size = 66
+        lines = K._wrap(d, q, size, W - 320)
+        while len(lines) * size * 1.5 > 760 and size > 36:      # shrink until it fits the card
+            size -= 4
+            lines = K._wrap(d, q, size, W - 320)
+        lh = int(size * 1.5)
+        hgt = len(lines) * lh + 120
+        y0 = 560 if hgt > 600 else 620
+        _card(d, [110, y0, W - 110, y0 + max(hgt, 560)], fill=CARD)
+        ty = y0 + (max(hgt, 560) - len(lines) * lh) / 2 + size
         for i, ln in enumerate(lines):
-            _txt(d, (W / 2, 800 + i * 100), ln, 66, INK + (int(255 * k),), anchor="ms")
-        pulse = 1 + 0.08 * math.sin(lt * 5)
-        _txt(d, (W / 2, 1450), "?", int(260 * pulse), GOLD, anchor="ms")
+            _txt(d, (W / 2, ty + i * lh), ln, size, INK + (int(255 * k),), anchor="ms")
+        if y0 + max(hgt, 560) < 1250:
+            pulse = 1 + 0.08 * math.sin(lt * 5)
+            _txt(d, (W / 2, 1420), "?" if "?" in q else "!", int(200 * pulse), GOLD, anchor="ms")
 
     elif kind == "formula":
         _items(img, d, sc, k_at)

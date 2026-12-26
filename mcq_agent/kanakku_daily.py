@@ -97,9 +97,8 @@ the term. Length is not a problem; clarity is.
 
 STRUCTURE:
 1. "coldopen": the film moment and the surprising question. May open with ONE famous short dialogue from the film
-   (at most 6 words, in quotes) as a meme reference. If the topic has no number twist, use a "hook"-style cold open:
-   still kind "coldopen" but from/to can be small (e.g. 0 and 1) only if they mean something; otherwise put them as
-   the two options (e.g. from 1 = "Valid", to 2 = "Voidable") is NOT allowed: from/to must be numbers.
+   (at most 6 words, in quotes) as a meme reference. from/to/unit only when there is a real number twist
+   (e.g. 50 -> 84); otherwise leave them out and give "tag": a short answer teaser (e.g. "Contract Act s.19").
 2. "hook": the film situation in plain words (who, what happened).
 3. "question" scene: what the idea/term means, in simple words.
 4-9. step-by-step teaching scenes ("card", "formula", "dots", "bar", "question"), one step each, building to the
@@ -118,7 +117,7 @@ No emoji and no arrow symbols (→ ↑ ↓) in any on-screen text; write 'vs' or
 Fathima, Thomas, Anil, Lakshmi); never use the name Rahul.
 
 FORMAT: exactly the JSON format of the example below (same keys). Scene kinds and their fields:
-- coldopen: title1, title2, image, h, from, to, unit, compare_at
+- coldopen: title1, title2, image, h, compare_at, and either from, to, unit (numbers) or tag
 - hook: title1, title2, hero, tag_small, tag, tag_at
 - card: header, items[] each either {{at, image, h, shake?}} or {{at, left, right, style?: good|bad|total, size?,
   count_to? (with "{{n}}" in right)}}; at most 5 items
@@ -195,7 +194,7 @@ def _validate(ep: dict) -> list[str]:
                 errs.append(f"scene {i}: item 'at' {it.get('at')} but only {len(lines)} lines")
             if "image" in it and not pic_ok(it["image"]):
                 errs.append(f"scene {i}: picture {it['image']!r} not available")
-        need = {"coldopen": ["title1", "title2", "image", "from", "to"], "hook": ["title1", "title2", "hero"],
+        need = {"coldopen": ["title1", "title2", "image"], "hook": ["title1", "title2", "hero"],
                 "card": ["items"], "formula": ["items"], "dots": ["icon", "count"], "bar": ["total", "split"],
                 "question": ["text"], "exam": ["title", "rows"], "end": ["lines_shown"]}[k]
         for f in need:

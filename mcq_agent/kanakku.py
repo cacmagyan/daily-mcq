@@ -262,7 +262,9 @@ def draw_scene(img, sc, lt, ats, base, cache):
         pic = _asset(cache, base, sc["image"], sc.get("h", 320))
         _paste(img, pic, W / 2 + _shake(lt, 0.3, 16, 2.0), 760, lt / 0.5)
         kk = k_at({"at": sc.get("compare_at", 0)})
-        if kk > 0:
+        if kk > 0 and "from" not in sc and sc.get("tag"):
+            _pill(d, W / 2, 1150, sc["tag"], 60, bg=GOLD, fg=INK)
+        elif kk > 0 and "from" in sc:
             e = _ease(kk)
             a, b = sc["from"], sc["to"]
             v = a + (b - a) * _ease(max(0.0, min(1.0, (kk - 0.6) / 2)))

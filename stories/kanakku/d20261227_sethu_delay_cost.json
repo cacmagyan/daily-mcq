@@ -1,0 +1,329 @@
+{
+ "title": "Sethu-വിന്റെ biscuit factory: delay-ന്റെ cost",
+ "series": "നാട്ടിലെ കണക്ക് · Decode CA CMA",
+ "cast": {
+  "narrator": {
+   "label": "",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "voice": "Charon",
+   "style": "A friendly Malayalam commerce teacher explaining a real-life money calculation, clear and warm, energetic and a little dramatic at the start, natural Kerala Malayalam, English terms said naturally. Brisk pace, short pauses."
+  }
+ },
+ "scenes": [
+  {
+   "kind": "coldopen",
+   "title1": "ഒരു biscuit പോലും വിറ്റില്ല…",
+   "title2": "നഷ്ടം ₹6 ലക്ഷം?",
+   "image": "emoji:🍪",
+   "h": 330,
+   "from": 0,
+   "to": 6,
+   "unit": "ലക്ഷം ₹ നഷ്ടം, 6 മാസം delay (സങ്കൽപ്പം)",
+   "compare_at": 0,
+   "hold": 0.3,
+   "gap": 0.2,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ഒരു biscuit പോലും വിൽക്കാതെ, ആറ് മാസം കൊണ്ട് ആറ് ലക്ഷം രൂപയുടെ നഷ്ടം!"
+    },
+    {
+     "who": "narrator",
+     "say": "മിഥുനം സിനിമയിലെ സേതുവിന്റെ biscuit factory. നമുക്ക് ഒന്ന് കണക്ക് കൂട്ടി നോക്കാം, ഇത് നമ്മുടെ സ്വന്തം illustration ആണ്."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "title1": "മിഥുനം: സേതുവിന്റെ biscuit factory",
+   "title2": "സങ്കൽപ്പിക്കാം: licence ആറ് മാസം വൈകി",
+   "hero": [
+    "emoji:🧑🏽",
+    "emoji:🍪"
+   ],
+   "tag_small": "Delay-ന് മാസം എത്ര cost?",
+   "tag": "?",
+   "tag_at": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "സിനിമയിൽ സേതു licence-നായി ഓഫീസുകൾ കയറിയിറങ്ങുന്നു. സങ്കൽപ്പിക്കാം: factory റെഡി, licence ആറ് മാസം വൈകി."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "വിൽപ്പന ഇല്ലെങ്കിലും പോകുന്നത്",
+   "gap": 0.2,
+   "hold": 0.4,
+   "items": [
+    {
+     "at": 0,
+     "image": "shop.png",
+     "h": 220
+    },
+    {
+     "at": 0,
+     "left": "Rent, staff, security",
+     "right": "₹80,000"
+    },
+    {
+     "at": 0,
+     "left": "Loan interest",
+     "right": "₹30,000"
+    },
+    {
+     "at": 1,
+     "left": "മാസം പോകുന്നത് (cash)",
+     "right": "₹{n}",
+     "count_to": 110000,
+     "style": "total",
+     "size": 46
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Rent, staff, security എൺപതിനായിരം. Loan interest മുപ്പതിനായിരം."
+    },
+    {
+     "who": "narrator",
+     "say": "ഓടിയാലും നിന്നാലും മാസം ഒരു ലക്ഷത്തി പതിനായിരം പോകും."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "Factory ഓടിയിരുന്നെങ്കിൽ",
+   "gap": 0.2,
+   "hold": 0.4,
+   "items": [
+    {
+     "at": 0,
+     "image": "emoji:🍪",
+     "h": 220
+    },
+    {
+     "at": 0,
+     "left": "Packets / മാസം",
+     "right": "10,000"
+    },
+    {
+     "at": 0,
+     "left": "Contribution / packet",
+     "right": "₹10"
+    },
+    {
+     "at": 1,
+     "left": "Contribution / മാസം",
+     "right": "₹{n}",
+     "count_to": 100000,
+     "style": "good",
+     "size": 48
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "മാസം പതിനായിരം packet, ഒരു packet-ൽ contribution പത്ത് രൂപ."
+    },
+    {
+     "who": "narrator",
+     "say": "അങ്ങനെ മാസം ഒരു ലക്ഷം രൂപ contribution കിട്ടിയേനെ."
+    }
+   ]
+  },
+  {
+   "kind": "formula",
+   "header": "ഓടിയാൽ vs കാത്തിരുന്നാൽ",
+   "gap": 0.2,
+   "hold": 0.3,
+   "items": [
+    {
+     "at": 0,
+     "y": 700,
+     "text": "ഓടിയാൽ: 1,00,000 − 1,10,000",
+     "size": 54
+    },
+    {
+     "at": 0,
+     "y": 830,
+     "text": "= − ₹10,000",
+     "size": 70
+    },
+    {
+     "at": 0,
+     "y": 1000,
+     "text": "കാത്തിരുന്നാൽ: − ₹1,10,000",
+     "size": 58,
+     "color": [
+      200,
+      60,
+      50
+     ]
+    },
+    {
+     "at": 1,
+     "y": 1300,
+     "text": "ഇനി ആണ് twist: delay-ന്റെ cost?",
+     "size": 54,
+     "color": [
+      200,
+      60,
+      50
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ഓടിയാൽ നഷ്ടം വെറും പതിനായിരം. കാത്തിരുന്നാൽ ഒരു ലക്ഷത്തി പതിനായിരം."
+    },
+    {
+     "who": "narrator",
+     "say": "പക്ഷേ ഇതിൽ delay-ന്റെ യഥാർത്ഥ cost എത്ര?"
+    }
+   ]
+  },
+  {
+   "kind": "dots",
+   "header": "Forgone contribution: ₹1,00,000 / മാസം",
+   "icon": "emoji:🍪",
+   "count": 6,
+   "base": 0,
+   "cols": 6,
+   "size": 120,
+   "col_gap": 12,
+   "row_gap": 18,
+   "top": 620,
+   "at": 0,
+   "extra_at": 0,
+   "label": "6 മാസം = ₹6,00,000",
+   "label_bg": [
+    200,
+    60,
+    50
+   ],
+   "label_at": 1,
+   "label_y": 950,
+   "gap": 0.2,
+   "hold": 0.5,
+   "items": [
+    {
+     "at": 1,
+     "y": 1120,
+     "text": "Fixed cost + interest: രണ്ടിലും ഉണ്ട്, കൂട്ടരുത്",
+     "size": 46,
+     "color": [
+      34,
+      86,
+      170
+     ],
+     "box": true
+    },
+    {
+     "at": 1,
+     "y": 1320,
+     "text": "Cash idle ആയി പോയത്: ₹6,60,000 (വേറെ line)",
+     "size": 44
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "വ്യത്യാസം ഒരു ലക്ഷം, അതാണ് forgone contribution. Fixed cost രണ്ടിലും ഉള്ളത് കൊണ്ട് കൂട്ടരുത്."
+    },
+    {
+     "who": "narrator",
+     "say": "ആറ് മാസം, ആറ് ലക്ഷം. ആറ് ലക്ഷത്തി അറുപതിനായിരം cash പോയത് വേറെ കണക്കാണ്."
+    }
+   ],
+   "extra_delay": 1
+  },
+  {
+   "kind": "exam",
+   "title": "Relevant Costing · Exam card",
+   "rows": [
+    {
+     "at": 0,
+     "text": "Cost of delay = Contribution forgone"
+    },
+    {
+     "at": 0,
+     "text": "Contribution = Sales − Variable cost"
+    },
+    {
+     "at": 0,
+     "text": "Fixed cost: രണ്ട് option-ലും ഉണ്ട്, irrelevant",
+     "color": [
+      200,
+      60,
+      50
+     ]
+    },
+    {
+     "at": 0,
+     "text": "Loan interest = committed cost: കൂട്ടരുത്",
+     "color": [
+      200,
+      60,
+      50
+     ]
+    },
+    {
+     "at": 0,
+     "text": "Sunk cost = കഴിഞ്ഞ കാലത്തെ ചെലവ്"
+    },
+    {
+     "at": 0,
+     "text": "₹10 × 10,000 = ₹1,00,000 / മാസം; 6 മാസം ₹6,00,000",
+     "color": [
+      36,
+      140,
+      84
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Exam-ൽ ഇത് relevant costing. Committed fixed cost കൂട്ടിയാൽ double counting ആകും. Card save ചെയ്യൂ."
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "lines_shown": [
+    "Delay-ന് ഒരു വിലയുണ്ട്",
+    "Contribution മാത്രം എണ്ണൂ",
+    "Save ചെയ്യൂ"
+   ],
+   "hero": [
+    "emoji:🧑🏽",
+    "emoji:🍪"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ഇഷ്ടപ്പെട്ടെങ്കിൽ save ചെയ്ത് ഒരു കൂട്ടുകാരന് share ചെയ്യൂ."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "line1": "ഒരു biscuit പോലും വിറ്റില്ല…",
+  "line2": "നഷ്ടം ₹6 ലക്ഷം?",
+  "hero": [
+   "emoji:🧑🏽",
+   "emoji:🍪"
+  ],
+  "from": 0,
+  "to": 6,
+  "unit": "ലക്ഷം ₹ നഷ്ടം (സങ്കൽപ്പം)"
+ }
+}

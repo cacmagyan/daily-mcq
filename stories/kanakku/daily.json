@@ -14,6 +14,12 @@
    "seconds": 53.8,
    "permalink": "https://www.instagram.com/reel/DhajdQhhnMm/",
    "note": "posted 26 Dec 19:51 after the 26th episode went out at 00:32"
+  },
+  "2026-12-27": {
+   "topic": "mithunam_biscuit",
+   "status": "held",
+   "why": "Exam card row 'Interest = Opportunity cost of capital' and the narration 'fixed cost, opportunity cost of capital' blur two ideas. If the ₹10 lakh is borrowed, the 12% interest is a real cash cost, not an opportunity cost. It is only an opportunity cost if it is Sethu's own capital. The script never says which, and the cold open calls the whole ₹4,80,000 money that 'പോയി' (cash gone). State whether it is a loan or own funds and label it to match.\nExam card row 'Idle period cost: product cost-ൽ ചേർക്കില്ല (abnormal)' is oversimplified. The CAS rule on leaving abnormal idle time/idle capacity cost out of product cost applies during production. Costs before production starts are pre-operative, and under AS 10/Ind AS 16 and AS 16/Ind AS 23 some can be capitalised, e.g. borrowing cost during a delay that is a necessary part of getting approvals. The narration also never mentions this on-screen row.\n'ആദ്യ ലാഭത്തിന് മുമ്പ്!' / 'ലാഭം തുടങ്ങും മുമ്പ്…ഇത്രയും വിൽക്കണം' is misleading. The 96,000 packets only cover the delay cost. Normal monthly fixed costs (₹80,000/month) still have to be covered after production starts, so first profit needs more than 96,000 packets. The ₹4.8 lakh is also already spent (a sunk cost), which the recovery idea should acknowledge.\nMalayalam: 'എൺപതിനായിരം ഗുണിക്കണം ആറ് മാസം' reads badly. Better: 'എൺപതിനായിരത്തെ ആറ് കൊണ്ട് ഗുണിച്ചാൽ നാല് ലക്ഷത്തി എൺപതിനായിരം'.",
+   "runs": 1
   }
  }
 }

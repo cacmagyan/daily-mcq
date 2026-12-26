@@ -9,6 +9,8 @@ on:
     - cron: "47 10 * * *"     # 16:17 IST make (back-up)
     - cron: "32 12 * * *"     # 18:02 IST post
     - cron: "52 12 * * *"     # 18:22 IST post (retry)
+    - cron: "32 13 * * *"     # 19:02 IST post (retry; GitHub often fires late)
+    - cron: "32 14 * * *"     # 20:02 IST post (retry)
   workflow_dispatch:
     inputs:
       step: {description: "make or post", required: true, default: "make"}
@@ -30,7 +32,7 @@ jobs:
         id: s
         run: |
           S="${{ inputs.step }}"
-          if [ -z "$S" ]; then case "${{ github.event.schedule }}" in "32 12 * * *"|"52 12 * * *") S=post;; *) S=make;; esac; fi
+          if [ -z "$S" ]; then case "${{ github.event.schedule }}" in "32 12 * * *"|"52 12 * * *"|"32 13 * * *"|"32 14 * * *") S=post;; *) S=make;; esac; fi
           echo "step=$S" >> "$GITHUB_OUTPUT"
       - name: Install
         env:

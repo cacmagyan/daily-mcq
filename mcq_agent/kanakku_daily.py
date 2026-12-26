@@ -19,6 +19,7 @@ from .config import ROOT, Config
 
 BASE = ROOT / "stories" / "kanakku"
 STATE = BASE / "daily.json"
+_AUTO = False
 KINDS = {"coldopen", "hook", "card", "question", "formula", "dots", "bar", "exam", "end"}
 
 WRITE_TOOL = {
@@ -71,6 +72,13 @@ def _system() -> str:
     return f"""You write one episode of "നാട്ടിലെ കണക്ക്", a daily ~60 second Instagram reel on the Malayalam channel
 Decode CA CMA (@decodecacma). Audience: CA / CMA students in Kerala. Each episode takes a real-life Kerala money
 situation and answers it with ONE CA/CMA concept, ending on an Exam card students save.
+
+MALAYALAM FILM EPISODES: when the topic names a famous Malayalam comedy film, build the episode around that
+film's business and its characters (name the film and the characters; everyone in Kerala knows them). Use only the
+premise given in the topic, never invent other plot details. Say clearly that the numbers are our own illustration
+("നമുക്ക് ഒന്ന് കണക്ക് കൂട്ടി നോക്കാം"). Do not quote dialogues (a famous 2-3 word phrase at most), never name the
+actors, and never try to picture the characters: use emoji objects (🐄 🥛 🚌 🍪 🎭 📷) and generic emoji people.
+Light, fond humour about the characters is welcome; keep it respectful.
 
 STRUCTURE (8-block retention script):
 1. "coldopen": the most surprising result FIRST (the twist or the answer), as a question that hooks. from/to are
@@ -189,13 +197,14 @@ def _review(cfg, ep: dict, topic: dict) -> dict:
               "current ICAI/ICMAI syllabus and current Indian law. Check that each narration line matches what is on "
               "screen, and that numbers said in Malayalam words equal the digits on screen. Minor style points are "
               "not problems.")
-    user = f"Topic: {topic['topic']}\nConcept: {topic['concept']}\n\nEpisode JSON:\n{json.dumps(ep, ensure_ascii=False, indent=1)}"
+    user = f"Topic: {topic['topic']}\nConcept: {topic['concept']}\nFilm (if any): {topic.get('film', '-')}. Flag any plot detail beyond the topic's premise that you are not sure is true to the film.\n\nEpisode JSON:\n{json.dumps(ep, ensure_ascii=False, indent=1)}"
     return call_checker(cfg, system, user, CHECK_TOOL, max_tokens=3000)
 
 
 def _write(cfg, topic: dict, feedback: str = "") -> dict:
     from .generator import _call_claude
     user = (f"Today's topic: {topic['topic']}\nConcept to teach: {topic['concept']} ({topic['paper']}).\n"
+            + (f"Film: {topic['film']}.\n" if topic.get("film") else "") +
             "Use realistic Kerala numbers that divide cleanly. Make the cold open genuinely surprising.")
     if feedback:
         user += f"\n\nA reviewer found these problems in your last draft; fix all of them:\n{feedback}"
@@ -204,6 +213,8 @@ def _write(cfg, topic: dict, feedback: str = "") -> dict:
 
 def make(date: dt.date) -> int:
     cfg = Config()
+    if _AUTO and cfg.now().hour >= 18:          # a late-firing afternoon run prepares tomorrow instead
+        date = date + dt.timedelta(days=1)
     st = _state()
     day = st["days"].get(date.isoformat())
     if day and day.get("status") in ("rendered", "posted"):
@@ -261,6 +272,10 @@ def make(date: dt.date) -> int:
 
 
 def post(date: dt.date) -> int:
+    cfg = Config()
+    if _AUTO and not (17 <= cfg.now().hour <= 22):   # GitHub can fire the 18:00 job hours late: never post after 23:00
+        print(f"{cfg.now():%H:%M} IST is outside the posting window (17:00-23:00); not posting")
+        return 0
     st = _state()
     day = st["days"].get(date.isoformat())
     if not day or day.get("status") != "rendered":
@@ -281,5 +296,6 @@ if __name__ == "__main__":   # python -m mcq_agent.kanakku_daily make|post [YYYY
     if not (cfg.raw.get("kanakku") or {}).get("enabled", True):
         print("kanakku.enabled is false in config.yaml")
         sys.exit(0)
-    d = dt.date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] else cfg.now().date()
+    _AUTO = not (len(sys.argv) > 2 and sys.argv[2])     # scheduled run (no date given)
+    d = dt.date.fromisoformat(sys.argv[2]) if not _AUTO else cfg.now().date()
     sys.exit(make(d) if sys.argv[1] == "make" else post(d))

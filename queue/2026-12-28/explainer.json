@@ -1,0 +1,141 @@
+{
+  "kind": "explainer",
+  "course_id": "ca_final",
+  "paper_code": "Paper 4",
+  "paper_name": "Direct Tax Laws and International Taxation",
+  "topic": "Previous Year vs Assessment Year",
+  "concept_topic": "Previous Year vs Assessment Year",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 76.36,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Previous Year vs Assessment Year",
+    "caption_hook": "Earned in June 2025. Which year's return? Previous year vs assessment year.",
+    "hook_label": "WHEN WAS IT EARNED?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, I earned ₹20,000 freelancing in June 2025. Which year's tax return is it?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "One question decides it: when did you earn it? June 2025 is in financial year 2025-26. That's your previous year.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Previous Year (PY)",
+          "sub": "Year the income is earned"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So the previous year is when I earn. Is tax also for that year?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Tax is assessed in the next year, the assessment year. Add one to both years: 2025-26 becomes 2026-27.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "flow",
+          "from": "2025-26",
+          "from_note": "Income earned",
+          "to": "2026-27",
+          "to_note": "Tax assessed",
+          "label": "Add one",
+          "to_on": "assessment"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Oh! So my ₹20,000 goes in the return for 2026-27?",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Step one, note the date. Step two, find its financial year. Step three, add one to both years.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "Your ₹20,000",
+          "lines": [
+            "Earned: June 2025",
+            "PY: 2025-26",
+            "AY: 2026-27"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And which year's tax rates apply, 2025-26 or 2026-27?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "The Finance Act rates for the assessment year apply. So your ₹20,000 uses 2026-27 rates.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Rates of the AY",
+          "sub": "Finance Act of that AY"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So the income year and the rate year are different. Interesting!",
+        "shot": "desk",
+        "pose": "happy",
+        "react": "happy"
+      },
+      {
+        "who": "girl",
+        "say": "Easy trick then. Add one to both years!",
+        "shot": "close",
+        "pose": "excited"
+      },
+      {
+        "who": "teacher",
+        "say": "Remember: earn in the previous year, assess in the assessment year. Past produces, after assesses.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Earn in PY,",
+            "assess in AY"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Short first-year PY for new business and common PY deliberately left out to keep to three points. Example income treated as an ordinary freelance earning in PY 2025-26 and AY 2026-27 (s.3, s.2(9)); no rates stated."
+  ],
+  "attempts": 1,
+  "reviewer_note": "Short first-year PY for new business and common PY deliberately left out to keep to three points. Example income treated as an ordinary freelance earning in PY 2025-26 and AY 2026-27 (s.3, s.2(9)); no rates stated.",
+  "caption": "🎬 🟪 CA Final · Previous Year vs Assessment Year\n\nEarned in June 2025. Which year's return? Previous year vs assessment year.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 4: Direct Tax Laws and International Taxation\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAFinal #ICAI #CAStudents #IndAS\n\nref explainer-261228",
+  "hold": false,
+  "hold_reason": ""
+}

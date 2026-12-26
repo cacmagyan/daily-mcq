@@ -1,0 +1,152 @@
+{
+  "kind": "explainer2",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 10",
+  "paper_name": "Corporate Accounting and Auditing (Auditing)",
+  "topic": "Permanent File vs Current Audit File",
+  "concept_topic": "Permanent File vs Current Audit File",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 72.74,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Permanent File vs Current Audit File",
+    "caption_hook": "Two audit drawers, one question: carried forward or this year's work?",
+    "hook_label": "WHICH DRAWER?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, client's MOA and this year's audit programme: same file?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Think of two drawers for one client. One question decides: is it carried forward, or is it this year's work?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Two Drawers",
+          "sub": "Forward or this year?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So which drawer is for the carried forward stuff?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "That's the Permanent File. It keeps background used every year: legal structure like the MOA, key agreements, and the internal control record.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Permanent File",
+          "lines": [
+            "Legal structure, MOA",
+            "Key agreements",
+            "Internal control record"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And old years' stuff? Like last year's accounts?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Those go there too: earlier years' audited accounts, significant observations, and ratio and trend analysis. Permanent equals past plus pillars.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Also Permanent",
+          "lines": [
+            "Earlier audited accounts",
+            "Past observations",
+            "Ratio and trend analysis"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "But ratios change every year. Isn't that this year's work?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Good doubt! Significant ratios and trends are kept as background, so they're Permanent. This year's own analysis of balances goes to Current.",
+        "shot": "board",
+        "pose": "happy"
+      },
+      {
+        "who": "boy",
+        "say": "Okay, so what exactly sits in the Current File?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Current File is this year's work: the audit programme, this year's analysis of balances, representation letters and confirmations.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Current File",
+          "lines": [
+            "Audit programme",
+            "This year's analysis",
+            "Representation letters",
+            "Confirmations"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Got it! MOA goes Permanent, audit programme goes Current!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Exactly! Simple test: is it carried forward to future audits? Yes means Permanent File. No means Current File.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Yes: Permanent",
+            "No: Current"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Management letters removed, per the examiner's note that the study material places copies of management letters in the Permanent File. The concept note lists them under Current, so please confirm against the current ICMAI material. The Current File board now shows representation letters and confirmations."
+  ],
+  "attempts": 2,
+  "reviewer_note": "Management letters removed, per the examiner's note that the study material places copies of management letters in the Permanent File. The concept note lists them under Current, so please confirm against the current ICMAI material. The Current File board now shows representation letters and confirmations.",
+  "caption": "🎬 🟧 CMA Inter · Permanent File vs Current Audit File\n\nTwo audit drawers, one question: carried forward or this year's work?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 10: Corporate Accounting and Auditing (Auditing)\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref explainer2-261228",
+  "hold": false,
+  "hold_reason": ""
+}

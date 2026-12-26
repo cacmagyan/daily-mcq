@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-28",
+  "day": 68,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-27T00:40:02+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 3",
+      "paper_name": "Quantitative Aptitude: Statistics",
+      "topic": "Statistics: Correlation vs Regression",
+      "question": "For the same data on advertising spend (X) and sales (Y), a student reports b_yx = 0.9 and b_xy = 1.2, both positive. What is the correct conclusion about these results?",
+      "options": [
+        "Not possible; b_yx and b_xy must always be equal in value",
+        "Acceptable; r = +√1.08, which is about 1.04",
+        "Not possible; b_yx × b_xy equals r², which cannot exceed 1",
+        "Not possible; each regression coefficient must be less than 1"
+      ],
+      "correct": "C",
+      "explanation": "The product of the two regression coefficients equals r². Here it is 0.9 × 1.2 = 1.08, so r would be above 1 in size. Since |r| ≤ 1, the reported values cannot both be right.",
+      "working": [],
+      "why_not": {
+        "B": "Accepts r above 1; forgets that r always lies between −1 and +1.",
+        "A": "Confuses r_xy = r_yx with regression; the two coefficients usually differ.",
+        "D": "Invents a limit; one coefficient can exceed 1 if the other is small enough."
+      },
+      "exam_tip": "b_yx × b_xy = r². If the product exceeds 1, the data are wrong. Also, both b's carry the sign of r.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "linked_concept": "Correlation vs Regression",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 68\nPaper 3: Quantitative Aptitude: Statistics\nTopic: Statistics: Correlation vs Regression\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261228",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6A",
+      "paper_name": "Financial Management",
+      "topic": "Leverages: Degree of Combined Leverage",
+      "question": "A firm has sales of ₹10,00,000, variable cost of ₹6,00,000, fixed operating cost of ₹2,50,000 and interest of ₹50,000 per year. What is its Degree of Combined Leverage (DCL)?",
+      "options": [
+        "4.00 times",
+        "1.50 times",
+        "2.67 times",
+        "2.50 times"
+      ],
+      "correct": "A",
+      "explanation": "DCL = Contribution ÷ EBT. Contribution is ₹4,00,000. EBIT is ₹1,50,000 and EBT is ₹1,00,000. So DCL = 4,00,000 ÷ 1,00,000 = 4. It also equals DOL 2.67 × DFL 1.5.",
+      "working": [
+        {
+          "label": "Contribution (₹)",
+          "value": "4,00,000"
+        },
+        {
+          "label": "EBIT (₹)",
+          "value": "1,50,000"
+        },
+        {
+          "label": "EBT (₹)",
+          "value": "1,00,000"
+        },
+        {
+          "label": "DCL = Contribution ÷ EBT",
+          "value": "4.00"
+        }
+      ],
+      "why_not": {
+        "C": "This is only the Degree of Operating Leverage (Contribution ÷ EBIT); interest is ignored.",
+        "B": "This is only the Degree of Financial Leverage (EBIT ÷ EBT); operating leverage is ignored.",
+        "D": "Contribution ÷ (EBIT + interest) or similar mix-up; not a valid leverage formula."
+      },
+      "exam_tip": "DCL = DOL × DFL = Contribution ÷ EBT. Fixed cost and interest both sit between contribution and EBT.",
+      "calculation": "contribution = 1000000 - 600000\nebit = contribution - 250000\nebt = ebit - 50000\nanswer = contribution / ebt",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 68\nPaper 6A: Financial Management\nTopic: Leverages: Degree of Combined Leverage\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261228",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 3",
+      "paper_name": "Advanced Auditing, Assurance and Professional Ethics",
+      "topic": "Professional Ethics - Self-review threat",
+      "question": "A CA firm audits Meera Ltd. During the year, the same firm also prepared the company's books of account and drew up its financial statements. Under the Chartered Accountants Act, 1949 and the Code of Ethics, which is the position?",
+      "options": [
+        "Allowed, if the firm charges a separate fee for the work",
+        "Allowed, if the audit committee is informed of it",
+        "Allowed, if different staff do the audit work",
+        "Prohibited, as the firm would audit its own work"
+      ],
+      "correct": "D",
+      "explanation": "The Companies Act bars an auditor from providing accounting and book-keeping services to the company it audits. Auditing one's own books creates a self-review threat that safeguards cannot remove.",
+      "working": [],
+      "why_not": {
+        "A": "Separate fee does not cure a statutory prohibition on the service.",
+        "B": "Informing the audit committee is not a substitute for the bar.",
+        "C": "Different staff is a safeguard, but the Act prohibits the service outright."
+      },
+      "exam_tip": "Auditor cannot do book-keeping, internal audit, or design systems for the audited company. Self-review is the key threat.",
+      "calculation": "",
+      "applicability": "Companies Act, 2013 (auditor services); ICAI Code of Ethics",
+      "confidence": "high",
+      "reviewer_note": "Question says Chartered Accountants Act; the prohibition is in the Companies Act (Section 144). Consider rewording the stem to cite the Companies Act, 2013.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Question says Chartered Accountants Act; the prohibition is in the Companies Act (Section 144). Consider rewording the stem to cite the Companies Act, 2013.",
+        "Checker: The question names only the Chartered Accountants Act, 1949 and the Code of Ethics. The main legal ground is Section 144 of the Companies Act, 2013, which it leaves out. Under the Code of Ethics alone, bookkeeping for a non-PIE audit client can be allowed with safeguards, so the stated basis is incomplete. The stem should cite Section 144.",
+        "Checker: Option D's reason, 'would audit its own work', gives away the self-review idea. The other options are obviously weaker by comparison."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 68\nPaper 3: Advanced Auditing, Assurance and Professional Ethics\nTopic: Professional Ethics - Self-review threat\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Companies Act, 2013 (auditor services); ICAI Code of Ethics.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261228",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

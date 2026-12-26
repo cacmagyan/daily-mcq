@@ -1,0 +1,147 @@
+{
+  "kind": "concept",
+  "course_id": "ca_final",
+  "paper_code": "Paper 4",
+  "paper_name": "Direct Tax Laws and International Taxation",
+  "author": "Rahul kp",
+  "topic": "Previous Year vs Assessment Year",
+  "title": "Previous Year",
+  "title_highlight": "vs Assessment Year",
+  "hook": "earn first, assess next!",
+  "simple_words": "You earn income in the PY. It is assessed to tax in the AY that follows.",
+  "definitions": [
+    {
+      "term": "Previous Year (PY)",
+      "meaning": "The financial year immediately before the AY. Income earned in it is assessed in the AY (s.3).",
+      "note": "Normally 1 April to 31 March"
+    },
+    {
+      "term": "Assessment Year (AY)",
+      "meaning": "The 12-month period starting on 1 April, in which the PY income is assessed (s.2(9)).",
+      "note": "AY 2026-27 follows PY 2025-26"
+    }
+  ],
+  "key_points": [
+    "General rule: ==PY== income is taxed in the next ==AY==.",
+    "AY is always 12 months. PY is usually 12 months, but can be shorter for a new business or source.",
+    "An assessee with existing sources has one common PY; a new source joins it.",
+    "PY income is charged at the rates of the !!Finance Act for that AY!!, not PY rates."
+  ],
+  "formula_heading": "PY vs AY at a Glance",
+  "formula_hook": "five-point check",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "PY",
+      "AY"
+    ],
+    "rows": [
+      [
+        "Role",
+        "Year income is earned",
+        "Year income is assessed"
+      ],
+      [
+        "Example",
+        "2025-26",
+        "2026-27"
+      ],
+      [
+        "Length",
+        "Usually 12 months",
+        "Always 12 months"
+      ],
+      [
+        "Order",
+        "Comes first",
+        "Comes after the PY"
+      ],
+      [
+        "Newly set-up business",
+        "Set-up date to next 31 March",
+        "Full 1 April to 31 March"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "text": "The AY is the 12 months following the PY, and the PY income is assessed in it.",
+    "punchline": "Earn in PY, assess in AY!"
+  },
+  "trick_hook": "add one to both years",
+  "memory_trick": {
+    "mnemonic": "Past Produces, After Assesses",
+    "explanation": "PY produces the income; AY assesses it. Add 1 to both years of the PY: PY 2025-26 becomes AY 2026-27."
+  },
+  "steps": [
+    "Note the date income was earned",
+    "Find its financial year: that is PY",
+    "Add 1 to both years: that is AY",
+    "Apply the Finance Act rates of the AY"
+  ],
+  "exam_tip": "Write PY and AY with the years clearly: income of PY 2025-26 goes in AY 2026-27. Never swap them.",
+  "doubt": {
+    "question": "Can the PY be shorter than 12 months?",
+    "answer": "Yes, for a newly set-up business or new source: from its start date to the next 31 March (s.3). An existing assessee's sources share the common PY."
+  },
+  "mistakes_hook": "watch the years!",
+  "mistakes": [
+    {
+      "wrong": "Income of PY 2025-26 is assessed in AY 2025-26",
+      "right": "It is assessed in AY 2026-27, the year after the PY."
+    },
+    {
+      "wrong": "The PY is always a full 12 months",
+      "right": "The first PY of a new business or new source runs from its start date to 31 March, so it can be shorter."
+    },
+    {
+      "wrong": "PY income is taxed at the rates in force during the PY",
+      "right": "It is charged at the rates of the Finance Act for the relevant AY."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Income-tax Act, 1961: ss.2(9), 3 (A.Y. 2026-27)",
+  "confidence": "high",
+  "reviewer_note": "Exceptions where PY income is assessed in the PY itself (ss.172, 174, 174A, 175, 176) are only implied, not listed on the slides. Please confirm the s.3 treatment of a new source for an existing assessee.",
+  "law_sensitive": true,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Exceptions where PY income is assessed in the PY itself (ss.172, 174, 174A, 175, 176) are only implied, not listed on the slides. Please confirm the s.3 treatment of a new source for an existing assessee."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.2,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 4: Direct Tax Laws and International Taxation\nPrevious Year vs Assessment Year\n\nIn simple words: You earn income in the PY. It is assessed to tax in the AY that follows.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Income-tax Act, 1961: ss.2(9), 3 (A.Y. 2026-27).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept-261228",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

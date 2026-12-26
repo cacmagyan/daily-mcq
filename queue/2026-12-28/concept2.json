@@ -1,0 +1,169 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 10",
+  "paper_name": "Corporate Accounting and Auditing (Auditing)",
+  "author": "Ranjith Shivahari",
+  "topic": "Permanent File vs Current Audit File",
+  "title": "Permanent File",
+  "title_highlight": "vs Current File",
+  "hook": "which drawer does it go in?",
+  "simple_words": "Permanent file keeps background papers used year after year; current file keeps this year's audit work.",
+  "definitions": [
+    {
+      "term": "Permanent Audit File",
+      "meaning": "File of background and continuing information about the client, carried forward and referred to in future audits.",
+      "note": "Think: long-term record"
+    },
+    {
+      "term": "Current Audit File",
+      "meaning": "File of papers showing this year's planning, procedures performed, evidence and conclusions.",
+      "note": "Think: this year's work"
+    }
+  ],
+  "key_points": [
+    "==Permanent file== holds legal and organisational structure, long-term documents and the internal control record.",
+    "It also holds earlier years' audited accounts, significant observations and ratio/trend analysis.",
+    "==Current file== holds the audit programme, this year's analysis of transactions and balances, management and representation letters.",
+    "!!Do not mix the two!! Papers of this year's audit work go to current; summaries carried forward go to permanent."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "sort it like a clerk",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Permanent File",
+      "Current File"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Background, continuing",
+        "This year's audit work"
+      ],
+      [
+        "Use",
+        "Carried to future audits",
+        "Mainly this year's audit"
+      ],
+      [
+        "Legal papers",
+        "MOA, AOA, key agreements",
+        "Not usually held here"
+      ],
+      [
+        "Planning",
+        "Internal control record",
+        "Audit programme, letters"
+      ],
+      [
+        "Analysis / past",
+        "Significant ratios, trends; past observations",
+        "Analysis of this year's balances"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Carried forward or this year's work?",
+    "text": "Background and continuing information goes to Permanent; evidence of this year's planning, procedures and conclusions goes to Current."
+  },
+  "trick_hook": "two drawers, one question",
+  "memory_trick": {
+    "mnemonic": "Permanent = Past + Pillars",
+    "explanation": "Pillars: structure, agreements, internal control. Past: earlier accounts, observations, trends. Current = this year's Programme, Papers, Letters."
+  },
+  "steps": [
+    "Read the item named in the question",
+    "Is it background or carried forward?",
+    "If yes, mark Permanent File",
+    "If it is this year's work, Current File",
+    "For 'not in' MCQs, find the odd one"
+  ],
+  "exam_tip": "In 'does not contain' MCQs, check each option against both files. Ratio analysis and past observations sit in Permanent.",
+  "doubt": {
+    "question": "Ratio analysis changes every year, so is it not Current?",
+    "answer": "As per the study material, analysis of significant ratios and trends is a Permanent File item. This year's analysis of transactions and balances is Current."
+  },
+  "mistakes_hook": "wrong drawer, lost marks",
+  "mistakes": [
+    {
+      "wrong": "Audit programme is kept in the Permanent File",
+      "right": "The audit programme is a Current File item, as it records this year's planned procedures."
+    },
+    {
+      "wrong": "Management letters go to the Permanent File",
+      "right": "Management letters belong to the Current Audit File."
+    },
+    {
+      "wrong": "Ratio analysis and past observations go to Current File",
+      "right": "Analysis of significant ratios and trends, and significant observations of earlier years, go to the Permanent File."
+    }
+  ],
+  "past_papers": [
+    {
+      "ref": "6-34",
+      "papers": "PY D22, PY D18 · MCQ",
+      "point": "Which item the Permanent Audit File contains"
+    },
+    {
+      "ref": "6-28",
+      "papers": "PY J25, MQP D23 S2, MQP J23 S1 · MCQ",
+      "point": "Which item the Permanent Audit File does not contain"
+    },
+    {
+      "ref": "6-37",
+      "papers": "MQP J23 S2, PY D19 · MCQ",
+      "point": "Which item is not in the Current Audit File"
+    }
+  ],
+  "applicability": "",
+  "confidence": "medium",
+  "reviewer_note": "Classification follows ICAI/ICMAI study material; verify the Permanent/Current item lists against the current ICMAI text.",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Classification follows ICAI/ICMAI study material; verify the Permanent/Current item lists against the current ICMAI text.",
+    "Checker 1: Key point 4 has a run-on sentence: 'Do not mix the two Papers of this year's audit work go to current...'. Correct version: 'Do not mix the two: papers of this year's audit work go to the Current File; summaries carried forward go to the Permanent File.'",
+    "Checker 1: Mistake 2, key point 3 and the memory trick place management letters in the Current File. This matches the ICMAI answer keys quoted in the note (PY J25/MQP: answer (c)), so it is acceptable for this exam. However, the ICAI SA 230 guidance lists 'copies of management letters issued by the auditor' under the Permanent File. Add a short line such as 'As per ICMAI answer keys, management letters go to Current' so students reading ICAI material are not confused.",
+    "Checker 1: Table row 4 is labelled 'Planning', but the internal control record is not really a planning item. A clearer label would be 'Control / planning records', or put the internal control record in a separate row.",
+    "Checker 2: Key point 4 is garbled: 'Do not mix the two Papers of this year's audit work go to current...' is missing punctuation. Correct version: 'Do not mix the two. Papers of this year's audit work go to Current; summaries carried forward go to Permanent.'",
+    "Checker 2: Table row 4 is labelled 'Planning', but the Permanent column entry is 'Internal control record', which is not planning. Relabel it 'Control / planning' or 'Internal control vs programme and letters'."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.26,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.16,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 10: Corporate Accounting and Auditing (Auditing)\nPermanent File vs Current Audit File\n\nIn simple words: Permanent file keeps background papers used year after year; current file keeps this year's audit work.\n\n📝 Asked in past papers: PY D18, PY D19, PY D22, PY J25\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks and the past exam radar.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept2-261228",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

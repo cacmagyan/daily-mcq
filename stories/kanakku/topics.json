@@ -1,13 +1,5 @@
 [
  {
-  "id": "gafoorka_contract",
-  "film": "Nadodikattu",
-  "subject": "Business Law",
-  "topic": "Dasan and Vijayan pay the agent Gafoor to take them to Dubai by boat, and he lands them on the Madras coast instead. Under the Indian Contract Act, what kind of contract was this and what could they claim",
-  "concept": "Free consent: fraud (s.17) vs misrepresentation, voidable contract (s.19), right to rescind and claim compensation",
-  "paper": "CA Foundation / CMA Foundation Business Law"
- },
- {
   "id": "murali_nri_tax",
   "film": "Varavelpu",
   "subject": "Taxation",
@@ -252,5 +244,13 @@
   "topic": "A 5-a-side football turf: peak-hour vs off-peak pricing, hours a day needed to break even",
   "concept": "Weighted average contribution, BEP in hours",
   "paper": "CA/CMA Inter Costing"
+ },
+ {
+  "id": "gafoorka_contract",
+  "film": "Nadodikattu",
+  "subject": "Business Law",
+  "topic": "Dasan and Vijayan pay the agent Gafoor to take them to Dubai by boat, and he lands them on the Madras coast instead. Under the Indian Contract Act, what kind of contract was this and what could they claim",
+  "concept": "Agreement with an unlawful object (s.23) is void, so no claim under the contract; but the agent's fraud is still a crime (cheating, IPC/BNS) and money paid may be recovered only in limited cases; contrast with a lawful contract induced by fraud, which is voidable (s.19)",
+  "paper": "CA Foundation / CMA Foundation Business Law"
  }
 ]

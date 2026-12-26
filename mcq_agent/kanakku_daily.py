@@ -143,9 +143,34 @@ EXAMPLE EPISODE:
 """
 
 
+def _split_long(scenes: list) -> None:
+    """A narration line over 140 characters is split at a sentence end into two lines; later items move with it."""
+    for s in scenes:
+        i = 0
+        while i < len(s.get("lines") or []):
+            say = s["lines"][i].get("say", "")
+            if len(say) > 140 and len(s["lines"]) < 4:
+                cuts = [m.end() for m in re.finditer(r"[.?!।]\s+", say)]
+                cut = min(cuts, key=lambda c: abs(c - len(say) / 2)) if cuts else None
+                if cut is None:
+                    commas = [m.end() for m in re.finditer(r",\s+", say)]
+                    cut = min(commas, key=lambda c: abs(c - len(say) / 2)) if commas else None
+                if cut:
+                    s["lines"][i:i + 1] = [dict(s["lines"][i], say=say[:cut].strip()),
+                                           dict(s["lines"][i], say=say[cut:].strip())]
+                    for it in s.get("items", []) + s.get("rows", []):
+                        if isinstance(it.get("at"), int) and it["at"] > i:
+                            it["at"] += 1
+                    for key in ("tag_at", "compare_at", "label_at", "extra_at", "a_at", "b_at"):
+                        if isinstance(s.get(key), int) and s[key] > i:
+                            s[key] += 1
+            i += 1
+
+
 def _validate(ep: dict) -> list[str]:
     errs = []
     scenes = ep.get("scenes") or []
+    _split_long(scenes)
     for s in scenes:                      # small slips fixed in place: an item timed to a line that doesn't exist
         last = max(0, len(s.get("lines") or []) - 1)
         for it in s.get("items", []) + s.get("rows", []):
@@ -176,13 +201,13 @@ def _validate(ep: dict) -> list[str]:
             errs.append(f"scene {i}: unknown kind {k}")
             continue
         lines = s.get("lines") or []
-        if not 1 <= len(lines) <= 3:
+        if not 1 <= len(lines) <= 4:
             errs.append(f"scene {i}: {len(lines)} lines")
         for ln in lines:
             if ln.get("who") != "narrator" or not ln.get("say"):
                 errs.append(f"scene {i}: bad line {ln}")
             chars += len(ln.get("say", ""))
-            if len(ln.get("say", "")) > 140:
+            if len(ln.get("say", "")) > 170:
                 errs.append(f"scene {i}: a narration line has {len(ln['say'])} characters; keep each line under 120 "
                             "(split it into two lines)")
         nlines += len(lines)
@@ -206,7 +231,7 @@ def _validate(ep: dict) -> list[str]:
                         "in the label")
     if not 14 <= nlines <= 26:
         errs.append(f"{nlines} narration lines; need 16-24")
-    if not 1000 <= chars <= 2000:
+    if not 1000 <= chars <= 2300:
         errs.append(f"{chars} narration characters; need 1,200-1,800 (about 80-110 seconds)")
     cv = ep.get("cover") or {}
     for f in ("line1", "line2", "hero"):

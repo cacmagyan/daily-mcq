@@ -1,21 +1,5 @@
 [
  {
-  "id": "murali_nri_tax",
-  "film": "Varavelpu",
-  "subject": "Taxation",
-  "topic": "Murali (Varavelpu) worked years in the Gulf and comes home for good. Was his Gulf salary taxable in India, and what happens to his tax status in the year he returns",
-  "concept": "Residential status: 182 days rule, 60 + 365 days rule and the exceptions for Indian citizens working abroad, NRI vs resident, RNOR; foreign salary of a non-resident not taxable",
-  "paper": "CA/CMA Inter Taxation"
- },
- {
-  "id": "road_roller_bailment",
-  "film": "Vellanakalude Nadu",
-  "subject": "Business Law",
-  "topic": "Contractor Pavithran uses a road roller that belongs to someone else (Vellanakalude Nadu). Under the Contract Act, what are his duties while he has it, and who pays if it is damaged",
-  "concept": "Bailment: bailor and bailee, bailee's duty of reasonable care (s.151, s.152), duty to return, liability for unauthorised use (s.154)",
-  "paper": "CA Foundation / CMA Foundation Business Law"
- },
- {
   "id": "ustad_hotel_biryani",
   "film": "Ustad Hotel",
   "subject": "Costing",
@@ -70,12 +54,6 @@
   "topic": "The drama troupe in Ramji Rao Speaking: how many tickets a show must sell before it makes a rupee",
   "concept": "Break-even per show: fixed cost per show vs contribution per ticket",
   "paper": "CA/CMA Inter Costing"
- },
- {
-  "id": "gulf_return",
-  "topic": "A Gulf returnee (NRI) comes home: how many days in India decide whether his Gulf salary is taxed in India",
-  "concept": "Residential status: 182 days / 60+365 rule, deemed resident basics",
-  "paper": "CA/CMA Inter Taxation"
  },
  {
   "id": "chitty",
@@ -246,11 +224,11 @@
   "paper": "CA/CMA Inter Costing"
  },
  {
-  "id": "gafoorka_contract",
-  "film": "Nadodikattu",
-  "subject": "Business Law",
-  "topic": "Dasan and Vijayan pay the agent Gafoor to take them to Dubai by boat, and he lands them on the Madras coast instead. Under the Indian Contract Act, what kind of contract was this and what could they claim",
-  "concept": "Agreement with an unlawful object (s.23) is void, so no claim under the contract; but the agent's fraud is still a crime (cheating, IPC/BNS) and money paid may be recovered only in limited cases; contrast with a lawful contract induced by fraud, which is voidable (s.19)",
-  "paper": "CA Foundation / CMA Foundation Business Law"
+  "id": "murali_nri_tax",
+  "film": "Varavelpu",
+  "subject": "Taxation",
+  "topic": "Murali (Varavelpu) worked years in the Gulf and comes home for good. Was his Gulf salary taxable in India, and what happens to his tax status in the year he returns",
+  "concept": "Residential status: 182 days rule, 60 + 365 days rule and the exceptions for Indian citizens working abroad, NRI vs resident, RNOR; foreign salary of a non-resident not taxable",
+  "paper": "CA/CMA Inter Taxation"
  }
 ]

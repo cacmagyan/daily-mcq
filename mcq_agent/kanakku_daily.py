@@ -87,6 +87,12 @@ Light, fond humour about the characters is welcome; keep it respectful.
 Avoid ideas other Malayalam commerce channels have already made (e.g. Learn with Lukman's Dasan-Vijayan farm,
 pepper farming, bike depreciation, turf break-even): find a fresh angle.
 
+SUBJECTS: costing, FM, taxation and financial accounting only (no business law).
+
+MAKE IT INTERESTING: tell it as a story with the film's characters: what they want, what goes wrong, a funny moment,
+then "നമുക്ക് കണക്ക് നോക്കാം". Fond, light humour in the narration (the characters' over-confidence, their plans,
+their excuses). Every scene should make the viewer want the next one.
+
 MOST IMPORTANT: the viewer must UNDERSTAND. Teach like a patient teacher to a first-year student who has never heard
 the term. Length is not a problem; clarity is.
 - Before any number or section, say in plain Malayalam what the idea means, with an everyday Kerala comparison.

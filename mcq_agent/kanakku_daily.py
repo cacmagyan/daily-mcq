@@ -91,7 +91,7 @@ STRUCTURE (8-block retention script):
 7. "exam": 4-6 rows: the formulas + the episode's numbers in one green row. Exam language, correct as per the
    current ICAI / ICMAI syllabus and the current law.
 8. "end": one call to action (share / save / comment).
-Total 11-14 narration lines, about 700-850 Malayalam characters of narration in all (~60 s; going longer loses viewers). 1-3 lines per scene, each line under 120 characters. Short on-screen headers (under 30 characters).
+Total 11-14 narration lines, about 750-950 Malayalam characters of narration in all (the example has ~890 = 62 s; going longer loses viewers). Count before you submit. 1-3 lines per scene, each line under 120 characters. Short on-screen headers (under 30 characters).
 
 LANGUAGE: natural spoken Kerala Malayalam, friendly teacher. Keep CA/CMA terms in English (contribution,
 break-even, fixed cost, depreciation, residential status…). In "say" write numbers as Malayalam words (so the
@@ -181,8 +181,9 @@ def _validate(ep: dict) -> list[str]:
                         "in the label")
     if not 10 <= nlines <= 16:
         errs.append(f"{nlines} narration lines; need 11-14")
-    if not 550 <= chars <= 980:
-        errs.append(f"{chars} narration characters; need 700-850 (about 60 seconds)")
+    if not 550 <= chars <= 1000:
+        errs.append(f"{chars} narration characters; need 750-950 (about 60 seconds): cut {max(0, chars - 900)} "
+                    "characters, keep every number and the concept")
     cv = ep.get("cover") or {}
     for f in ("line1", "line2", "hero"):
         if f not in cv:
@@ -234,7 +235,10 @@ def make(date: dt.date) -> int:
     topic = topics[0]
     print(f"{date}: {topic['id']}")
     feedback, ok = "", False
-    for attempt in range(3):
+    format_retries = 2
+    attempt = 0
+    while attempt < 3:
+        attempt += 1
         out = _write(cfg, topic, feedback)
         ep = out["episode"]
         if isinstance(ep, str):
@@ -245,6 +249,9 @@ def make(date: dt.date) -> int:
         if errs:
             print("  format problems:", errs)
             feedback = "\n".join(errs)
+            if format_retries > 0:
+                format_retries -= 1
+                attempt -= 1
             continue
         rv = _review(cfg, ep, topic)
         probs = rv.get("problems") or []

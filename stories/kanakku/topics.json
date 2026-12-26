@@ -3,7 +3,7 @@
   "id": "varavelpu_bus",
   "film": "Varavelpu",
   "topic": "Murali (Varavelpu) comes back from the Gulf and puts his savings into a private bus, and the business sinks him. What one idle day (strike, breakdown) really costs a bus owner",
-  "concept": "Operating costing: fixed cost per day, cost per km, cost of idle time",
+  "concept": "Operating costing / cost of idle time. Key point to get exactly right: on an idle day the fixed cost is still paid, so that day shows a loss equal to the fixed cost; the real cost of the idle day (versus running) is the contribution lost. Never call the contribution lost 'the day's loss'.",
   "paper": "CA/CMA Inter Costing"
  },
  {

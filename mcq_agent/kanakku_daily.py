@@ -48,9 +48,10 @@ CHECK_TOOL = {
             "problems": {"type": "array", "description": "Every problem found. Empty if none.",
                          "items": {"type": "object", "properties": {
                              "issue": {"type": "string"},
-                             "serious": {"type": "boolean", "description": "true only for a wrong number, a wrong or "
-                                         "misleading concept, formula or law, a narration/screen mismatch, or a film "
-                                         "detail likely untrue. Style, wording and nice-to-haves are false."}},
+                             "serious": {"type": "boolean", "description": "true for a wrong number, a wrong or "
+                                         "misleading concept, formula or law, a narration/screen mismatch, a film "
+                                         "detail likely untrue, or a step a beginner could not follow. Style, wording "
+                                         "and nice-to-haves are false."}},
                              "required": ["issue", "serious"]}},
             "verdict": {"type": "string", "enum": ["ok", "fix"]},
         },
@@ -80,22 +81,35 @@ situation and answers it with ONE CA/CMA concept, ending on an Exam card student
 MALAYALAM FILM EPISODES: when the topic names a famous Malayalam comedy film, build the episode around that
 film's business and its characters (name the film and the characters; everyone in Kerala knows them). Use only the
 premise given in the topic, never invent other plot details. Say clearly that the numbers are our own illustration
-("നമുക്ക് ഒന്ന് കണക്ക് കൂട്ടി നോക്കാം"). Do not quote dialogues (a famous 2-3 word phrase at most), never name the
+("നമുക്ക് ഒന്ന് കണക്ക് കൂട്ടി നോക്കാം"). Quote at most one famous short dialogue (6 words or fewer), never longer exchanges; never name the
 actors, and never try to picture the characters: use emoji objects (🐄 🥛 🚌 🍪 🎭 📷) and generic emoji people.
 Light, fond humour about the characters is welcome; keep it respectful.
 Avoid ideas other Malayalam commerce channels have already made (e.g. Learn with Lukman's Dasan-Vijayan farm,
 pepper farming, bike depreciation, turf break-even): find a fresh angle.
 
-STRUCTURE (8-block retention script):
-1. "coldopen": the most surprising result FIRST (the twist or the answer), as a question that hooks. from/to are
-   two numbers that show the surprise (e.g. 50 -> 84).
-2. "hook": introduce the person and the situation in one line.
-3-6. 3 or 4 teaching scenes ("card", "formula", "dots", "bar", "question"), building to the result.
-   Put one open loop ("പക്ഷേ…" / "ഇനി ആണ് twist") before the strongest scene.
-7. "exam": 4-6 rows: the formulas + the episode's numbers in one green row. Exam language, correct as per the
-   current ICAI / ICMAI syllabus and the current law.
-8. "end": one call to action (share / save / comment).
-Total 11-14 narration lines, about 750-950 Malayalam characters of narration in all (the example has ~890 = 62 s; going longer loses viewers). Count before you submit. 1-3 lines per scene, each line under 120 characters. Short on-screen headers (under 30 characters).
+MOST IMPORTANT: the viewer must UNDERSTAND. Teach like a patient teacher to a first-year student who has never heard
+the term. Length is not a problem; clarity is.
+- Before any number or section, say in plain Malayalam what the idea means, with an everyday Kerala comparison.
+- One small step per scene. Never two new ideas in one scene. No jumps: every number is explained the first time.
+- After the main result, a "question" scene that says the lesson in one simple sentence (ലളിതമായി പറഞ്ഞാൽ…).
+- For law and tax: name the section, explain it in simple words, then apply it to the film situation step by step,
+  then the conclusion. For numbers topics: build the numbers slowly.
+
+STRUCTURE:
+1. "coldopen": the film moment and the surprising question. May open with ONE famous short dialogue from the film
+   (at most 6 words, in quotes) as a meme reference. If the topic has no number twist, use a "hook"-style cold open:
+   still kind "coldopen" but from/to can be small (e.g. 0 and 1) only if they mean something; otherwise put them as
+   the two options (e.g. from 1 = "Valid", to 2 = "Voidable") is NOT allowed: from/to must be numbers.
+2. "hook": the film situation in plain words (who, what happened).
+3. "question" scene: what the idea/term means, in simple words.
+4-9. step-by-step teaching scenes ("card", "formula", "dots", "bar", "question"), one step each, building to the
+   answer. One open loop ("പക്ഷേ ഇവിടെ ഒരു twist ഉണ്ട്…") before the key step.
+10. "question": the lesson in one simple sentence.
+11. "exam": 4-6 rows: the rule/formula/section and the episode's answer in one green row. Correct as per the
+   current ICAI/ICMAI syllabus and current law.
+12. "end": one call to action.
+Total 16-24 narration lines, about 1,200-1,800 Malayalam characters (~80-110 s). 1-3 lines per scene, each line
+under 140 characters. Short on-screen headers (under 30 characters).
 
 LANGUAGE: natural spoken Kerala Malayalam, friendly teacher. Keep CA/CMA terms in English (contribution,
 break-even, fixed cost, depreciation, residential status…). In "say" write numbers as Malayalam words (so the
@@ -141,8 +155,8 @@ def _validate(ep: dict) -> list[str]:
         for key in ("tag_at", "compare_at", "label_at", "extra_at", "a_at", "b_at"):
             if isinstance(s.get(key), int) and s[key] > last:
                 s[key] = last
-    if not 7 <= len(scenes) <= 10:
-        errs.append(f"{len(scenes)} scenes; need 7-10")
+    if not 8 <= len(scenes) <= 15:
+        errs.append(f"{len(scenes)} scenes; need 9-14")
     if scenes and scenes[0].get("kind") != "coldopen":
         errs.append("first scene must be coldopen")
     if scenes and scenes[-1].get("kind") != "end":
@@ -191,11 +205,10 @@ def _validate(ep: dict) -> list[str]:
             errs.append(f"scene {i} (dots): count is {s.get('count')} and cols {s.get('cols')}; count must be at most 96 "
                         "and cols at most 12 — if the real number is bigger, let each dot stand for 10 or 100 and say so "
                         "in the label")
-    if not 10 <= nlines <= 16:
-        errs.append(f"{nlines} narration lines; need 11-14")
-    if not 550 <= chars <= 1050:
-        errs.append(f"{chars} narration characters; need 750-950 (about 60 seconds): cut {max(0, chars - 900)} "
-                    "characters, keep every number and the concept")
+    if not 14 <= nlines <= 26:
+        errs.append(f"{nlines} narration lines; need 16-24")
+    if not 1000 <= chars <= 2000:
+        errs.append(f"{chars} narration characters; need 1,200-1,800 (about 80-110 seconds)")
     cv = ep.get("cover") or {}
     for f in ("line1", "line2", "hero"):
         if f not in cv:
@@ -210,10 +223,11 @@ def _review(cfg, ep: dict, topic: dict) -> dict:
     system = ("You review a short educational reel script for CA/CMA students before it is published. "
               "Recompute each calculation in it and list them. Check the concept, formulas and any law against the "
               "current ICAI/ICMAI syllabus and current Indian law. Check that each narration line matches what is on "
-              "screen, and that numbers said in Malayalam words equal the digits on screen. Minor style points are "
-              "not problems.")
+              "screen, and that numbers said in Malayalam words equal the digits on screen. Also judge clarity: would a "
+              "first-year CA/CMA Foundation student who has never heard the term follow every step? A jump, an "
+              "unexplained term or number, or a confusing comparison is SERIOUS. Minor style points are not problems.")
     user = f"Topic: {topic['topic']}\nConcept: {topic['concept']}\nFilm (if any): {topic.get('film', '-')}. Flag any plot detail beyond the topic's premise that you are not sure is true to the film.\n\nEpisode JSON:\n{json.dumps(ep, ensure_ascii=False, indent=1)}"
-    return call_checker(cfg, system, user, CHECK_TOOL, max_tokens=3000)
+    return call_checker(cfg, system, user, CHECK_TOOL, max_tokens=4000)
 
 
 def _write(cfg, topic: dict, feedback: str = "") -> dict:
@@ -223,7 +237,7 @@ def _write(cfg, topic: dict, feedback: str = "") -> dict:
             "Use realistic Kerala numbers that divide cleanly. Make the cold open genuinely surprising.")
     if feedback:
         user += f"\n\nA reviewer found these problems in your last draft; fix all of them:\n{feedback}"
-    return _call_claude(cfg.models.get("writer", "claude-sonnet-5-5"), _system(), user, WRITE_TOOL, max_tokens=8000)
+    return _call_claude(cfg.models.get("writer", "claude-sonnet-5-5"), _system(), user, WRITE_TOOL, max_tokens=12000)
 
 
 def make(date: dt.date) -> int:

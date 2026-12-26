@@ -14,6 +14,12 @@
    "seconds": 53.8,
    "permalink": "https://www.instagram.com/reel/DhajdQhhnMm/",
    "note": "posted 26 Dec 19:51 after the 26th episode went out at 00:32"
+  },
+  "2026-12-27": {
+   "topic": "murali_nri_tax",
+   "status": "held",
+   "why": "18 scenes; need 9-14\nscene 14: a narration line has 184 characters; keep each line under 120 (split it into two lines)\n41 narration lines; need 16-24\n3786 narration characters; need 1,200-1,800 (about 80-110 seconds)\n- The cold open says 181 days in India makes you an NRI and 182 makes you a resident. Said like that it is false. A person can be resident with far fewer than 182 days through the 60 + 365 test. The script's own Test 2 card contradicts the hook, which will confuse a beginner.\n- The formula scene says '1 ദിവസം കുറഞ്ഞാൽ: 181 = NRI' without checking Test 2. A person who comes back for good is arguably not 'coming on a visit', so the 182-day exception may not apply to him. Then the normal 60 + 365 test applies, and he passes 60 days easily. Calling him NRI needs his preceding 4 years to total less than 365 days (for example 4 × 40 = 160). That step is missing.\n- The exception is oversimplified and mixes up two different exceptions. Exception (a) is for a citizen who leaves India for employment in that year. Exception (b) is for a citizen or PIO who lives outside India and comes on a visit. The script also leaves out the 120-day rule (it replaces 182 when total income other than foreign income is more than ₹15 lakh). The exam card's 'Citizen, വിദേശ ജോലി: 60 ആയി 182' is therefore incomplete for ICAI exams.\n- The RNOR condition is incomplete. Section 6(6) also makes a person RNOR if he was in India for 729 days or less in the preceding 7 years. The deemed-resident and ₹",
+   "runs": 1
   }
  }
 }

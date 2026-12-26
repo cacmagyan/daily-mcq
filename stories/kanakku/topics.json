@@ -1,12 +1,5 @@
 [
  {
-  "id": "dasan_vijayan_farm",
-  "film": "Nadodikattu",
-  "topic": "Dasan and Vijayan (Nadodikattu) take a bank loan, buy cows and start a dairy farm, and it fails. Work out with our own numbers how many litres of milk a day they needed just to pay the EMI and the fixed costs",
-  "concept": "Break-even with a loan: contribution per litre vs fixed costs + EMI",
-  "paper": "CA/CMA Inter Costing"
- },
- {
   "id": "varavelpu_bus",
   "film": "Varavelpu",
   "topic": "Murali (Varavelpu) comes back from the Gulf and puts his savings into a private bus, and the business sinks him. What one idle day (strike, breakdown) really costs a bus owner",
@@ -86,12 +79,6 @@
   "topic": "'No-cost EMI' on a new phone: the cash discount you give up is the hidden interest",
   "concept": "Effective interest rate, opportunity cost",
   "paper": "CA/CMA Inter FM"
- },
- {
-  "id": "bike_depreciation",
-  "topic": "Your new bike's value after 3 years: straight line vs written down value",
-  "concept": "Depreciation: SLM vs WDV",
-  "paper": "CA Foundation / CMA Accounts"
  },
  {
   "id": "wedding_gifts",

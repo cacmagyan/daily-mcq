@@ -79,6 +79,8 @@ premise given in the topic, never invent other plot details. Say clearly that th
 ("നമുക്ക് ഒന്ന് കണക്ക് കൂട്ടി നോക്കാം"). Do not quote dialogues (a famous 2-3 word phrase at most), never name the
 actors, and never try to picture the characters: use emoji objects (🐄 🥛 🚌 🍪 🎭 📷) and generic emoji people.
 Light, fond humour about the characters is welcome; keep it respectful.
+Avoid ideas other Malayalam commerce channels have already made (e.g. Learn with Lukman's Dasan-Vijayan farm,
+pepper farming, bike depreciation, turf break-even): find a fresh angle.
 
 STRUCTURE (8-block retention script):
 1. "coldopen": the most surprising result FIRST (the twist or the answer), as a question that hooks. from/to are

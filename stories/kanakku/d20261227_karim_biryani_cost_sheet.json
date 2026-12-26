@@ -1,0 +1,425 @@
+{
+ "title": "Ustad Hotel: ഒരു ബിരിയാണി plate-ന്റെ വില",
+ "series": "നാട്ടിലെ കണക്ക് · Decode CA CMA",
+ "cast": {
+  "narrator": {
+   "label": "",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "voice": "Charon",
+   "style": "A friendly Malayalam commerce teacher explaining a real-life money calculation, clear and warm, energetic and a little dramatic at the start, natural Kerala Malayalam, English terms said naturally. Brisk pace, short pauses."
+  }
+ },
+ "scenes": [
+  {
+   "kind": "coldopen",
+   "title1": "ചെലവ് ₹120, 25% margin",
+   "title2": "വില ₹150 അല്ല!",
+   "image": "emoji:🍛",
+   "h": 330,
+   "from": 150,
+   "to": 160,
+   "unit": "ബിരിയാണി plate-ന്റെ ശരിയായ വില",
+   "compare_at": 0,
+   "hold": 0.3,
+   "gap": 0.2,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ഒരു plate ബിരിയാണിക്ക് ചെലവ് നൂറ്റിയിരുപത് രൂപ. ഇരുപത്തഞ്ച് ശതമാനം margin വേണം. വില നൂറ്റമ്പത് എന്ന് ഉറപ്പിക്കല്ലേ!"
+    },
+    {
+     "who": "narrator",
+     "say": "ശരിയായ വില നൂറ്റി അറുപത്. എന്തുകൊണ്ട്? Ustad Hotel-ലെ Karim ഇക്കയുടെ കടയിലെ കണക്ക് നോക്കാം."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "title1": "Karim ഇക്കയുടെ ബിരിയാണി",
+   "title2": "ഒരു plate-ന് എന്ത് വില?",
+   "hero": [
+    "emoji:🧔🏽",
+    "emoji:🍛"
+   ],
+   "tag_small": "ചെലവ് ₹120, margin 25%",
+   "tag": "?",
+   "tag_at": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Karim ഇക്കയുടെ ബിരിയാണിക്ക് വില എത്ര വെക്കണം? ഈ സംഖ്യകൾ നമ്മുടെ സ്വന്തം illustration ആണേ. നമുക്ക് ഒന്ന് കണക്ക് കൂട്ടി നോക്കാം."
+    }
+   ]
+  },
+  {
+   "kind": "question",
+   "text": "Cost sheet എന്നാൽ?\nഒരു plate ഉണ്ടാക്കാൻ ആകെ എത്ര ചെലവ് എന്ന്, ഓരോ ഭാഗമായി എഴുതിയ പട്ടിക.",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ആദ്യം Cost sheet എന്താണെന്ന് നോക്കാം. വീട്ടിലെ മാസ budget പോലെ, ഒരു plate-ന്റെ ചെലവ് ഓരോ ഭാഗമായി എഴുതി വെക്കുന്ന പട്ടിക."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "ആദ്യം: Prime cost",
+   "gap": 0.2,
+   "hold": 0.4,
+   "items": [
+    {
+     "at": 0,
+     "image": "emoji:🍚",
+     "h": 200
+    },
+    {
+     "at": 0,
+     "left": "Direct material",
+     "right": "₹70"
+    },
+    {
+     "at": 1,
+     "left": "Direct labour (cook-ന്റെ കൂലി)",
+     "right": "₹20",
+     "size": 40
+    },
+    {
+     "at": 1,
+     "left": "Direct expenses",
+     "right": "₹0"
+    },
+    {
+     "at": 3,
+     "left": "Prime cost",
+     "right": "₹{n}",
+     "count_to": 90,
+     "style": "total",
+     "size": 48
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Direct material, അതായത് ബിരിയാണിയിൽ നേരിട്ട് ചേരുന്ന സാധനങ്ങൾ: അരി, ചിക്കൻ, നെയ്യ്, മസാല. എഴുപത് രൂപ."
+    },
+    {
+     "who": "narrator",
+     "say": "Direct labour, അതായത് ആ plate ഉണ്ടാക്കുന്ന cook-ന്റെ കൂലി, ഇരുപത് രൂപ."
+    },
+    {
+     "who": "narrator",
+     "say": "Direct expenses, അതായത് ആ plate-ന് വേണ്ടി മാത്രം വരുന്ന മറ്റ് ചെലവ്, ഇവിടെ പൂജ്യം."
+    },
+    {
+     "who": "narrator",
+     "say": "ഈ മൂന്നും കൂട്ടിയാൽ prime cost തൊണ്ണൂറ് രൂപ."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "പിന്നെ: Overheads",
+   "gap": 0.2,
+   "hold": 0.4,
+   "items": [
+    {
+     "at": 0,
+     "image": "shop.png",
+     "h": 200
+    },
+    {
+     "at": 0,
+     "left": "Rent, current, gas, serving staff",
+     "right": "₹30",
+     "size": 38
+    },
+    {
+     "at": 1,
+     "left": "Prime cost",
+     "right": "₹90"
+    },
+    {
+     "at": 1,
+     "left": "+ Overheads",
+     "right": "₹30"
+    },
+    {
+     "at": 1,
+     "left": "Total cost / plate",
+     "right": "₹{n}",
+     "count_to": 120,
+     "style": "total",
+     "size": 48
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Overheads എന്നാൽ ഒരു plate-ൽ നേരിട്ട് തൊടാത്ത, കടയുടെ പൊതുവായ ചെലവ്: rent, current, gas, വിളമ്പുന്ന staff. ഒരു plate-ന്റെ ഓഹരി മുപ്പത് രൂപ."
+    },
+    {
+     "who": "narrator",
+     "say": "Prime cost തൊണ്ണൂറും overheads മുപ്പതും കൂട്ടിയാൽ total cost നൂറ്റിയിരുപത്."
+    }
+   ]
+  },
+  {
+   "kind": "question",
+   "text": "Markup vs Margin\nMarkup = ലാഭം, cost-ന്റെ എത്ര ശതമാനം.\nMargin = ലാഭം, വിലയുടെ എത്ര ശതമാനം.",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ഇനി ലാഭം. Markup എന്നാൽ cost-ന്റെ എത്ര ശതമാനം ലാഭം എന്ന കണക്ക്. Margin എന്നാൽ selling price-ന്റെ എത്ര ശതമാനം."
+    },
+    {
+     "who": "narrator",
+     "say": "ഇവിടെ Karim ഇക്കയ്ക്ക് വേണ്ടത് ഇരുപത്തഞ്ച് ശതമാനം margin, അതായത് വിലയുടെ നാലിലൊന്ന് ലാഭം."
+    }
+   ]
+  },
+  {
+   "kind": "formula",
+   "header": "വിലയുടെ എത്ര ശതമാനം cost?",
+   "gap": 0.2,
+   "hold": 0.3,
+   "items": [
+    {
+     "at": 0,
+     "y": 720,
+     "text": "വില = 100%",
+     "size": 76
+    },
+    {
+     "at": 0,
+     "y": 900,
+     "text": "ലാഭം = 25%",
+     "size": 76,
+     "color": [
+      36,
+      140,
+      84
+     ]
+    },
+    {
+     "at": 1,
+     "y": 1100,
+     "text": "Cost = 100% − 25% = 75%",
+     "size": 62,
+     "color": [
+      34,
+      86,
+      170
+     ],
+     "box": true
+    },
+    {
+     "at": 1,
+     "y": 1300,
+     "text": "75% of price = ₹120",
+     "size": 62
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "വിലയെ നൂറ് ഭാഗമായി കണക്കാക്കുക. അതിൽ ഇരുപത്തഞ്ച് ഭാഗം ലാഭമാണെങ്കിൽ, ബാക്കി നൂറ് മൈനസ് ഇരുപത്തഞ്ച്, എഴുപത്തഞ്ച് ഭാഗം cost ആണ്."
+    },
+    {
+     "who": "narrator",
+     "say": "അപ്പോൾ വിലയുടെ എഴുപത്തഞ്ച് ശതമാനം, നമ്മുടെ നൂറ്റിയിരുപത് രൂപ."
+    }
+   ]
+  },
+  {
+   "kind": "formula",
+   "header": "Selling price",
+   "gap": 0.2,
+   "hold": 0.3,
+   "items": [
+    {
+     "at": 0,
+     "y": 720,
+     "text": "75% = 0.75",
+     "size": 76
+    },
+    {
+     "at": 1,
+     "y": 920,
+     "text": "₹120 ÷ 0.75",
+     "size": 80
+    },
+    {
+     "at": 1,
+     "y": 1130,
+     "text": "= ₹{n}",
+     "count_to": 160,
+     "size": 92,
+     "color": [
+      36,
+      140,
+      84
+     ],
+     "box": true
+    },
+    {
+     "at": 1,
+     "y": 1330,
+     "text": "ലാഭം ₹40 = 160-ന്റെ 25%",
+     "size": 52
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "എഴുപത്തഞ്ച് ശതമാനം എന്നാൽ പൂജ്യം പോയിന്റ് എഴുപത്തഞ്ച്."
+    },
+    {
+     "who": "narrator",
+     "say": "വിലയുടെ പൂജ്യം പോയിന്റ് എഴുപത്തഞ്ച് ഭാഗം നൂറ്റിയിരുപത് ആണെങ്കിൽ, മുഴുവൻ വില നൂറ്റിയിരുപതിനെ പൂജ്യം പോയിന്റ് എഴുപത്തഞ്ച് കൊണ്ട് ഹരിച്ചത്."
+    },
+    {
+     "who": "narrator",
+     "say": "നൂറ്റി അറുപത് രൂപ. ലാഭം നാല്പത്, അത് നൂറ്റി അറുപതിന്റെ ഇരുപത്തഞ്ച് ശതമാനം."
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "header": "Markup 25% ചെയ്താൽ?",
+   "header_bg": [
+    200,
+    60,
+    50
+   ],
+   "gap": 0.2,
+   "hold": 0.4,
+   "items": [
+    {
+     "at": 0,
+     "left": "Cost 120 + 25% markup",
+     "right": "₹150",
+     "size": 42
+    },
+    {
+     "at": 0,
+     "left": "ലാഭം",
+     "right": "₹30",
+     "style": "bad"
+    },
+    {
+     "at": 1,
+     "left": "25% margin വില",
+     "right": "₹160",
+     "style": "good"
+    },
+    {
+     "at": 1,
+     "left": "25% markup → ₹150, profit ₹30 → ₹10 കുറവ്",
+     "right": "",
+     "style": "bad",
+     "size": 36
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "പക്ഷേ ഇവിടെ ഒരു twist ഉണ്ട്. നൂറ്റിയിരുപതിന്റെ ഇരുപത്തഞ്ച് ശതമാനം, മുപ്പത് കൂട്ടിയാൽ വില നൂറ്റമ്പത്. ലാഭം മുപ്പത്."
+    },
+    {
+     "who": "narrator",
+     "say": "Markup-ഉം margin-ഉം മാറിപ്പോയാൽ ഓരോ plate-ലും പത്ത് രൂപ ലാഭം കുറയും. നൂറ്റമ്പതിൽ ലാഭം വിലയുടെ ഇരുപത് ശതമാനം മാത്രം."
+    }
+   ]
+  },
+  {
+   "kind": "question",
+   "text": "ലളിതമായി പറഞ്ഞാൽ:\nആദ്യം plate-ന്റെ total cost കണ്ടുപിടിക്കുക. പിന്നെ margin ആണോ markup ആണോ എന്ന് ചോദിക്കുക.",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ലളിതമായി പറഞ്ഞാൽ, ആദ്യം total cost കണ്ടുപിടിക്കുക. പിന്നെ ലാഭം വിലയുടെ ശതമാനമാണോ cost-ന്റെ ശതമാനമാണോ എന്ന് ഉറപ്പിക്കുക."
+    }
+   ]
+  },
+  {
+   "kind": "exam",
+   "title": "Cost Sheet · Exam card",
+   "rows": [
+    {
+     "at": 0,
+     "text": "Prime cost = Direct material + Direct labour + Direct expenses"
+    },
+    {
+     "at": 0,
+     "text": "Total cost = Prime cost + Overheads"
+    },
+    {
+     "at": 0,
+     "text": "Markup = Profit ÷ Cost × 100"
+    },
+    {
+     "at": 0,
+     "text": "Margin = Profit ÷ Selling price × 100"
+    },
+    {
+     "at": 0,
+     "text": "25% markup → ₹150, profit ₹30 → ₹10 കുറവ്",
+     "color": [
+      200,
+      60,
+      50
+     ]
+    },
+    {
+     "at": 0,
+     "text": "Cost ₹120, 25% margin: ₹120 ÷ 0.75 = ₹160",
+     "color": [
+      36,
+      140,
+      84
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "Exam-ൽ ഇത് cost sheet, ഒപ്പം markup vs margin. ഈ card save ചെയ്യൂ."
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "lines_shown": [
+    "വില വെക്കും മുമ്പ്",
+    "ഈ കണക്ക് നോക്കൂ",
+    "Share ചെയ്യൂ"
+   ],
+   "hero": [
+    "emoji:🧔🏽",
+    "emoji:🍛"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "ഹോട്ടൽ തുടങ്ങാൻ ആഗ്രഹമുള്ള ഒരു friend-ന് ഇത് share ചെയ്യൂ."
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "line1": "ചെലവ് ₹120, 25% margin",
+  "line2": "ബിരിയാണി വില ₹150 ആണോ?",
+  "hero": [
+   "emoji:🧔🏽",
+   "emoji:🍛"
+  ],
+  "from": 150,
+  "to": 160,
+  "unit": "ബിരിയാണി plate-ന്റെ ശരിയായ വില"
+ }
+}

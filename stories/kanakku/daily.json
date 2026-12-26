@@ -14,6 +14,12 @@
    "seconds": 53.8,
    "permalink": "https://www.instagram.com/reel/DhajdQhhnMm/",
    "note": "posted 26 Dec 19:51 after the 26th episode went out at 00:32"
+  },
+  "2026-12-27": {
+   "topic": "gafoorka_contract",
+   "status": "held",
+   "why": "scene 1: a narration line has 144 characters; keep each line under 120 (split it into two lines)\nscene 2: a narration line has 156 characters; keep each line under 120 (split it into two lines)\nscene 6: a narration line has 151 characters; keep each line under 120 (split it into two lines)\n- The script never mentions that the agreement's purpose may be unlawful. In the film, the boat trip to the Gulf is a secret journey without proper papers. If the purpose of an agreement is unlawful, s.23 makes it void, and a court may refuse to help either side (in pari delicto). The script still says 'void അല്ല, voidable' and promises a ₹90,000 claim as if it were certain. It should either say we assume the trip was lawful, or briefly explain the s.23 problem. As written it is misleading on the law.\n- The title, the cold open ('ഈ contract void ആണോ? അല്ല!') and the formula header ('Void അല്ല, Voidable') all depend on the difference between void and voidable, but 'void' is never explained. A Foundation student who has never heard the term cannot follow this comparison. Add one line, e.g. void = no legal effect at all, for either side.\n- The ₹10,000 for travel and food appears on the rescission card with no earlier set-up. Nothing says it is a made-up figure or how it is a loss caused by the fraud. Only the ₹40,000 fee was called our own illustration. Say once that ₹10,000 is also an assumed figure, and that s.75 covers loss caused by the broken promise.\n- The answer contradicts itself. The ",
+   "runs": 1
   }
  }
 }

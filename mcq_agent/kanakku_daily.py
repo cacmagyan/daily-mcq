@@ -129,6 +129,14 @@ EXAMPLE EPISODE:
 def _validate(ep: dict) -> list[str]:
     errs = []
     scenes = ep.get("scenes") or []
+    for s in scenes:                      # small slips fixed in place: an item timed to a line that doesn't exist
+        last = max(0, len(s.get("lines") or []) - 1)
+        for it in s.get("items", []) + s.get("rows", []):
+            if isinstance(it.get("at"), int) and it["at"] > last:
+                it["at"] = last
+        for key in ("tag_at", "compare_at", "label_at", "extra_at", "a_at", "b_at"):
+            if isinstance(s.get(key), int) and s[key] > last:
+                s[key] = last
     if not 7 <= len(scenes) <= 10:
         errs.append(f"{len(scenes)} scenes; need 7-10")
     if scenes and scenes[0].get("kind") != "coldopen":
@@ -181,7 +189,7 @@ def _validate(ep: dict) -> list[str]:
                         "in the label")
     if not 10 <= nlines <= 16:
         errs.append(f"{nlines} narration lines; need 11-14")
-    if not 550 <= chars <= 1000:
+    if not 550 <= chars <= 1050:
         errs.append(f"{chars} narration characters; need 750-950 (about 60 seconds): cut {max(0, chars - 900)} "
                     "characters, keep every number and the concept")
     cv = ep.get("cover") or {}

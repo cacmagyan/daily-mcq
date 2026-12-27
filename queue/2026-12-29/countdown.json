@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 5,
+  "paper_code": "Paper 1",
+  "paper_name": "Accounting",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: Claude Code didn't return a usable answer: success: Claude Code can't use your Claude subscription, usually because your plan has ended or a payment is past due · Pay or renew at https"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

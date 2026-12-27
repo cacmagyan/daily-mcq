@@ -1,0 +1,11 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-29",
+ "course_id": "ca_final",
+ "paper_code": "Paper 5",
+ "paper_name": "Indirect Tax Laws",
+ "topic": "Forward Charge vs Reverse Charge (GST)",
+ "concept_topic": "Forward Charge vs Reverse Charge (GST)",
+ "approved": true,
+ "error": "Claude Code didn't return a usable answer: success: Claude Code can't use your Claude subscription, usually because your plan has ended or a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly)"
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-29",
+ "course_id": "cma_final",
+ "paper_code": "Paper 17",
+ "paper_name": "Cost and Management Audit",
+ "topic": "Cost Audit vs Management Audit",
+ "concept_topic": "Cost Audit vs Management Audit",
+ "approved": true,
+ "error": "Claude Code didn't return a usable answer: success: Claude Code can't use your Claude subscription, usually because your plan has ended or a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly)"
+}

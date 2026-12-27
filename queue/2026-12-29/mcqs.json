@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-29",
+  "day": 69,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-28T00:01:46+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 1A",
+      "paper_name": "Fundamentals of Financial Accounting",
+      "topic": "Bank Reconciliation Statement",
+      "question": "On 31 March 2026 the Bank column of the Cash Book showed a debit balance of ₹50,000. Cheques issued ₹8,000 not yet presented; cheques deposited ₹12,000 not yet collected; bank charges ₹500 and customer's direct deposit ₹4,000 not in Cash Book. Pass Book balance (credit) is:",
+      "options": [
+        "₹46,000",
+        "₹49,500",
+        "₹50,500",
+        "₹53,500"
+      ],
+      "correct": "B",
+      "explanation": "First correct the Cash Book: 50,000 − 500 + 4,000 = 53,500. Then add cheques issued but not presented (8,000) and deduct cheques deposited but not collected (12,000) to reach the Pass Book balance.",
+      "working": [
+        {
+          "label": "Cash Book balance (Dr)",
+          "value": "₹50,000"
+        },
+        {
+          "label": "Less: bank charges",
+          "value": "₹500"
+        },
+        {
+          "label": "Add: direct deposit",
+          "value": "₹4,000"
+        },
+        {
+          "label": "Add: cheques not presented",
+          "value": "₹8,000"
+        },
+        {
+          "label": "Less: cheques not collected",
+          "value": "₹12,000"
+        },
+        {
+          "label": "Pass Book balance (Cr)",
+          "value": "₹49,500"
+        }
+      ],
+      "why_not": {
+        "C": "Reversed every adjustment, as if starting from the Pass Book balance.",
+        "A": "Adjusted only the timing items and ignored bank charges and direct deposit.",
+        "D": "Stopped at the corrected Cash Book balance and skipped the timing items."
+      },
+      "exam_tip": "From the Cash Book: fix bank-only items in the Cash Book first, then adjust timing items to reach the Pass Book.",
+      "calculation": "cb = 50000\nadj = cb - 500 + 4000\nanswer = adj + 8000 - 12000",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor: 'Pass Book balance (credit)' could confuse students, because a favourable balance is a credit in the bank's books but appears as a positive balance in the customer's Pass Book. The intended meaning is clear, since it is a favourable balance.",
+        "Checker: Minor: the question says 'Cash Book showed a debit balance' without saying that this is the Bank column balance before adjustment. It does say 'Bank column', so this is acceptable."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 76%; consider shortening"
+      ],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 69\nPaper 1A: Fundamentals of Financial Accounting\nTopic: Bank Reconciliation Statement\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261229",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 10",
+      "paper_name": "Corporate Accounting and Auditing (Auditing)",
+      "topic": "Audit Files: Permanent vs Current",
+      "question": "During the audit of a company for FY 2026-27, the auditor wants to file four documents. Which one belongs in the permanent audit file and not in the current audit file?",
+      "options": [
+        "Debtors circularisation replies received this year",
+        "Written representation letter signed by management this year",
+        "Memorandum and Articles of Association of the company",
+        "Audit programme drawn up for this year's audit"
+      ],
+      "correct": "C",
+      "explanation": "The permanent file holds information of continuing relevance across years, such as the company's constitution and legal documents. Items tied to this year's work (replies, programme, representations) go in the current file.",
+      "working": [],
+      "why_not": {
+        "A": "Confirmation replies are evidence for this year's balances, so they sit in the current file.",
+        "B": "Representation letter relates to this year's accounts, so it is a current file item.",
+        "D": "The audit programme is prepared for this year's audit, so it is a current file item."
+      },
+      "exam_tip": "Ask: will this document be useful for next year's audit too? If yes, permanent file; if only this year, current file.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor wording point: 'wants to file four documents' is awkward. It could simply say 'Which of the following documents belongs in the permanent audit file?'"
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Permanent File vs Current Audit File",
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 69\nPaper 10: Corporate Accounting and Auditing (Auditing)\nTopic: Audit Files: Permanent vs Current\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261229",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 15",
+      "paper_name": "Direct Tax Laws and International Taxation",
+      "topic": "Depreciation - Block of Assets",
+      "question": "For FY 2025-26, the WDV of a plant and machinery block (rate 15%) is ₹10,00,000 on 1 April 2025. A machine costing ₹4,00,000 is bought and used for 200 days. Another machine of the block is sold for ₹3,00,000. Depreciation for the year is:",
+      "options": [
+        "₹1,65,000",
+        "₹1,35,000",
+        "₹1,05,000",
+        "₹2,10,000"
+      ],
+      "correct": "A",
+      "explanation": "Block WDV = opening WDV + additions − sale proceeds. The addition was used for 180 days or more, so full 15% applies on the whole block. Block continues, so no capital gain arises.",
+      "working": [
+        {
+          "label": "Opening WDV",
+          "value": "₹10,00,000"
+        },
+        {
+          "label": "Add: purchase",
+          "value": "₹4,00,000"
+        },
+        {
+          "label": "Less: sale proceeds",
+          "value": "₹3,00,000"
+        },
+        {
+          "label": "WDV for depreciation",
+          "value": "₹11,00,000"
+        },
+        {
+          "label": "Depreciation at 15%",
+          "value": "₹1,65,000"
+        }
+      ],
+      "why_not": {
+        "D": "Ignored the sale proceeds and charged depreciation on opening WDV plus addition.",
+        "B": "Applied half rate on the addition, though it was used for 180 days or more.",
+        "C": "Left out the addition and charged depreciation only on opening WDV less sale."
+      },
+      "exam_tip": "Block depreciation: opening WDV + additions − sale proceeds; half rate only if the addition is used under 180 days.",
+      "calculation": "opening = 1000000\naddition = 400000\nsale = 300000\nblock = opening + addition - sale\nanswer = block * 15 / 100",
+      "applicability": "Income-tax Act, 1961 as per Finance Act, 2025",
+      "confidence": "high",
+      "reviewer_note": "Assumes all assets used for business, no additional depreciation, and the 180-day rule for half-rate depreciation.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes all assets used for business, no additional depreciation, and the 180-day rule for half-rate depreciation.",
+        "Checker: The question doesn't state the assessee type or tax regime. If the assessee were a manufacturer under the old regime, extra depreciation under section 32(1)(iia) (20% × 4,00,000 = 80,000) would make the total 2,45,000. That isn't an option, so A still stands, but the question should say no additional depreciation is available (for example, not a manufacturer, or under the default regime of section 115BAC).",
+        "Second checker: The question doesn't say that additional depreciation is not claimed, for example because the assessee is not a manufacturer. A strict reader could ask about it, but the data and options point to normal depreciation only.",
+        "Second checker: It doesn't say that the machines are used for business, or that the block is not reduced to nil. Both are standard assumptions, so this is a polish point only.",
+        "Second checker: The 180-day rule is the hidden test point. This is acceptable, but the wording could say 'put to use' for clarity."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 69\nPaper 15: Direct Tax Laws and International Taxation\nTopic: Depreciation - Block of Assets\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Income-tax Act, 1961 as per Finance Act, 2025.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261229",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

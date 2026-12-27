@@ -1,0 +1,172 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_final",
+  "paper_code": "Paper 17",
+  "paper_name": "Cost and Management Audit",
+  "topic": "Cost Audit vs Management Audit",
+  "concept_topic": "Cost Audit vs Management Audit",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 62.6,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Cost Audit vs Management Audit",
+    "caption_hook": "Cost audit or management audit? One question tells them apart.",
+    "hook_label": "ONLY COST MATTERS?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, a biscuit company hired two auditors. One checks costs, one checks everything. Why?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple! One question decides it: is the review only about cost matters?",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "title",
+          "title": "Cost vs Management",
+          "sub": "Biscuit company, two auditors"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Okay, so what does the cost auditor check?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "The cost auditor checks biscuit costs: flour, labour, power. Records correct, rules followed, money spent sensibly.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Cost audit checks",
+          "lines": [
+            "Flour, labour, power costs",
+            "Cost records are correct",
+            "Money spent sensibly"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Is that compulsory? Or does the company choose?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Section 148 of the Companies Act makes it compulsory for specified companies. The cost auditor reports to the Board.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Cost audit: the law",
+          "lines": [
+            "Compulsory: Section 148",
+            "Specified companies only",
+            "Reports to the Board"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Then what's left for the management auditor?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Management audit looks at every function: buying, production, selling, hiring. Are decisions working well?",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Management audit",
+          "lines": [
+            "Buying, making, selling",
+            "Hiring, policies, decisions"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Is that compulsory too? Who gets the report?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "No, companies choose it. Whoever hires the auditor gets the report.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Cost audit",
+            "lines": [
+              "Cost matters",
+              "Compulsory"
+            ],
+            "icon": "doc",
+            "color": "blue"
+          },
+          "right": {
+            "title": "Mgmt audit",
+            "lines": [
+              "All functions",
+              "By choice"
+            ],
+            "icon": "people",
+            "color": "green"
+          },
+          "right_on": "choose"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So cost audit is the ledger view, management audit is the boardroom view!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: is the review only about cost matters? Yes means cost audit. No means management audit.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Yes = Cost",
+            "No = Mgmt"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Kept to Sec 148 (compulsory for specified companies) and omitted CRA-3/CRA-4 and the 30-day detail to keep it simple. 'Propriety' is rendered as 'money spent sensibly'. Management audit report goes to whoever engages the auditor (management or Board)."
+  ],
+  "attempts": 2,
+  "reviewer_note": "Kept to Sec 148 (compulsory for specified companies) and omitted CRA-3/CRA-4 and the 30-day detail to keep it simple. 'Propriety' is rendered as 'money spent sensibly'. Management audit report goes to whoever engages the auditor (management or Board).",
+  "caption": "🎬 🟥 CMA Final · Cost Audit vs Management Audit\n\nCost audit or management audit? One question tells them apart.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 17: Cost and Management Audit\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref explainer-261229",
+  "hold": false,
+  "hold_reason": ""
+}

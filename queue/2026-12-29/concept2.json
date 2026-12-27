@@ -1,0 +1,150 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_final",
+  "paper_code": "Paper 5",
+  "paper_name": "Indirect Tax Laws",
+  "author": "Rahul kp",
+  "topic": "Forward Charge vs Reverse Charge (GST)",
+  "title": "Forward Charge",
+  "title_highlight": "vs Reverse Charge",
+  "hook": "who pays the GST?",
+  "simple_words": "Forward charge: supplier pays the GST. Reverse charge: the recipient pays it to the government.",
+  "definitions": [
+    {
+      "term": "Forward Charge",
+      "meaning": "The default rule: the supplier of goods or services collects GST from the recipient and pays it to the government.",
+      "note": "Normal case"
+    },
+    {
+      "term": "Reverse Charge (RCM)",
+      "meaning": "The liability to pay tax is shifted by law to the recipient, who pays it directly to the government for specified supplies.",
+      "note": "Recipient pays, not supplier"
+    }
+  ],
+  "key_points": [
+    "Forward charge is the ==default==; RCM applies only to supplies specified in the law or notifications.",
+    "Under RCM the recipient pays tax in !!cash!!; the ITC balance cannot be used for it.",
+    "Import of services by any person in the taxable territory (other than a non-taxable online recipient) is a common RCM case.",
+    "RCM tax paid becomes ITC for the recipient only if the input is otherwise eligible."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "same tax, different payer",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Forward charge",
+      "Reverse charge"
+    ],
+    "rows": [
+      [
+        "Person liable to pay",
+        "Supplier",
+        "Recipient"
+      ],
+      [
+        "When it applies",
+        "Default rule",
+        "Only specified supplies"
+      ],
+      [
+        "Payment of tax",
+        "Cash or ITC balance",
+        "Cash ledger only"
+      ],
+      [
+        "Time of supply",
+        "Normal rules",
+        "Separate RCM rules"
+      ],
+      [
+        "ITC to recipient",
+        "On tax charged by supplier",
+        "On RCM tax paid, if eligible"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Payer changes, rules change too!",
+    "text": "Rate and place of supply rules stay the same, but the payer changes, separate RCM time of supply rules apply, and tax is paid in cash."
+  },
+  "trick_hook": "think of a taxi ride",
+  "memory_trick": {
+    "mnemonic": "Forward: Seller. Reverse: Receiver.",
+    "explanation": "Forward charge, the supplier moves the tax forward to the government. Reverse charge, the flow turns back and the recipient pays. Both start with the same letters: F-S, R-R."
+  },
+  "steps": [
+    "Check if supply is specified for RCM",
+    "If not, forward charge: supplier pays",
+    "If yes, identify the recipient liable",
+    "Pay RCM tax through cash ledger",
+    "Claim ITC if eligible"
+  ],
+  "exam_tip": "Write who pays, how it is paid (cash only for RCM) and that RCM has its own time of supply rules. These three earn the marks.",
+  "doubt": {
+    "question": "Does RCM mean the supplier charges no GST at all?",
+    "answer": "The supplier does not collect GST from the recipient. The recipient pays it to the government, so the tax is still due."
+  },
+  "mistakes_hook": "don't pay RCM from ITC!",
+  "mistakes": [
+    {
+      "wrong": "RCM tax can be paid from the electronic credit ledger",
+      "right": "RCM tax must be paid through the electronic cash ledger only. ITC arises after payment, if eligible."
+    },
+    {
+      "wrong": "Import of services is RCM only for registered recipients",
+      "right": "It applies to any person in the taxable territory, other than a non-taxable online recipient."
+    },
+    {
+      "wrong": "RCM is the default rule and forward charge is the exception",
+      "right": "Forward charge is the default. RCM applies only to specified supplies."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "CGST Act, 2017 and IGST Act, 2017 as per ICAI applicability for next attempt",
+  "confidence": "medium",
+  "reviewer_note": "Corrected per examiner feedback: import of services wording, and insight now mentions separate RCM time of supply rules and cash payment. No section numbers or rates used; please verify the RCM notifications in force for the attempt.",
+  "law_sensitive": true,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Corrected per examiner feedback: import of services wording, and insight now mentions separate RCM time of supply rules and cash payment. No section numbers or rates used; please verify the RCM notifications in force for the attempt.",
+    "Checker 1: Memory trick explanation: 'Both start with the same letters: F-S, R-R' is wrong for the first pair. Forward and Seller start with F and S, so only Reverse/Receiver (R-R) share a letter. Correct version: 'Remember the pairs F→S (Forward → Seller pays) and R→R (Reverse → Receiver pays).'",
+    "Checker 2: Memory trick explanation: \"Both start with the same letters: F-S, R-R\" is inaccurate. Forward and Seller start with different letters (F and S), and only Reverse and Receiver share R. Suggested wording: \"Forward = Supplier (F-S), Reverse = Recipient (R-R)\". Also use \"Supplier\" in place of \"Seller\" to match the law's terms. This is wording only, and the law content is correct."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 5: Indirect Tax Laws\nForward Charge vs Reverse Charge (GST)\n\nIn simple words: Forward charge: supplier pays the GST. Reverse charge: the recipient pays it to the government.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on CGST Act, 2017 and IGST Act, 2017 as per ICAI applicability for next attempt.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept2-261229",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

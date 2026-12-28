@@ -1,0 +1,166 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 2A",
+  "paper_name": "Financial Accounting-2",
+  "author": "Rahul kp",
+  "topic": "Gross Pay vs Net Pay",
+  "title": "Gross Pay",
+  "title_highlight": "vs Net Pay",
+  "hook": "what you earn vs what you get!",
+  "simple_words": "Gross pay is the total earned. Net pay is what the employee finally receives after deductions.",
+  "definitions": [
+    {
+      "term": "Gross Pay",
+      "meaning": "Total earnings for the period: basic, DA, allowances, overtime and bonus, before any deduction is made.",
+      "note": "Employer's salary expense = gross"
+    },
+    {
+      "term": "Net Pay",
+      "meaning": "Amount actually paid to the employee: gross pay less statutory and non-statutory deductions.",
+      "note": "Also called take-home pay"
+    }
+  ],
+  "key_points": [
+    "Statutory deductions: ==EPF==, ESI, TDS on salary and professional tax, as required by law.",
+    "Non-statutory deductions: staff loan or advance recovery, society dues, other recoveries agreed with the employee.",
+    "Salary expense is debited at !!gross!!, not at net pay.",
+    "Deductions are part of the gross expense already debited. The employer holds them as liabilities (EPF, ESI, TDS, PT Payable) until paid over."
+  ],
+  "formula_heading": "Gross to Net, in Entries",
+  "formula_hook": "debit gross, credit the slices",
+  "formulas": [
+    {
+      "name": "Net pay",
+      "lhs": "Net Pay",
+      "rhs": "G − (S + N)",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "G = gross pay, S = statutory deductions, N = non-statutory deductions. Employer's own EPF share is not deducted from pay."
+    }
+  ],
+  "table": {
+    "headers": [],
+    "rows": []
+  },
+  "entries": [
+    {
+      "label": "On salary becoming due",
+      "debit": [
+        "Salaries and Wages A/c"
+      ],
+      "credit": [
+        "Statutory Deductions Payable A/c",
+        "Staff Advance A/c",
+        "Salary Payable A/c"
+      ],
+      "narration": "Gross debited; EPF, ESI, TDS, PT payable, recovery; net due"
+    },
+    {
+      "label": "Employer's EPF contribution",
+      "debit": [
+        "Employer's Contribution to EPF A/c"
+      ],
+      "credit": [
+        "EPF Payable A/c"
+      ],
+      "narration": "Being employer's share of EPF provided, an extra cost"
+    },
+    {
+      "label": "On paying net salary",
+      "debit": [
+        "Salary Payable A/c"
+      ],
+      "credit": [
+        "Bank A/c"
+      ],
+      "narration": "Being net salary paid to employees"
+    }
+  ],
+  "insight": {
+    "punchline": "Expense at gross, cash at net!",
+    "text": "Deductions are not extra cost to the employer; they are withheld from gross pay and paid to the authorities or parties later."
+  },
+  "trick_hook": "share the cake",
+  "memory_trick": {
+    "mnemonic": "Gross cake, slices, net",
+    "explanation": "Gross is the whole cake earned. EPF, ESI, TDS, PT and loan recovery each take a slice before it reaches you. What is left is net."
+  },
+  "steps": [
+    "Find gross pay",
+    "List statutory deductions",
+    "List non-statutory deductions",
+    "Net = gross less all deductions",
+    "Debit gross, credit each payable"
+  ],
+  "exam_tip": "If asked for salary expense or the amount paid, check which one: gross for expense, net for bank payment.",
+  "doubt": {
+    "question": "Is employer's EPF share deducted from the employee's salary?",
+    "answer": "No. It is an additional cost of the employer, debited separately and credited to EPF Payable. Only the employee's share is deducted."
+  },
+  "mistakes_hook": "gross and net are not twins",
+  "mistakes": [
+    {
+      "wrong": "Debiting Salaries A/c with net pay",
+      "right": "Debit Salaries and Wages A/c with the !!gross!! amount; net pay is credited to Salary Payable."
+    },
+    {
+      "wrong": "Paying the employee the gross amount",
+      "right": "Pay the net amount; the deducted sums stay as liabilities until paid to EPFO, tax authority and others."
+    },
+    {
+      "wrong": "Deducting employer's EPF share from the employee's pay",
+      "right": "Employer's share is a separate expense; only the employee's share is deducted from gross."
+    },
+    {
+      "wrong": "Treating loan recovery as a statutory deduction",
+      "right": "Staff loan or advance recovery is non-statutory; EPF, ESI, TDS and PT are statutory."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "medium",
+  "reviewer_note": "Entry 1 groups EPF, ESI, TDS and PT into one Statutory Deductions Payable line because of the 3-credit limit. Check that this suits the ICMAI style. Employer's ESI is not shown.",
+  "law_sensitive": false,
+  "attempts": 3,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Entry 1 groups EPF, ESI, TDS and PT into one Statutory Deductions Payable line because of the 3-credit limit. Check that this suits the ICMAI style. Employer's ESI is not shown."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 0.98,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 0.94,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 2A: Financial Accounting-2\nGross Pay vs Net Pay\n\nIn simple words: Gross pay is the total earned. Net pay is what the employee finally receives after deductions.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept2-261230",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

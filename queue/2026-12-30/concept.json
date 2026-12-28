@@ -1,0 +1,159 @@
+{
+  "kind": "concept",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 1",
+  "paper_name": "Accounting",
+  "author": "Rahul kp",
+  "topic": "Trade Discount vs Cash Discount",
+  "title": "Trade Discount",
+  "title_highlight": "vs Cash Discount",
+  "hook": "one is skipped, one is booked!",
+  "simple_words": "Trade discount cuts the price before the sale. Cash discount rewards quick payment after the sale.",
+  "definitions": [
+    {
+      "term": "Trade Discount",
+      "meaning": "Reduction in the list price given by seller to buyer, usually on bulk buying or to dealers, at the time of sale.",
+      "note": "Never entered in the books"
+    },
+    {
+      "term": "Cash Discount",
+      "meaning": "Allowance given to a debtor for paying within the agreed time, so it is linked to payment, not to the sale.",
+      "note": "Always entered in the books"
+    }
+  ],
+  "key_points": [
+    "Trade discount is deducted on the invoice; sales and purchases are shown at the ==net price==.",
+    "Cash discount is a ==nominal account== item: expense (allowed) or income (received).",
+    "!!Discount allowed is a loss to the seller; discount received is a gain to the buyer.!!",
+    "Trade discount is not shown in books, so it never appears in the ledger."
+  ],
+  "formula_heading": "Where Each Goes",
+  "formula_hook": "compare, then journalise",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Trade",
+      "Cash"
+    ],
+    "rows": [
+      [
+        "Given for",
+        "Bulk or dealer sale",
+        "Prompt payment"
+      ],
+      [
+        "Entry in books",
+        "None; net price used",
+        "Yes, in a discount A/c"
+      ],
+      [
+        "Nature",
+        "Not an expense or income",
+        "Loss (allowed) / gain (received)"
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "label": "Cash received, discount allowed",
+      "debit": [
+        "Bank A/c",
+        "Discount Allowed A/c"
+      ],
+      "credit": [
+        "Debtor's A/c"
+      ],
+      "narration": "Being cash received from debtor and discount allowed"
+    },
+    {
+      "label": "Cash paid, discount received",
+      "debit": [
+        "Creditor's A/c"
+      ],
+      "credit": [
+        "Bank A/c",
+        "Discount Received A/c"
+      ],
+      "narration": "Being creditor paid and discount received"
+    }
+  ],
+  "insight": {
+    "punchline": "Trade: skip it. Cash: book it!",
+    "text": "Trade discount only changes the price; cash discount is a separate gain or loss on settlement."
+  },
+  "trick_hook": "trade = trader's price tag",
+  "memory_trick": {
+    "mnemonic": "Trade on Tag, Cash on Cash",
+    "explanation": "Trade discount sits on the price tag (invoice) so it vanishes. Cash discount arrives with the cash, so it gets its own account."
+  },
+  "steps": [
+    "Read: is discount on invoice or on payment?",
+    "Invoice discount: use net price only",
+    "Payment discount: find who gives it",
+    "Allowed: debit Discount Allowed",
+    "Received: credit Discount Received"
+  ],
+  "exam_tip": "If a question gives list price and trade discount, record sales or purchases at net. Apply cash discount only on the net amount.",
+  "doubt": {
+    "question": "Is cash discount always given in cash?",
+    "answer": "No. The word cash only means prompt settlement. It can be given for payment by cheque or bank transfer too."
+  },
+  "mistakes_hook": "spot the slip!",
+  "mistakes": [
+    {
+      "wrong": "Recording sales at list price and trade discount as an expense",
+      "right": "Record sales at net price after trade discount; no discount entry is passed."
+    },
+    {
+      "wrong": "Treating discount allowed as income of the seller",
+      "right": "Discount allowed is a loss or expense for the seller; discount received is income for the buyer."
+    },
+    {
+      "wrong": "Calculating cash discount on the list price",
+      "right": "Cash discount is calculated on the amount payable after deducting trade discount."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 2,
+  "serious": false,
+  "needs_check": false,
+  "check_notes": [],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.08,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.14,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 1: Accounting\nTrade Discount vs Cash Discount\n\nIn simple words: Trade discount cuts the price before the sale. Cash discount rewards quick payment after the sale.\n\nSwipe for the journal entries, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept-261230",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

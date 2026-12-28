@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-30",
+  "day": 70,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-29T04:56:11+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 3",
+      "paper_name": "Quantitative Aptitude: Logical Reasoning",
+      "topic": "Time and Work: Working Together",
+      "question": "A can complete a job alone in 12 days and B can complete it alone in 15 days. They work together for 4 days, after which A leaves. In how many more days will B alone finish the remaining work?",
+      "options": [
+        "6 days",
+        "8 days",
+        "9 days",
+        "5 days"
+      ],
+      "correct": "A",
+      "explanation": "Take total work as 60 units. A does 5 units a day and B does 4. Together they do 9 a day, so 36 units in 4 days. Remaining 24 units at 4 a day for B takes 6 days.",
+      "working": [
+        {
+          "label": "Total work (LCM of 12, 15)",
+          "value": "60"
+        },
+        {
+          "label": "A's work per day",
+          "value": "5"
+        },
+        {
+          "label": "B's work per day",
+          "value": "4"
+        },
+        {
+          "label": "Work done in 4 days together",
+          "value": "36"
+        },
+        {
+          "label": "Work remaining",
+          "value": "24"
+        },
+        {
+          "label": "Days for B alone",
+          "value": "6"
+        }
+      ],
+      "why_not": {
+        "D": "Divided remaining work by combined rate of 9 (rounded down), forgetting A has left.",
+        "B": "Subtracted 4 days from B's 12-day figure or mixed up rates; not tied to remaining work.",
+        "C": "Used A's days minus something; treated remaining as 9 units at B's rate or guessed."
+      },
+      "exam_tip": "Take total work as the LCM of the days; then each person's daily work is a whole number.",
+      "calculation": "total = 60\na = total / 12\nb = total / 15\ndone = 4 * (a + b)\nremaining = total - done\nanswer = remaining / b",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 70\nPaper 3: Quantitative Aptitude: Logical Reasoning\nTopic: Time and Work: Working Together\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-261230",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 5",
+      "paper_name": "Auditing and Ethics",
+      "topic": "SA 450 Evaluation of Misstatements",
+      "question": "Under SA 450, the auditor accumulates misstatements identified during the audit, other than those that are \"clearly trivial\". Which statement about \"clearly trivial\" is correct?",
+      "options": [
+        "It is a fixed percentage of profit set by the Standard",
+        "It is of a wholly different, much smaller order than materiality",
+        "Any amount below materiality is clearly trivial",
+        "It is another expression for \"not material\""
+      ],
+      "correct": "B",
+      "explanation": "SA 450 says clearly trivial is not another expression for \"not material\". Such matters are of a wholly different (smaller) order of magnitude than materiality and are clearly inconsequential, whether taken singly or together.",
+      "working": [],
+      "why_not": {
+        "C": "Confuses trivial with immaterial; a misstatement below materiality may still need accumulation.",
+        "D": "SA 450 expressly says the two are not the same thing.",
+        "A": "SA 450 prescribes no fixed percentage; the auditor sets the threshold by judgement."
+      },
+      "exam_tip": "Trivial is far smaller than immaterial: below materiality does not mean clearly trivial.",
+      "calculation": "",
+      "applicability": "SA 450, Evaluation of Misstatements Identified during the Audit",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 70\nPaper 5: Auditing and Ethics\nTopic: SA 450 Evaluation of Misstatements\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on SA 450, Evaluation of Misstatements Identified during the Audit.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-261230",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 5",
+      "paper_name": "Indirect Tax Laws",
+      "topic": "GST - Forward vs Reverse Charge",
+      "question": "Kavi Ltd, a registered regular taxpayer making only taxable supplies, has ₹5,00,000 in its electronic credit ledger. It imports consulting service from a foreign firm for its business; IGST of ₹90,000 is payable under RCM. How is this tax paid and treated?",
+      "options": [
+        "Paid in cash; no ITC because recipient paid the tax",
+        "Paid from credit ledger balance; no ITC arises on it",
+        "Paid in cash; ITC available if used for taxable supplies",
+        "Paid from credit ledger balance; ITC taken again in same return"
+      ],
+      "correct": "C",
+      "explanation": "RCM tax must be discharged through the electronic cash ledger; the credit ledger cannot be used. Once paid, it is eligible ITC for the recipient if the service is used for business and is not blocked.",
+      "working": [],
+      "why_not": {
+        "B": "Credit ledger cannot pay RCM tax, and ITC does arise after payment.",
+        "A": "Cash payment is right, but paying RCM tax does not deny ITC.",
+        "D": "Credit ledger cannot pay RCM tax; it would also be circular use of ITC."
+      },
+      "exam_tip": "RCM: pay in cash first, then claim ITC. Never pay RCM from the credit ledger.",
+      "calculation": "",
+      "applicability": "CGST Act 2017 / IGST Act 2017, ICAI applicability for next attempt",
+      "confidence": "high",
+      "reviewer_note": "Assumes service is not covered by blocked credit and is used for taxable supplies, stated in the question.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes service is not covered by blocked credit and is used for taxable supplies, stated in the question.",
+        "Second checker: Option C's phrase 'if used for taxable supplies' is slightly conditional, but the stem says only taxable supplies, so it is fine.",
+        "Second checker: Import of services is also subject to the Sec 16 conditions. The stem doesn't say whether the invoice or the other documents are available, but this is a minor point."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Forward Charge vs Reverse Charge (GST)",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 70\nPaper 5: Indirect Tax Laws\nTopic: GST - Forward vs Reverse Charge\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on CGST Act 2017 / IGST Act 2017, ICAI applicability for next attempt.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-261230",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

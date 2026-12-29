@@ -7,5 +7,158 @@
  "topic": "Cost Audit vs Management Audit",
  "concept_topic": "Cost Audit vs Management Audit",
  "approved": true,
- "error": "Claude Code didn't return a usable answer: success: Claude Code can't use your Claude subscription, usually because your plan has ended or a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly)"
+ "script": {
+  "title": "Cost Audit vs Management Audit",
+  "caption_hook": "Cost audit or management audit? One question tells them apart.",
+  "hook_label": "ONLY COST MATTERS?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഒരു biscuit company രണ്ട് auditors നെ വെച്ചു. ഒരാൾ costs മാത്രം check ചെയ്യും, ഒരാൾ എല്ലാം check ചെയ്യും. എന്തിനാ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "സിംപിൾ! ഒരു ചോദ്യം മതി: ഈ review cost കാര്യങ്ങളെ കുറിച്ച് മാത്രമാണോ?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Cost vs Management",
+     "sub": "Biscuit company, two auditors"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓക്കെ, അപ്പോ cost auditor എന്താ check ചെയ്യുന്നേ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Cost auditor biscuit costs നോക്കും: flour, labour, power. Records ശരിയാണോ, rules follow ചെയ്തോ, പൈസ നന്നായി ചെലവാക്കിയോ എന്ന്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Cost audit checks",
+     "lines": [
+      "Flour, labour, power costs",
+      "Cost records are correct",
+      "Money spent sensibly"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഇത് compulsory ആണോ? അതോ company ക്ക് തീരുമാനിക്കാമോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Companies Act ലെ Section 148 പ്രകാരം specified companies ക്ക് ഇത് compulsory ആണ്. Cost auditor Board നാണ് report കൊടുക്കുന്നത്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Cost audit: the law",
+     "lines": [
+      "Compulsory: Section 148",
+      "Specified companies only",
+      "Reports to the Board"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ management auditor ക്ക് പിന്നെ എന്താ ബാക്കി?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "Management audit എല്ലാ function ഉം നോക്കും: buying, production, selling, hiring. Decisions നന്നായി work ചെയ്യുന്നുണ്ടോ എന്ന്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Management audit",
+     "lines": [
+      "Buying, making, selling",
+      "Hiring, policies, decisions"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഇതും compulsory ആണോ? Report ആർക്കാ കിട്ടുന്നേ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല, companies ഇത് choose ചെയ്യുന്നതാണ്. Auditor നെ hire ചെയ്യുന്ന ആൾക്കാണ് report കിട്ടുന്നത്.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Cost audit",
+      "lines": [
+       "Cost matters",
+       "Compulsory"
+      ],
+      "icon": "doc",
+      "color": "blue"
+     },
+     "right": {
+      "title": "Mgmt audit",
+      "lines": [
+       "All functions",
+       "By choice"
+      ],
+      "icon": "people",
+      "color": "green"
+     },
+     "right_on": "choose"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ cost audit ledger view, management audit boardroom view അല്ലേ!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "സിംപിൾ test: review cost കാര്യങ്ങളെ കുറിച്ച് മാത്രമാണോ? Yes ആണെങ്കിൽ cost audit. No ആണെങ്കിൽ management audit.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes = Cost",
+      "No = Mgmt"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 79.01,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · Cost Audit vs Management Audit\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 17: Cost and Management Audit\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261229"
 }

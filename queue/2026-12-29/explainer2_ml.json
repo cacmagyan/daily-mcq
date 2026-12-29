@@ -7,5 +7,150 @@
  "topic": "Forward Charge vs Reverse Charge (GST)",
  "concept_topic": "Forward Charge vs Reverse Charge (GST)",
  "approved": true,
- "error": "Claude Code didn't return a usable answer: success: Claude Code can't use your Claude subscription, usually because your plan has ended or a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly)"
+ "script": {
+  "title": "Forward Charge vs Reverse Charge in GST",
+  "caption_hook": "Who pays the GST: the seller or the buyer?",
+  "hook_label": "WHO PAYS THE GST?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, എന്റെ friend അവന്റെ shop-ന് ഒരു foreign designer-നെ hire ചെയ്തു. GST ആരാ pay ചെയ്യേണ്ടത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! എല്ലാം ഒരു ചോദ്യത്തിലാ നിൽക്കുന്നത്: government-ന് GST pay ചെയ്യുന്നത് ആര്?",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Who pays the GST?",
+     "sub": "Supplier or recipient?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Seller അല്ലേ എപ്പോഴും pay ചെയ്യുന്നത്?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "സാധാരണ അതെ. അതാണ് forward charge. Supplier buyer-ന്റെ അടുത്ത് നിന്ന് GST collect ചെയ്ത് government-ന് pay ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "flow",
+     "from": "Supplier",
+     "from_note": "collects GST",
+     "to": "Govt",
+     "to_note": "gets GST",
+     "label": "Forward"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ആ foreign designer എവിടെയാ വരുന്നത്?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Imported services-ൽ law ആ duty മാറ്റും. Recipient ആണ് government-ന് GST pay ചെയ്യുന്നത്. അതാണ് reverse charge.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "flow",
+     "from": "Friend",
+     "from_note": "recipient pays",
+     "to": "Govt",
+     "to_note": "gets GST",
+     "label": "Reverse"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ designer GST ഒട്ടും charge ചെയ്യില്ലേ?",
+    "shot": "close",
+    "pose": "shocked"
+   },
+   {
+    "who": "teacher",
+    "say": "Designer നിന്റെ friend-ന്റെ അടുത്ത് നിന്ന് collect ചെയ്യില്ല. പക്ഷേ tax അപ്പോഴും due ആണ്, recipient നേരിട്ട് pay ചെയ്യണം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Reverse charge",
+     "lines": [
+      "Supplier collects no GST",
+      "Recipient pays government",
+      "Tax is still due"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അവന് അത് input tax credit balance-ിൽ നിന്ന് pay ചെയ്യാമോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇല്ല. Reverse charge tax cash-ൽ തന്നെ pay ചെയ്യണം. പിന്നീട് input otherwise eligible ആണെങ്കിൽ അതിന് credit claim ചെയ്യാം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Reverse charge steps",
+     "lines": [
+      "Pay the GST in cash",
+      "Then claim ITC if eligible"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓ! ആദ്യം pay ചെയ്യ്, credit പിന്നെ claim ചെയ്യ്.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ഈസി test: government-ന് GST pay ചെയ്യുന്നത് ആര്? Supplier ആണെങ്കിൽ forward charge. Recipient ആണെങ്കിൽ reverse charge.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Forward=Seller",
+      "Reverse=Buyer"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "മനസ്സിലായി! Forward എന്നാൽ seller, reverse എന്നാൽ receiver.",
+    "shot": "desk",
+    "pose": "happy",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 71.15,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · Forward Charge vs Reverse Charge in GST\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 5: Indirect Tax Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261229"
 }

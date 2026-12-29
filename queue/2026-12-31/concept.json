@@ -1,0 +1,150 @@
+{
+  "kind": "concept",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 2B",
+  "paper_name": "Statutory Compliance",
+  "author": "Rahul kp",
+  "topic": "Income Tax vs GST",
+  "title": "Income Tax",
+  "title_highlight": "vs GST",
+  "hook": "direct hit or passed on?",
+  "simple_words": "Income tax is paid on what you earn. GST is paid on what you buy or sell, and it is passed on to the consumer.",
+  "definitions": [
+    {
+      "term": "Income Tax (Direct Tax)",
+      "meaning": "Tax on the ==income== of a person. The one who is taxed bears the burden and cannot shift it to someone else.",
+      "note": "Person earns, person pays"
+    },
+    {
+      "term": "GST (Indirect Tax)",
+      "meaning": "Tax on ==supply== of goods or services. The supplier collects it and the final consumer bears it.",
+      "note": "Supplier collects, consumer pays"
+    }
+  ],
+  "key_points": [
+    "Income tax is a ==direct tax==; GST is an indirect tax",
+    "Income tax is charged on income; GST is charged on supply of goods or services",
+    "!!Income tax is levied by the Centre only!!; GST is levied by both Centre and States",
+    "Income tax uses PAN; GST registration gives a GSTIN"
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn the table, win the MCQ",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Basis",
+      "Income Tax",
+      "GST"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Direct tax",
+        "Indirect tax"
+      ],
+      [
+        "Charged on",
+        "Income of a person",
+        "Supply of goods or services"
+      ],
+      [
+        "Burden",
+        "Cannot be shifted",
+        "Passed on to consumer"
+      ],
+      [
+        "Levied by",
+        "Centre only",
+        "Centre and States"
+      ],
+      [
+        "Identity number",
+        "PAN",
+        "GSTIN"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Earn it, or sell it?",
+    "text": "Income tax follows the income of a person; GST follows each supply made, so the tax moves along the chain to the consumer."
+  },
+  "trick_hook": "ask one question first",
+  "memory_trick": {
+    "mnemonic": "Income = I pay; GST = Gets passed",
+    "explanation": "Income tax: I earn, I pay, no one else. GST: it Gets passed on along the chain until the consumer pays it."
+  },
+  "steps": [
+    "Read what is being taxed",
+    "Income of a person? Income tax",
+    "Supply of goods or services? GST",
+    "Can the burden be shifted? Check",
+    "Then match the authority"
+  ],
+  "exam_tip": "In MCQs, link ==direct== with income and ==indirect== with supply. Do not mix up the two when the option wording is similar.",
+  "doubt": {
+    "question": "Does a trader pay GST from his own pocket?",
+    "answer": "No. The trader collects GST on sales and can generally claim credit for GST paid on purchases. The final consumer bears it."
+  },
+  "mistakes_hook": "don't swap the two taxes",
+  "mistakes": [
+    {
+      "wrong": "GST is a direct tax because the trader deposits it",
+      "right": "GST is an indirect tax; the trader only collects and deposits it, and the consumer bears it."
+    },
+    {
+      "wrong": "Income tax is levied by both Centre and States",
+      "right": "Income tax on income is levied by the Centre; GST is the one shared by Centre and States."
+    },
+    {
+      "wrong": "GST is charged on the profit of the business",
+      "right": "GST is charged on the supply of goods or services, whether or not there is profit."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "General structure of Income Tax and GST law per ICMAI CAT",
+  "confidence": "high",
+  "reviewer_note": "No rates, limits or section numbers used. No past-paper list was given, so past_papers is empty.",
+  "law_sensitive": true,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No rates, limits or section numbers used. No past-paper list was given, so past_papers is empty.",
+    "Checker 1: Key point 3, table row 4 ('Levied by: Centre only') and mistake 2 'right': 'Centre only' is correct for income tax under the Income-tax Act (Union List Entry 82), but it leaves out one exception. Only States can tax agricultural income (State List Entry 46), and the Income-tax Act exempts it (Section 10(1)). Suggested wording: 'Income tax on non-agricultural income is levied by the Centre only.' The note's sense still holds at CAT level, so this is wording polish only.",
+    "Checker 1: Simple words: 'GST is paid on what you buy or sell' is loose. Better: 'GST is charged on the supply of goods or services. The supplier collects it and passes it on to the consumer.' This matches definition 2 and the table."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.06,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟨 CMA CAT · Concept of the day\nPaper 2B: Statutory Compliance\nIncome Tax vs GST\n\nIn simple words: Income tax is paid on what you earn. GST is paid on what you buy or sell, and it is passed on to the consumer.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on General structure of Income Tax and GST law per ICMAI CAT.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref concept-261231",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

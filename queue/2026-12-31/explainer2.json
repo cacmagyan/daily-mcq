@@ -1,0 +1,145 @@
+{
+  "kind": "explainer2",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 6B",
+  "paper_name": "Strategic Management",
+  "topic": "Vision vs Mission",
+  "concept_topic": "Vision vs Mission",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 59.57,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Vision vs Mission with a sweet shop",
+    "caption_hook": "Vision is the destination. Mission is the daily job.",
+    "hook_label": "FUTURE OR TODAY?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, a sweet shop wants to be India's most loved sweet shop. Vision or mission?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question! Ask one thing: is this about the future, or about what the shop does today?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Vision vs Mission",
+          "sub": "Future or today?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Okay, so which one is the future?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Vision is the future. The shop wants to become the most loved sweet shop in India. That's where it wants to reach.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "formula",
+          "title": "Vision",
+          "formula": "Where do we want to go?",
+          "sub": "Most loved sweet shop in India"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So the shop isn't the most loved yet?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Right. Vision is a broad picture of the future. It gives direction and inspires everyone in the shop.",
+        "shot": "board",
+        "pose": "happy"
+      },
+      {
+        "who": "girl",
+        "say": "Then what's mission?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Mission is today's work: making fresh sweets for families at fair prices. That's why the shop exists.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "formula",
+          "title": "Mission",
+          "formula": "Why do we exist?",
+          "sub": "Fresh sweets for families at fair prices"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So vision is the destination, and mission is the daily job?",
+        "shot": "desk",
+        "pose": "aha",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Exactly! Vision guides the mission. Then objectives turn both into numbers, like selling 500 boxes every month.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "flow",
+          "from": "Vision",
+          "from_note": "Future",
+          "to": "Mission",
+          "to_note": "Today",
+          "label": "guides",
+          "to_on": "Mission"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Got it! Future dream is vision, today's work is mission.",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: is it about the future? Yes means vision. No means mission.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Future = Vision",
+            "Today = Mission"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Line 4 board sub now reads \"Most loved sweet shop in India\". The objective example (500 boxes a month) is only an illustration."
+  ],
+  "attempts": 2,
+  "reviewer_note": "Line 4 board sub now reads \"Most loved sweet shop in India\". The objective example (500 boxes a month) is only an illustration.",
+  "caption": "🎬 🟦 CA Inter · Vision vs Mission with a sweet shop\n\nVision is the destination. Mission is the daily job.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 6B: Strategic Management\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAInter #CAIntermediate #ICAI #CAStudents\n\nref explainer2-261231",
+  "hold": false,
+  "hold_reason": ""
+}

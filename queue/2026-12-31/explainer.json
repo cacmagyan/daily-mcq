@@ -1,0 +1,176 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_cat",
+  "paper_code": "Paper 2B",
+  "paper_name": "Statutory Compliance",
+  "topic": "Income Tax vs GST",
+  "concept_topic": "Income Tax vs GST",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 62.51,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Income Tax vs GST: can he pass it on?",
+    "caption_hook": "Income tax or GST? One question tells you.",
+    "hook_label": "CAN HE PASS IT ON?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, my uncle's phone shop pays income tax and GST. Aren't both just tax?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question. Ask just one thing: can the shopkeeper pass the tax on to someone else?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Income Tax vs GST",
+          "sub": "Can he pass it on?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Okay. Let's start with income tax first.",
+        "shot": "desk",
+        "pose": "talk",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "It's charged on what the shopkeeper earns. He earns, he pays. He can't pass it on.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Income Tax",
+          "lines": [
+            "Charged on his income",
+            "He bears it himself",
+            "Cannot be passed on"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Fine. And GST?",
+        "shot": "close",
+        "pose": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "GST is charged on each phone he sells. He adds it to the price, so the customer pays it.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "price",
+          "who": "people",
+          "says": "Price + GST"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So does the shopkeeper pay GST from his own pocket?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "No. He collects it from customers and deposits it with the government. The customer bears it.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "GST on each sale",
+          "lines": [
+            "Shop collects from buyer",
+            "Shop deposits with govt",
+            "Buyer bears the cost"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Oh! So GST gets passed on, but income tax doesn't!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "girl",
+        "say": "The shop's profit is taxed on him, but the customer bears the GST.",
+        "shot": "desk",
+        "pose": "happy",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Exactly. Also, income tax is levied by the Centre only. GST is levied by both Centre and States.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Income Tax",
+            "lines": [
+              "Centre only",
+              "PAN"
+            ],
+            "icon": "people",
+            "color": "navy"
+          },
+          "right": {
+            "title": "GST",
+            "lines": [
+              "Centre + States",
+              "GSTIN"
+            ],
+            "icon": "bank",
+            "color": "green"
+          },
+          "right_on": "States"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Got it. Is there a quick test?",
+        "shot": "desk",
+        "pose": "excited",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: can he pass the tax on? Yes means GST. No means income tax.",
+        "shot": "board",
+        "pose": "wink",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Yes: GST",
+            "No: Income Tax"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "happy"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Both examiner fixes applied (line 10 girl wording, line 4 teacher wording). No rates used. Check total word count is within 110-160."
+  ],
+  "attempts": 2,
+  "reviewer_note": "Both examiner fixes applied (line 10 girl wording, line 4 teacher wording). No rates used. Check total word count is within 110-160.",
+  "caption": "🎬 🟨 CMA CAT · Income Tax vs GST: can he pass it on?\n\nIncome tax or GST? One question tells you.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 2B: Statutory Compliance\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMACAT #ICMAI #CATCourse #AccountingTechnician\n\nref explainer-261231",
+  "hold": false,
+  "hold_reason": ""
+}

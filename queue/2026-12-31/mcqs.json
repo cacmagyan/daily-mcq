@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-31",
+  "day": 71,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-30T02:20:39+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Payroll - Gross Pay vs Net Pay",
+      "question": "March 2026 payroll: gross salary ₹5,00,000. Deductions: employee EPF ₹36,000, TDS ₹20,000, professional tax ₹2,000, staff loan recovery ₹10,000. Employer's EPF share is ₹36,000. Net pay is paid; nothing else is paid. Statutory dues payable at month-end?",
+      "options": [
+        "₹58,000",
+        "₹1,04,000",
+        "₹68,000",
+        "₹94,000"
+      ],
+      "correct": "D",
+      "explanation": "Salary is debited at gross. Employee EPF, TDS and PT are withheld liabilities. Employer EPF is an extra expense and also payable. Staff loan recovery only reduces the loan receivable, so it is not a statutory due.",
+      "working": [
+        {
+          "label": "Employee EPF payable",
+          "value": "36,000"
+        },
+        {
+          "label": "Employer EPF payable",
+          "value": "36,000"
+        },
+        {
+          "label": "TDS payable",
+          "value": "20,000"
+        },
+        {
+          "label": "Professional tax payable",
+          "value": "2,000"
+        },
+        {
+          "label": "Total statutory dues",
+          "value": "94,000"
+        }
+      ],
+      "why_not": {
+        "A": "Counts only employee-side statutory deductions; forgets the employer's EPF share is also payable.",
+        "C": "Includes staff loan recovery, which is not a statutory due, and omits employer EPF.",
+        "B": "Adds the staff loan recovery to the statutory dues; it only reduces the loan receivable."
+      },
+      "exam_tip": "Deductions are not extra expense; employer's own contribution is. Loan recovery is never a statutory liability.",
+      "calculation": "emp_epf = 36000\ner_epf = 36000\ntds = 20000\npt = 2000\nanswer = emp_epf + er_epf + tds + pt",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "Assumes employer EPF share is booked as additional expense separate from the gross salary, as stated in the question.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes employer EPF share is booked as additional expense separate from the gross salary, as stated in the question."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Gross Pay vs Net Pay",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 78%; consider shortening"
+      ],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 71\nPaper 2A: Financial Accounting-2\nTopic: Payroll - Gross Pay vs Net Pay\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-261231",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 8",
+      "paper_name": "Cost Accounting",
+      "topic": "Reconciliation of Cost and Financial A/cs",
+      "question": "Profit as per cost accounts is ₹5,00,000. Cost books show overheads over-absorbed ₹30,000, notional rent ₹40,000, closing stock ₹4,00,000 (financial ₹3,80,000), opening stock ₹3,00,000 (financial ₹3,10,000). Financial books show investment income ₹20,000 and plant sale loss ₹25,000. Profit as per financial accounts?",
+      "options": [
+        "₹5,35,000",
+        "₹4,75,000",
+        "₹5,05,000",
+        "₹3,95,000"
+      ],
+      "correct": "B",
+      "explanation": "Start with cost profit. Deduct over-absorption, plant loss, lower closing stock and higher opening stock in financial books. Add investment income and notional rent, which is charged only in cost books.",
+      "working": [
+        {
+          "label": "Profit as per cost accounts",
+          "value": "₹5,00,000"
+        },
+        {
+          "label": "Less: over-absorbed overheads",
+          "value": "₹30,000"
+        },
+        {
+          "label": "Add: income + notional rent (20,000+40,000)",
+          "value": "₹60,000"
+        },
+        {
+          "label": "Less: plant loss",
+          "value": "₹25,000"
+        },
+        {
+          "label": "Less: stock differences (20,000+10,000)",
+          "value": "₹30,000"
+        },
+        {
+          "label": "Profit as per financial accounts",
+          "value": "₹4,75,000"
+        }
+      ],
+      "why_not": {
+        "C": "Ignored the stock valuation differences in opening and closing stock.",
+        "A": "Added over-absorbed overheads instead of deducting them.",
+        "D": "Deducted notional rent instead of adding it back."
+      },
+      "exam_tip": "Reconcile by asking: does this item raise or lower financial profit relative to cost profit? Then adjust accordingly.",
+      "calculation": "cost = 500000\nover = 30000\ninv = 20000\nrent = 40000\nloss = 25000\nclosing = 20000\nopening = 10000\nanswer = cost - over + inv + rent - loss - closing - opening",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Wording is terse. 'Over-absorbed' and 'notional rent' are not stated as being in cost books only, though this is the standard reading.",
+        "Checker: The opening stock direction is a common source of error, but only one option fits."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 76%; consider shortening"
+      ],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 71\nPaper 8: Cost Accounting\nTopic: Reconciliation of Cost and Financial A/cs\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-261231",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 19",
+      "paper_name": "Indirect Tax Laws and Practice",
+      "topic": "GST - ITC for Exempt Supplies (Rule 42)",
+      "question": "In a month, a registered person has ITC of ₹1,00,000 used only for exempt supplies and ₹2,50,000 of common credit used for both taxable and exempt supplies. Exempt turnover is ₹20,00,000 of aggregate turnover ₹1,00,00,000. ITC not available for the month is:",
+      "options": [
+        "₹1,00,000",
+        "₹1,50,000",
+        "₹70,000",
+        "₹50,000"
+      ],
+      "correct": "B",
+      "explanation": "ITC used exclusively for exempt supplies is wholly ineligible. Common credit is restricted in the ratio of exempt turnover to total turnover (20%). Total ineligible = 1,00,000 + 50,000.",
+      "working": [
+        {
+          "label": "Exclusive exempt-supply ITC",
+          "value": "₹1,00,000"
+        },
+        {
+          "label": "Common credit",
+          "value": "₹2,50,000"
+        },
+        {
+          "label": "Exempt / total turnover",
+          "value": "20%"
+        },
+        {
+          "label": "Common credit reversed",
+          "value": "₹50,000"
+        },
+        {
+          "label": "Total ITC not available",
+          "value": "₹1,50,000"
+        }
+      ],
+      "why_not": {
+        "D": "Reverses only the common credit share; forgets exclusive exempt-supply ITC is also ineligible.",
+        "A": "Counts only the exclusive exempt-supply ITC; ignores the proportionate common credit reversal.",
+        "C": "Applies 20% to both exclusive and common credit, though exclusive credit is fully ineligible."
+      },
+      "exam_tip": "Exempt-only credit: 100% out. Common credit: out in the ratio exempt turnover ÷ total turnover.",
+      "calculation": "exclusive = 100000\ncommon = 250000\nratio = 2000000/10000000\nreversal = common*ratio\nanswer = exclusive + reversal",
+      "applicability": "CGST Act, 2017 and Rules (Rule 42), as on 30 Nov 2025",
+      "confidence": "medium",
+      "reviewer_note": "Simplified: ignores blocked/non-business credits and the annual rule 42 adjustment with interest. Turnover treated as aggregate for the same month.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Simplified: ignores blocked/non-business credits and the annual rule 42 adjustment with interest. Turnover treated as aggregate for the same month.",
+        "Checker: Rule 42 apportions on 'total turnover in the State/UT' during the tax period, not 'aggregate turnover'. The stem should use the statutory term.",
+        "Checker: The stem should state that no ITC is used for non-business purposes (D2 nil) and that ₹2,50,000 is the common credit (C2) net of exclusive-use credits.",
+        "Second checker: The question doesn't say that ₹2,50,000 is C2, meaning common credit after removing blocked credits (Section 17(5)). It also doesn't say that no part is used only for taxable supplies.",
+        "Second checker: 'Aggregate turnover' is used where Rule 42 refers to 'total turnover'. The two are defined differently. The figures work out, but the wording is loose.",
+        "Second checker: The question doesn't say that this is the Rule 42 monthly provisional working. The annual true-up could change the final figure. The question also doesn't say whether the amount is a reversal or an amount not credited.",
+        "Second checker: The distractors are easy to see: D is only the D1 part, A is only the T1 part, and C is an arbitrary number."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 78%; consider shortening"
+      ],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 71\nPaper 19: Indirect Tax Laws and Practice\nTopic: GST - ITC for Exempt Supplies (Rule 42)\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on CGST Act, 2017 and Rules (Rule 42), as on 30 Nov 2025.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-261231",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

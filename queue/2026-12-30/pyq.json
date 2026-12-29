@@ -1,0 +1,236 @@
+{
+  "kind": "pyq",
+  "format": "qt_video",
+  "subject": "costing",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 4",
+  "paper_name": "Cost and Management Accounting: Material Cost",
+  "topic_key": "Re-order quantity",
+  "ref": "ca_inter_costing|M26-11",
+  "tried": [
+    "ca_inter_costing|M26-11"
+  ],
+  "topic": "Re-order quantity",
+  "script": {
+    "theme": "navy",
+    "badge": {
+      "tag": "ASKED IN",
+      "text": "CA INTERMEDIATE MAY 2026 · COSTING"
+    },
+    "header": "CA Intermediate May 2026 · Paper 4 · COSTING",
+    "question": "Maximum stock level 1,125 units, re-order level 750 units, **minimum consumption** 25 units a day, **minimum lead time** 5 days. What is the **re-order quantity**?",
+    "options": [
+      "375 units",
+      "450 units",
+      "500 units",
+      "600 units"
+    ],
+    "answer": 2,
+    "scene": {
+      "type": "bars",
+      "max": 1125,
+      "bars": [
+        {
+          "label": "Max level",
+          "segments": [
+            {
+              "v": 1125.0,
+              "label": "1,125"
+            }
+          ]
+        },
+        {
+          "label": "Re-order le…",
+          "segments": [
+            {
+              "v": 750.0,
+              "label": "750"
+            }
+          ]
+        }
+      ],
+      "note": "ROQ = ?"
+    },
+    "lines": [
+      {
+        "say": "This question came in the CA Intermediate May 2026 exam.",
+        "card": {
+          "kind": "attempt",
+          "exam": "CA Intermediate",
+          "when": "May 2026",
+          "sub": "Paper 4 · Cost and Management Accounting"
+        }
+      },
+      {
+        "say": "Maximum stock level is 1,125 units. Re-order level is 750 units. Minimum consumption is 25 units a day. Minimum lead time is 5 days. Find the re-order quantity.",
+        "card": {
+          "kind": "hook",
+          "small": "Material cost",
+          "big": "Find the ROQ"
+        }
+      },
+      {
+        "say": "Maximum minus re-order level. 1,125 minus 750 is 375 units. Right?",
+        "card": {
+          "kind": "hook",
+          "small": "So...",
+          "big": "1,125 − 750 = 375?"
+        }
+      },
+      {
+        "say": "Wrong. 375 units is the trap.",
+        "card": {
+          "kind": "trap",
+          "small": "CA INTERMEDIATE MAY 2026 · COSTING",
+          "big": "375 units ×",
+          "sub": "that is the trap"
+        }
+      },
+      {
+        "say": "The right answer is 500 units. Here's why.",
+        "card": {
+          "kind": "answer",
+          "small": "The right answer",
+          "big": "500 units"
+        }
+      },
+      {
+        "say": "Step one. Maximum level is re-order level plus ROQ, minus minimum usage in minimum lead time.",
+        "card": {
+          "kind": "step",
+          "title": "Step 1 · Maximum level formula",
+          "rows": [
+            "Max = ROL + ROQ",
+            "− min use × min lead time"
+          ]
+        },
+        "scene": {
+          "type": "bars",
+          "max": 1125,
+          "bars": [
+            {
+              "label": "Max level",
+              "segments": [
+                {
+                  "v": 1125.0,
+                  "label": "1,125"
+                }
+              ]
+            },
+            {
+              "label": "ROL",
+              "segments": [
+                {
+                  "v": 750.0,
+                  "label": "750"
+                }
+              ]
+            }
+          ],
+          "note": "ROQ is added on top"
+        }
+      },
+      {
+        "say": "Step two. Stock still gets used while the order is coming.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Usage in lead time",
+          "rows": [
+            "25 × 5 = **125 units**"
+          ]
+        }
+      },
+      {
+        "say": "25 units a day for 5 days is 125 units.",
+        "card": {
+          "kind": "step",
+          "title": "Step 2 · Usage in lead time",
+          "rows": [
+            "25 × 5 = **125 units**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "Step three. 1,125 equals 750 plus ROQ minus 125.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Solve for ROQ",
+          "rows": [
+            "1,125 = 750 + ROQ − 125"
+          ]
+        },
+        "scene": {
+          "type": "board",
+          "lines": [
+            "ROQ = 1,125 − 750 + 125",
+            "= 500 units"
+          ]
+        }
+      },
+      {
+        "say": "So ROQ is 1,125 minus 750 plus 125. That is 500 units.",
+        "card": {
+          "kind": "step",
+          "title": "Step 3 · Solve for ROQ",
+          "rows": [
+            "1,125 = 750 + ROQ − 125",
+            "ROQ = 375 + 125 = **500**"
+          ],
+          "all": true
+        }
+      },
+      {
+        "say": "The shortcut. ROQ equals maximum level minus ROL, plus minimum usage in lead time. Always add back the 125.",
+        "card": {
+          "kind": "shortcut",
+          "rows": [
+            "ROQ = Max − ROL",
+            "+ min use × min lead time"
+          ]
+        }
+      },
+      {
+        "say": "Your turn. Maximum level 900 units, re-order level 600 units, minimum usage 20 units a day, minimum lead time 4 days. Find the ROQ.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "900 − 600 + (20 × 4)",
+            "= 300 + 80"
+          ]
+        }
+      },
+      {
+        "say": "Comment your answer. Follow for a new trap every day.",
+        "card": {
+          "kind": "your_turn",
+          "rows": [
+            "900 − 600 + (20 × 4)",
+            "= 300 + 80"
+          ],
+          "all": true
+        }
+      }
+    ],
+    "series": "COSTING TRAP",
+    "series_no": 6
+  },
+  "correct": "C",
+  "trap": "375 units",
+  "your_turn_answer": "380 units",
+  "asked_in": "May 2026",
+  "check_notes": [
+    "The maths is right. Maximum level = ROL + ROQ − (minimum usage × minimum lead time), so ROQ = 1,125 − 750 + 125 = 500 units. Option C is correct, 375 units is a valid trap, and the follow-up answer of 380 units is correct.",
+    "The script says 'This question came in the CA Intermediate May 2026 exam', but gives no source and I can't confirm it. This is a standard textbook-style question, so the line should be removed or backed up with a source."
+  ],
+  "notes": [],
+  "hold": false,
+  "hold_reason": "",
+  "video": "pyq.mp4",
+  "cover": "pyq_cover.jpg",
+  "seconds": 93.7,
+  "thumb_ms": 30136,
+  "voice": "am_michael (Kokoro)",
+  "caption": "Find the ROQ… so 375 units? That's the trap. 🪤\n\nMaximum stock level 1,125 units, re-order level 750 units, minimum consumption 25 units a day, minimum lead time 5 days. What is the re-order quantity?\n\n(a) 375 units\n(b) 450 units\n(c) 500 units\n(d) 600 units\n\nDid you pick the trap too? Tell me in the comments 👇\nAsked in CA Intermediate May 2026 · Paper 4 (ICAI's official answer key).\nSave 🔖 it for your Cost and Management Accounting revision.\n💬 Comment NOTES and we'll DM you the full worked solution (PDF).\n\nFollow @cacmagyan for a new trap every day.\n\n#CAInter #CostingCA #CAStudents #ICAI #CostAccounting\n\nref pyq-261230",
+  "note": "pyq_note.pdf"
+}

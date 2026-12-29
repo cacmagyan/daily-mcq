@@ -1,0 +1,144 @@
+{
+ "kind": "explainer_ml",
+ "date": "2026-12-30",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 1",
+ "paper_name": "Accounting",
+ "topic": "Trade Discount vs Cash Discount",
+ "concept_topic": "Trade Discount vs Cash Discount",
+ "approved": true,
+ "script": {
+  "title": "Trade Discount vs Cash Discount",
+  "caption_hook": "One discount is skipped in the books, the other is booked!",
+  "hook_label": "ON BILL OR PAYMENT?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, നമ്മുടെ shop ₹10,000 ന്റെ phone discount തന്ന് വിറ്റു. ആ discount നമ്മൾ enter ചെയ്യണോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല question! ഒരു കാര്യം ചോദിക്ക്: discount bill ലാണോ, അതോ payment ലാണോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Bill or payment?",
+     "sub": "This decides the discount type"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓക്കേ. Bill ലാണെങ്കിൽ എന്താ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "List price ₹10,000, 10% trade discount ആണെന്ന് വിചാരിക്ക്. Bill ൽ ₹9,000 കാണിക്കും. അതാണ് നമ്മുടെ sale.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "calc",
+     "top": "₹10,000 - 10%",
+     "big": "₹9,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ആ ₹1,000 discount books ൽ ഒരിക്കലും വരില്ലേ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാണ്. Trade discount price മാത്രേ മാറ്റൂ, അതുകൊണ്ട് skip ചെയ്യും. Sales ₹9,000 ന് book ചെയ്യും.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "list",
+     "title": "Trade discount",
+     "lines": [
+      "On the bill",
+      "Sale at net ₹9,000",
+      "No entry passed"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Customer നേരത്തെ pay ചെയ്താലോ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ നമ്മൾ cash discount allow ചെയ്യും, ഒരു 2% എന്ന് വെക്ക്. Net ₹9,000 ന്റെ 2%, അതായത് ₹180.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "calc",
+     "top": "2% of ₹9,000",
+     "big": "₹180"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ customer ₹8,820 അടച്ചാൽ മതിയല്ലേ?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. ആ ₹180 നമുക്ക് loss ആണ്, അതുകൊണ്ട് Discount Allowed ആയി book ചെയ്യും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Cash received",
+     "lines": [
+      "Bank A/c Dr 8,820",
+      "Disc. Allowed A/c Dr 180",
+      "To Debtor's A/c 9,000"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഓഹ്! അപ്പോ trade skip ചെയ്യും, cash book ചെയ്യും!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "എളുപ്പ test: discount bill ലുണ്ടോ? ഉണ്ടെങ്കിൽ trade, skip ചെയ്യ്. ഇല്ലെങ്കിൽ cash, book ചെയ്യ്.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Trade: skip it",
+      "Cash: book it!"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 74.4,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Trade Discount vs Cash Discount\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1: Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-261230"
+}

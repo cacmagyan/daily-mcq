@@ -1,0 +1,19 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_inter",
+  "exam": "CA Inter Jan 2027",
+  "exam_date": "2027-01-02",
+  "days": 2,
+  "paper_code": "Paper 3B",
+  "paper_name": "Goods and Services Tax",
+  "topic": "",
+  "tip": "",
+  "hold": false,
+  "hold_reason": "",
+  "notes": [
+    "topic left out: Services rule is misstated. Under Sec 13(2)(a), if the invoice is issued within 30 days, time of supply is the earlier of the invoice date and the payment date. The tip's 'else' wording suggests payme"
+  ],
+  "images": [
+    "countdown.jpg"
+  ]
+}

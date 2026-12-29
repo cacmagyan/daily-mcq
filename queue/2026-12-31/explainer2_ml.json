@@ -1,0 +1,136 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2026-12-31",
+ "course_id": "ca_inter",
+ "paper_code": "Paper 6B",
+ "paper_name": "Strategic Management",
+ "topic": "Vision vs Mission",
+ "concept_topic": "Vision vs Mission",
+ "approved": true,
+ "script": {
+  "title": "Vision vs Mission with a sweet shop",
+  "caption_hook": "Vision is the destination. Mission is the daily job.",
+  "hook_label": "FUTURE OR TODAY?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, ഒരു sweet shop-ന് India's most loved sweet shop ആകണം. ഇത് vision ആണോ mission ആണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല ചോദ്യം! ഒരു കാര്യം ചോദിക്ക്: ഇത് future-നെ പറ്റിയാണോ, അതോ shop ഇന്ന് ചെയ്യുന്ന കാര്യമാണോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Vision vs Mission",
+     "sub": "Future or today?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ശരി, അപ്പോ ഏതാണ് future?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Vision ആണ് future. India-യിലെ most loved sweet shop ആകണം എന്നാണ് shop-ന്റെ ആഗ്രഹം. അവിടെയാണ് എത്തേണ്ടത്.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "formula",
+     "title": "Vision",
+     "formula": "Where do we want to go?",
+     "sub": "Most loved sweet shop in India"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ shop ഇപ്പോ most loved അല്ലേ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Vision എന്നാൽ future-ന്റെ ഒരു broad picture ആണ്. അത് direction തരും, shop-ലെ എല്ലാവർക്കും inspiration ആകും.",
+    "shot": "board",
+    "pose": "happy"
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ mission എന്താണ്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "Mission ഇന്നത്തെ work ആണ്: families-ന് fair prices-ൽ fresh sweets ഉണ്ടാക്കുക. അതാണ് shop ഉള്ളതിന്റെ കാരണം.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "formula",
+     "title": "Mission",
+     "formula": "Why do we exist?",
+     "sub": "Fresh sweets for families at fair prices"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ vision destination, mission daily job, അല്ലേ?",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിക്കും! Vision mission-നെ guide ചെയ്യും. പിന്നെ objectives രണ്ടിനെയും numbers ആക്കും, ഉദാഹരണത്തിന് every month 500 boxes വിൽക്കുക.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "flow",
+     "from": "Vision",
+     "from_note": "Future",
+     "to": "Mission",
+     "to_note": "Today",
+     "label": "guides"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! Future dream vision, ഇന്നത്തെ work mission.",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "Simple test: future-നെ പറ്റിയാണോ? Yes ആണെങ്കിൽ vision. No ആണെങ്കിൽ mission.",
+    "shot": "board",
+    "pose": "wink",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Future = Vision",
+      "Today = Mission"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "happy"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 71.08,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟦 CA Inter · Vision vs Mission with a sweet shop\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 6B: Strategic Management\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-261231"
+}

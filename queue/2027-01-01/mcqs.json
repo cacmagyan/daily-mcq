@@ -1,0 +1,163 @@
+{
+  "date": "2027-01-01",
+  "day": 72,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2026-12-31T01:48:50+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 2",
+      "paper_name": "Business Laws",
+      "topic": "Indian Contract Act: Offer and Acceptance",
+      "question": "Rohan posts a letter on 1 June proposing to sell his car to Sameer for ₹4,00,000. Sameer posts a letter of acceptance on 3 June. Rohan's letter reached Sameer on 2 June. When is the acceptance complete as against Rohan?",
+      "options": [
+        "When the acceptance letter reaches Rohan",
+        "When Sameer posts the acceptance letter",
+        "When Rohan's letter reached Sameer on 2 June",
+        "When Rohan reads the acceptance letter"
+      ],
+      "correct": "B",
+      "explanation": "Under the Indian Contract Act, acceptance by post is complete as against the proposer when the letter is put in the course of transmission to him, so that it is out of the acceptor's power to recall it. That is on posting.",
+      "working": [],
+      "why_not": {
+        "A": "Receipt by the proposer completes it as against the acceptor, not the proposer.",
+        "D": "Reading is irrelevant; the law does not require the proposer to read it.",
+        "C": "This is when the proposal became complete, not the acceptance."
+      },
+      "exam_tip": "Post: against proposer on posting; against acceptor on receipt. Proposal completes when it reaches the offeree.",
+      "calculation": "",
+      "applicability": "Indian Contract Act, 1872 – communication of acceptance",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 72\nPaper 2: Business Laws\nTopic: Indian Contract Act: Offer and Acceptance\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Indian Contract Act, 1872 – communication of acceptance.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-270101",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 6B",
+      "paper_name": "Strategic Management",
+      "topic": "Vision vs Mission",
+      "question": "A Nagpur-based firm's board says: \"By 2035 we will be India's most trusted maker of school furniture.\" The CEO then writes: \"We design and sell durable desks and chairs to schools in central India.\" Which statement describes which?",
+      "options": [
+        "Board's statement is the vision; CEO's statement is the mission",
+        "Board's statement is the mission; CEO's statement is the vision",
+        "Both statements are missions, as each names the firm's business",
+        "Board's statement is an objective; CEO's statement is the vision"
+      ],
+      "correct": "A",
+      "explanation": "The board's statement looks ahead to what the firm wants to become, so it is the vision. The CEO's statement describes the present business, products and customers, so it is the mission.",
+      "working": [],
+      "why_not": {
+        "B": "Reverses the two: the mission describes today's business, the vision is future aspiration.",
+        "C": "Misses that only the CEO's statement describes the present business and scope.",
+        "D": "Treats a broad aspiration as an objective; the target year does not make it a measurable objective."
+      },
+      "exam_tip": "Vision = where we want to be (future). Mission = what we do now, for whom. Objectives = specific, measurable targets.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Wording polish: the stem 'Which statement describes which?' is awkward. A clearer stem would be 'How should the two statements be classified?'",
+        "Checker: The deadline 'By 2035' could briefly make students think of an objective (option D). The key still holds because 'most trusted' cannot be measured, and D is wrong anyway because it calls the CEO's statement a vision."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Vision vs Mission",
+      "author": "Ranjith Shivahari",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 72\nPaper 6B: Strategic Management\nTopic: Vision vs Mission\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Ranjith Shivahari\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-270101",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 2",
+      "paper_name": "Advanced Financial Management",
+      "topic": "Derivatives - Forward Rate Agreement",
+      "question": "Tara Ltd buys a 3×9 FRA on ₹21,00,00,000 at 8% p.a. At settlement (start of month 3), the reference rate for the 6-month period is 10% p.a. FRA settles upfront by discounting at the reference rate. What does Tara receive?",
+      "options": [
+        "₹21,00,000",
+        "₹40,00,000",
+        "₹42,00,000",
+        "₹20,00,000"
+      ],
+      "correct": "D",
+      "explanation": "The FRA buyer gains when the reference rate exceeds the agreed rate. The interest difference for 6 months is paid at the start of the period, so it is discounted at the reference rate for 6 months.",
+      "working": [
+        {
+          "label": "Rate difference (p.a.)",
+          "value": "2%"
+        },
+        {
+          "label": "Interest diff for 6 months (₹)",
+          "value": "2100000"
+        },
+        {
+          "label": "Discount factor (1 + 10% × 6/12)",
+          "value": "1.05"
+        },
+        {
+          "label": "Settlement amount (₹)",
+          "value": "2000000"
+        }
+      ],
+      "why_not": {
+        "A": "Forgot to discount the interest difference to the start of the FRA period.",
+        "B": "Discounted but used a full-year rate difference instead of 6 months.",
+        "C": "Used the annual rate difference and did not discount."
+      },
+      "exam_tip": "FRA settlement = notional × rate gap × period, divided by (1 + reference rate × period). Buyer gains when rates rise.",
+      "calculation": "diff = 210000000*(0.10-0.08)*6/12\nanswer = diff/(1+0.10*6/12)",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: \"Start of month 3\" is slightly loose. The usual wording is \"at the end of month 3\" or \"3 months from now\".",
+        "Checker: The question doesn't say that simple interest applies or that the day count is 6/12. These are standard conventions.",
+        "Checker: Option A, the undiscounted figure, is a clear distractor. This is fine."
+      ],
+      "difficulty": "medium",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟪 CA Final · MCQ of the day · Day 72\nPaper 2: Advanced Financial Management\nTopic: Derivatives - Forward Rate Agreement\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-270101",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

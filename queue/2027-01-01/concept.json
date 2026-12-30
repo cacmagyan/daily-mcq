@@ -1,0 +1,155 @@
+{
+  "kind": "concept",
+  "course_id": "ca_inter",
+  "paper_code": "Paper 1",
+  "paper_name": "Advanced Accounting",
+  "author": "Rahul kp",
+  "topic": "Provision vs Reserve",
+  "title": "Provision",
+  "title_highlight": "vs Reserve",
+  "hook": "expense or appropriation?",
+  "simple_words": "Provision is money set aside for a loss or liability. Reserve is profit kept back for the future.",
+  "definitions": [
+    {
+      "term": "Provision",
+      "meaning": "Amount set aside to meet a present obligation of uncertain amount or timing, or a fall in asset value. AS 29 covers liabilities.",
+      "note": "Charged to P&L before profit"
+    },
+    {
+      "term": "Reserve",
+      "meaning": "Part of profit retained in the business, not meant for any specific liability. It is an appropriation of profit.",
+      "note": "Made out of profit after tax"
+    }
+  ],
+  "key_points": [
+    "A ==provision== is a charge against profit; a ==reserve== is an appropriation of profit.",
+    "Provision reduces profit. Reserve does not reduce the profit earned; it only keeps it back.",
+    "!!Provision is made even if profit is low or there is a loss!!. Reserve needs profit.",
+    "Reserves belong to owners' funds; provision for a liability is shown under liabilities."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "same money, different job",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Basis",
+      "Provision",
+      "Reserve"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Charge against profit",
+        "Appropriation of profit"
+      ],
+      [
+        "Purpose",
+        "Obligation or fall in asset value",
+        "Strengthen finance, future needs"
+      ],
+      [
+        "Profit needed?",
+        "No, made even in a loss",
+        "Yes, made out of profit"
+      ],
+      [
+        "Compulsory?",
+        "Yes, when recognition test is met",
+        "Mostly voluntary"
+      ],
+      [
+        "Dividend",
+        "Cannot be paid out of it",
+        "Free reserves can fund dividend"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Provision before profit, reserve after!",
+    "text": "Provision is deducted to find profit; reserve is carved out of profit already found."
+  },
+  "trick_hook": "P before profit, R after",
+  "memory_trick": {
+    "mnemonic": "Provision = Pehle, Reserve = Rest",
+    "explanation": "Provision is charged pehle (before) profit is found. Reserve is the rest of profit kept back after it is found."
+  },
+  "steps": [
+    "Ask: is there an obligation or loss?",
+    "If yes, charge to P&L: provision",
+    "If no, is it profit being retained?",
+    "If yes, transfer from P&L: reserve",
+    "Show it in the correct place"
+  ],
+  "exam_tip": "In MCQs, look at the word 'charge' or 'appropriation'. Charge means provision; appropriation means reserve.",
+  "doubt": {
+    "question": "Is Provision for Doubtful Debts a reserve?",
+    "answer": "No. It is charged to P&L to cover an expected loss on debtors, so it is a provision. Reserve is only kept-back profit."
+  },
+  "mistakes_hook": "don't mix the two",
+  "mistakes": [
+    {
+      "wrong": "Calling General Reserve a provision because money is set aside",
+      "right": "General Reserve is an appropriation of profit for no specific liability, so it is a reserve."
+    },
+    {
+      "wrong": "Making a provision only when the business earns profit",
+      "right": "A provision is a charge, so it is made even when there is a loss, if the recognition conditions are met."
+    },
+    {
+      "wrong": "Treating Provision for Doubtful Debts as part of owners' funds",
+      "right": "It is a charge against profit and is not shown under Reserves and Surplus; it is deducted from debtors or shown as a provision."
+    },
+    {
+      "wrong": "Thinking reserve reduces the profit earned for the year",
+      "right": "Reserve is made after profit is found, so profit is unchanged; only the profit available for distribution falls."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "AS 29 and Schedule III, Companies Act 2013",
+  "confidence": "medium",
+  "reviewer_note": "Check the Doubtful Debts presentation under Schedule III (trade receivables are usually shown net of the provision). Reserve statutory exceptions are not covered.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Check the Doubtful Debts presentation under Schedule III (trade receivables are usually shown net of the provision). Reserve statutory exceptions are not covered.",
+    "Checker 1: Definition 1 (Provision): 'present obligation of uncertain amount or timing' is the Ind AS 37 wording. AS 29, which this paper examines, defines a provision as 'a liability which can be measured only by using a substantial degree of estimation', where a liability is a present obligation arising from past events. The ICAI/Companies Act description also covers amounts retained for depreciation, renewals or a fall in the value of assets. Suggested wording: 'A liability that can be measured only by using a substantial degree of estimation (AS 29), or an amount retained for depreciation or a fall in asset value.'",
+    "Checker 1: Definition 2 note (Reserve): 'Made out of profit after tax' fits revenue reserves. Some capital reserves, such as securities premium or a capital reserve arising on amalgamation, do not come out of P&L profit. Suggested wording: 'Revenue reserves are made out of profit after tax; capital reserves arise from capital profits.'",
+    "Checker 1: Definition 2 meaning: 'not meant for any specific liability' is fine, but the standard wording is clearer: 'not meant to meet any liability, contingency, commitment or reduction in asset value known to exist at the balance sheet date'."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.26,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟦 CA Inter · Concept of the day\nPaper 1: Advanced Accounting\nProvision vs Reserve\n\nIn simple words: Provision is money set aside for a loss or liability. Reserve is profit kept back for the future.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on AS 29 and Schedule III, Companies Act 2013.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAInter #CAIntermediate #ICAI #CAStudents\n\nref concept-270101",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

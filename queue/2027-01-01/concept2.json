@@ -1,0 +1,151 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_final",
+  "paper_code": "Paper 14",
+  "paper_name": "Strategic Financial Management",
+  "author": "Rahul kp",
+  "topic": "Money Market vs Capital Market",
+  "title": "Money Market",
+  "title_highlight": "vs Capital Market",
+  "hook": "short loans or long money?",
+  "simple_words": "Money market is for funds up to 1 year. Capital market is for funds beyond 1 year.",
+  "definitions": [
+    {
+      "term": "Money Market",
+      "meaning": "Market for short-term borrowing and lending of funds, with maturity up to one year. It gives liquidity to banks, firms and government.",
+      "note": "Think: cash management"
+    },
+    {
+      "term": "Capital Market",
+      "meaning": "Market for long-term funds, with maturity above one year. Companies and government raise money through shares, debentures and bonds.",
+      "note": "Think: long-term growth"
+    }
+  ],
+  "key_points": [
+    "==Money market== deals in instruments maturing within 1 year",
+    "==Capital market== deals in long-term securities like shares and bonds",
+    "Money market instruments are near-cash; !!shares are never money market instruments!!",
+    "Capital market has a primary market (new issue) and a secondary market (trading)"
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "compare point by point",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Money Market",
+      "Capital Market"
+    ],
+    "rows": [
+      [
+        "Maturity",
+        "Up to 1 year",
+        "Above 1 year"
+      ],
+      [
+        "Instruments",
+        "T-bills, CP, CD, call money",
+        "Shares, debentures, bonds"
+      ],
+      [
+        "Purpose",
+        "Short-term funds, liquidity",
+        "Long-term funds, investment"
+      ],
+      [
+        "Risk and return",
+        "Generally lower",
+        "Generally higher"
+      ],
+      [
+        "Main regulator",
+        "Mainly RBI",
+        "Mainly SEBI"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "One year is the dividing line!",
+    "text": "Up to one year of maturity means money market; beyond one year means capital market."
+  },
+  "trick_hook": "remember with a picture",
+  "memory_trick": {
+    "mnemonic": "Money = Month, Capital = Career",
+    "explanation": "Money market funds are for a short spell, like a month's needs. Capital market funds are for the long run, like a career."
+  },
+  "steps": [
+    "Read the instrument named",
+    "Check its maturity period",
+    "Up to 1 year: money market",
+    "Above 1 year: capital market"
+  ],
+  "exam_tip": "In MCQs, first spot the instrument: T-bill, CP, CD, call money are money market; shares and debentures are capital market.",
+  "doubt": {
+    "question": "Is a bank deposit of 5 years a money market item?",
+    "answer": "No. Money market instruments mature within one year. A long-term deposit is a long-term fund, not a money market instrument."
+  },
+  "mistakes_hook": "avoid these slips",
+  "mistakes": [
+    {
+      "wrong": "Commercial paper is a capital market instrument",
+      "right": "Commercial paper is a short-term money market instrument, maturing within one year."
+    },
+    {
+      "wrong": "Debentures are traded in the money market",
+      "right": "Debentures are long-term securities and belong to the capital market."
+    },
+    {
+      "wrong": "Money market is meant for fixed asset funding",
+      "right": "Fixed assets need long-term funds from the capital market; the money market meets short-term needs."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "No past-paper list was given. Regulator row says \"Mainly\" because RBI and SEBI roles overlap in places, such as government securities.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Switched to a new concept because the first one couldn't be verified",
+    "Writer: No past-paper list was given. Regulator row says \"Mainly\" because RBI and SEBI roles overlap in places, such as government securities.",
+    "Checker 1: Memory trick ('Money = Month'): the explanation could make students think money market instruments last only about a month. T-bills go up to 364 days and CPs/CDs up to 1 year. Suggested wording: 'Money market funds are for a short spell of up to one year, like a month's needs; capital market funds are for the long run, like a career.'",
+    "Checker 2: Memory trick 'Money = Month' is loose: money market covers maturities up to 1 year, not just a month (call money is overnight to 14 days, T-bills run 91/182/364 days). Add 'up to a year' to the explanation so students don't treat one month as the limit. This is a wording point only.",
+    "Checker 2: The regulator row says 'Mainly RBI' and 'Mainly SEBI', which is acceptable. A fuller version would say the RBI regulates the money market, and SEBI regulates the capital market's securities such as shares and debentures."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.2,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 14: Strategic Financial Management\nMoney Market vs Capital Market\n\nIn simple words: Money market is for funds up to 1 year. Capital market is for funds beyond 1 year.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept2-270101",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

@@ -1,0 +1,154 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2027-01-01",
+ "course_id": "cma_final",
+ "paper_code": "Paper 14",
+ "paper_name": "Strategic Financial Management",
+ "topic": "Money Market vs Capital Market",
+ "concept_topic": "Money Market vs Capital Market",
+ "approved": true,
+ "script": {
+  "title": "Money Market vs Capital Market",
+  "caption_hook": "Short loans or long money? One question tells you the market.",
+  "hook_label": "HOW LONG IS IT?",
+  "lines": [
+   {
+    "who": "girl",
+    "say": "Ma'am, എന്റെ uncle-ന്റെ shop-ന് മൂന്ന് മാസത്തേക്ക് money വേണം. അത് ഏത് market ആണ്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു ചോദ്യം മതി: എത്ര കാലത്തേക്കാണ് money വേണ്ടത്? ഒരു വർഷം വരെയാണോ, അതോ അതിൽ കൂടുതലാണോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Money vs Capital Market",
+     "sub": "How long do you need it?"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "മൂന്ന് മാസം ഒരു വർഷത്തിൽ കുറവല്ലേ, Ma'am?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! ഒരു വർഷം വരെയുള്ളത് money market ആണ്. T-bills, commercial paper, call money ഒക്കെ അതിൽ വരും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Money market",
+     "lines": [
+      "Up to 1 year",
+      "T-bills, CP, call money"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ അദ്ദേഹം പുതിയ godown പണിയുകയാണെങ്കിൽ, പത്ത് വർഷത്തേക്ക് money വേണമെങ്കിൽ?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ അത് ഒരു വർഷത്തിൽ കൂടുതലാണ്: capital market. shares, debentures, bonds വഴിയാണ് അത്.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Capital market",
+     "lines": [
+      "Above 1 year",
+      "Shares, debentures, bonds"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ രണ്ടിലും risk ഒരുപോലെയാണോ, Ma'am?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല. Money market: risk കുറവ്, return കുറവ്, കൂടുതലും RBI-യുടെ കീഴിൽ. Capital market: risk കൂടുതൽ, return കൂടുതൽ, കൂടുതലും SEBI-യുടെ കീഴിൽ.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Money",
+      "icon": "clock",
+      "color": "blue",
+      "lines": [
+       "Lower risk",
+       "Mainly RBI"
+      ]
+     },
+     "right": {
+      "title": "Capital",
+      "icon": "chart_up",
+      "color": "green",
+      "lines": [
+       "Higher risk",
+       "Mainly SEBI"
+      ]
+     },
+     "right_on": "Capital"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ shop അഞ്ച് വർഷത്തേക്കാണ് borrow ചെയ്യുന്നതെങ്കിൽ, അത് money market അല്ലല്ലേ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാണ്. Money market instruments ഒരു വർഷത്തിനുള്ളിൽ mature ആകും. അഞ്ച് വർഷം എന്നാൽ capital market.",
+    "shot": "board",
+    "pose": "thumbs"
+   },
+   {
+    "who": "girl",
+    "say": "മനസ്സിലായി! ആദ്യം time period നോക്കണം.",
+    "shot": "desk",
+    "pose": "aha",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ഈ test മതി: money ഒരു വർഷത്തിന് അപ്പുറം വേണോ? വേണമെങ്കിൽ capital market. വേണ്ടെങ്കിൽ money market.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: Capital",
+      "No: Money"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 71.45,
+ "thumb_ms": 1300,
+ "voice": "girl: Leda, teacher: Sulafat, boy: Puck (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟥 CMA Final · Money Market vs Capital Market\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 14: Strategic Financial Management\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-270101"
+}

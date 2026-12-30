@@ -1,0 +1,146 @@
+{
+ "kind": "explainer_ml",
+ "date": "2027-01-01",
+ "course_id": "ca_inter",
+ "paper_code": "Paper 1",
+ "paper_name": "Advanced Accounting",
+ "topic": "Provision vs Reserve",
+ "concept_topic": "Provision vs Reserve",
+ "approved": true,
+ "script": {
+  "title": "Provision vs Reserve",
+  "caption_hook": "Provision or reserve? One question settles it.",
+  "hook_label": "BEFORE PROFIT?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, bad debts-ന് ₹5,000 മാറ്റി വെക്കുന്നത്: provision ആണോ reserve ആണോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "₹1,00,000 profit കിട്ടിയ ഒരു shop എടുക്കാം. Customers ₹50,000 തരാനുണ്ട്, അതിൽ ₹5,000 ഒരിക്കലും കിട്ടിയില്ലെന്ന് വരാം.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "title",
+     "title": "Shop example",
+     "sub": "Profit so far ₹1,00,000"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ ആ ₹5,000 ഡ്രോയറിൽ എടുത്തു വെച്ച cash ആണോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അല്ല. രണ്ടും cash മാറ്റി വെക്കുന്നതല്ല, രണ്ടും book entries ആണ്. തീരുമാനിക്കുന്ന ചോദ്യം: profit കണ്ടുപിടിക്കുന്നതിന് മുമ്പ് deduct ചെയ്യുന്നുണ്ടോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Deciding question",
+     "lines": [
+      "Deducted before profit?"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "Bad debts expected loss ആണ്, അതുകൊണ്ട് ആദ്യം ₹5,000 deduct ചെയ്യും. അതാണ് provision. Profit ₹95,000 ആകും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "calc",
+     "top": "₹1,00,000 - ₹5,000",
+     "big": "₹95,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ provision profit-നെ തന്നെ കുറയ്ക്കും, അല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Shop-ന് loss ആയാലും ആ ₹5,000 expected ആണ്, അതുകൊണ്ട് provision ഇടും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Provision",
+     "lines": [
+      "Deducted before profit",
+      "Made even in a loss"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ reserve എന്നാൽ എന്താ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഇപ്പോ ₹95,000 profit കിട്ടി. അതിൽ നിന്ന് ₹20,000 ഭാവിയിലെ ആവശ്യത്തിന്, പുതിയ shelves പോലെ, മാറ്റി വെക്കുന്നു. അതാണ് reserve.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "calc",
+     "top": "₹95,000 - ₹20,000",
+     "big": "₹75,000"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ profit ഇപ്പോഴും ₹95,000 തന്നെ, അല്ലേ?",
+    "shot": "close",
+    "pose": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "ശരിയാണ്. Profit ₹95,000 തന്നെ. Distribute ചെയ്യാൻ ₹75,000 മാത്രം ബാക്കി. Reserve-ന് profit വേണം.",
+    "shot": "board",
+    "pose": "happy"
+   },
+   {
+    "who": "girl",
+    "say": "ഓ! Provision profit കുറയ്ക്കും, reserve profit-ന്റെ കുറച്ച് മാറ്റി വെക്കുന്നേയുള്ളൂ!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ test: profit കണ്ടുപിടിക്കുന്നതിന് മുമ്പ് deduct ചെയ്യുന്നുണ്ടോ? ഉണ്ടെങ്കിൽ provision. ഇല്ലെങ്കിൽ reserve.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Yes: Provision",
+      "No: Reserve"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 78.08,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟦 CA Inter · Provision vs Reserve\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 1: Advanced Accounting\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-270101"
+}

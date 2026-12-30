@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 2,
+  "paper_code": "Paper 2",
+  "paper_name": "Business Laws",
+  "topic": "Indian Contract Act: Void, Voidable Contracts",
+  "tip": "Voidable: only the aggrieved party can cancel. Void agreement has no legal effect from the start (Sec 2(g)).",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

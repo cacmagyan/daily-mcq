@@ -1,9 +1,188 @@
 {
   "kind": "explainer2",
   "course_id": "ca_foundation",
+  "paper_code": "Paper 4",
+  "paper_name": "Business Economics",
   "topic": "Perfect Competition vs Monopoly",
   "concept_topic": "Perfect Competition vs Monopoly",
-  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 12: board lines needs 1-2 lines of at most 14 characters",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 68.55,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Perfect Competition vs Monopoly: who sets the price?",
+    "caption_hook": "Why is campus chai ₹20 when outside it's ₹10?",
+    "hook_label": "WHO SETS THE PRICE?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Outside, chai is ₹10 everywhere. Our campus stall charges ₹20. Who decides that?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Good question! Ask one thing: who sets the price, the market or the seller?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Who sets the price?",
+          "sub": "Market or seller"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Outside, many stalls sell the same chai. Each takes the market price of ₹10. Raise it, and customers go next door.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "price",
+          "who": "people",
+          "says": "₹10 only!"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And our campus stall?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Students can't go out, and he's alone. One seller, entry blocked, no close substitute. That's a monopoly, so he sets the price.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Crowd",
+            "icon": "people",
+            "color": "blue",
+            "lines": [
+              "Many sellers",
+              "Takes price"
+            ]
+          },
+          "right": {
+            "title": "King",
+            "icon": "door",
+            "color": "yellow",
+            "lines": [
+              "One seller",
+              "Makes price"
+            ]
+          },
+          "right_on": "monopoly"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "So can he charge ₹100 for one cup?",
+        "shot": "close",
+        "pose": "doubt"
+      },
+      {
+        "who": "teacher",
+        "say": "Not quite. At ₹20 he sells 100 cups; at ₹30, only 60. Higher price means fewer cups.",
+        "shot": "board",
+        "pose": "think",
+        "board": {
+          "kind": "list",
+          "title": "His customers",
+          "lines": [
+            "₹20 → 100 cups",
+            "₹30 → 60 cups"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So the demand curve is different for the two stalls?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Crowd stall: horizontal line, AR equals MR. King stall: downward slope, MR below AR.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Crowd",
+            "icon": "chart_down",
+            "color": "blue",
+            "lines": [
+              "Horizontal",
+              "AR = MR"
+            ]
+          },
+          "right": {
+            "title": "King",
+            "icon": "chart_down",
+            "color": "yellow",
+            "lines": [
+              "Downward",
+              "MR below AR"
+            ]
+          },
+          "right_on": "downward"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Then how many cups does each one make?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Same rule for both: produce where MC equals MR. Only the crowd stall also has price equal to MC.",
+        "shot": "board",
+        "pose": "excited",
+        "board": {
+          "kind": "formula",
+          "title": "Profit rule",
+          "formula": "MC = MR",
+          "sub": "Both stalls. P = MC only in competition"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: who sets the price? The market means perfect competition. The seller means monopoly.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Market: Crowd",
+            "Seller: King"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: The previous script was not supplied, so I rewrote it from scratch around the two examiner fixes. The campus stall is now alone because students can't go out, so blocked entry and no close substitute are shown together. The ₹20/100 cups and ₹30/60 cups figures show only that demand slopes downward, with no revenue comparison. The recap uses a two-way test (who sets the price), and the board shows Crowd and King as a memory aid. Please check the line count (13) and word count against the limits.",
+    "Checker: Line 9 board, left panel (Crowd): the icon is 'chart_down', but the label says 'Horizontal'. A downward-sloping icon next to the perfect-competition demand curve sends a mixed signal. Use a flat or horizontal-line icon for the Crowd side (keep 'chart_down' for King only)."
+  ],
+  "attempts": 3,
+  "reviewer_note": "The previous script was not supplied, so I rewrote it from scratch around the two examiner fixes. The campus stall is now alone because students can't go out, so blocked entry and no close substitute are shown together. The ₹20/100 cups and ₹30/60 cups figures show only that demand slopes downward, with no revenue comparison. The recap uses a two-way test (who sets the price), and the board shows Crowd and King as a memory aid. Please check the line count (13) and word count against the limits.",
+  "caption": "🎬 🟩 CA Foundation · Perfect Competition vs Monopoly: who sets the price?\n\nWhy is campus chai ₹20 when outside it's ₹10?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 4: Business Economics\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CAFoundation #ICAI #CAStudents #CAExams\n\nref explainer2-270102",
   "hold": false,
   "hold_reason": ""
 }

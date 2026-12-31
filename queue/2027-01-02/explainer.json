@@ -1,0 +1,177 @@
+{
+  "kind": "explainer",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 5",
+  "paper_name": "Business Laws and Ethics",
+  "topic": "Memorandum vs Articles of Association",
+  "concept_topic": "Memorandum vs Articles of Association",
+  "video": "explainer.mp4",
+  "cover": "explainer_cover.jpg",
+  "style": "story",
+  "seconds": 55.0,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "MoA vs AoA: charter or rulebook",
+    "caption_hook": "Which document decides if a biscuit company can run buses?",
+    "hook_label": "CAN IT DO THIS?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, our biscuit company wants to run buses. Which document decides that?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Ask one thing: does it fix what the company can do, or how it runs inside?",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "MoA vs AoA",
+          "sub": "Charter or Rulebook?"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "Which document fixes what it can do?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "The MoA, Memorandum of Association. It's the charter: name, objects, liability, capital.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "MoA: the charter",
+          "lines": [
+            "Name and state",
+            "Objects: biscuits",
+            "Liability and capital"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Buses aren't in our biscuit objects. So?",
+        "shot": "desk",
+        "pose": "doubt",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Then it's ultra vires, meaning beyond its powers. It's void. Even all members can't ratify it.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Buses: not in MoA",
+          "lines": [
+            "Ultra vires: void",
+            "Members cannot ratify"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "And the other document?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "The AoA, Articles of Association, is the inside rulebook: meetings, directors, voting, accounts.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "MoA",
+            "lines": [
+              "What it can do"
+            ],
+            "icon": "door",
+            "color": "navy"
+          },
+          "right": {
+            "title": "AoA",
+            "lines": [
+              "How it runs"
+            ],
+            "icon": "doc",
+            "color": "green"
+          },
+          "right_on": "rulebook"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "What if the AoA allows buses?",
+        "shot": "close",
+        "pose": "worried"
+      },
+      {
+        "who": "teacher",
+        "say": "The MoA wins. The clashing part of the AoA is void.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "list",
+          "title": "Who is above whom",
+          "lines": [
+            "Companies Act",
+            "MoA",
+            "AoA"
+          ]
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So MoA is the boss, AoA the manager!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: does it fix what the company can do? Yes means MoA. No means AoA.",
+        "shot": "board",
+        "pose": "happy",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Can do? MoA",
+            "Run inside? AoA"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Biscuits in the MoA, meetings in the AoA. Got it!",
+        "shot": "desk",
+        "pose": "happy",
+        "react": "happy"
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": true,
+  "serious": false,
+  "check_notes": [
+    "Writer: Alteration rules and ratification of AoA acts omitted by design to keep one example. Check that 'AoA clash void' matches the note (void to the extent of conflict)."
+  ],
+  "attempts": 1,
+  "reviewer_note": "Alteration rules and ratification of AoA acts omitted by design to keep one example. Check that 'AoA clash void' matches the note (void to the extent of conflict).",
+  "caption": "🎬 🟧 CMA Inter · MoA vs AoA: charter or rulebook\n\nWhich document decides if a biscuit company can run buses?\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 5: Business Laws and Ethics\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref explainer-270102",
+  "hold": false,
+  "hold_reason": ""
+}

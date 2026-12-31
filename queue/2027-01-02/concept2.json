@@ -1,0 +1,152 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_foundation",
+  "paper_code": "Paper 4",
+  "paper_name": "Business Economics",
+  "author": "Rahul kp",
+  "topic": "Perfect Competition vs Monopoly",
+  "title": "Perfect Competition",
+  "title_highlight": "vs Monopoly",
+  "hook": "many sellers or just one?",
+  "simple_words": "In perfect competition the market sets the price. In monopoly the single seller sets it.",
+  "definitions": [
+    {
+      "term": "Perfect Competition",
+      "meaning": "Many buyers and sellers sell an identical product, with free entry and exit. Each firm is a price taker.",
+      "note": "Firm cannot change the price"
+    },
+    {
+      "term": "Monopoly",
+      "meaning": "A single seller of a product with no close substitutes, and entry into the market is blocked. The firm is a price maker.",
+      "note": "One seller, many buyers"
+    }
+  ],
+  "key_points": [
+    "Perfect competition: ==price taker==, so the firm's demand curve is horizontal",
+    "Monopoly: ==price maker==, so the demand curve slopes downward",
+    "Both firms maximise profit where !!MC = MR!! (MC cutting MR from below)",
+    "Only in perfect competition does price equal MR and MC"
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn it row by row",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Basis",
+      "Perfect Comp.",
+      "Monopoly"
+    ],
+    "rows": [
+      [
+        "Number of sellers",
+        "Many",
+        "One"
+      ],
+      [
+        "Entry and exit",
+        "Free",
+        "Blocked by barriers"
+      ],
+      [
+        "Price",
+        "Price taker",
+        "Price maker"
+      ],
+      [
+        "Demand curve (AR)",
+        "Horizontal, AR = MR",
+        "Downward, MR below AR"
+      ],
+      [
+        "Long-run profit",
+        "Normal profit only",
+        "Abnormal profit can continue"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "text": "Both firms produce where MC = MR, but only the perfectly competitive firm also has price equal to MC.",
+    "punchline": "Same rule, different price!"
+  },
+  "trick_hook": "one picture, two markets",
+  "memory_trick": {
+    "mnemonic": "Crowd takes, King makes",
+    "explanation": "Crowd of sellers (perfect competition) takes the price from the market. The lone King (monopolist) makes the price."
+  },
+  "steps": [
+    "Count the sellers",
+    "Check entry barriers",
+    "Check who decides price",
+    "Read the demand curve shape",
+    "Apply MC = MR"
+  ],
+  "exam_tip": "If the MCQ says AR = MR, choose perfect competition. If MR is below AR, choose monopoly.",
+  "doubt": {
+    "question": "Can a monopolist charge any price it likes?",
+    "answer": "No. It can fix price or quantity, not both. The demand curve limits it: a higher price means lower quantity sold."
+  },
+  "mistakes_hook": "don't mix up the two curves",
+  "mistakes": [
+    {
+      "wrong": "Monopoly demand curve is horizontal",
+      "right": "A monopolist's demand curve slopes downward, and MR lies below AR."
+    },
+    {
+      "wrong": "Monopolist always earns abnormal profit",
+      "right": "Abnormal profit is possible in the long run, but not guaranteed. It depends on demand and cost."
+    },
+    {
+      "wrong": "Perfectly competitive firm can set its own price",
+      "right": "The firm is a price taker. The market's demand and supply set the price."
+    },
+    {
+      "wrong": "Profit is maximised where P = MC in monopoly",
+      "right": "A monopolist maximises profit at MC = MR, and its price is above MC."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Checker 1: Exam tip: 'If MR is below AR, choose monopoly' is too broad. MR lies below AR in every imperfect market (monopoly, monopolistic competition and oligopoly), so a student could pick monopoly wrongly when those markets are also options. Correct version: 'If the MCQ says AR = MR (horizontal demand curve), choose perfect competition. MR below AR (downward-sloping demand curve) means an imperfect market. Choose monopoly only if there is a single seller, no close substitutes and entry is blocked.'"
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.22,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟩 CA Foundation · Concept of the day\nPaper 4: Business Economics\nPerfect Competition vs Monopoly\n\nIn simple words: In perfect competition the market sets the price. In monopoly the single seller sets it.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFoundation #ICAI #CAStudents #CAExams\n\nref concept2-270102",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

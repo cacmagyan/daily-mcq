@@ -1,0 +1,172 @@
+{
+  "date": "2027-01-02",
+  "day": 73,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2027-01-01T02:08:19+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 1A",
+      "paper_name": "Fundamentals of Financial Accounting",
+      "topic": "Final Accounts - Prepaid Expenses",
+      "question": "On 1 October 2025 a trader paid an annual insurance premium of ₹48,000 for the 12 months ending 30 September 2026. Books close on 31 March 2026. What is charged to the Profit and Loss A/c for FY 2025-26 for this premium?",
+      "options": [
+        "₹36,000",
+        "₹24,000",
+        "₹48,000",
+        "₹12,000"
+      ],
+      "correct": "B",
+      "explanation": "Under the accrual basis only the expired part is charged. From 1 October 2025 to 31 March 2026 is 6 months: 48,000 × 6/12 = ₹24,000. The other ₹24,000 is prepaid insurance, shown as a current asset.",
+      "working": [
+        {
+          "label": "Annual premium",
+          "value": "₹48,000"
+        },
+        {
+          "label": "Months expired in FY 2025-26",
+          "value": "6"
+        },
+        {
+          "label": "Charge = 48,000 × 6/12",
+          "value": "₹24,000"
+        }
+      ],
+      "why_not": {
+        "C": "Charges the full cash paid, ignoring the prepaid part for the next year.",
+        "A": "Counts 9 months, wrongly treating the period as April to December.",
+        "D": "Takes 3 months, confusing the expired period with a quarter."
+      },
+      "exam_tip": "P&L takes the expired portion; the unexpired portion goes to the Balance Sheet as a prepaid asset.",
+      "calculation": "annual = 48000\nmonths = 6\nanswer = annual * months / 12",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 73\nPaper 1A: Fundamentals of Financial Accounting\nTopic: Final Accounts - Prepaid Expenses\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-270102",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 11",
+      "paper_name": "Financial Management and Business Data Analytics",
+      "topic": "Inventory Management: EOQ",
+      "question": "Annual demand is 7,200 units. Ordering cost is ₹100 per order and carrying cost is ₹4 per unit per annum. Using the EOQ model, how many orders will the firm place in a year?",
+      "options": [
+        "12 orders",
+        "6 orders",
+        "10 orders",
+        "24 orders"
+      ],
+      "correct": "A",
+      "explanation": "EOQ = sqrt(2 × annual demand × ordering cost ÷ carrying cost) = 600 units. Orders per year = annual demand ÷ EOQ = 7,200 ÷ 600 = 12.",
+      "working": [
+        {
+          "label": "2 × D × O",
+          "value": "14,40,000"
+        },
+        {
+          "label": "Divide by carrying cost 4",
+          "value": "3,60,000"
+        },
+        {
+          "label": "EOQ = square root (units)",
+          "value": "600"
+        },
+        {
+          "label": "Orders = 7,200 ÷ 600",
+          "value": "12"
+        }
+      ],
+      "why_not": {
+        "B": "Divided EOQ-based figure wrongly, using 1,200 as the order size instead of 600.",
+        "C": "Guessed a round number; 7,200 ÷ 720 does not match the EOQ.",
+        "D": "Used 300 as the order size, forgetting the 2 in the formula numerator."
+      },
+      "exam_tip": "Find EOQ first, then orders = annual demand ÷ EOQ. At EOQ, ordering cost equals carrying cost.",
+      "calculation": "D = 7200\nO = 100\nC = 4\neoq = sqrt(2*D*O/C)\nanswer = D/eoq",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 73\nPaper 11: Financial Management and Business Data Analytics\nTopic: Inventory Management: EOQ\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-270102",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 14",
+      "paper_name": "Strategic Financial Management",
+      "topic": "Money Market vs Capital Market",
+      "question": "A company has surplus cash for 90 days and wants a safe, liquid instrument. Later it plans to raise funds for 10 years by issuing new debentures to the public. Which pairing of market and instrument is correct?",
+      "options": [
+        "Surplus: equity shares (capital market); debentures: money market",
+        "Surplus: 10-year bonds (capital market); debentures: primary money market",
+        "Surplus: commercial paper (money market); debentures: secondary market",
+        "Surplus: commercial paper (money market); debentures: primary capital market"
+      ],
+      "correct": "D",
+      "explanation": "Short-term, near-cash funds up to 1 year belong to the money market, e.g. commercial paper. A fresh long-term debenture issue to the public is a capital market primary issue.",
+      "working": [],
+      "why_not": {
+        "A": "Shares are never money market instruments, and 10-year debentures are long-term, not money market.",
+        "C": "A new issue is sold in the primary market; the secondary market is only for trading existing securities.",
+        "B": "A 10-year bond is not suited for 90-day cash, and a fresh issue is not a money market item."
+      },
+      "exam_tip": "Maturity up to 1 year = money market. New issue = primary market; later trading = secondary market.",
+      "calculation": "",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Commercial paper carries credit risk and is unsecured, so 'safe' is slightly loose. Treasury bills or liquid funds would be safer, but CP is still the only money market option offered.",
+        "Checker: Minor: the distractors are clearly wrong, so the item is easy."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Money Market vs Capital Market",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 73\nPaper 14: Strategic Financial Management\nTopic: Money Market vs Capital Market\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-270102",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

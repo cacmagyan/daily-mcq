@@ -1,0 +1,154 @@
+{
+  "kind": "concept",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 5",
+  "paper_name": "Business Laws and Ethics",
+  "author": "Ranjith Shivahari",
+  "topic": "Memorandum vs Articles of Association",
+  "title": "MoA vs AoA",
+  "title_highlight": "Charter or Rulebook?",
+  "hook": "two documents, two jobs!",
+  "simple_words": "MoA says what the company can do. AoA says how the company will be run inside.",
+  "definitions": [
+    {
+      "term": "Memorandum of Association (MoA)",
+      "meaning": "The ==charter== of the company. It states the name, registered office state, objects, liability and capital of the company.",
+      "note": "Defines the powers of the company"
+    },
+    {
+      "term": "Articles of Association (AoA)",
+      "meaning": "The ==internal rulebook== of the company. It covers meetings, directors, voting, shares, dividends and accounts.",
+      "note": "Defines how the company is managed"
+    }
+  ],
+  "key_points": [
+    "MoA is for the outside world: it fixes the company's field of action.",
+    "AoA is for insiders: company and members, and members among themselves.",
+    "AoA must not go against the MoA or the Companies Act; if it does, that part is void.",
+    "!!An act beyond the MoA is ultra vires and void!!; it cannot be ratified even by all members."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn the table, win the MCQ",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "MoA",
+      "AoA"
+    ],
+    "rows": [
+      [
+        "Role",
+        "Charter: company's powers",
+        "Rules for internal management"
+      ],
+      [
+        "Relation of",
+        "Company and outsiders",
+        "Company and members; members inter se"
+      ],
+      [
+        "Status",
+        "Supreme; subordinate only to the Act",
+        "Subordinate to the Act and the MoA"
+      ],
+      [
+        "Act beyond it",
+        "Ultra vires, void, cannot be ratified",
+        "Can be ratified if within the MoA"
+      ],
+      [
+        "Alteration",
+        "Stricter, restricted procedure",
+        "By special resolution"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "MoA is the boss, AoA is the manager!",
+    "text": "The AoA works only inside the limits that the MoA and the Companies Act have drawn."
+  },
+  "trick_hook": "Memory trick for the exam",
+  "memory_trick": {
+    "mnemonic": "MoA = Map, AoA = Agenda",
+    "explanation": "The Map shows the boundary of the land (company's powers). The Agenda shows how the day inside is run. Cross the map and the act is void."
+  },
+  "steps": [
+    "Read what the question asks",
+    "Outsiders or insiders involved?",
+    "Outside powers or objects: MoA",
+    "Meetings, voting, directors: AoA",
+    "If they clash, MoA prevails"
+  ],
+  "exam_tip": "Write 'MoA is subordinate to the Act and AoA is subordinate to both' in every long answer. Examiners look for this hierarchy.",
+  "doubt": {
+    "question": "If AoA allows something the MoA does not, which wins?",
+    "answer": "The MoA wins. The AoA cannot widen the powers given in the MoA, so the conflicting part of the AoA is void."
+  },
+  "mistakes_hook": "Don't lose easy marks!",
+  "mistakes": [
+    {
+      "wrong": "AoA is the supreme document of the company",
+      "right": "The MoA is supreme under the Act. The AoA is subordinate to the Act and the MoA."
+    },
+    {
+      "wrong": "An act beyond the MoA can be ratified by members",
+      "right": "It is ultra vires and void, so members cannot ratify it. Only an act beyond the AoA, but within the MoA, can be ratified."
+    },
+    {
+      "wrong": "MoA governs the internal management of the company",
+      "right": "Internal management (meetings, voting, directors' powers) is in the AoA. The MoA defines the company's powers."
+    },
+    {
+      "wrong": "Both documents are altered in the same easy way",
+      "right": "The AoA is altered by special resolution. The MoA has a stricter procedure, depending on the clause."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Companies Act, 2013 (MoA and AoA provisions)",
+  "confidence": "high",
+  "reviewer_note": "No section numbers used. Check the alteration row against the clause-wise procedure in the ICMAI study material.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No section numbers used. Check the alteration row against the clause-wise procedure in the ICMAI study material.",
+    "Checker 1: Definition 1 (MoA meaning): the clause list leaves out the subscription (association) clause. Section 4 also requires a nominee clause for a One Person Company. Correct version: 'It states the name, registered office state, objects, liability, capital and subscription (association) clauses of the company (plus nominee for an OPC).'",
+    "Checker 1: Table row 5 and Mistake 4 'right' (Alteration): saying the MoA always has a stricter procedure is too broad. Most MoA clauses need a special resolution and, in some cases, approval from the Central Government, Regional Director or Tribunal (for example, Sections 13 and 16). But under Section 61, the capital clause can be altered by an ordinary resolution if the AoA authorises it. Also, an AoA change that converts a public company into a private one needs Tribunal approval (Section 14). Suggested wording: 'MoA: special resolution plus approvals where the Act requires them (Section 13); capital clause by ordinary resolution under Section 61. AoA: special resolution (Section 14).'"
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 5: Business Laws and Ethics\nMemorandum vs Articles of Association\n\nIn simple words: MoA says what the company can do. AoA says how the company will be run inside.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Companies Act, 2013 (MoA and AoA provisions).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept-270102",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

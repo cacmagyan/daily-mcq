@@ -1,0 +1,9 @@
+{
+  "kind": "explainer2",
+  "course_id": "ca_foundation",
+  "topic": "Perfect Competition vs Monopoly",
+  "concept_topic": "Perfect Competition vs Monopoly",
+  "error": "Claude's explainer scripts didn't fit the format: Format problems: line 11: board lines needs 1-2 lines of at most 14 characters",
+  "hold": false,
+  "hold_reason": ""
+}

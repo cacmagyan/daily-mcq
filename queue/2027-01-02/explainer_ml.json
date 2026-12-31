@@ -1,0 +1,169 @@
+{
+ "kind": "explainer_ml",
+ "date": "2027-01-02",
+ "course_id": "cma_inter",
+ "paper_code": "Paper 5",
+ "paper_name": "Business Laws and Ethics",
+ "topic": "Memorandum vs Articles of Association",
+ "concept_topic": "Memorandum vs Articles of Association",
+ "approved": true,
+ "script": {
+  "title": "MoA vs AoA: charter or rulebook",
+  "caption_hook": "Which document decides if a biscuit company can run buses?",
+  "hook_label": "CAN IT DO THIS?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, നമ്മുടെ biscuit company-ക്ക് buses ഓടിക്കണം. ഏത് document ആണ് അത് തീരുമാനിക്കുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു കാര്യം ചോദിക്ക്: company-ക്ക് എന്തൊക്കെ ചെയ്യാം എന്നാണോ fix ചെയ്യുന്നത്, അതോ ഉള്ളിൽ എങ്ങനെ നടത്തണം എന്നാണോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "MoA vs AoA",
+     "sub": "Charter or Rulebook?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "എന്തൊക്കെ ചെയ്യാം എന്ന് fix ചെയ്യുന്നത് ഏത് document ആണ്?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "MoA, Memorandum of Association. അതാണ് charter: name, objects, liability, capital.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "MoA: the charter",
+     "lines": [
+      "Name and state",
+      "Objects: biscuits",
+      "Liability and capital"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഞങ്ങളുടെ biscuit objects-ൽ buses ഇല്ലല്ലോ. അപ്പോ?",
+    "shot": "desk",
+    "pose": "doubt",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ അത് ultra vires ആണ്, അതായത് അതിന്റെ powers-ന് പുറത്ത്. അത് void ആണ്. എല്ലാ members കൂടിയാലും ratify ചെയ്യാൻ പറ്റില്ല.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Buses: not in MoA",
+     "lines": [
+      "Ultra vires: void",
+      "Members cannot ratify"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ മറ്റേ document?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "AoA, Articles of Association, ഉള്ളിലെ rulebook ആണ്: meetings, directors, voting, accounts.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "MoA",
+      "lines": [
+       "What it can do"
+      ],
+      "icon": "door",
+      "color": "navy"
+     },
+     "right": {
+      "title": "AoA",
+      "lines": [
+       "How it runs"
+      ],
+      "icon": "doc",
+      "color": "green"
+     },
+     "right_on": "rulebook"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "AoA-യിൽ buses allow ചെയ്താലോ?",
+    "shot": "close",
+    "pose": "worried"
+   },
+   {
+    "who": "teacher",
+    "say": "MoA തന്നെ ജയിക്കും. AoA-യിൽ clash ആകുന്ന ഭാഗം void ആണ്.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "list",
+     "title": "Who is above whom",
+     "lines": [
+      "Companies Act",
+      "MoA",
+      "AoA"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ MoA boss, AoA manager!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "ലളിതമായ test: company-ക്ക് എന്തൊക്കെ ചെയ്യാം എന്ന് fix ചെയ്യുന്നുണ്ടോ? Yes ആണെങ്കിൽ MoA. No ആണെങ്കിൽ AoA.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Can do? MoA",
+      "Run inside? AoA"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "Biscuits MoA-യിൽ, meetings AoA-യിൽ. മനസ്സിലായി!",
+    "shot": "desk",
+    "pose": "happy",
+    "react": "happy"
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 78.75,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟧 CMA Inter · MoA vs AoA: charter or rulebook\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 5: Business Laws and Ethics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-270102"
+}

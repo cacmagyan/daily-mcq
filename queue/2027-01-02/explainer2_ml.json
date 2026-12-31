@@ -1,0 +1,179 @@
+{
+ "kind": "explainer2_ml",
+ "date": "2027-01-02",
+ "course_id": "ca_foundation",
+ "paper_code": "Paper 4",
+ "paper_name": "Business Economics",
+ "topic": "Perfect Competition vs Monopoly",
+ "concept_topic": "Perfect Competition vs Monopoly",
+ "approved": true,
+ "script": {
+  "title": "Perfect Competition vs Monopoly: who sets the price?",
+  "caption_hook": "Why is campus chai ₹20 when outside it's ₹10?",
+  "hook_label": "WHO SETS THE PRICE?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "പുറത്ത് എല്ലായിടത്തും chai ₹10 ആണ്. നമ്മുടെ campus stall-ൽ ₹20. ആരാ അത് decide ചെയ്യുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "നല്ല question! ഒന്ന് ചോദിക്ക്: price set ചെയ്യുന്നത് market ആണോ seller ആണോ?",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Who sets the price?",
+     "sub": "Market or seller"
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "പുറത്ത് ഒരുപാട് stalls ഒരേ chai വിൽക്കുന്നുണ്ട്. എല്ലാവരും ₹10 എന്ന market price എടുക്കും. കൂട്ടിയാൽ customers തൊട്ടടുത്ത കടയിലേക്ക് പോകും.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "price",
+     "who": "people",
+     "says": "₹10 only!"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ നമ്മുടെ campus stall?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Students-ന് പുറത്ത് പോകാൻ പറ്റില്ല, അയാൾ ഒറ്റയ്ക്കും ആണ്. ഒരു seller, entry block, close substitute ഇല്ല. അതാണ് monopoly, അതുകൊണ്ട് അയാൾ price set ചെയ്യും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Crowd",
+      "icon": "people",
+      "color": "blue",
+      "lines": [
+       "Many sellers",
+       "Takes price"
+      ]
+     },
+     "right": {
+      "title": "King",
+      "icon": "door",
+      "color": "yellow",
+      "lines": [
+       "One seller",
+       "Makes price"
+      ]
+     },
+     "right_on": "monopoly"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ഒരു cup-ന് ₹100 വരെ charge ചെയ്യാമോ?",
+    "shot": "close",
+    "pose": "doubt"
+   },
+   {
+    "who": "teacher",
+    "say": "അങ്ങനെ പറ്റില്ല. ₹20-ന് 100 cups വിൽക്കും; ₹30 ആയാൽ 60 മാത്രം. Price കൂടിയാൽ cups കുറയും.",
+    "shot": "board",
+    "pose": "think",
+    "board": {
+     "kind": "list",
+     "title": "His customers",
+     "lines": [
+      "₹20 → 100 cups",
+      "₹30 → 60 cups"
+     ]
+    }
+   },
+   {
+    "who": "girl",
+    "say": "അപ്പോ രണ്ട് stalls-നും demand curve വേറെ വേറെ ആണോ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "think"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ. Crowd stall: horizontal line, AR equals MR. King stall: downward slope, MR below AR.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Crowd",
+      "icon": "chart_down",
+      "color": "blue",
+      "lines": [
+       "Horizontal",
+       "AR = MR"
+      ]
+     },
+     "right": {
+      "title": "King",
+      "icon": "chart_down",
+      "color": "yellow",
+      "lines": [
+       "Downward",
+       "MR below AR"
+      ]
+     },
+     "right_on": "downward"
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ ഓരോരുത്തരും എത്ര cups ഉണ്ടാക്കും?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "രണ്ടുപേർക്കും rule ഒന്നാണ്: MC equals MR ആകുന്നിടത്ത് produce ചെയ്യുക. Crowd stall-ന് മാത്രമേ price equals MC ആകുകയുള്ളൂ.",
+    "shot": "board",
+    "pose": "excited",
+    "board": {
+     "kind": "formula",
+     "title": "Profit rule",
+     "formula": "MC = MR",
+     "sub": "Both stalls. P = MC only in competition"
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "എളുപ്പമുള്ള test: ആരാ price set ചെയ്യുന്നത്? Market ആണെങ്കിൽ perfect competition. Seller ആണെങ്കിൽ monopoly.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Market: Crowd",
+      "Seller: King"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer2_ml.mp4",
+ "cover": "explainer2_ml_cover.jpg",
+ "seconds": 80.6,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟩 CA Foundation · Perfect Competition vs Monopoly: who sets the price?\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 4: Business Economics\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer2_ml-270102"
+}

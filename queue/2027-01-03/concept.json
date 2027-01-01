@@ -1,0 +1,154 @@
+{
+  "kind": "concept",
+  "course_id": "ca_final",
+  "paper_code": "Paper 5",
+  "paper_name": "Indirect Tax Laws",
+  "author": "Rahul kp",
+  "applicability": "CGST Act & IGST Act, 2017, as applicable for the next CA Final attempt",
+  "confidence": "medium",
+  "definitions": [
+    {
+      "term": "Intra-State supply",
+      "meaning": "Supply where ==location of supplier== and ==place of supply== are in the same State or Union territory. Tax: CGST + SGST/UTGST.",
+      "note": "Same State = two taxes"
+    },
+    {
+      "term": "Inter-State supply",
+      "meaning": "Supply where location of supplier and place of supply are in different States/UTs. Tax: IGST only.",
+      "note": "Different State = one tax"
+    }
+  ],
+  "doubt": {
+    "question": "Goods leave Gujarat, buyer is registered in Delhi. Is it always IGST?",
+    "answer": "Not by registration alone. Find the place of supply under the IGST Act, then compare it with the supplier's location."
+  },
+  "entries": [],
+  "exam_tip": "In an MCQ, first write supplier location, then place of supply. Compare them before you pick CGST+SGST or IGST.",
+  "formula_heading": "The Intra vs Inter Test",
+  "formula_hook": "compare two locations only!",
+  "formulas": [],
+  "hook": "same State or not?",
+  "insight": {
+    "punchline": "Two locations decide the tax!",
+    "text": "Supplier's location versus place of supply decides CGST+SGST or IGST, not the invoice address alone."
+  },
+  "key_points": [
+    "GST has two limbs: CGST+SGST/UTGST within a State, IGST across States.",
+    "The test is ==location of supplier== versus ==place of supply==.",
+    "!!Place of supply is not always the buyer's address!!; apply the IGST Act rules.",
+    "Import, and supply to or by an SEZ, are treated as inter-State supplies."
+  ],
+  "memory_trick": {
+    "mnemonic": "Same = Split, Different = Single",
+    "explanation": "Same State: tax splits into CGST and SGST. Different State (or import): one single tax, IGST."
+  },
+  "mistakes": [
+    {
+      "wrong": "Charging CGST+SGST because buyer is registered in the supplier's State",
+      "right": "Compare supplier's location with the place of supply; that place can differ from the buyer's registration State."
+    },
+    {
+      "wrong": "Treating import of goods as an intra-State supply",
+      "right": "Import of goods or services is an inter-State supply, so IGST applies."
+    },
+    {
+      "wrong": "Charging CGST+SGST on a supply made to an SEZ unit in the same State",
+      "right": "Supply to or by an SEZ is inter-State, so IGST applies."
+    },
+    {
+      "wrong": "Charging IGST plus CGST on the same inter-State supply",
+      "right": "An inter-State supply bears IGST alone; CGST+SGST is never added."
+    }
+  ],
+  "mistakes_hook": "location, not guesswork!",
+  "past_papers": [],
+  "reviewer_note": "No past-paper list given. Confirm SEZ and import deeming provisions under IGST Act as applicable for the attempt; no section numbers or rates used.",
+  "simple_words": "Same State for supplier and place of supply: CGST+SGST. Different States: IGST.",
+  "steps": [
+    "Find supplier's location",
+    "Find place of supply (IGST Act)",
+    "Same State/UT? Intra-State",
+    "Different, import or SEZ? Inter-State",
+    "Apply CGST+SGST or IGST"
+  ],
+  "table": {
+    "headers": [
+      "Point",
+      "Intra-State",
+      "Inter-State"
+    ],
+    "rows": [
+      [
+        "Test",
+        "Supplier and POS in same State/UT",
+        "Supplier and POS in different States/UTs"
+      ],
+      [
+        "Tax levied",
+        "CGST + SGST/UTGST",
+        "IGST only"
+      ],
+      [
+        "Import of goods/services",
+        "Never",
+        "Always inter-State"
+      ],
+      [
+        "Supply to or by SEZ",
+        "Never",
+        "Always inter-State"
+      ],
+      [
+        "Tax heads on invoice",
+        "Two",
+        "One"
+      ]
+    ]
+  },
+  "title": "Intra-State vs",
+  "title_highlight": "Inter-State Supply",
+  "topic": "Intra-State vs Inter-State Supply (GST)",
+  "trick_hook": "Split or Single?",
+  "law_sensitive": true,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: No past-paper list given. Confirm SEZ and import deeming provisions under IGST Act as applicable for the attempt; no section numbers or rates used.",
+    "Checker 1: Definition 1 (Intra-State supply): the meaning is correct but incomplete. Suggested wording: 'Supply where location of supplier and place of supply are in the same State/UT (Sec 8, IGST Act). Exception: supplies to or by an SEZ developer/unit, goods imported into India until they cross the customs frontier, and supplies to tourists under Sec 15 are not intra-State, even when both locations are in the same State.' This stops students applying the same-State test without checking the exceptions.",
+    "Checker 1: Key point 4 / table rows 3–4: the content is correct, but the legal basis would help. Suggested addition: 'Sec 7(2) and 7(4) cover imports; Sec 7(5)(b) covers supply to or by an SEZ developer/unit; Sec 7(5)(a) covers exports, where the supplier is in India and the place of supply is outside India.' Exports are also inter-State supplies and the note leaves them out."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.28,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 5: Indirect Tax Laws\nIntra-State vs Inter-State Supply (GST)\n\nIn simple words: Same State for supplier and place of supply: CGST+SGST. Different States: IGST.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on CGST Act & IGST Act, 2017, as applicable for the next CA Final attempt.\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept-270103",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

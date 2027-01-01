@@ -1,0 +1,211 @@
+{
+  "date": "2027-01-03",
+  "day": 74,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2027-01-02T02:26:24+05:30",
+  "items": [
+    {
+      "course_id": "ca_foundation",
+      "paper_code": "Paper 4",
+      "paper_name": "Business Economics",
+      "topic": "Monopoly: Price, MR and MC",
+      "question": "A monopolist faces the demand curve P = 100 − 2Q (P in ₹ per unit) and a constant marginal cost of ₹20 per unit. At the profit-maximising output, by how much does price exceed marginal revenue?",
+      "options": [
+        "₹0",
+        "₹20",
+        "₹40",
+        "₹60"
+      ],
+      "correct": "C",
+      "explanation": "MR = 100 − 4Q. Setting MR = MC = 20 gives Q = 20. Price = 100 − 40 = ₹60. MR equals ₹20. Price exceeds MR by ₹40 because the monopolist's demand slopes downward.",
+      "working": [
+        {
+          "label": "MR from P = 100 − 2Q",
+          "value": "100 − 4Q"
+        },
+        {
+          "label": "MR = MC gives Q (units)",
+          "value": "20"
+        },
+        {
+          "label": "Price at Q = 20 (₹)",
+          "value": "60"
+        },
+        {
+          "label": "MR at Q = 20 (₹)",
+          "value": "20"
+        },
+        {
+          "label": "Price − MR (₹)",
+          "value": "40"
+        }
+      ],
+      "why_not": {
+        "A": "Treats the monopolist like a price taker, where P = MR; true only in perfect competition.",
+        "B": "Confuses the gap with MC or MR (₹20); that is MR itself, not the gap.",
+        "D": "Gives the price ₹60 itself and does not subtract MR."
+      },
+      "exam_tip": "Monopoly: MR curve lies below demand, with twice the slope for linear demand. So P > MR = MC at equilibrium.",
+      "calculation": "q = (100 - 20) / 4\np = 100 - 2 * q\nmr = 100 - 4 * q\nanswer = p - mr",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": false,
+      "linked_concept": "Perfect Competition vs Monopoly",
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_foundation_q.jpg",
+        "answer": "ca_foundation_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟩 CA Foundation · MCQ of the day · Day 74\nPaper 4: Business Economics\nTopic: Monopoly: Price, MR and MC\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFoundation #ICAI #CAStudents #DailyMCQ #CAExams\n\nref ca-foundation-270103",
+      "story": "ca_foundation_story.jpg",
+      "answer_story": "ca_foundation_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_inter",
+      "paper_code": "Paper 4",
+      "paper_name": "Cost and Management Accounting",
+      "topic": "Contract Costing: Profit on Incomplete Contract",
+      "question": "A contract is incomplete on 31 March 2026. Total cost to date ₹35,00,000 (includes ₹4,00,000 for uncertified work). Work certified ₹40,00,000; cash received ₹32,00,000. Profit taken = 2/3 × notional profit × cash received/work certified. Profit taken is:",
+      "options": [
+        "₹4,80,000",
+        "₹7,20,000",
+        "₹6,00,000",
+        "₹9,00,000"
+      ],
+      "correct": "A",
+      "explanation": "Notional profit = work certified + cost of uncertified work − total cost = 40,00,000 + 4,00,000 − 35,00,000 = 9,00,000. Profit taken = 9,00,000 × 2/3 × 32/40 = ₹4,80,000.",
+      "working": [
+        {
+          "label": "Notional profit",
+          "value": "₹9,00,000"
+        },
+        {
+          "label": "Two-thirds of notional profit",
+          "value": "₹6,00,000"
+        },
+        {
+          "label": "Cash received / work certified",
+          "value": "0.8"
+        },
+        {
+          "label": "Profit taken to P&L",
+          "value": "₹4,80,000"
+        }
+      ],
+      "why_not": {
+        "C": "Forgot the cash received/work certified factor of 80%.",
+        "B": "Skipped the 2/3 prudence factor but applied the cash ratio.",
+        "D": "Took the whole notional profit to the profit and loss account."
+      },
+      "exam_tip": "Notional profit = certified value + uncertified work at cost − total cost. Then apply the fraction and the cash ratio.",
+      "calculation": "notional = 4000000 + 400000 - 3500000\nprofit = notional * 2 / 3 * 3200000 / 4000000\nanswer = profit",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Minor: the question does not say that the uncertified work is carried at cost. This is the standard treatment, and the formula is given, so the answer is still unique.",
+        "Checker: Minor: the question does not say the ₹4,00,000 is the cost of uncertified work. Its wording ('includes ₹4,00,000 for uncertified work') is enough to infer this."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_inter_q.jpg",
+        "answer": "ca_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟦 CA Inter · MCQ of the day · Day 74\nPaper 4: Cost and Management Accounting\nTopic: Contract Costing: Profit on Incomplete Contract\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAInter #CAIntermediate #ICAI #DailyMCQ #CAStudents\n\nref ca-inter-270103",
+      "story": "ca_inter_story.jpg",
+      "answer_story": "ca_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "ca_final",
+      "paper_code": "Paper 4",
+      "paper_name": "Direct Tax Laws and International Taxation",
+      "topic": "Set-off and carry forward of losses",
+      "question": "For FY 2025-26, Mr. Varun (old regime) has business profit ₹12,00,000 before current depreciation of ₹5,00,000, house property income ₹2,00,000 and interest on FD ₹3,00,000. B/f: business loss (AY 2023-24, returns timely) ₹4,00,000; unabsorbed depreciation ₹6,00,000. Gross total income?",
+      "options": [
+        "₹2,00,000",
+        "₹12,00,000",
+        "₹5,00,000",
+        "₹8,00,000"
+      ],
+      "correct": "A",
+      "explanation": "Current depreciation first, then b/f business loss (only against business income), then b/f unabsorbed depreciation, which is treated as current depreciation and can be set off against any head of income.",
+      "working": [
+        {
+          "label": "Business after current depreciation",
+          "value": "₹7,00,000"
+        },
+        {
+          "label": "Less b/f business loss",
+          "value": "₹3,00,000"
+        },
+        {
+          "label": "Less unabsorbed dep. vs business",
+          "value": "₹0"
+        },
+        {
+          "label": "Unabsorbed dep. left: HP and FD",
+          "value": "₹3,00,000"
+        },
+        {
+          "label": "HP nil; FD 3,00,000 less 1,00,000",
+          "value": "₹2,00,000"
+        },
+        {
+          "label": "Gross total income",
+          "value": "₹2,00,000"
+        }
+      ],
+      "why_not": {
+        "C": "Sets off unabsorbed depreciation only against business income; it can go against any head.",
+        "D": "Ignores the b/f unabsorbed depreciation: 3 + 2 + 3 lakh.",
+        "B": "Ignores both b/f loss and b/f unabsorbed depreciation: 7 + 2 + 3 lakh."
+      },
+      "exam_tip": "Order: current depreciation, b/f business loss (business head only), then unabsorbed depreciation (any head, no time limit).",
+      "calculation": "business = 1200000 - 500000\nafter_loss = business - 400000\ndep_vs_business = min(after_loss, 600000)\ndep_left = 600000 - dep_vs_business\nhp = max(0, 200000 - dep_left)\ndep_left2 = max(0, dep_left - 200000)\nfd = 300000 - dep_left2\nanswer = (after_loss - dep_vs_business) + hp + fd",
+      "applicability": "Income-tax Act, 1961; A.Y. 2026-27 (old regime)",
+      "confidence": "high",
+      "reviewer_note": "Assumes the old regime, returns filed on time, and the loss is within the 8-year limit. Confirm the standard order of set-off.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes the old regime, returns filed on time, and the loss is within the 8-year limit. Confirm the standard order of set-off.",
+        "Second checker: Minor: the question could say 'after set-off of brought forward losses and unabsorbed depreciation' to make clear that GTI is computed after these adjustments.",
+        "Second checker: Minor: distractors such as 12L and 8L come from wrong set-off orders, which is acceptable."
+      ],
+      "difficulty": "hard",
+      "law_sensitive": true,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "ca_final_q.jpg",
+        "answer": "ca_final_a.jpg"
+      },
+      "fit_notes": [
+        "answer slide text shrunk to 76%; consider shortening"
+      ],
+      "caption": "🟪 CA Final · MCQ of the day · Day 74\nPaper 4: Direct Tax Laws and International Taxation\nTopic: Set-off and carry forward of losses\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Income-tax Act, 1961; A.Y. 2026-27 (old regime).\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CAFinal #ICAI #CAStudents #DailyMCQ #IndAS\n\nref ca-final-270103",
+      "story": "ca_final_story.jpg",
+      "answer_story": "ca_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

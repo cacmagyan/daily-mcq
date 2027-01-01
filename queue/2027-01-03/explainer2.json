@@ -1,0 +1,168 @@
+{
+  "kind": "explainer2",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 12",
+  "paper_name": "Management Accounting",
+  "topic": "Marginal vs Absorption Costing",
+  "concept_topic": "Marginal vs Absorption Costing",
+  "video": "explainer2.mp4",
+  "cover": "explainer2_cover.jpg",
+  "style": "story",
+  "seconds": 69.83,
+  "thumb_ms": 1300,
+  "voice": "teacher: af_heart, girl: af_sarah, boy: am_fenrir",
+  "script": {
+    "title": "Marginal vs Absorption Costing",
+    "caption_hook": "Is workshop rent an expense or stock? It changes your profit.",
+    "hook_label": "EXPENSE OR STOCK?",
+    "lines": [
+      {
+        "who": "boy",
+        "say": "Ma'am, I made 100 bags, sold 80. Is workshop rent expense or stock?",
+        "shot": "close",
+        "pose": "ask"
+      },
+      {
+        "who": "teacher",
+        "say": "Say each bag's variable cost is ₹50. Workshop rent stays ₹1,000 a month. You make 100 bags, sell 80.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "title",
+          "title": "Bag workshop",
+          "sub": "Make 100, sell 80"
+        }
+      },
+      {
+        "who": "girl",
+        "say": "So 20 bags stay in stock. Where does the rent go?",
+        "shot": "desk",
+        "pose": "think",
+        "react": "listen"
+      },
+      {
+        "who": "teacher",
+        "say": "Deciding question: is rent fully an expense now, or does some hide in stock?",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "versus",
+          "left": {
+            "title": "Marginal",
+            "lines": [
+              "Rent: expense",
+              "Stock ₹50/bag"
+            ],
+            "icon": "cross",
+            "color": "navy"
+          },
+          "right": {
+            "title": "Absorption",
+            "lines": [
+              "Rent hides",
+              "Stock ₹60/bag"
+            ],
+            "icon": "door",
+            "color": "green"
+          },
+          "right_on": "hide"
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Marginal costing charges all ₹1,000 rent to profit now. Stock is valued at variable cost only: 20 bags at ₹50.",
+        "shot": "board",
+        "pose": "explain",
+        "board": {
+          "kind": "list",
+          "title": "Marginal costing",
+          "lines": [
+            "Rent ₹1,000: all expense",
+            "Stock: 20 × ₹50 = ₹1,000"
+          ]
+        }
+      },
+      {
+        "who": "boy",
+        "say": "And absorption costing?",
+        "shot": "desk",
+        "pose": "ask",
+        "react": "think"
+      },
+      {
+        "who": "teacher",
+        "say": "Rent per bag is ₹1,000 by 100 bags, so ₹10. Stock is ₹60 a bag: ₹1,200.",
+        "shot": "board",
+        "pose": "present",
+        "board": {
+          "kind": "list",
+          "title": "Absorption costing",
+          "lines": [
+            "Rent per bag = ₹10",
+            "Stock: 20 × ₹60 = ₹1,200"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "So only ₹800 rent hits profit. ₹200 hides in stock.",
+        "shot": "board",
+        "pose": "happy"
+      },
+      {
+        "who": "girl",
+        "say": "So absorption profit is ₹200 higher?",
+        "shot": "close",
+        "pose": "shocked"
+      },
+      {
+        "who": "teacher",
+        "say": "Yes. Stock rose 20 bags, times ₹10 rent per bag, so absorption profit is ₹200 higher.",
+        "shot": "board",
+        "pose": "excited",
+        "board": {
+          "kind": "calc",
+          "top": "20 bags × ₹10",
+          "big": "₹200"
+        }
+      },
+      {
+        "who": "boy",
+        "say": "Oh! Stock up, absorption profit up!",
+        "shot": "close",
+        "pose": "aha"
+      },
+      {
+        "who": "teacher",
+        "say": "Simple test: does some rent hide in stock? Yes means absorption. No means marginal.",
+        "shot": "board",
+        "pose": "thumbs",
+        "board": {
+          "kind": "words",
+          "lines": [
+            "Hide in stock?",
+            "Yes: Absorption"
+          ]
+        }
+      },
+      {
+        "who": "teacher",
+        "say": "Comment NOTES for the full note, and follow for one concept every day!",
+        "shot": "follow",
+        "pose": "wink"
+      }
+    ]
+  },
+  "checked": false,
+  "serious": true,
+  "serious_reason": "The checker found errors that weren't fixed (Checker: Lines 1, 2 and the Line 2 board: the rent is ₹1,000 a month, but no period is given for making 100 bags and selling 80. Line 7 splits one month's rent )",
+  "check_notes": [
+    "Not confirmed after 3 attempts",
+    "Checker: Lines 1, 2 and the Line 2 board: the rent is ₹1,000 a month, but no period is given for making 100 bags and selling 80. Line 7 splits one month's rent over 100 bags to get ₹10 a bag, so it assumes all 100 bags are made in that month. Line 8 (₹800 / ₹200) and Line 10 (₹200 higher) depend on the same assumption. Fix Line 2: 'You make 100 bags a month, sell 80.' Fix Line 1: 'I made 100 bags this month, sold 80.' Fix the board sub-title: 'Make 100, sell 80 (per month)'."
+  ],
+  "attempts": 3,
+  "reviewer_note": "Example: rent is workshop (fixed factory overhead) ₹1,000/month; variable cost ₹50/bag; 100 made, 80 sold, no opening stock; absorption rate ₹10/bag. Marginal stock ₹1,000; absorption stock ₹1,200; difference ₹200 = 20 × ₹10. Selling price is not needed since both methods share it.",
+  "caption": "🎬 🟧 CMA Inter · Marginal vs Absorption Costing\n\nIs workshop rent an expense or stock? It changes your profit.\n\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\nPaper 12: Management Accounting\n\nFollow @cacmagyan for one concept every day.\n\n#ConceptExplained #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref explainer2-270103",
+  "hold": true,
+  "hold_reason": "The checker found errors that weren't fixed (Checker: Lines 1, 2 and the Line 2 board: the rent is ₹1,000 a month, but no period is given for making 100 bags and selling 80. Line 7 splits one month's rent )"
+}

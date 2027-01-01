@@ -1,0 +1,165 @@
+{
+  "kind": "concept2",
+  "course_id": "cma_inter",
+  "paper_code": "Paper 12",
+  "paper_name": "Management Accounting",
+  "author": "Rahul kp",
+  "topic": "Marginal vs Absorption Costing",
+  "title": "Marginal vs",
+  "title_highlight": "Absorption Costing",
+  "hook": "fixed cost: expense or stock?",
+  "simple_words": "Both count variable cost in product cost. They differ only on what happens to fixed factory overhead.",
+  "definitions": [
+    {
+      "term": "Marginal Costing",
+      "meaning": "Only variable costs go into product cost and stock value. Fixed cost is charged to profit in full for the period.",
+      "note": "Fixed cost = period cost"
+    },
+    {
+      "term": "Absorption Costing",
+      "meaning": "Both variable and fixed factory overheads go into product cost. Part of fixed cost moves into closing stock.",
+      "note": "Also called full costing"
+    }
+  ],
+  "key_points": [
+    "Stock in marginal costing is valued at ==variable cost== only.",
+    "Stock in absorption costing is valued at variable cost plus ==fixed factory overhead==.",
+    "Marginal costing shows contribution; absorption costing shows gross profit.",
+    "!!Profits differ only when opening stock and closing stock differ.!!"
+  ],
+  "formula_heading": "Profit Difference Rule",
+  "formula_hook": "stock moves, profit moves",
+  "formulas": [
+    {
+      "name": "Contribution (Marginal costing)",
+      "lhs": "C",
+      "rhs": "S − V",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "C = contribution, S = sales, V = variable cost of goods sold (with variable selling cost)"
+    },
+    {
+      "name": "Profit difference",
+      "lhs": "Abs. profit − Marg. profit",
+      "rhs": "(Closing stock units − Opening stock units) × F",
+      "numerator": "",
+      "denominator": "",
+      "square_root": false,
+      "suffix": "",
+      "legend": "F = fixed factory overhead absorbed per unit. Use when F is the same in both periods."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Point",
+      "Marginal",
+      "Absorption"
+    ],
+    "rows": [
+      [
+        "Fixed overhead",
+        "Written off in period",
+        "Partly carried in stock"
+      ],
+      [
+        "Stock valuation",
+        "Variable cost",
+        "Variable + fixed factory cost"
+      ],
+      [
+        "Profit shown as",
+        "Contribution, then profit",
+        "Gross profit, then profit"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Stock up, absorption profit up!",
+    "text": "If closing stock is more than opening stock, absorption profit is higher, because some fixed cost is carried forward."
+  },
+  "trick_hook": "remember who hides the fixed cost",
+  "memory_trick": {
+    "mnemonic": "Marginal pays, Absorption hides",
+    "explanation": "Marginal pays all fixed cost now. Absorption hides some fixed cost inside closing stock. More stock means more hidden, so more profit."
+  },
+  "steps": [
+    "Find opening and closing stock units",
+    "Find change in stock units",
+    "Multiply by fixed OH rate per unit",
+    "Stock up: Absorption profit higher",
+    "Stock down: Marginal profit higher"
+  ],
+  "exam_tip": "If production equals sales, stock does not change, so both methods show the same profit. Write this first.",
+  "doubt": {
+    "question": "Is fixed cost ignored in marginal costing?",
+    "answer": "No. It is not ignored. It is charged in full to the period's profit and is not included in stock value."
+  },
+  "mistakes_hook": "small slips, big marks lost",
+  "mistakes": [
+    {
+      "wrong": "Saying marginal costing ignores fixed cost",
+      "right": "Fixed cost is deducted from contribution as a period cost; it is only kept out of stock value."
+    },
+    {
+      "wrong": "Adding fixed cost to closing stock in marginal costing",
+      "right": "Value closing stock at variable cost only under marginal costing."
+    },
+    {
+      "wrong": "Using total fixed cost for the profit difference",
+      "right": "Use change in stock units × fixed overhead absorbed per unit."
+    },
+    {
+      "wrong": "Saying absorption profit is always higher",
+      "right": "It is higher only if closing stock exceeds opening stock; lower if stock falls."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "",
+  "confidence": "high",
+  "reviewer_note": "Profit difference formula assumes the same fixed overhead absorption rate in both periods and that only factory fixed overhead is absorbed into stock.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Profit difference formula assumes the same fixed overhead absorption rate in both periods and that only factory fixed overhead is absorbed into stock.",
+    "Checker 1: Definition 2 (Absorption Costing), meaning: 'Both variable and fixed factory overheads go into product cost' can be read as covering only overheads, leaving out direct material and direct labour. Better: 'All manufacturing costs (direct material, direct labour, direct expenses, variable factory overhead and fixed factory overhead) go into product cost. Part of fixed factory overhead is carried into closing stock.'",
+    "Checker 1: Key point 4: 'Profits differ only when opening stock and closing stock differ' is true only if the fixed overhead rate per unit is the same for opening and closing stock. If the rate changes between periods, profits can differ even when stock units are equal. Better: 'Profits differ when opening and closing stock differ (assuming the same fixed overhead rate per unit).' This matches the condition already given in the legend for formula 2."
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.18,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟧 CMA Inter · Concept of the day\nPaper 12: Management Accounting\nMarginal vs Absorption Costing\n\nIn simple words: Both count variable cost in product cost. They differ only on what happens to fixed factory overhead.\n\nSwipe for the formula, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAInter #CMAIntermediate #ICMAI #CMAStudents\n\nref concept2-270103",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

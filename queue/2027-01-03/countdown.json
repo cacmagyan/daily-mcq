@@ -1,0 +1,16 @@
+{
+  "kind": "countdown",
+  "course_id": "ca_foundation",
+  "exam": "CA Foundation Jan 2027",
+  "exam_date": "2027-01-03",
+  "days": 0,
+  "paper_code": "Paper 4",
+  "paper_name": "Business Economics",
+  "topic": "Elasticity of Demand: Price, Income, Cross",
+  "tip": "Learn the price elasticity formula (% change in Qd ÷ % change in P) and that elasticity falls along a straight-line dema",
+  "hold": false,
+  "hold_reason": "",
+  "images": [
+    "countdown.jpg"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+ "kind": "explainer_ml",
+ "date": "2027-01-03",
+ "course_id": "ca_final",
+ "paper_code": "Paper 5",
+ "paper_name": "Indirect Tax Laws",
+ "topic": "Intra-State vs Inter-State Supply (GST)",
+ "concept_topic": "Intra-State vs Inter-State Supply (GST)",
+ "approved": true,
+ "script": {
+  "title": "Intra-State vs Inter-State Supply in GST",
+  "caption_hook": "Surat to Delhi or Surat to Surat: which GST applies?",
+  "hook_label": "SAME STATE OR NOT?",
+  "lines": [
+   {
+    "who": "boy",
+    "say": "Ma'am, എന്റെ Surat-ലെ uncle Delhi-യിലെ ഒരു shop-ലേക്ക് cloth വിറ്റു. ഏത് GST ആണ് apply ആകുന്നത്?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "ഒരു കാര്യം ചോദിച്ചാൽ മതി: same State ആണോ അല്ലയോ? രണ്ട് location മാത്രം compare ചെയ്താൽ answer കിട്ടും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "title",
+     "title": "Intra vs Inter",
+     "sub": "Same State or not?"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "ഏത് രണ്ട് location, Ma'am?",
+    "shot": "desk",
+    "pose": "ask",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "ആദ്യം supplier-ന്റെ location: Surat, Gujarat. രണ്ടാമത്തേത് place of supply. goods ആണെങ്കിൽ delivery തീരുന്ന സ്ഥലമാണ് അത്, buyer-ന്റെ address മാത്രമല്ല.",
+    "shot": "board",
+    "pose": "present",
+    "board": {
+     "kind": "list",
+     "title": "Two locations",
+     "lines": [
+      "Supplier: Surat, Gujarat",
+      "Place of supply: delivery end"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "അപ്പോ cloth Delhi-യിൽ ആണ് deliver ചെയ്യുന്നതെങ്കിൽ, അത് Gujarat-ൽ നിന്ന് different State ആണല്ലേ?",
+    "shot": "desk",
+    "pose": "think",
+    "react": "listen"
+   },
+   {
+    "who": "teacher",
+    "say": "Exactly. Gujarat-ഉം Delhi-യും different ആണ്, അതുകൊണ്ട് inter-State supply. ഒരു tax മാത്രമേ വരൂ: IGST. CGST-ഉം SGST-ഉം ഒരിക്കലും add ചെയ്യില്ല.",
+    "shot": "board",
+    "pose": "happy",
+    "board": {
+     "kind": "versus",
+     "left": {
+      "title": "Surat",
+      "lines": [
+       "Gujarat"
+      ],
+      "icon": "factory",
+      "color": "navy"
+     },
+     "right": {
+      "title": "Delhi",
+      "lines": [
+       "IGST only"
+      ],
+      "icon": "door",
+      "color": "green"
+     },
+     "right_on": "IGST"
+    }
+   },
+   {
+    "who": "girl",
+    "say": "Surat-ൽ തന്നെയാണ് deliver ചെയ്യുന്നതെങ്കിലോ?",
+    "shot": "close",
+    "pose": "ask"
+   },
+   {
+    "who": "teacher",
+    "say": "അപ്പോ രണ്ട് location-ഉം Gujarat ആണ്. Same State, അതുകൊണ്ട് intra-State supply, tax CGST-ഉം SGST-ഉം ആയി split ആകും.",
+    "shot": "board",
+    "pose": "explain",
+    "board": {
+     "kind": "list",
+     "title": "Surat to Surat",
+     "lines": [
+      "Same State: Gujarat",
+      "CGST + SGST"
+     ]
+    }
+   },
+   {
+    "who": "boy",
+    "say": "ഓ! Same State ആയാൽ tax split ആകും, different State ആയാൽ single ആയിരിക്കും!",
+    "shot": "close",
+    "pose": "aha"
+   },
+   {
+    "who": "teacher",
+    "say": "അതെ! Simple test: same State ആണോ? Yes ആണെങ്കിൽ CGST plus SGST. No ആണെങ്കിൽ IGST.",
+    "shot": "board",
+    "pose": "thumbs",
+    "board": {
+     "kind": "words",
+     "lines": [
+      "Same = Split",
+      "Different = Single"
+     ]
+    }
+   },
+   {
+    "who": "teacher",
+    "say": "ദിവസവും ഒരു concept, simple ആയി. Follow ചെയ്യൂ Decode CA CMA!",
+    "shot": "follow",
+    "pose": "wink"
+   }
+  ]
+ },
+ "video": "explainer_ml.mp4",
+ "cover": "explainer_ml_cover.jpg",
+ "seconds": 71.68,
+ "thumb_ms": 1300,
+ "voice": "boy: Puck, teacher: Sulafat, girl: Leda (gemini-3.8-flash-tts)",
+ "caption": "🎬 Malayalam · 🟪 CA Final · Intra-State vs Inter-State Supply in GST\n\n\nConcept simple ആയി, Malayalam-ൽ. Revision-നു വേണ്ടി Save 🔖 ചെയ്യൂ.\nPaper 5: Indirect Tax Laws\n\nFollow @decodecacma — ദിവസവും ഒരു concept. Full classes: Decode with Rahul.\n\n#CAMalayalam #CMAMalayalam #Malayalam #CAKerala #DecodeCACMA\n\nref explainer_ml-270103"
+}

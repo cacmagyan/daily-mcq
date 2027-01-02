@@ -1,0 +1,196 @@
+{
+  "date": "2027-01-04",
+  "day": 75,
+  "status": "pending_review",
+  "approved": false,
+  "created_at": "2027-01-03T00:32:09+05:30",
+  "items": [
+    {
+      "course_id": "cma_cat",
+      "paper_code": "Paper 2A",
+      "paper_name": "Financial Accounting-2",
+      "topic": "Bills of Exchange - Dishonour",
+      "question": "Rao endorsed to Tan a ₹1,00,000 bill accepted by Sen. On the due date Sen dishonoured it. Tan paid noting charges of ₹500 and recovered the bill amount and these charges from Rao. Rao will debit Sen's account with:",
+      "options": [
+        "₹1,00,000",
+        "₹500",
+        "₹1,00,500",
+        "₹99,500"
+      ],
+      "correct": "C",
+      "explanation": "Rao pays Tan ₹1,00,000 plus ₹500 noting charges. Sen is the acceptor and is liable for both, so Sen's account is debited with ₹1,00,500 and Tan's account is credited.",
+      "working": [
+        {
+          "label": "Bill amount",
+          "value": "₹1,00,000"
+        },
+        {
+          "label": "Add: noting charges",
+          "value": "₹500"
+        },
+        {
+          "label": "Debit to Sen's account",
+          "value": "₹1,00,500"
+        }
+      ],
+      "why_not": {
+        "A": "Ignores the noting charges, which the acceptor must also bear.",
+        "D": "Deducts the charges from the bill amount instead of adding them.",
+        "B": "Debits only the charges and forgets the bill amount is also revived as a debt."
+      },
+      "exam_tip": "On dishonour, debit the acceptor with the bill amount plus noting charges and interest, if any.",
+      "calculation": "bill = 100000\nnoting = 500\nanswer = bill + noting",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: The question says Tan recovered amounts from Rao, but not explicitly that Rao can recover noting charges from Sen; this is standard practice.",
+        "Checker: The stem doesn't say whether Rao was the drawer or an endorsee. 'Rao endorsed' implies he held the bill, so this is a minor ambiguity."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_cat_q.jpg",
+        "answer": "cma_cat_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟨 CMA CAT · MCQ of the day · Day 75\nPaper 2A: Financial Accounting-2\nTopic: Bills of Exchange - Dishonour\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMACAT #ICMAI #CATCourse #DailyMCQ #AccountingTechnician\n\nref cma-cat-270104",
+      "story": "cma_cat_story.jpg",
+      "answer_story": "cma_cat_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_inter",
+      "paper_code": "Paper 12",
+      "paper_name": "Management Accounting",
+      "topic": "Marginal vs Absorption Costing",
+      "question": "A firm produced 10,000 units and sold 8,000 units in FY 2026-27, with no opening stock. Variable cost is ₹60 per unit; fixed factory overhead is ₹2,00,000 for the year. By how much is absorption costing profit higher than marginal costing profit?",
+      "options": [
+        "₹1,20,000",
+        "₹40,000",
+        "₹1,60,000",
+        "₹2,00,000"
+      ],
+      "correct": "B",
+      "explanation": "Absorption costing carries fixed overhead in closing stock. Unsold units are 2,000 and fixed overhead is ₹20 per unit, so ₹40,000 is deferred to next year. This is the profit difference.",
+      "working": [
+        {
+          "label": "Fixed OH rate (₹2,00,000 / 10,000)",
+          "value": "₹20"
+        },
+        {
+          "label": "Closing stock (10,000 - 8,000) units",
+          "value": "2,000"
+        },
+        {
+          "label": "Fixed OH in closing stock (2,000 × ₹20)",
+          "value": "₹40,000"
+        },
+        {
+          "label": "Profit difference",
+          "value": "₹40,000"
+        }
+      ],
+      "why_not": {
+        "A": "Used variable cost ₹60 on closing stock instead of fixed overhead rate ₹20.",
+        "C": "Applied fixed overhead rate to units sold (8,000) instead of units unsold.",
+        "D": "Took the whole fixed overhead as the difference, ignoring that part is charged on sales."
+      },
+      "exam_tip": "Profit difference = change in stock units × fixed overhead rate. Stock rises, absorption profit is higher.",
+      "calculation": "rate = 200000/10000\nclosing = 10000-8000\nanswer = closing*rate",
+      "applicability": "",
+      "confidence": "high",
+      "reviewer_note": "",
+      "attempts": 1,
+      "check_notes": [
+        "Checker: Normal capacity or a predetermined absorption rate isn't stated. Actual production of 10,000 units is the only sensible basis, so this is a minor wording point.",
+        "Checker: Option D (₹2,00,000) is the total fixed overhead. Option C (₹1,60,000) is 8,000 × 20, the fixed cost charged to units sold. Both are plausible distractors, which is fine."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "linked_concept": "Marginal vs Absorption Costing",
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_inter_q.jpg",
+        "answer": "cma_inter_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟧 CMA Inter · MCQ of the day · Day 75\nPaper 12: Management Accounting\nTopic: Marginal vs Absorption Costing\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAInter #CMAIntermediate #ICMAI #DailyMCQ #CMAStudents\n\nref cma-inter-270104",
+      "story": "cma_inter_story.jpg",
+      "answer_story": "cma_inter_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    },
+    {
+      "course_id": "cma_final",
+      "paper_code": "Paper 18",
+      "paper_name": "Corporate Financial Reporting",
+      "topic": "Ind AS 116 - Lease Liability",
+      "question": "Under Ind AS 116, a lessee signs a 3-year lease on 1 April 2026, paying ₹1,00,000 at the end of each year. Incremental borrowing rate 10% p.a.; PV factors: 0.909, 0.826, 0.751. Initial direct costs ₹20,000. Lease liability at commencement?",
+      "options": [
+        "₹2,48,600",
+        "₹2,68,600",
+        "₹3,00,000",
+        "₹2,73,500"
+      ],
+      "correct": "A",
+      "explanation": "Lease liability is the present value of unpaid lease payments, discounted at the rate implicit in the lease or, if not determinable, the incremental borrowing rate. Initial direct costs go to the right-of-use asset, not the liability.",
+      "working": [
+        {
+          "label": "Sum of PV factors",
+          "value": "2.486"
+        },
+        {
+          "label": "Annual payment (₹)",
+          "value": "1,00,000"
+        },
+        {
+          "label": "PV of payments (₹)",
+          "value": "2,48,600"
+        },
+        {
+          "label": "Lease liability (₹)",
+          "value": "2,48,600"
+        }
+      ],
+      "why_not": {
+        "B": "Adds initial direct costs to the liability; they belong in the right-of-use asset cost.",
+        "D": "Treats payments as made at start of each year, but they are at year-end.",
+        "C": "Uses undiscounted total payments, ignoring time value of money."
+      },
+      "exam_tip": "Lease liability = PV of payments. Initial direct costs only raise the right-of-use asset.",
+      "calculation": "payment = 100000\npv = payment*(0.909+0.826+0.751)\nanswer = pv",
+      "applicability": "Ind AS 116 Leases (lessee accounting)",
+      "confidence": "high",
+      "reviewer_note": "Assumes no lease incentives, no residual guarantees, and that the implicit rate is not readily determinable.",
+      "attempts": 1,
+      "check_notes": [
+        "Writer: Assumes no lease incentives, no residual guarantees, and that the implicit rate is not readily determinable.",
+        "Checker: Minor: the question does not state that there are no other payments (residual value guarantees, purchase options) and that the lease term is non-cancellable. This is implied and does not change the answer.",
+        "Checker: Option B is a deliberate distractor (the ROU asset value). It is fine as a distractor, but the question asks only for the liability."
+      ],
+      "difficulty": "easy",
+      "law_sensitive": false,
+      "serious": false,
+      "needs_check": true,
+      "author": "Rahul kp",
+      "images": {
+        "question": "cma_final_q.jpg",
+        "answer": "cma_final_a.jpg"
+      },
+      "fit_notes": [],
+      "caption": "🟥 CMA Final · MCQ of the day · Day 75\nPaper 18: Corporate Financial Reporting\nTopic: Ind AS 116 - Lease Liability\n\nTry it before you swipe. Comment A, B, C or D 👇\nSlide 2 has the answer with the full working.\n\nBased on Ind AS 116 Leases (lessee accounting).\n\nPrepared by Rahul kp\n\nFind your course by colour:\n🟩 CA Foundation  🟦 CA Inter  🟪 CA Final\n🟨 CMA CAT  🟧 CMA Inter  🟥 CMA Final\n\nFollow @cacmagyan for one MCQ a day in every course.\n\n#CMAFinal #ICMAI #CMAStudents #DailyMCQ #CostAccountant\n\nref cma-final-270104",
+      "story": "cma_final_story.jpg",
+      "answer_story": "cma_final_answer_story.jpg",
+      "hold": false,
+      "hold_reason": ""
+    }
+  ]
+}

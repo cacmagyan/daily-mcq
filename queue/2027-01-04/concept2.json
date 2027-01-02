@@ -1,0 +1,157 @@
+{
+  "kind": "concept2",
+  "course_id": "ca_final",
+  "paper_code": "Paper 1",
+  "paper_name": "Financial Reporting",
+  "author": "Rahul kp",
+  "topic": "Finance Lease vs Operating Lease (Lessor)",
+  "title": "Finance Lease vs",
+  "title_highlight": "Operating Lease",
+  "hook": "who keeps the risk?",
+  "simple_words": "Lessor asks one question: has the risk and reward of owning the asset moved to the lessee?",
+  "definitions": [
+    {
+      "term": "Finance lease",
+      "meaning": "A lease that transfers ==substantially all risks and rewards== incidental to ownership of the underlying asset to the lessee.",
+      "note": "Lessor treats it like a sale plus a loan"
+    },
+    {
+      "term": "Operating lease",
+      "meaning": "A lease that does not transfer substantially all the risks and rewards of ownership. Classified by the lessor at inception.",
+      "note": "Lessor keeps the asset"
+    }
+  ],
+  "key_points": [
+    "Under Ind AS 116, ==classification is for the lessor==; it is done at the inception of the lease.",
+    "!!Lessee has no such split!!: one model, right-of-use asset and lease liability (short-term and low-value exemptions apply).",
+    "Test is substance, not legal form: who bears the risk and gets the reward of the asset?",
+    "Title need not pass for a lease to be a finance lease."
+  ],
+  "formula_heading": "The Lessor Comparison",
+  "formula_hook": "same asset, two treatments",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Finance",
+      "Operating"
+    ],
+    "rows": [
+      [
+        "Risk and reward",
+        "Transferred to lessee",
+        "Stay with lessor"
+      ],
+      [
+        "Asset in lessor books",
+        "Derecognised",
+        "Kept, and depreciated"
+      ],
+      [
+        "Lessor shows",
+        "Receivable: net investment",
+        "Asset in its own class"
+      ],
+      [
+        "Lessor income",
+        "Finance income on net investment",
+        "Lease income, straight-line"
+      ],
+      [
+        "Lessee (Ind AS 116)",
+        "ROU asset + liability",
+        "ROU asset + liability"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Same machine, two treatments!",
+    "text": "Finance lease is a sale plus loan for the lessor; operating lease is simple renting. The lessee treats both alike."
+  },
+  "trick_hook": "think house: sold or rented?",
+  "memory_trick": {
+    "mnemonic": "Finance = Flat sold on EMI",
+    "explanation": "Finance lease: flat is sold, owner gets EMI (receivable plus interest). Operating lease: flat stays yours, you collect rent and it ages."
+  },
+  "steps": [
+    "Read who bears risk and reward",
+    "Check lease term vs asset life",
+    "Check PV of payments vs fair value",
+    "Classify as finance or operating",
+    "Apply the lessor treatment"
+  ],
+  "exam_tip": "Write the reason for classification first, using ==risks and rewards==; marks go for the reasoning, not only the label.",
+  "doubt": {
+    "question": "Does a lessee also classify leases as finance or operating?",
+    "answer": "No. Under Ind AS 116 the lessee uses one model for all leases, except short-term and low-value leases where it may choose to expense."
+  },
+  "mistakes_hook": "lessor and lessee are not twins",
+  "mistakes": [
+    {
+      "wrong": "Lessee classifies a lease as operating and charges rent only",
+      "right": "Lessee recognises right-of-use asset and lease liability, unless short-term or low-value exemption is used."
+    },
+    {
+      "wrong": "Finance lease only if ownership title passes at the end",
+      "right": "Substance decides: transfer of substantially all risks and rewards, even without title transfer."
+    },
+    {
+      "wrong": "Lessor keeps and depreciates the asset under a finance lease",
+      "right": "Lessor derecognises the asset and records a receivable at net investment in the lease."
+    },
+    {
+      "wrong": "Classification is reviewed every year end",
+      "right": "Classification is made at inception; it changes only if the lease is modified and the modification is not a separate lease."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Ind AS 116 Leases (lessor classification)",
+  "confidence": "high",
+  "reviewer_note": "Lessee row in the table assumes no short-term/low-value exemption; stated in key points. Modification wording in the last mistake is simplified.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Switched to a new concept because the first one couldn't be verified",
+    "Writer: Lessee row in the table assumes no short-term/low-value exemption; stated in key points. Modification wording in the last mistake is simplified.",
+    "Checker 1: Table row 4 (Operating, lessor income): 'Lease income, straight-line' is incomplete. Ind AS 116 para 81 says 'straight-line basis or another systematic basis if that basis better reflects the pattern in which benefit from the underlying asset is diminished'. Suggested wording: 'Lease income, straight-line (or another systematic basis)'.",
+    "Checker 1: Table row 4 (Finance, lessor income): say that finance income is recognised at a constant periodic rate of return on the net investment (para 75). Suggested wording: 'Finance income at a constant periodic rate on net investment'.",
+    "Checker 1: Step 2 and Step 3 leave out the threshold words from the Ind AS 116 para 63 indicators. Suggested wording: 'Check whether the lease term is for the major part of the asset's economic life' and 'Check whether the PV of lease payments amounts to at least substantially all of the fair value'.",
+    "Checker 2: Mistake 4 (right version) is slightly loose. A modification that is not a separate lease changes the lessor's classification only if the lease would have been classified differently had the modification been in effect at inception (Ind AS 116 paras 79-80). Suggested wording: \"Classification is made at inception and is not reassessed for changes in estimates or circumstances. It changes only on a modification that is not a separate lease and that would have led to a different classification at inception.\""
+  ],
+  "images": [
+    "concept2_1.jpg",
+    "concept2_2.jpg",
+    "concept2_3.jpg",
+    "concept2_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1.04,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.16,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟪 CA Final · Concept of the day\nPaper 1: Financial Reporting\nFinance Lease vs Operating Lease (Lessor)\n\nIn simple words: Lessor asks one question: has the risk and reward of owning the asset moved to the lessee?\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Ind AS 116 Leases (lessor classification).\n\nNotes by Rahul kp\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CAFinal #ICAI #CAStudents #IndAS\n\nref concept2-270104",
+  "story": "concept2_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}

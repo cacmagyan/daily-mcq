@@ -1,0 +1,148 @@
+{
+  "kind": "concept",
+  "course_id": "cma_final",
+  "paper_code": "Paper 13",
+  "paper_name": "Corporate and Economic Laws",
+  "author": "Ranjith Shivahari",
+  "topic": "Condition vs Warranty (Sale of Goods)",
+  "title": "Condition vs",
+  "title_highlight": "Warranty",
+  "hook": "deal-breaker or just a grumble?",
+  "simple_words": "A condition is the heart of the deal. A warranty is a side promise linked to the goods.",
+  "definitions": [
+    {
+      "term": "Condition",
+      "meaning": "A stipulation ==essential to the main purpose== of the contract. Its breach lets the buyer repudiate the contract.",
+      "note": "Heart of the contract"
+    },
+    {
+      "term": "Warranty",
+      "meaning": "A stipulation ==collateral to the main purpose== of the contract. Its breach gives a claim for damages only.",
+      "note": "Side promise"
+    }
+  ],
+  "key_points": [
+    "Both are terms of a contract of sale of goods, defined in Section 12 of the Sale of Goods Act, 1930.",
+    "Breach of condition: buyer may reject goods and also claim damages.",
+    "Breach of warranty: buyer can only claim damages; !!cannot reject the goods!!.",
+    "Whether a term is a condition or warranty depends on the contract's substance, not on the word used."
+  ],
+  "formula_heading": "The 5-Point Comparison",
+  "formula_hook": "learn it row by row",
+  "formulas": [],
+  "table": {
+    "headers": [
+      "Point",
+      "Condition",
+      "Warranty"
+    ],
+    "rows": [
+      [
+        "Importance",
+        "Essential to main purpose",
+        "Collateral to main purpose"
+      ],
+      [
+        "Breach: reject goods?",
+        "Yes, may repudiate",
+        "No"
+      ],
+      [
+        "Breach: damages?",
+        "Yes",
+        "Yes, the only remedy"
+      ],
+      [
+        "Can it be treated as the other?",
+        "May be treated as warranty",
+        "Cannot become a condition"
+      ],
+      [
+        "Implied example",
+        "Title, description, sale by sample",
+        "Quiet possession, no encumbrance"
+      ]
+    ]
+  },
+  "entries": [],
+  "insight": {
+    "punchline": "Condition breach = exit door!",
+    "text": "A condition breach gives the buyer a choice to exit or treat it as warranty; a warranty breach never gives an exit."
+  },
+  "trick_hook": "C opens the door, W pays the fare",
+  "memory_trick": {
+    "mnemonic": "C = Cancel, W = Wallet",
+    "explanation": "Breach of Condition lets you Cancel the contract (and claim damages). Breach of Warranty only refills your Wallet through damages."
+  },
+  "steps": [
+    "Read the term in the question",
+    "Ask: is it essential to the main purpose?",
+    "Essential: condition; else warranty",
+    "Name the remedy for the breach",
+    "Check for waiver or acceptance of goods"
+  ],
+  "exam_tip": "Always state the remedy: condition gives repudiation plus damages, warranty gives damages only. Quote Sections 12 and 13.",
+  "doubt": {
+    "question": "Can a condition ever be treated as a warranty?",
+    "answer": "Yes. If the buyer waives the condition, elects to treat the breach as a warranty breach, or accepts the goods (in the cases Section 13 covers), only damages remain."
+  },
+  "mistakes_hook": "Do not mix the remedies",
+  "mistakes": [
+    {
+      "wrong": "Buyer rejects goods for breach of warranty",
+      "right": "Breach of warranty gives only a claim for damages; the goods cannot be rejected on that ground."
+    },
+    {
+      "wrong": "A term is a condition because the contract calls it a condition",
+      "right": "The test is whether the term is essential to the main purpose of the contract, whatever the label."
+    },
+    {
+      "wrong": "Breach of condition always ends the contract",
+      "right": "The buyer may instead choose to treat it as a warranty breach and claim damages only."
+    }
+  ],
+  "past_papers": [],
+  "applicability": "Sale of Goods Act, 1930 (Sections 12 and 13)",
+  "confidence": "medium",
+  "reviewer_note": "Confirm Sale of Goods Act is in the current CMA Final Paper 13 syllabus. Check the Section 13 wording on the cases where a condition is treated as a warranty.",
+  "law_sensitive": false,
+  "attempts": 1,
+  "serious": false,
+  "needs_check": true,
+  "check_notes": [
+    "Writer: Confirm Sale of Goods Act is in the current CMA Final Paper 13 syllabus. Check the Section 13 wording on the cases where a condition is treated as a warranty."
+  ],
+  "images": [
+    "concept_1.jpg",
+    "concept_2.jpg",
+    "concept_3.jpg",
+    "concept_4.jpg"
+  ],
+  "fit_notes": [],
+  "fit": [
+    {
+      "slide": 1,
+      "zoom": 1,
+      "overflow": false
+    },
+    {
+      "slide": 2,
+      "zoom": 1.3,
+      "overflow": false
+    },
+    {
+      "slide": 3,
+      "zoom": 1.12,
+      "overflow": false
+    },
+    {
+      "slide": 4,
+      "zoom": 1.3,
+      "overflow": false
+    }
+  ],
+  "caption": "📒 🟥 CMA Final · Concept of the day\nPaper 13: Corporate and Economic Laws\nCondition vs Warranty (Sale of Goods)\n\nIn simple words: A condition is the heart of the deal. A warranty is a side promise linked to the goods.\n\nSwipe for the summary table, a memory trick, the mistakes that cost marks.\nSave 🔖 this for revision.\n💬 Comment NOTES and we'll DM you the full concept note (PDF).\n\nBased on Sale of Goods Act, 1930 (Sections 12 and 13).\n\nNotes by Ranjith Shivahari\n\nFollow @cacmagyan for daily MCQs and concept notes.\n\n#ConceptNotes #CMAFinal #ICMAI #CMAStudents #CostAccountant\n\nref concept-270104",
+  "story": "concept_story.jpg",
+  "hold": false,
+  "hold_reason": ""
+}
